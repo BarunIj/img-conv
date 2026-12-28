@@ -76,5 +76,11 @@
     "preservation_score": 1,
     "verdict": "Partial \u2014 burgundy jacket appearance, closure details lost",
     "reason": "The dark burgundy/plum color, structured pointed collar and fitted long-sleeve jacket shape broadly resemble the synthetic zip-front source. The contrasting zipper becomes a faint central seam with no clearly defined zipper hardware, sleeves are shorter than the source, and surface texture is heavily smoothed. Face, hairstyle, gray studio and hand pose remain recognizable, but the untucked hem, waist seam and fingers are re-rendered. Garment closure not faithfully transferred."
+  },
+  "V14": {
+    "garment_score": 1,
+    "preservation_score": 1,
+    "verdict": "Partial \u2014 checkerboard color retained, grid fidelity degraded",
+    "reason": "The blue-and-cream checkerboard crewneck transfers broad colors and part of the right-side square pattern, but many cells become cloudy paint-like patches, irregular blobs or missing grid intersections over the central and left torso. Cuffs acquire extra striped bands and checks warp around folds beyond the regular reference geometry. Face, hair, background and overall pose remain close, but waist/hem and hand junction are re-rendered. This is a clear failure of high-frequency pattern fidelity despite a recognizable shirt."
   }
 }
