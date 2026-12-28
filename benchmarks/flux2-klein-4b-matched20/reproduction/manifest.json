@@ -1,0 +1,8 @@
+{
+  "evidence_archive_sha256": "2743f10db0ef19b88c197e537ba0cf28dde894ce52fa9f538083b10ec2c1ba1d",
+  "full_notebook_sha256": "219b1ceac15e71896141a8e8c0b5cbeffacd6bf448e77bab7b5f31d3b787ae8a",
+  "stripped_notebook_sha256": "f6529ebe398a8befa3ac703315b6d6df34448506bece80955433857a032a9950",
+  "exact_dataset_zip_sha256": "ecd4e20b8e31e31c3b3540107ec6f4c1f393dfc578c4d7c2e068aa79655f320f",
+  "output_count": 20,
+  "input_unique_count": 7
+}

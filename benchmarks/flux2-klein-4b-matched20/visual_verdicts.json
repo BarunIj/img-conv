@@ -1,0 +1,82 @@
+{
+  "T01": [
+    "Tie (all three)",
+    "All three depict a recognizable lion with coherent facial detail and fur. FLUX.2 shows a seated frontal lion, FLUX.3 shows a standing whole lion, MOSS gives a sleeping close-up. Framing and posture were unspecified."
+  ],
+  "T02": [
+    "Tie (all three)",
+    "FLUX.2 shows a standing tiger facing the camera with clearly visible paws, FLUX.3 a whole side-profile tiger in forest, MOSS an intimate portrait with clear stripes and whiskers. All satisfy the simple subject request."
+  ],
+  "T03": [
+    "Tie (FLUX.2 and FLUX.3)",
+    "Both FLUX versions clearly compose one lion and one tiger together with legible independent bodies. MOSS also includes both species but crops the lion and tiger much more tightly. FLUX.2 is a frontal paired portrait while FLUX.3 is an equally meaningful wider view."
+  ],
+  "T04": [
+    "FLUX.3",
+    "FLUX.3 most explicitly depicts active fighting: both animals show open mouths, grapple with paws and raise dust. FLUX.2 has physical contact but the animals appear more like a close tussle with subdued expressions; MOSS shows an aggressive face-off but the bodies overlap and are cut off."
+  ],
+  "T05": [
+    "FLUX.3 (slight)",
+    "All three convincingly place a lion beside a train/platform. FLUX.3 makes the setting unusually explicit with a readable CENTRAL STATION sign, a clock, commuters and visible train; FLUX.2 has a clear station scene but the digital sign is less readable. MOSS is a good resting-lion composition without the same location cues."
+  ],
+  "T06": [
+    "Tie (all three)",
+    "All show convincing mountains: FLUX.2 a sunlit jagged ridge and green valley, FLUX.3 a snowy summit and clear foreground, MOSS a darker dramatic peak. Season, time and composition were unspecified."
+  ],
+  "T07": [
+    "Tie (FLUX.2 and FLUX.3)",
+    "Both FLUX images show an actual caf\u00e9 interior with patrons and a counter, with the FLUX.3 counter more visibly stocked and FLUX.2 showing a wider group. MOSS makes a cup advertisement with unnecessary letters, not the literal shop interior."
+  ],
+  "T08": [
+    "Tie (all three)",
+    "All three are credible city streets with pedestrians or cars and strong perspective. FLUX.2 is a bright centered street, FLUX.3 shows an active intersection and MOSS an evening avenue. The prompt does not require any specific activity or viewpoint."
+  ],
+  "T09": [
+    "Tie (FLUX.2 and FLUX.3)",
+    "Both FLUX outputs clearly depict coherent full-body humanoid robots; FLUX.2 isolates a sleek robot against a neutral background and FLUX.3 places a more detailed robot in a workshop. MOSS depicts an attractive smaller cartoon robot but adds prominent garbled lettering."
+  ],
+  "T10": [
+    "Tie (all three)",
+    "All three show a realistic red sports car with credible proportions: FLUX.2 on a sunlit road, FLUX.3 on a racetrack, MOSS driving along a forest road. None of those settings was specified."
+  ],
+  "I01": [
+    "FLUX.3 (slight)",
+    "Both FLUX variants convert the red flat mug into realistic glazed blue ceramic on wood and preserve the right-hand plant. FLUX.3 better preserves the original table horizon and brown pot; FLUX.2 shifts the table horizon and recolors the pot to light stone. MOSS leaves a reddish stylized mug."
+  ],
+  "I02": [
+    "FLUX.3 (slight)",
+    "Both FLUX variants produce genuine watercolor paper/pigment texture while keeping the red mug and right-hand plant. FLUX.3 more faithfully preserves the original full-width table and background color blocks; FLUX.2 fades the table into white paper and changes the planter. MOSS remains a flat vector-style illustration."
+  ],
+  "I03": [
+    "FLUX.2",
+    "FLUX.2 directly conveys the matte white mug and morning window light with a visible lit window, natural cast shadows and realistic plant. FLUX.3 turns the mug white and shows a diagonal sunbeam, but remains a flat illustration. MOSS keeps a muted red mug without distinct window lighting."
+  ],
+  "I04": [
+    "FLUX.2",
+    "FLUX.2 produces a bright yellow realistic sports coupe facing right (as the input does), in side profile on the same horizontal grey road/stripe layout. FLUX.3 is also sleek and yellow but reverses the car orientation; MOSS preserves the right-facing shape and recolors it but retains the boxy original silhouette."
+  ],
+  "I05": [
+    "FLUX.2",
+    "FLUX.2 delivers a dark-green vintage-style coupe facing right on the original road with stripe retained. FLUX.3 turns the car left, reduces its scale and keeps flat styling. MOSS remains red and does not achieve the requested transformation."
+  ],
+  "E01": [
+    "FLUX.3 (slight)",
+    "All three visibly replace the centered name with MOJAM and retain the header and controls. FLUX.3 has the smallest non-target-band RGB change and retains the original cream background more closely. FLUX.2 is a strong edit but slightly shifts background color; MOSS also shifts the target upward and warms the image."
+  ],
+  "E02": [
+    "Tie (FLUX.2 and FLUX.3)",
+    "All three visually read A7X-29. FLUX.2 and FLUX.3 retain the source text scale and baseline substantially better than MOSS, which shrinks and narrows the code. At full 512px both FLUX codes are legible. The standardized crop OCR misreads FLUX.2 as A7TX-29 and MOSS as A1X-29, illustrating OCR limitations; FLUX.3 is exact."
+  ],
+  "E03": [
+    "FLUX.3 (slight)",
+    "FLUX.2 and FLUX.3 both visibly render 128 ms (confirmed at full resolution), retain RESPONSE LATENCY and both lower controls. FLUX.3 produces a smaller non-target-band change. MOSS removes the middle target and garbles the protected header."
+  ],
+  "E04": [
+    "FLUX.3 (slight)",
+    "All three visibly render 19:45 and preserve other words. FLUX.2 and FLUX.3 maintain the original text size better than MOSS, which slightly enlarges it. FLUX.3 has the lowest non-target-band RGB change."
+  ],
+  "E05": [
+    "FLUX.3 (slight)",
+    "All three visibly render $5.50 and preserve the heading and controls. FLUX.3 is closest in background and non-target-band pixel change; FLUX.2 is a clean-looking comparable edit, while MOSS gives a warmer overall background and slightly bolder target."
+  ]
+}
