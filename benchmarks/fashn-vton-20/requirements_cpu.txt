@@ -1,0 +1,11 @@
+# Install torch and torchvision from the official CPU wheel index before other packages:
+# python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.8.0 torchvision==0.23.0
+transformers==4.57.6
+onnxruntime==1.23.2
+einops==0.8.1
+safetensors>=0.7
+pillow>=11
+opencv-python-headless>=4.8
+numpy>=2.0
+matplotlib>=3.5
+tqdm>=4.65

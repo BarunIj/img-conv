@@ -1,0 +1,357 @@
+# FASHN VTON v1.5 — 20-case local CPU virtual try-on benchmark
+
+**Status: PARTIAL CHECKPOINT — benchmark in progress. Verified actual output images: 5/20.** This is a maskless virtual try-on task (no text-prompt model input), not a generic image-editing benchmark. Each case received the exact target person and garment PNGs shown. Expected task descriptions below are human-readable criteria only. No image generator supplied any evaluation outputs.
+
+## Model and methodology
+
+- Official pinned [FASHN VTON v1.5](https://github.com/fashn-AI/fashn-vton-1.5/tree/194a30deb69ebf9acc445a13a8695a0d85aa16ea), Apache-2.0 model; main 971,813,808 learned parameters. Official parser adds 64,006,866 parameters, and DWPose/YOLOX ONNX pose stack runs on CPU. The parser inherits NVIDIA SegFormer terms; research testing is not blanket commercial clearance.
+- Native 576×864, official fast Euler 20 steps, CFG1.5, seed42, skip CFG final step=1, segmentation_free=true. CPU BF16 checkpoint with strict meta load (unchanged model weights); parser FP32, Torch 2.8 CPU and ORT thread caps. No GPU or runtime external service.
+- Exactly 20 distinct pairs. Two official example photos (same archived original) and 14 new deterministic synthetic garment product illustrations. 15 tops, 3 bottoms and 2 one-pieces; one historical case retained with exact SHA and separately reported time. Other 19 cases are current CPU tests. This tests controlled fabric shape/pattern/style transfer and two target poses, not broad person diversity or photographic product performance. Synthetic garment illustrations are explicitly not garment photos.
+- Source photo [upstream examples](https://github.com/fashn-AI/fashn-vton-1.5/tree/194a30deb69ebf9acc445a13a8695a0d85aa16ea/examples/data) included in Apache-licensed project. No additional person images or user personal data. Original synthetic fixtures and provenance/hashes in [cases.json](cases.json) and [fixture_provenance.json](fixture_provenance.json).
+- No paired ground truth exists. Human visual review grades garment match (0 wrong,1 partial,2 expected category/color/design visibly transferred) and subject preservation (0 large drift,1 notable local drift,2 broadly preserved). Strict pass requires both 2. Fixed-region RGB MAE compares resized source and output on manually chosen stable face/hat/hair/background/non-target-pants patches; lower is better only as a diagnostic, not validated face identity or segmentation metric. MAE can be affected by geometry and resizing.
+
+## Summary
+
+| Status | Count |
+|---|---:|
+| Actual output images SHA verified | 5/20 |
+| Current local CPU results | 4/19 |
+| Historical verified prior result | 1 |
+| Failed attempts (not generated) | 0 |
+| Not yet generated | 15 |
+| Strict visual pass | 0/5 reviewed |
+
+| Timing | Seconds |
+|---|---:|
+| New inference mean | 2262.626 |
+| New load mean | 3.369 |
+| Total new inference | 9050.503 |
+| Peak new RSS (GiB) | 4.474 |
+| Historical V01 inference (separate) | 1235.941 |
+
+## Individual outputs
+
+### V01 — tops / model
+
+**Task:** Transfer the black T-shirt with FASHN AI logo from garment input onto the target person; preserve face, hair, pose, visible accessories, background and non-target clothing.
+
+<table><tr><th>Exact person input</th><th>Exact garment input</th><th>Actual FASHN output</th></tr><tr>
+<td><img alt="V01 target person" src="fixtures/P01.png" width="250"></td>
+<td><img alt="V01 garment reference" src="fixtures/P02.png" width="250"></td>
+<td><img alt="V01 original FASHN result" src="results/V01/output.png" width="250"></td>
+</tr></table>
+
+**Time:** 1235.941s inference (pose + parsing included), 2.992s model load; output 576×864; peak RSS 4.557GiB.
+**Historical original:** separately timed prior CPU session, not pooled with fresh performance.
+
+**Verdict:** Partial — convincing transfer, identity/detail drift (garment 2/2; preservation 1/2). Black short-sleeve tee and white FASHN logo align well with the reference; cloth shading and body pose are plausible. Original seated pose, hat, beige pants, boots and background largely retained, but the left forearm tattoo disappears and the face/skin/hands are mildly re-rendered; belt is less visible. Not an exact selective edit.
+
+**Fixed-region RGB MAE (0–255):** face 2.43, hat 1.74, background_topleft 3.56, background_topright 3.83, pants_if_tops 1.70.
+
+**Output SHA256:** `f79611b440b96ec460ee142f706571aacf0aafe99b6717b1efb4ae6c48a2832c`
+[Actual metrics and settings JSON](results/V01/result.json)
+
+**Input SHA256:** person `d32bde1c4db5412a1d4202b548c437a29e380e444474bd4fade4f4fabafd218b`; garment `9065b0c73c31f08b1fe332c47e04e1dc2afca34724433768cc9de17a3dac86a2`.
+
+### V02 — tops / model
+
+**Task:** Transfer the plain white short-sleeve T-shirt from garment input onto the target person; preserve face, hair, pose, visible accessories, background and non-target clothing.
+
+<table><tr><th>Exact person input</th><th>Exact garment input</th><th>Actual FASHN output</th></tr><tr>
+<td><img alt="V02 target person" src="fixtures/P02.png" width="250"></td>
+<td><img alt="V02 garment reference" src="fixtures/P01.png" width="250"></td>
+<td><img alt="V02 original FASHN result" src="results/V02/output.png" width="250"></td>
+</tr></table>
+
+**Time:** 2100.717s inference (pose + parsing included), 5.785s model load; output 576×864; peak RSS 4.273GiB.
+
+**Verdict:** Partial — clean garment transfer, minor fit and pose drift (garment 2/2; preservation 1/2). Plain white crewneck short-sleeve tee is rendered convincingly; black logo shirt is gone and color/sleeve/neckline match the white reference. Face, hairstyle, light-gray backdrop and hand-on-pocket pose are substantially retained. New shirt hem is untucked, concealing waist details and changing trouser/hand junction slightly relative to source; hand/arm contours and facial texture also drift. Not a pixel-preserving replacement.
+
+**Fixed-region RGB MAE (0–255):** face 0.94, hair 0.72, background_topleft 1.03, background_topright 0.99, pants_if_tops 28.55.
+
+**Output SHA256:** `33759ccdbde68c82dfe29a7c612cb6592301970a3c3d19ed5ed53f05a3d8ddd0`
+[Actual metrics and settings JSON](results/V02/result.json)
+
+**Input SHA256:** person `9065b0c73c31f08b1fe332c47e04e1dc2afca34724433768cc9de17a3dac86a2`; garment `d32bde1c4db5412a1d4202b548c437a29e380e444474bd4fade4f4fabafd218b`.
+
+### V03 — tops / flat-lay
+
+**Task:** Transfer Red short-sleeve T-shirt with a cream central panel from garment input onto the target person; preserve face, hair, pose, visible accessories, background and non-target clothing.
+
+<table><tr><th>Exact person input</th><th>Exact garment input</th><th>Actual FASHN output</th></tr><tr>
+<td><img alt="V03 target person" src="fixtures/P01.png" width="250"></td>
+<td><img alt="V03 garment reference" src="fixtures/G01.png" width="250"></td>
+<td><img alt="V03 original FASHN result" src="results/V03/output.png" width="250"></td>
+</tr></table>
+
+**Time:** 2007.052s inference (pose + parsing included), 2.420s model load; output 576×864; peak RSS 4.474GiB.
+
+**Verdict:** Partial — synthetic red panel tee transferred, non-target details redrawn (garment 2/2; preservation 1/2). The red short-sleeve crewneck and contrast cream horizontal band follow the deterministic synthetic reference well, including light cuffs. Garment drape and foreshortening look plausible for the seated pose. Face, hat, pants, boots, hand positions and background are substantially retained, but the left forearm tattoo disappears, belt is hidden by the new hem, and a small pale artifact appears behind the right upper arm. Strong style transfer is not exact non-target preservation.
+
+**Fixed-region RGB MAE (0–255):** face 2.09, hat 1.38, background_topleft 3.18, background_topright 3.43, pants_if_tops 1.33.
+
+**Output SHA256:** `f958c2238016b9243d0f26017b3ebecf6b1ba25611e72a5083bd26df8c71caff`
+[Actual metrics and settings JSON](results/V03/result.json)
+
+**Input SHA256:** person `d32bde1c4db5412a1d4202b548c437a29e380e444474bd4fade4f4fabafd218b`; garment `90dd70ace8ea8f4a2dfd792b015ff9dccb67da66802a0b86f6b4ee239fb20a9e`.
+
+### V04 — tops / flat-lay
+
+**Task:** Transfer Red short-sleeve T-shirt with a cream central panel from garment input onto the target person; preserve face, hair, pose, visible accessories, background and non-target clothing.
+
+<table><tr><th>Exact person input</th><th>Exact garment input</th><th>Actual FASHN output</th></tr><tr>
+<td><img alt="V04 target person" src="fixtures/P02.png" width="250"></td>
+<td><img alt="V04 garment reference" src="fixtures/G01.png" width="250"></td>
+<td><img alt="V04 original FASHN result" src="results/V04/output.png" width="250"></td>
+</tr></table>
+
+**Time:** 2122.593s inference (pose + parsing included), 2.439s model load; output 576×864; peak RSS 4.453GiB.
+
+**Verdict:** Partial — same panel tee transferred to second pose with minor artifacts (garment 2/2; preservation 1/2). Red crewneck and cream chest band transfer consistently from the same synthetic garment used in V03; fitted sleeves show cream cuff bands and natural folds. Original face, hair, light-gray studio and hand-on-pocket pose remain broadly recognizable. There is a small cream vertical notch at the right side of the chest band, the tee is untucked and changes the waist/trouser seam, and hand edges drift slightly. Good garment match, incomplete exact preservation.
+
+**Fixed-region RGB MAE (0–255):** face 0.56, hair 0.37, background_topleft 0.27, background_topright 0.30, pants_if_tops 12.00.
+
+**Output SHA256:** `616639b741a8a57abdfe0fc51839486cce3882815c713fc245b57bca3c964954`
+[Actual metrics and settings JSON](results/V04/result.json)
+
+**Input SHA256:** person `9065b0c73c31f08b1fe332c47e04e1dc2afca34724433768cc9de17a3dac86a2`; garment `90dd70ace8ea8f4a2dfd792b015ff9dccb67da66802a0b86f6b4ee239fb20a9e`.
+
+### V05 — tops / flat-lay
+
+**Task:** Transfer Teal long-sleeve crewneck knit, mottled texture from garment input onto the target person; preserve face, hair, pose, visible accessories, background and non-target clothing.
+
+<table><tr><th>Exact person input</th><th>Exact garment input</th><th>Actual FASHN output</th></tr><tr>
+<td><img alt="V05 target person" src="fixtures/P01.png" width="250"></td>
+<td><img alt="V05 garment reference" src="fixtures/G02.png" width="250"></td>
+<td><img alt="V05 original FASHN result" src="results/V05/output.png" width="250"></td>
+</tr></table>
+
+**Time:** 2820.140s inference (pose + parsing included), 2.832s model load; output 576×864; peak RSS 4.464GiB.
+
+**Verdict:** Partial — teal sweater matches color/style but shortened cuffs and texture (garment 1/2; preservation 1/2). The synthetic teal crewneck long-sleeve design becomes a plausible fitted knit top with folds on the seated pose. The hue and broad sleeve shape are accurate, but sleeves finish noticeably above the wrists and the source mottled knit texture is mostly smoothed away. Hat, face, pose, hands, pants, boots and background are recognizable; waistband/belt detail is changed. Tattoo mostly hidden by changed sleeve coverage, so it is not itself proof of tattoo deletion in this case.
+
+**Fixed-region RGB MAE (0–255):** face 2.46, hat 1.81, background_topleft 3.53, background_topright 3.58, pants_if_tops 1.77.
+
+**Output SHA256:** `153cf1dbd3df114c7ff1b3ff74fb16dc08ce6bbe0f9deecf1bf57d0e34e87999`
+[Actual metrics and settings JSON](results/V05/result.json)
+
+**Input SHA256:** person `d32bde1c4db5412a1d4202b548c437a29e380e444474bd4fade4f4fabafd218b`; garment `c1fb3861c012958d2b0545f60ba25c40bc8fe518960b7ab2ee2486df5722bfd2`.
+
+### V06 — tops / flat-lay
+
+**Task:** Transfer Teal long-sleeve crewneck knit, mottled texture from garment input onto the target person; preserve face, hair, pose, visible accessories, background and non-target clothing.
+
+<table><tr><th>Exact person input</th><th>Exact garment input</th><th>Actual FASHN output</th></tr><tr>
+<td><img alt="V06 target person" src="fixtures/P02.png" width="250"></td>
+<td><img alt="V06 garment reference" src="fixtures/G02.png" width="250"></td>
+<td>Not generated yet</td>
+</tr></table>
+
+**Status:** pending. No result has been claimed.
+
+**Input SHA256:** person `9065b0c73c31f08b1fe332c47e04e1dc2afca34724433768cc9de17a3dac86a2`; garment `c1fb3861c012958d2b0545f60ba25c40bc8fe518960b7ab2ee2486df5722bfd2`.
+
+### V07 — tops / flat-lay
+
+**Task:** Transfer Cobalt button-down pinstriped short-sleeve shirt with pocket from garment input onto the target person; preserve face, hair, pose, visible accessories, background and non-target clothing.
+
+<table><tr><th>Exact person input</th><th>Exact garment input</th><th>Actual FASHN output</th></tr><tr>
+<td><img alt="V07 target person" src="fixtures/P01.png" width="250"></td>
+<td><img alt="V07 garment reference" src="fixtures/G03.png" width="250"></td>
+<td>Not generated yet</td>
+</tr></table>
+
+**Status:** pending. No result has been claimed.
+
+**Input SHA256:** person `d32bde1c4db5412a1d4202b548c437a29e380e444474bd4fade4f4fabafd218b`; garment `3b38f15f33623fefd52ffb7e356e1e52742ceaaca6f0925415dc6c43e8816570`.
+
+### V08 — tops / flat-lay
+
+**Task:** Transfer Cobalt button-down pinstriped short-sleeve shirt with pocket from garment input onto the target person; preserve face, hair, pose, visible accessories, background and non-target clothing.
+
+<table><tr><th>Exact person input</th><th>Exact garment input</th><th>Actual FASHN output</th></tr><tr>
+<td><img alt="V08 target person" src="fixtures/P02.png" width="250"></td>
+<td><img alt="V08 garment reference" src="fixtures/G03.png" width="250"></td>
+<td>Not generated yet</td>
+</tr></table>
+
+**Status:** pending. No result has been claimed.
+
+**Input SHA256:** person `9065b0c73c31f08b1fe332c47e04e1dc2afca34724433768cc9de17a3dac86a2`; garment `3b38f15f33623fefd52ffb7e356e1e52742ceaaca6f0925415dc6c43e8816570`.
+
+### V09 — tops / flat-lay
+
+**Task:** Transfer Navy-and-cream striped polo, visible collar from garment input onto the target person; preserve face, hair, pose, visible accessories, background and non-target clothing.
+
+<table><tr><th>Exact person input</th><th>Exact garment input</th><th>Actual FASHN output</th></tr><tr>
+<td><img alt="V09 target person" src="fixtures/P01.png" width="250"></td>
+<td><img alt="V09 garment reference" src="fixtures/G04.png" width="250"></td>
+<td>Not generated yet</td>
+</tr></table>
+
+**Status:** pending. No result has been claimed.
+
+**Input SHA256:** person `d32bde1c4db5412a1d4202b548c437a29e380e444474bd4fade4f4fabafd218b`; garment `7341dbb977f3d9ae84053323470efb2dad3658cfd75a9b62fde4674daca21d01`.
+
+### V10 — tops / flat-lay
+
+**Task:** Transfer Navy-and-cream striped polo, visible collar from garment input onto the target person; preserve face, hair, pose, visible accessories, background and non-target clothing.
+
+<table><tr><th>Exact person input</th><th>Exact garment input</th><th>Actual FASHN output</th></tr><tr>
+<td><img alt="V10 target person" src="fixtures/P02.png" width="250"></td>
+<td><img alt="V10 garment reference" src="fixtures/G04.png" width="250"></td>
+<td>Not generated yet</td>
+</tr></table>
+
+**Status:** pending. No result has been claimed.
+
+**Input SHA256:** person `9065b0c73c31f08b1fe332c47e04e1dc2afca34724433768cc9de17a3dac86a2`; garment `7341dbb977f3d9ae84053323470efb2dad3658cfd75a9b62fde4674daca21d01`.
+
+### V11 — tops / flat-lay
+
+**Task:** Transfer Sage pullover hoodie with pouch pocket and drawstrings from garment input onto the target person; preserve face, hair, pose, visible accessories, background and non-target clothing.
+
+<table><tr><th>Exact person input</th><th>Exact garment input</th><th>Actual FASHN output</th></tr><tr>
+<td><img alt="V11 target person" src="fixtures/P02.png" width="250"></td>
+<td><img alt="V11 garment reference" src="fixtures/G05.png" width="250"></td>
+<td>Not generated yet</td>
+</tr></table>
+
+**Status:** pending. No result has been claimed.
+
+**Input SHA256:** person `9065b0c73c31f08b1fe332c47e04e1dc2afca34724433768cc9de17a3dac86a2`; garment `49dd93289d1e8dff3cc7172ec5bc13b436f39c68780361d0668fb8f196011536`.
+
+### V12 — tops / flat-lay
+
+**Task:** Transfer Mustard short-sleeve V-neck tee from garment input onto the target person; preserve face, hair, pose, visible accessories, background and non-target clothing.
+
+<table><tr><th>Exact person input</th><th>Exact garment input</th><th>Actual FASHN output</th></tr><tr>
+<td><img alt="V12 target person" src="fixtures/P02.png" width="250"></td>
+<td><img alt="V12 garment reference" src="fixtures/G06.png" width="250"></td>
+<td>Not generated yet</td>
+</tr></table>
+
+**Status:** pending. No result has been claimed.
+
+**Input SHA256:** person `9065b0c73c31f08b1fe332c47e04e1dc2afca34724433768cc9de17a3dac86a2`; garment `787fafee522901f3fd47e6c7208c71efb5c9c6daf003cfce213e51f794a501c4`.
+
+### V13 — tops / flat-lay
+
+**Task:** Transfer Burgundy long-sleeve zip-front jacket from garment input onto the target person; preserve face, hair, pose, visible accessories, background and non-target clothing.
+
+<table><tr><th>Exact person input</th><th>Exact garment input</th><th>Actual FASHN output</th></tr><tr>
+<td><img alt="V13 target person" src="fixtures/P02.png" width="250"></td>
+<td><img alt="V13 garment reference" src="fixtures/G07.png" width="250"></td>
+<td>Not generated yet</td>
+</tr></table>
+
+**Status:** pending. No result has been claimed.
+
+**Input SHA256:** person `9065b0c73c31f08b1fe332c47e04e1dc2afca34724433768cc9de17a3dac86a2`; garment `de69ba82a3f975b38161c1c9a72f5aca76dd508a6460c46cdbc9cf81d21cb028`.
+
+### V14 — tops / flat-lay
+
+**Task:** Transfer Blue-and-cream checkerboard crewneck tee from garment input onto the target person; preserve face, hair, pose, visible accessories, background and non-target clothing.
+
+<table><tr><th>Exact person input</th><th>Exact garment input</th><th>Actual FASHN output</th></tr><tr>
+<td><img alt="V14 target person" src="fixtures/P02.png" width="250"></td>
+<td><img alt="V14 garment reference" src="fixtures/G08.png" width="250"></td>
+<td>Not generated yet</td>
+</tr></table>
+
+**Status:** pending. No result has been claimed.
+
+**Input SHA256:** person `9065b0c73c31f08b1fe332c47e04e1dc2afca34724433768cc9de17a3dac86a2`; garment `3f4d12ac7245f2cf61827c4d61c7cee7ff55792262066548cb3d581ce604829a`.
+
+### V15 — tops / flat-lay
+
+**Task:** Transfer Forest-green sleeveless tank with fine pinstripes from garment input onto the target person; preserve face, hair, pose, visible accessories, background and non-target clothing.
+
+<table><tr><th>Exact person input</th><th>Exact garment input</th><th>Actual FASHN output</th></tr><tr>
+<td><img alt="V15 target person" src="fixtures/P02.png" width="250"></td>
+<td><img alt="V15 garment reference" src="fixtures/G09.png" width="250"></td>
+<td>Not generated yet</td>
+</tr></table>
+
+**Status:** pending. No result has been claimed.
+
+**Input SHA256:** person `9065b0c73c31f08b1fe332c47e04e1dc2afca34724433768cc9de17a3dac86a2`; garment `073cebd2f2beb8cea8a7d3332608948164ac006bb179bf0d79ed5826c959e0ac`.
+
+### V16 — bottoms / flat-lay
+
+**Task:** Transfer Dark indigo denim-style long pants from garment input onto the target person; preserve face, hair, pose, visible accessories, background and non-target clothing.
+
+<table><tr><th>Exact person input</th><th>Exact garment input</th><th>Actual FASHN output</th></tr><tr>
+<td><img alt="V16 target person" src="fixtures/P01.png" width="250"></td>
+<td><img alt="V16 garment reference" src="fixtures/G10.png" width="250"></td>
+<td>Not generated yet</td>
+</tr></table>
+
+**Status:** pending. No result has been claimed.
+
+**Input SHA256:** person `d32bde1c4db5412a1d4202b548c437a29e380e444474bd4fade4f4fabafd218b`; garment `54ee3ff12c7a9234c682a5279ac24e3ff1427662e52c648187cb210947d5a903`.
+
+### V17 — bottoms / flat-lay
+
+**Task:** Transfer Tan lightweight pinstriped trousers from garment input onto the target person; preserve face, hair, pose, visible accessories, background and non-target clothing.
+
+<table><tr><th>Exact person input</th><th>Exact garment input</th><th>Actual FASHN output</th></tr><tr>
+<td><img alt="V17 target person" src="fixtures/P01.png" width="250"></td>
+<td><img alt="V17 garment reference" src="fixtures/G11.png" width="250"></td>
+<td>Not generated yet</td>
+</tr></table>
+
+**Status:** pending. No result has been claimed.
+
+**Input SHA256:** person `d32bde1c4db5412a1d4202b548c437a29e380e444474bd4fade4f4fabafd218b`; garment `fbc13be40aa413003e9b08e731fc54d25391038c798874431e8c3a550c1aec2d`.
+
+### V18 — bottoms / flat-lay
+
+**Task:** Transfer Teal knee-length shorts with fly and pockets from garment input onto the target person; preserve face, hair, pose, visible accessories, background and non-target clothing.
+
+<table><tr><th>Exact person input</th><th>Exact garment input</th><th>Actual FASHN output</th></tr><tr>
+<td><img alt="V18 target person" src="fixtures/P01.png" width="250"></td>
+<td><img alt="V18 garment reference" src="fixtures/G12.png" width="250"></td>
+<td>Not generated yet</td>
+</tr></table>
+
+**Status:** pending. No result has been claimed.
+
+**Input SHA256:** person `d32bde1c4db5412a1d4202b548c437a29e380e444474bd4fade4f4fabafd218b`; garment `4469c1d3878c03256eed483a016ed209cdc81322a039adb491c57ae9f353e23e`.
+
+### V19 — one-pieces / flat-lay
+
+**Task:** Transfer Teal utility coverall with front closure and two breast pockets from garment input onto the target person; preserve face, hair, pose, visible accessories, background and non-target clothing.
+
+<table><tr><th>Exact person input</th><th>Exact garment input</th><th>Actual FASHN output</th></tr><tr>
+<td><img alt="V19 target person" src="fixtures/P01.png" width="250"></td>
+<td><img alt="V19 garment reference" src="fixtures/G13.png" width="250"></td>
+<td>Not generated yet</td>
+</tr></table>
+
+**Status:** pending. No result has been claimed.
+
+**Input SHA256:** person `d32bde1c4db5412a1d4202b548c437a29e380e444474bd4fade4f4fabafd218b`; garment `722d1534c94f89302f9aff3e1504214a8d6f9aef550bcc45dc63fd9b10df21a8`.
+
+### V20 — one-pieces / flat-lay
+
+**Task:** Transfer Rust-brown pinstriped full-body jumpsuit with front closure from garment input onto the target person; preserve face, hair, pose, visible accessories, background and non-target clothing.
+
+<table><tr><th>Exact person input</th><th>Exact garment input</th><th>Actual FASHN output</th></tr><tr>
+<td><img alt="V20 target person" src="fixtures/P01.png" width="250"></td>
+<td><img alt="V20 garment reference" src="fixtures/G14.png" width="250"></td>
+<td>Not generated yet</td>
+</tr></table>
+
+**Status:** pending. No result has been claimed.
+
+**Input SHA256:** person `d32bde1c4db5412a1d4202b548c437a29e380e444474bd4fade4f4fabafd218b`; garment `5f9a4e2ca1f01172c8398b55e28f45322584c64e2edbcbaed5e525c7707356b4`.
+
+## Reproduction
+
+1. Materialize the immutable fixture files using this report directory. For source code and assets, use the revisions in each case JSON.
+2. Install Torch 2.8 CPU and matching torchvision, ONNX Runtime 1.23.2, transformers 4.57.6, einops, scipy, OpenCV, Pillow, pytorch dependencies, and pinned upstream source. Use [bootstrap.sh](bootstrap.sh) and [requirements_cpu.txt](requirements_cpu.txt) for CPU setup and [download.py](download.py) for verified checkpoint downloads; [model_manifest.json](model_manifest.json) lists exact pinned files and hashes.
+3. Run [run_single.py](run_single.py) with a case ID on CPU. Run [checkpoint.py](checkpoint.py) to validate each completed case and build a local recovery archive. The runner uses original checkpoint BF16 CPU and does not modify checkpoint tensors.
+4. [make_cases.py](make_cases.py) recreates synthetic fixture illustrations from the archived upstream sample photos; provided fixture PNG bytes are canonical. Review scores and observations are in [reviews.json](reviews.json).
+
+Full original output PNGs, not screenshots or re-encoded previews, are embedded above.

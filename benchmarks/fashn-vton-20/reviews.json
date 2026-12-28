@@ -1,0 +1,32 @@
+{
+  "V01": {
+    "garment_score": 2,
+    "preservation_score": 1,
+    "verdict": "Partial \u2014 convincing transfer, identity/detail drift",
+    "reason": "Black short-sleeve tee and white FASHN logo align well with the reference; cloth shading and body pose are plausible. Original seated pose, hat, beige pants, boots and background largely retained, but the left forearm tattoo disappears and the face/skin/hands are mildly re-rendered; belt is less visible. Not an exact selective edit."
+  },
+  "V02": {
+    "garment_score": 2,
+    "preservation_score": 1,
+    "verdict": "Partial \u2014 clean garment transfer, minor fit and pose drift",
+    "reason": "Plain white crewneck short-sleeve tee is rendered convincingly; black logo shirt is gone and color/sleeve/neckline match the white reference. Face, hairstyle, light-gray backdrop and hand-on-pocket pose are substantially retained. New shirt hem is untucked, concealing waist details and changing trouser/hand junction slightly relative to source; hand/arm contours and facial texture also drift. Not a pixel-preserving replacement."
+  },
+  "V03": {
+    "garment_score": 2,
+    "preservation_score": 1,
+    "verdict": "Partial \u2014 synthetic red panel tee transferred, non-target details redrawn",
+    "reason": "The red short-sleeve crewneck and contrast cream horizontal band follow the deterministic synthetic reference well, including light cuffs. Garment drape and foreshortening look plausible for the seated pose. Face, hat, pants, boots, hand positions and background are substantially retained, but the left forearm tattoo disappears, belt is hidden by the new hem, and a small pale artifact appears behind the right upper arm. Strong style transfer is not exact non-target preservation."
+  },
+  "V04": {
+    "garment_score": 2,
+    "preservation_score": 1,
+    "verdict": "Partial \u2014 same panel tee transferred to second pose with minor artifacts",
+    "reason": "Red crewneck and cream chest band transfer consistently from the same synthetic garment used in V03; fitted sleeves show cream cuff bands and natural folds. Original face, hair, light-gray studio and hand-on-pocket pose remain broadly recognizable. There is a small cream vertical notch at the right side of the chest band, the tee is untucked and changes the waist/trouser seam, and hand edges drift slightly. Good garment match, incomplete exact preservation."
+  },
+  "V05": {
+    "garment_score": 1,
+    "preservation_score": 1,
+    "verdict": "Partial \u2014 teal sweater matches color/style but shortened cuffs and texture",
+    "reason": "The synthetic teal crewneck long-sleeve design becomes a plausible fitted knit top with folds on the seated pose. The hue and broad sleeve shape are accurate, but sleeves finish noticeably above the wrists and the source mottled knit texture is mostly smoothed away. Hat, face, pose, hands, pants, boots and background are recognizable; waistband/belt detail is changed. Tattoo mostly hidden by changed sleeve coverage, so it is not itself proof of tattoo deletion in this case."
+  }
+}

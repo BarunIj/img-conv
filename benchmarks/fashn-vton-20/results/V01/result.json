@@ -1,0 +1,113 @@
+{
+  "model": "FASHN VTON v1.5",
+  "source_commit": "194a30deb69ebf9acc445a13a8695a0d85aa16ea",
+  "parser_source_commit": "f2771f2fb8655349e87e2869bbde7ace0bd06f2c",
+  "model_revision": "b56146615d758bcdfa0af3083b567c459ac8cde5",
+  "dwpose_revision": "548b5df25b84d9f4aac0611dfa1c2a7a12f15571",
+  "parser_revision": "1f80c34dbab321c5730dda5c3fea279fd3e97498",
+  "fixture": "NEW public official upstream example person+garment model pair, not original white-shirt historical pair",
+  "historical_task_description": "Put the plain white shirt from the second reference image onto the person in the first image. Keep his face, pose, pants and background unchanged.",
+  "model_task": "Transfer the garment in the supplied official garment sample onto the supplied person sample.",
+  "text_conditioning": false,
+  "category": "tops",
+  "garment_photo_type": "model",
+  "sampling": "official fast Euler 20 steps",
+  "steps": 20,
+  "native_resolution": [
+    576,
+    864
+  ],
+  "seed": 42,
+  "guidance_scale": 1.5,
+  "skip_cfg_last_n_steps": 1,
+  "segmentation_free": true,
+  "precision": "original checkpoint BF16 (CPU compatibility override; parser FP32)",
+  "hardware": "AMD EPYC 9V74, 8 torch threads",
+  "torch": "2.8.0+cpu",
+  "onnxruntime": "1.23.2",
+  "transformers": "4.57.6",
+  "backend": "official PyTorch CPU flash SDPA; BF16 CPU compatibility override; meta strict state assignment and local pinned parser path, ORT thread limits; no model checkpoint modifications",
+  "incomplete_FP32_attempt": "1/20 steps, 131.42 seconds/step, interrupted as impractical; no completed FP32 output",
+  "license_note": "VTON Apache-2.0; DWPose Apache-2.0; parser inherits NVIDIA SegFormer terms (research benchmark).",
+  "weight_hashes": {
+    "model.safetensors": "d6cd38286885bc29fa487ea9383f80ffeb95862e7747c630d42c5d3c05bdd35a",
+    "dwpose/dw-ll_ucoco_384.onnx": "724f4ff2439ed61afb86fb8a1951ec39c6220682803b4a8bd4f598cd913b1843",
+    "dwpose/yolox_l.onnx": "7860ae79de6c89a3c1eb72ae9a2756c0ccfbe04b7791bb5880afabd97855a411",
+    "parser/model.safetensors": "e43c8c8a9b04f28798f0a4630cf18caa2cdb27a0d454fae43a5716e6f7078244"
+  },
+  "load_seconds": 2.9922090610000396,
+  "tryon_parameter_count": 971813808,
+  "parser_parameter_count": 64006866,
+  "inference_seconds_including_pose_and_parsing": 1235.9414031100002,
+  "output_size": [
+    576,
+    864
+  ],
+  "peak_RSS_KiB": 4778788,
+  "files_sha256": {
+    "person_original.webp": "412ce3a20bd0bbf969cf526c759999061c91e8054bc7ec5a54f2780ca0942da5",
+    "garment_original.webp": "947e54d6f6dcfa65a87289e24a06bda1e07699f8cf33092c8b4f9db172f46337",
+    "FASHN_CPU_output.png": "f79611b440b96ec460ee142f706571aacf0aafe99b6717b1efb4ae6c48a2832c",
+    "garment_input.png": "9065b0c73c31f08b1fe332c47e04e1dc2afca34724433768cc9de17a3dac86a2",
+    "person_input.png": "d32bde1c4db5412a1d4202b548c437a29e380e444474bd4fade4f4fabafd218b"
+  },
+  "status": "generated",
+  "id": "V01",
+  "person": "P01.png",
+  "person_sha256": "d32bde1c4db5412a1d4202b548c437a29e380e444474bd4fade4f4fabafd218b",
+  "garment": "P02.png",
+  "garment_sha256": "9065b0c73c31f08b1fe332c47e04e1dc2afca34724433768cc9de17a3dac86a2",
+  "task": "Transfer the black T-shirt with FASHN AI logo from garment input onto the target person; preserve face, hair, pose, visible accessories, background and non-target clothing.",
+  "fixture_kind": "published official example pair",
+  "historical_prior_run": true,
+  "run_type": "historical local CPU run exact archived source, settings, and output; do not pool its speed with fresh current-host runs",
+  "output_sha256": "f79611b440b96ec460ee142f706571aacf0aafe99b6717b1efb4ae6c48a2832c",
+  "model_load_seconds": 2.9922090610000396,
+  "preservation_diagnostic": {
+    "face": {
+      "normalized_xyxy": [
+        0.51,
+        0.116,
+        0.66,
+        0.222
+      ],
+      "RGB_MAE_0_255": 2.4298765659332275
+    },
+    "hat": {
+      "normalized_xyxy": [
+        0.43,
+        0.045,
+        0.72,
+        0.147
+      ],
+      "RGB_MAE_0_255": 1.7393078804016113
+    },
+    "background_topleft": {
+      "normalized_xyxy": [
+        0.025,
+        0.025,
+        0.29,
+        0.22
+      ],
+      "RGB_MAE_0_255": 3.558997631072998
+    },
+    "background_topright": {
+      "normalized_xyxy": [
+        0.78,
+        0.025,
+        0.975,
+        0.2
+      ],
+      "RGB_MAE_0_255": 3.834141492843628
+    },
+    "pants_if_tops": {
+      "normalized_xyxy": [
+        0.2,
+        0.65,
+        0.42,
+        0.77
+      ],
+      "RGB_MAE_0_255": 1.6967592239379883
+    }
+  }
+}

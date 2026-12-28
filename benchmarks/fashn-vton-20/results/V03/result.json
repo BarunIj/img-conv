@@ -1,0 +1,115 @@
+{
+  "model": "FASHN VTON v1.5",
+  "source_commit": "194a30deb69ebf9acc445a13a8695a0d85aa16ea",
+  "parser_source_commit": "f2771f2fb8655349e87e2869bbde7ace0bd06f2c",
+  "model_revision": "b56146615d758bcdfa0af3083b567c459ac8cde5",
+  "dwpose_revision": "548b5df25b84d9f4aac0611dfa1c2a7a12f15571",
+  "parser_revision": "1f80c34dbab321c5730dda5c3fea279fd3e97498",
+  "weight_hashes": {
+    "model.safetensors": "d6cd38286885bc29fa487ea9383f80ffeb95862e7747c630d42c5d3c05bdd35a",
+    "dwpose/dw-ll_ucoco_384.onnx": "724f4ff2439ed61afb86fb8a1951ec39c6220682803b4a8bd4f598cd913b1843",
+    "dwpose/yolox_l.onnx": "7860ae79de6c89a3c1eb72ae9a2756c0ccfbe04b7791bb5880afabd97855a411",
+    "parser/model.safetensors": "e43c8c8a9b04f28798f0a4630cf18caa2cdb27a0d454fae43a5716e6f7078244"
+  },
+  "native_resolution": [
+    576,
+    864
+  ],
+  "license_note": "VTON Apache-2.0; DWPose Apache-2.0; parser inherits NVIDIA SegFormer terms (research benchmark).",
+  "id": "V03",
+  "person": "P01.png",
+  "person_sha256": "d32bde1c4db5412a1d4202b548c437a29e380e444474bd4fade4f4fabafd218b",
+  "garment": "G01.png",
+  "garment_sha256": "90dd70ace8ea8f4a2dfd792b015ff9dccb67da66802a0b86f6b4ee239fb20a9e",
+  "category": "tops",
+  "garment_photo_type": "flat-lay",
+  "task": "Transfer Red short-sleeve T-shirt with a cream central panel from garment input onto the target person; preserve face, hair, pose, visible accessories, background and non-target clothing.",
+  "text_conditioning": false,
+  "fixture_kind": "deterministic synthetic flat-lay product illustration paired with official upstream example person",
+  "historical_prior_run": false,
+  "seed": 42,
+  "steps": 20,
+  "guidance_scale": 1.5,
+  "skip_cfg_last_n_steps": 1,
+  "segmentation_free": true,
+  "status": "generated",
+  "precision": "original checkpoint BF16 (CPU compatibility override); parser FP32",
+  "backend": "official PyTorch CPU flash SDPA; strict meta state assignment, local pinned parser and ORT thread limits; unchanged model weights",
+  "hardware": "x86_64 CPU local cloud; 8 Torch threads and 4 ORT threads",
+  "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+  "torch": "2.8.0+cpu",
+  "torchvision": "0.23.0+cpu",
+  "transformers": "4.57.6",
+  "onnxruntime": "1.23.2",
+  "opencv": "5.1.0",
+  "numpy": "2.5.5",
+  "run_type": "new current local CPU inference",
+  "sampling": "fast Euler (official 20 steps)",
+  "weight_verification_seconds": 5.225992652000059,
+  "model_load_seconds": 2.4198146979997546,
+  "actual_tryon_dtype": "torch.bfloat16",
+  "tryon_parameter_count": 971813808,
+  "parser_parameter_count": 64006866,
+  "person_size": [
+    832,
+    1248
+  ],
+  "garment_size": [
+    640,
+    640
+  ],
+  "inference_seconds_including_pose_and_parsing": 2007.0521515640003,
+  "output_sha256": "f958c2238016b9243d0f26017b3ebecf6b1ba25611e72a5083bd26df8c71caff",
+  "output_size": [
+    576,
+    864
+  ],
+  "peak_RSS_KiB": 4690916,
+  "preservation_diagnostic": {
+    "face": {
+      "normalized_xyxy": [
+        0.51,
+        0.116,
+        0.66,
+        0.222
+      ],
+      "RGB_MAE_0_255": 2.091912031173706
+    },
+    "hat": {
+      "normalized_xyxy": [
+        0.43,
+        0.045,
+        0.72,
+        0.147
+      ],
+      "RGB_MAE_0_255": 1.3830317258834839
+    },
+    "background_topleft": {
+      "normalized_xyxy": [
+        0.025,
+        0.025,
+        0.29,
+        0.22
+      ],
+      "RGB_MAE_0_255": 3.1808664798736572
+    },
+    "background_topright": {
+      "normalized_xyxy": [
+        0.78,
+        0.025,
+        0.975,
+        0.2
+      ],
+      "RGB_MAE_0_255": 3.4302663803100586
+    },
+    "pants_if_tops": {
+      "normalized_xyxy": [
+        0.2,
+        0.65,
+        0.42,
+        0.77
+      ],
+      "RGB_MAE_0_255": 1.329492211341858
+    }
+  }
+}
