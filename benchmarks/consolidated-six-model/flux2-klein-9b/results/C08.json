@@ -1,0 +1,63 @@
+{
+  "id": "C08",
+  "prompt": "Replace only the exact text \"Maple Annex\" with \"Birch Annex\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/tiny/E08.png",
+  "old_text": "Maple Annex",
+  "new_text": "Birch Annex",
+  "unchanged_text": [
+    "Oren Pike",
+    "SAMPLE-418",
+    "Panel: left",
+    "Draft 07",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    267,
+    478,
+    284
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "fd356a79c44eac7ca641245fcdf1618ec082c50343a25d9afe438ba48103312c",
+  "expected": "expected/E08.png",
+  "expected_sha256": "3184a9a5bdf76051872d7d91230407150cf4df7d3991a185a3b1156d101debbd",
+  "text_size_px": 12,
+  "edit_type": "replace",
+  "canonical_case_id": "E08",
+  "task": "image_edit",
+  "seed": 42,
+  "canonical_input": "inputs/E08.png",
+  "suite": "tiny_text_card",
+  "model": "black-forest-labs/FLUX.2-klein-9B",
+  "model_revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-9B",
+    "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+    "precision_path": "NF4 transformer+text encoder (double quant), torch.float16 compute; official base weights; GPU0",
+    "steps": 4,
+    "guidance_scale": 1.0,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 11.316428695000013,
+  "wall_seconds_including_reference_prep_and_save": 11.678819284999918,
+  "output": "outputs/C08.png",
+  "output_sha256": "5c63f0042f1c039b7dff1525452c1fbe0965cef77485f5acea0310aa56c4a3f2",
+  "output_bytes": 142395,
+  "output_dimensions": [
+    512,
+    512
+  ],
+  "peak_cuda_allocated_bytes": 11612492800,
+  "peak_cuda_reserved_bytes": 12155092992,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 58.86548000254035,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

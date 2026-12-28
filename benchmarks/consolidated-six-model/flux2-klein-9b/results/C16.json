@@ -1,0 +1,63 @@
+{
+  "id": "C16",
+  "prompt": "Replace only the exact text \"Ari Flint\" with \"Vela Frost\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/tiny/E16.png",
+  "old_text": "Ari Flint",
+  "new_text": "Vela Frost",
+  "unchanged_text": [
+    "MOCK-264",
+    "Quartz Studio",
+    "Type: serif",
+    "Revision 12",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    193,
+    478,
+    213
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "d6aff2dc63e5e4e8c1bdf7ab172b1654ed7e2d9f6e77c10b571d9af48120b6d4",
+  "expected": "expected/E16.png",
+  "expected_sha256": "9b2bc7208140977194fe13a6eeb227cd694c670033e34211a1a45b1099516de7",
+  "text_size_px": 15,
+  "edit_type": "replace",
+  "canonical_case_id": "E16",
+  "task": "image_edit",
+  "seed": 42,
+  "canonical_input": "inputs/E16.png",
+  "suite": "tiny_text_card",
+  "model": "black-forest-labs/FLUX.2-klein-9B",
+  "model_revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-9B",
+    "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+    "precision_path": "NF4 transformer+text encoder (double quant), torch.float16 compute; official base weights; GPU0",
+    "steps": 4,
+    "guidance_scale": 1.0,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 11.417829831000063,
+  "wall_seconds_including_reference_prep_and_save": 11.756379237000147,
+  "output": "outputs/C16.png",
+  "output_sha256": "2fcb34baaefb6553d7fe281e1ea58dcda6a7bf846414b4b287d3eea5505160dc",
+  "output_bytes": 143591,
+  "output_dimensions": [
+    512,
+    512
+  ],
+  "peak_cuda_allocated_bytes": 11612492800,
+  "peak_cuda_reserved_bytes": 12155092992,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 59.409259410660056,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

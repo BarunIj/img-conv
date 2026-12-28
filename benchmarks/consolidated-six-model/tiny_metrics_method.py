@@ -17,7 +17,7 @@ def verify(p,sha):assert hashlib.sha256(p.read_bytes()).hexdigest()==sha
 out=[]
 for c in cases:
  k=c['id'];ck=c['consolidated_case'];p=R.parent/'synthetic-card-tiny-text'/'inputs'/f'{k}.png';verify(p,c['input_sha256']);ref=Image.open(p).convert('RGB')
- paths={'flux2':R/'flux2-klein-4b'/'outputs'/f'{ck}.png','flux3':R.parent/'synthetic-card-tiny-text'/'flux'/k/'output.png','moss':R.parent/'synthetic-card-tiny-text'/'moss'/k/'output.png','base':R/'dreamlite-historical-cpu'/'base'/k/'output.png','mobile':R/'dreamlite-historical-cpu'/'mobile'/k/'output.png'}
+ paths={'flux2':R/'flux2-klein-4b'/'outputs'/f'{ck}.png','flux9b':R/'flux2-klein-9b'/'outputs'/f'{ck}.png','flux3':R.parent/'synthetic-card-tiny-text'/'flux'/k/'output.png','moss':R.parent/'synthetic-card-tiny-text'/'moss'/k/'output.png','base':R/'dreamlite-historical-cpu'/'base'/k/'output.png','mobile':R/'dreamlite-historical-cpu'/'mobile'/k/'output.png'}
  for alias,p in paths.items():
   verify(p,c['models'][alias]['output_sha256']);im=Image.open(p).convert('RGB');x0,y0,x1,y1=c['bbox'];roi=im.crop(tuple(c['bbox'])).resize(((x1-x0)*4,(y1-y0)*4),Image.Resampling.LANCZOS)
   target=ocr(roi,7);whole=ocr(im.resize((1024,1024),Image.Resampling.LANCZOS),11);diff=np.abs(np.array(im,dtype=np.int16)-np.array(ref,dtype=np.int16));mask=np.ones((512,512),bool);mask[y0:y1,x0:x1]=False

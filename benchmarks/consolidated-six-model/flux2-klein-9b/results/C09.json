@@ -1,0 +1,63 @@
+{
+  "id": "C09",
+  "prompt": "Replace only the exact text \"Panel: left\" with \"Panel: right\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/tiny/E09.png",
+  "old_text": "Panel: left",
+  "new_text": "Panel: right",
+  "unchanged_text": [
+    "Oren Pike",
+    "SAMPLE-418",
+    "Maple Annex",
+    "Draft 07",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    305,
+    478,
+    321
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "fd356a79c44eac7ca641245fcdf1618ec082c50343a25d9afe438ba48103312c",
+  "expected": "expected/E09.png",
+  "expected_sha256": "b8fa422fab016d7e18b27fb7382d2a3c24e44ed38502f6eba5dc02ec419faa36",
+  "text_size_px": 11,
+  "edit_type": "replace",
+  "canonical_case_id": "E09",
+  "task": "image_edit",
+  "seed": 42,
+  "canonical_input": "inputs/E09.png",
+  "suite": "tiny_text_card",
+  "model": "black-forest-labs/FLUX.2-klein-9B",
+  "model_revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-9B",
+    "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+    "precision_path": "NF4 transformer+text encoder (double quant), torch.float16 compute; official base weights; GPU0",
+    "steps": 4,
+    "guidance_scale": 1.0,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 11.30691476100003,
+  "wall_seconds_including_reference_prep_and_save": 11.653477210000005,
+  "output": "outputs/C09.png",
+  "output_sha256": "90b8b83ddd1dfb39d4d778087fbd4d71c5b6beabc84b6bd690fc2cac02189d70",
+  "output_bytes": 141706,
+  "output_dimensions": [
+    512,
+    512
+  ],
+  "peak_cuda_allocated_bytes": 11612492800,
+  "peak_cuda_reserved_bytes": 12155092992,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 58.958333347450306,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

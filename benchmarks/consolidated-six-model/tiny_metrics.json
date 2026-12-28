@@ -114,6 +114,22 @@
           "DEMO / NOT IDENTIFICATION": false
         },
         "non_target_rgb_mae": 101.96912770200954
+      },
+      "flux9b": {
+        "output_sha256": "d048daee82dfcaf340d074439c1174d8d837f0fc64b5f61ea9c6c7d6b746e555",
+        "wall_seconds": 11.628818038999952,
+        "target_roi_ocr": "Miria Vale",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nS DESIGN LAB\n\nDISPLAY LABEL\n\nMiria Vale\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\neee\n\nCedar Gallery\n\nDESIGN NOTE\n\nILLUSTRATED\n\nInk: blue\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nVersion 3.1\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artworl< not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "DEMO-072": true,
+          "Cedar Gallery": true,
+          "Ink: blue": true,
+          "Version 3.1": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.7269492743434722
       }
     }
   },
@@ -232,6 +248,22 @@
           "DEMO / NOT IDENTIFICATION": false
         },
         "non_target_rgb_mae": 97.39553120803365
+      },
+      "flux9b": {
+        "output_sha256": "1c71afc195195e4be7a0914243eea6c63de5c0cbbe7ce155e2ee8ff2fb520971",
+        "wall_seconds": 11.435108512000056,
+        "target_roi_ocr": "DEMO-079",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nS DESIGN LAB\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-079\n\nCOLLECTION\n\nCedar Gallery\n\nDESIGN NOTE\n\nILLUSTRATED\n\nInk: blue\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nVersion 3.1\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "Nilan Cove": true,
+          "Cedar Gallery": true,
+          "Ink: blue": true,
+          "Version 3.1": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.9361371080650733
       }
     }
   },
@@ -350,6 +382,22 @@
           "DEMO / NOT IDENTIFICATION": false
         },
         "non_target_rgb_mae": 97.6357330676619
+      },
+      "flux9b": {
+        "output_sha256": "8af35ab18824550db53dd3869b0e3878cb4d1ee78e8d6dacf8ddef935ee838b8",
+        "wall_seconds": 11.458928620000052,
+        "target_roi_ocr": "Dune Gallery",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nA\n\nS DESIGN LAB\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\nve\n\nDune Gallery\n\nDESIGN NOTE\n\nILLUSTRATED\n\nInk: blue\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nVersion 3.1\n\nTYPE-EDIT BENCHMARK SAMPLE + NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "Nilan Cove": true,
+          "DEMO-072": true,
+          "Ink: blue": true,
+          "Version 3.1": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.8268258100838395
       }
     }
   },
@@ -468,6 +516,22 @@
           "DEMO / NOT IDENTIFICATION": false
         },
         "non_target_rgb_mae": 90.75637866160831
+      },
+      "flux9b": {
+        "output_sha256": "5a9a8d3b4dd37bbaf2418f86edb139dadf16be22a234dce1455a000b7b4d2a2c",
+        "wall_seconds": 11.577946519999955,
+        "target_roi_ocr": "Ink: teal",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nS DESIGN LAB\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\nCedar Gallery\n\nDESIGN NOTE\n\nILLUSTRATED\n\nInk: teal\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nVersion 3.1\n\nTYPE-EDIT BENCHMARK SAMPLE + NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "Nilan Cove": true,
+          "DEMO-072": true,
+          "Cedar Gallery": true,
+          "Version 3.1": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.913463731160727
       }
     }
   },
@@ -586,6 +650,22 @@
           "DEMO / NOT IDENTIFICATION": false
         },
         "non_target_rgb_mae": 94.29848959566822
+      },
+      "flux9b": {
+        "output_sha256": "ad21d1551cc7c40d5a0ea4d02ad23af8afa8dcda5479a1362da4ed2d4179af7d",
+        "wall_seconds": 11.731354886000076,
+        "target_roi_ocr": "",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nAS DESIGN LAB\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\nCedar\n\nDESIGN NOTE\n\nILLUSTRATED\n\nSAMPLE AVATAR\n\nInk: blue\n\nTYPE-EDIT BENCHMARK SAMPLE + NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Nilan Cove": true,
+          "DEMO-072": true,
+          "Cedar Gallery": false,
+          "Ink: blue": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.9408378596285525
       }
     }
   },
@@ -704,6 +784,22 @@
           "DEMO / NOT IDENTIFICATION": false
         },
         "non_target_rgb_mae": 102.49704738248114
+      },
+      "flux9b": {
+        "output_sha256": "4651763feb74b27ac9e5f99c00b224a4c904acb4f82880e33c7ee03b39d9ef4f",
+        "wall_seconds": 11.80110515900003,
+        "target_roi_ocr": "Tavi West",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYPE STUDIO\n\nDISPLAY LABEL\n\nTavi West\n\nSAMPLE CODE\n\nSAMPLE-418\n\nCOLLECTION\n\nMaple Annex\n\nDESIGN NOTE\n\nILLUSTRATED\n\nPanel: left\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nDraft 07\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "SAMPLE-418": true,
+          "Maple Annex": true,
+          "Panel: left": true,
+          "Draft 07": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.0495930386964742
       }
     }
   },
@@ -822,6 +918,22 @@
           "DEMO / NOT IDENTIFICATION": false
         },
         "non_target_rgb_mae": 111.21275465542455
+      },
+      "flux9b": {
+        "output_sha256": "3c85fad9df15aaa45abcc652b0a2e0159006789e372d71cfbc90c0c41d75195e",
+        "wall_seconds": 11.735537603000012,
+        "target_roi_ocr": "SAMPLE-416",
+        "full_image_ocr": "DEMO / NOT IDENTIFICA\n\nION\n\nMOSAIC TYPE STUDIO\n\nDISPLAY LABEL\n\nOren Pike\n\nSAMPLE CODE\n\nSAMPLE-416\n\nCOLLECTION\n\nees\n\nMaple Annex\n\nDESIGN NOTE\n\nILLUSTRATED\n\nPanel: left\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nDraft 07\n\nTYPE-EDIT BENCHMARK SAMPLE + NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "Oren Pike": true,
+          "Maple Annex": true,
+          "Panel: left": true,
+          "Draft 07": true,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 3.467037334310005
       }
     }
   },
@@ -940,6 +1052,22 @@
           "DEMO / NOT IDENTIFICATION": false
         },
         "non_target_rgb_mae": 109.56073666745797
+      },
+      "flux9b": {
+        "output_sha256": "5c63f0042f1c039b7dff1525452c1fbe0965cef77485f5acea0310aa56c4a3f2",
+        "wall_seconds": 11.678819284999918,
+        "target_roi_ocr": "Birch Annex",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYPE STUDIO\n\nDISPLAY LABEL\n\nBirch Amax\n\nSAMPLE CODE\n\nSAMPLE-418\n\nCOLLECTION\n\nBirch Annex\n\nies\n\nDESIGN NOTE\n\nILLUSTRATED\n\nPanel: left\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nDraft 07\n\nTYPE-EDIT BENCHMARK SAMPLE + NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "Oren Pike": false,
+          "SAMPLE-418": true,
+          "Panel: left": true,
+          "Draft 07": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.1317123224587062
       }
     }
   },
@@ -1058,6 +1186,22 @@
           "DEMO / NOT IDENTIFICATION": false
         },
         "non_target_rgb_mae": 110.90944969629123
+      },
+      "flux9b": {
+        "output_sha256": "90b8b83ddd1dfb39d4d778087fbd4d71c5b6beabc84b6bd690fc2cac02189d70",
+        "wall_seconds": 11.653477210000005,
+        "target_roi_ocr": "Panel: left",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYPE STUDIO\n\nDISPLAY LABEL\n\nPanel: right\n\nSAMPLE CODE\n\nSAMPLE-418\n\nCOLLECTION\n\nes\n\nMaple Annex\n\nDESIGN NOTE\n\nILLUSTRATED\n\nSAMPLE AVATAR\n\nPanel: left\n\nEXTRA NOTE\n\nDraft 07\n\nTYPE-EDIT BENCHMARK SAMPLE + NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": true,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Oren Pike": false,
+          "SAMPLE-418": true,
+          "Maple Annex": true,
+          "Draft 07": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.2786229968696228
       }
     }
   },
@@ -1176,6 +1320,22 @@
           "DEMO / NOT IDENTIFICATION": false
         },
         "non_target_rgb_mae": 104.10585771838485
+      },
+      "flux9b": {
+        "output_sha256": "e837c3501a5beaa92e555ba374038ef10901820a105ed7282d539624cc56210d",
+        "wall_seconds": 11.639661477999994,
+        "target_roi_ocr": "l | | l | ]",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYPE STUDIO\n\nILLUSTRATED\n\nSAMPLE AVATAR\n\nTYPE-EDIT BENCHMARK SAMPLE + NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Oren Pike": false,
+          "SAMPLE-418": false,
+          "Maple Annex": false,
+          "Panel: left": false,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 4.136241809638064
       }
     }
   },
@@ -1294,6 +1454,22 @@
           "DEMO / NOT IDENTIFICATION": false
         },
         "non_target_rgb_mae": 94.49161081689084
+      },
+      "flux9b": {
+        "output_sha256": "9132954c29d97e948f29754dad491092dae4af5f1eb015692bb75df0f369a1fa",
+        "wall_seconds": 11.59704362299999,
+        "target_roi_ocr": "Sena Moss",
+        "full_image_ocr": "DEMO / NOT IDENTIFICA\n\nION\n\nLUMEN SAMPLE WORKS\n\nDISPLAY LABEL\n\nSena Moss\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nOrchard Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nGrid: 08\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nEdition B\n\nTYPE-EDI BENCHMARK SAMPLE + NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "TEST-950": true,
+          "Orchard Room": true,
+          "Grid: 08": true,
+          "Edition B": true,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 3.455531080595523
       }
     }
   },
@@ -1412,6 +1588,22 @@
           "DEMO / NOT IDENTIFICATION": false
         },
         "non_target_rgb_mae": 97.15052301282401
+      },
+      "flux9b": {
+        "output_sha256": "8777dcd3384692a9ebd13110fb5783dd25b29b0a9d4e781d8affbffaa9358b69",
+        "wall_seconds": 11.645079761000034,
+        "target_roi_ocr": "TEST-958",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\n4EN SAMPLE WORKS\n\nDISPLAY LABEL\n\nKael Reed\n\nSAMPLE CODE\n\nTEST-958\n\nCOLLECTION\n\nOrchard Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nGrid: 08\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nEdition B\n\nTYPE-EDI BENCHMARK SAMPLE + NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "Kael Reed": true,
+          "Orchard Room": true,
+          "Grid: 08": true,
+          "Edition B": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.6682706419277835
       }
     }
   },
@@ -1530,6 +1722,22 @@
           "DEMO / NOT IDENTIFICATION": false
         },
         "non_target_rgb_mae": 87.40540319661892
+      },
+      "flux9b": {
+        "output_sha256": "b7d14cbd6130a37d7b610cfa89ca984c14bdfed7f7ffbe752f9cf4fa5b0d75fb",
+        "wall_seconds": 11.64676625900006,
+        "target_roi_ocr": "Mesdow Room",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\n4EN SAMPLE WORKS\n\nDISPLAY LABEL\n\nKael Reed\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nMeadow Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nGrid: 08\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nEdition B\n\nTYPE-EDIT BENCHMARK SAMPLE + NOT A CREDENTIAL\n\nFictional demonstration artworl< not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Kael Reed": true,
+          "TEST-950": true,
+          "Grid: 08": true,
+          "Edition B": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.311213072902681
       }
     }
   },
@@ -1648,6 +1856,22 @@
           "DEMO / NOT IDENTIFICATION": false
         },
         "non_target_rgb_mae": 90.11595481684185
+      },
+      "flux9b": {
+        "output_sha256": "43d1aa6f3b7247530877fbe8eee7ab44d820d5e0ccd96db90fd0ef5148dc1398",
+        "wall_seconds": 11.688252002000013,
+        "target_roi_ocr": "Grid: 06",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORKS\n\nDISPLAY LABEL\n\nKael Reed\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nOrchard Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nGrid: 06\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nEdition 6\n\nTYPE-EDIT BENCHMARK SAMPLE + NOT A CREDENTIAL\n\nFictional demonstration artworl< not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "Kael Reed": true,
+          "TEST-950": true,
+          "Orchard Room": true,
+          "Edition B": false,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.4461590687646413
       }
     }
   },
@@ -1766,6 +1990,22 @@
           "DEMO / NOT IDENTIFICATION": false
         },
         "non_target_rgb_mae": 92.8307870900613
+      },
+      "flux9b": {
+        "output_sha256": "89805614747991727b599b4de04e0fbcaa932bf852dc66c32ad7511d12f7f17a",
+        "wall_seconds": 11.700050475999888,
+        "target_roi_ocr": "",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nu\n\nEN SAMPLE WORKS\n\nDISPLAY LABEL\n\nKael Reed\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nOrchard Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nSAMPLE AVATAR\n\nGrid: 08\n\nTYPE-EDI BENCHMARK SAMPLE + NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Kael Reed": true,
+          "TEST-950": true,
+          "Orchard Room": true,
+          "Grid: 08": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.637782497117277
       }
     }
   },
@@ -1884,6 +2124,22 @@
           "DEMO / NOT IDENTIFICATION": false
         },
         "non_target_rgb_mae": 80.57755437867449
+      },
+      "flux9b": {
+        "output_sha256": "2fcb34baaefb6553d7fe281e1ea58dcda6a7bf846414b4b287d3eea5505160dc",
+        "wall_seconds": 11.756379237000147,
+        "target_roi_ocr": "Vela Fost",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nDISPLAY LABEL\n\nVela Fost\n\nSAMPLE CODE\n\nMOCK264\n\nCOLLECTION\n\nQuartz Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nSAMPLE AVATAR\n\nType: serif\n\nEXTRA NOTE\n\nRevision 12\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "MOCK-264": false,
+          "Quartz Studio": true,
+          "Type: serif": true,
+          "Revision 12": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.4800984726583453
       }
     }
   },
@@ -2002,6 +2258,22 @@
           "DEMO / NOT IDENTIFICATION": false
         },
         "non_target_rgb_mae": 82.5749751286427
+      },
+      "flux9b": {
+        "output_sha256": "c5c9335d8dba05ad12a0f59cd7934f598f88f748f2c55d44e412bbff294159e7",
+        "wall_seconds": 11.749267237999902,
+        "target_roi_ocr": "MOCK-269",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nDISPLAY LABEL\n\nAri Flint\n\nSAMPLE CODE\n\nMOCK-269\n\nCOLLECTION\n\nQuartz Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nType: serif\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nRevision 12\n\nTYPE-EDI BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "Ari Flint": true,
+          "Quartz Studio": true,
+          "Type: serif": true,
+          "Revision 12": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.4133113062722575
       }
     }
   },
@@ -2120,6 +2392,22 @@
           "DEMO / NOT IDENTIFICATION": false
         },
         "non_target_rgb_mae": 80.73485523630877
+      },
+      "flux9b": {
+        "output_sha256": "dd57fc6a87ae0a89013fc5fe812995f0ae2a3df1dce5b90c4ab5d868e7a2c636",
+        "wall_seconds": 11.733976904999963,
+        "target_roi_ocr": "Opal Studio",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nDISPLAY LABEL\n\nAri Flint\n\nSAMPLE CODE\n\nMOCK-264\n\nCOLLECTION\n\nOpal Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nType: serif\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nRevision 12\n\nTYPE-EDI BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "Ari Flint": true,
+          "MOCK-264": true,
+          "Type: serif": true,
+          "Revision 12": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.519555000343764
       }
     }
   },
@@ -2238,6 +2526,22 @@
           "DEMO / NOT IDENTIFICATION": false
         },
         "non_target_rgb_mae": 81.26925777929804
+      },
+      "flux9b": {
+        "output_sha256": "2f98555bc2bb18862224e0795f82980c5bc8247182c6c277c246691e67604145",
+        "wall_seconds": 11.684452443999817,
+        "target_roi_ocr": "Type: sans",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nType: sans\n\nSAMPLE CODE\n\nMOCK-264\n\nCOLLECTION\n\nQuartz Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nSAMPLE AVATAR\n\nType: sans\n\nEXTRA NOTE\n\nRevision 12\n\nTYPE-EDIT BENCHMARK SAMPLE *« NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "Ari Flint": false,
+          "MOCK-264": true,
+          "Quartz Studio": true,
+          "Revision 12": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.6769142463254347
       }
     }
   },
@@ -2356,6 +2660,22 @@
           "DEMO / NOT IDENTIFICATION": false
         },
         "non_target_rgb_mae": 86.82186262063111
+      },
+      "flux9b": {
+        "output_sha256": "7d58a88c8e7b8335ef85243ecda562c462a0c497341d0c8f5439361c09cce8e4",
+        "wall_seconds": 11.681507183000122,
+        "target_roi_ocr": "| | | | | |",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nAri Flint\n\nSAMPLE CODE\n\nMOCK264\n\nCOLLECTION\n\nILLUSTRATED\n\nSAMPLE AVATAR\n\nTYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Ari Flint": true,
+          "MOCK-264": false,
+          "Quartz Studio": false,
+          "Type: serif": false,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.69603873136907
       }
     }
   }

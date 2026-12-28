@@ -1,0 +1,63 @@
+{
+  "id": "C05",
+  "prompt": "Remove only the exact text \"Version 3.1\" and fill the small area with the existing card background. Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/tiny/E05.png",
+  "old_text": "Version 3.1",
+  "new_text": "",
+  "unchanged_text": [
+    "Nilan Cove",
+    "DEMO-072",
+    "Cedar Gallery",
+    "Ink: blue",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    343,
+    478,
+    358
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "022988bbfa0d536b8fc16f03228c72430d828b7c00cd4b62b2332a7fd4d79d01",
+  "expected": "expected/E05.png",
+  "expected_sha256": "89c0f68ec0ab2412ebae8a2297aa4e036dea9604d9c037f366795e9acc7cd8a6",
+  "text_size_px": 10,
+  "edit_type": "remove",
+  "canonical_case_id": "E05",
+  "task": "image_edit",
+  "seed": 42,
+  "canonical_input": "inputs/E05.png",
+  "suite": "tiny_text_card",
+  "model": "black-forest-labs/FLUX.2-klein-9B",
+  "model_revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-9B",
+    "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+    "precision_path": "NF4 transformer+text encoder (double quant), torch.float16 compute; official base weights; GPU0",
+    "steps": 4,
+    "guidance_scale": 1.0,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 11.382289456999956,
+  "wall_seconds_including_reference_prep_and_save": 11.731354886000076,
+  "output": "outputs/C05.png",
+  "output_sha256": "ad21d1551cc7c40d5a0ea4d02ad23af8afa8dcda5479a1362da4ed2d4179af7d",
+  "output_bytes": 136529,
+  "output_dimensions": [
+    512,
+    512
+  ],
+  "peak_cuda_allocated_bytes": 11612492800,
+  "peak_cuda_reserved_bytes": 12155092992,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 62.35464836578726,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

@@ -1,0 +1,63 @@
+{
+  "id": "C11",
+  "prompt": "Replace only the exact text \"Kael Reed\" with \"Sena Moss\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/tiny/E11.png",
+  "old_text": "Kael Reed",
+  "new_text": "Sena Moss",
+  "unchanged_text": [
+    "TEST-950",
+    "Orchard Room",
+    "Grid: 08",
+    "Edition B",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    193,
+    478,
+    213
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "fea7fedcc8c421e7040ada9f4aa3a2d3cc5feaa5a897a5697a622843cf258518",
+  "expected": "expected/E11.png",
+  "expected_sha256": "0718231dc3c5c309ba40f22db257058c27c01c0dee7a5046475444ddd4028c27",
+  "text_size_px": 15,
+  "edit_type": "replace",
+  "canonical_case_id": "E11",
+  "task": "image_edit",
+  "seed": 42,
+  "canonical_input": "inputs/E11.png",
+  "suite": "tiny_text_card",
+  "model": "black-forest-labs/FLUX.2-klein-9B",
+  "model_revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-9B",
+    "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+    "precision_path": "NF4 transformer+text encoder (double quant), torch.float16 compute; official base weights; GPU0",
+    "steps": 4,
+    "guidance_scale": 1.0,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 11.268382441999961,
+  "wall_seconds_including_reference_prep_and_save": 11.59704362299999,
+  "output": "outputs/C11.png",
+  "output_sha256": "9132954c29d97e948f29754dad491092dae4af5f1eb015692bb75df0f369a1fa",
+  "output_bytes": 145885,
+  "output_dimensions": [
+    512,
+    512
+  ],
+  "peak_cuda_allocated_bytes": 11612492800,
+  "peak_cuda_reserved_bytes": 12155092992,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 61.176688141830944,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

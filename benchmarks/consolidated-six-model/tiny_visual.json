@@ -19,6 +19,10 @@
     "mobile": [
       false,
       "Target and warning garbled; card shifted and black bottom."
+    ],
+    "flux9b": [
+      true,
+      "Mira Vale is visually readable in the correct display slot; the r/a glyphs are slightly distorted and OCR reads Miria Vale. All five protected strings detected."
     ]
   },
   "E02": {
@@ -41,6 +45,10 @@
     "mobile": [
       false,
       "Corrupt glyphs and warning, oversized black bottom."
+    ],
+    "flux9b": [
+      true,
+      "DEMO-079 appears exactly in the sample-code slot; protected name, collection, note and warning remain."
     ]
   },
   "E03": {
@@ -63,6 +71,10 @@
     "mobile": [
       false,
       "Collection garbled, part of graphic redrawn into landscape and black bottom."
+    ],
+    "flux9b": [
+      true,
+      "Dune Gallery edits the collection in the correct place; protected display name and rest of card remain."
     ]
   },
   "E04": {
@@ -85,6 +97,10 @@
     "mobile": [
       false,
       "Teal color spills through header/footer; target not legible."
+    ],
+    "flux9b": [
+      true,
+      "Ink: teal is exact in the correct note field. The model recolors both note and protected display name green, so visual color preservation is imperfect despite exact target and all five protected strings."
     ]
   },
   "E05": {
@@ -107,6 +123,10 @@
     "mobile": [
       false,
       "Garbled remaining text and background, broad footer loss."
+    ],
+    "flux9b": [
+      false,
+      "Old Version 3.1 disappears, but the EXTRA NOTE heading also vanishes and the protected Cedar Gallery value is truncated to Cedar. Not selective."
     ]
   },
   "E06": {
@@ -129,6 +149,10 @@
     "mobile": [
       false,
       "Target/controls garbled, avatar altered and bottom black."
+    ],
+    "flux9b": [
+      true,
+      "Tavi West is exact in the correct display field; protected card values remain legible."
     ]
   },
   "E07": {
@@ -151,6 +175,10 @@
     "mobile": [
       false,
       "Unsolicited garbled headline and corrupt field; broad card damage."
+    ],
+    "flux9b": [
+      true,
+      "SAMPLE-416 is exact, including the hyphen, in the correct sample-code slot. Display name remains visible, though one protected OCR string is missed."
     ]
   },
   "E08": {
@@ -173,6 +201,10 @@
     "mobile": [
       false,
       "Unsolicited large headline and corrupted collection/footer."
+    ],
+    "flux9b": [
+      true,
+      "Birch Annex is exact in the correct collection field, but the protected Oren Pike display name is overwritten by Birch Amax. Target credit only; collateral loss penalized under controls."
     ]
   },
   "E09": {
@@ -195,6 +227,10 @@
     "mobile": [
       false,
       "Large corrupt headline/controls; target not in slot."
+    ],
+    "flux9b": [
+      false,
+      "Panel: right replaces protected display-name field, while original design note still says Panel: left. Wrong-field edit fails."
     ]
   },
   "E10": {
@@ -217,6 +253,10 @@
     "mobile": [
       false,
       "Garbled controls and broad footer damage, not selective."
+    ],
+    "flux9b": [
+      false,
+      "Old Draft 07 disappears only because almost all central fields are deleted. This is broad erasure, not selective removal."
     ]
   },
   "E11": {
@@ -239,6 +279,10 @@
     "mobile": [
       false,
       "Title/controls garbled and footer darkened."
+    ],
+    "flux9b": [
+      true,
+      "Sena Moss appears in correct display label; most other fields and graphics preserved."
     ]
   },
   "E12": {
@@ -261,6 +305,10 @@
     "mobile": [
       false,
       "Corrupted digits, warning and graphic area."
+    ],
+    "flux9b": [
+      true,
+      "TEST-958 is rendered exactly with hyphen in correct sample-code slot; neighboring fields remain."
     ]
   },
   "E13": {
@@ -283,6 +331,10 @@
     "mobile": [
       false,
       "Grass/landscape repaint and unreadable card fields."
+    ],
+    "flux9b": [
+      true,
+      "Meadow Room is visually readable in the correct collection field; a small distorted glyph leads OCR to Mesdow Room. Other fields remain."
     ]
   },
   "E14": {
@@ -305,6 +357,10 @@
     "mobile": [
       false,
       "Illegible target and header with dark footer."
+    ],
+    "flux9b": [
+      true,
+      "Grid: 06 is exact in the correct design-note slot; other text visually close to source."
     ]
   },
   "E15": {
@@ -327,6 +383,10 @@
     "mobile": [
       false,
       "Target not legible but other fields/header garbled too; not selective."
+    ],
+    "flux9b": [
+      false,
+      "Old Edition B disappears and all five protected values remain, but the EXTRA NOTE heading is also erased. More localized than blanket deletion but does not preserve every other word; no selective-removal target credit."
     ]
   },
   "E16": {
@@ -349,6 +409,10 @@
     "mobile": [
       false,
       "Replaces text with large unrelated characters; target absent."
+    ],
+    "flux9b": [
+      false,
+      "Target is Vela Fost, missing the r in Frost; other layout survives."
     ]
   },
   "E17": {
@@ -371,6 +435,10 @@
     "mobile": [
       false,
       "Garbled code and giant unrelated footer text."
+    ],
+    "flux9b": [
+      true,
+      "MOCK-269 is exact including hyphen in sample code, and all five protected strings detected."
     ]
   },
   "E18": {
@@ -393,6 +461,10 @@
     "mobile": [
       false,
       "Collection unreadable with corrupted footer text."
+    ],
+    "flux9b": [
+      true,
+      "Opal Studio in the correct collection slot; surrounding display name, other controls and graphic retained."
     ]
   },
   "E19": {
@@ -415,6 +487,10 @@
     "mobile": [
       false,
       "Large unrelated letters and shifted/redrawn glyphs."
+    ],
+    "flux9b": [
+      true,
+      "Type: sans is exact in the design-note field, but model also duplicates it into the protected display-name field and loses its heading. Target credit only; not a clean edit."
     ]
   },
   "E20": {
@@ -437,6 +513,10 @@
     "mobile": [
       false,
       "Garbled neighboring values and footer; old absence not selective."
+    ],
+    "flux9b": [
+      false,
+      "Old Revision 12 disappears with much of the central card text and field headings. Broad erasure, not selective."
     ]
   }
 }

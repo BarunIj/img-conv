@@ -1,0 +1,63 @@
+{
+  "id": "C10",
+  "prompt": "Remove only the exact text \"Draft 07\" and fill the small area with the existing card background. Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/tiny/E10.png",
+  "old_text": "Draft 07",
+  "new_text": "",
+  "unchanged_text": [
+    "Oren Pike",
+    "SAMPLE-418",
+    "Maple Annex",
+    "Panel: left",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    343,
+    478,
+    358
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "fd356a79c44eac7ca641245fcdf1618ec082c50343a25d9afe438ba48103312c",
+  "expected": "expected/E10.png",
+  "expected_sha256": "83b39e6f15473bebc021e029b1e2715f0427c0c24d33fa93167b9f1e469494d9",
+  "text_size_px": 10,
+  "edit_type": "remove",
+  "canonical_case_id": "E10",
+  "task": "image_edit",
+  "seed": 42,
+  "canonical_input": "inputs/E10.png",
+  "suite": "tiny_text_card",
+  "model": "black-forest-labs/FLUX.2-klein-9B",
+  "model_revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-9B",
+    "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+    "precision_path": "NF4 transformer+text encoder (double quant), torch.float16 compute; official base weights; GPU0",
+    "steps": 4,
+    "guidance_scale": 1.0,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 11.284705912999925,
+  "wall_seconds_including_reference_prep_and_save": 11.639661477999994,
+  "output": "outputs/C10.png",
+  "output_sha256": "e837c3501a5beaa92e555ba374038ef10901820a105ed7282d539624cc56210d",
+  "output_bytes": 113510,
+  "output_dimensions": [
+    512,
+    512
+  ],
+  "peak_cuda_allocated_bytes": 11612492800,
+  "peak_cuda_reserved_bytes": 12155092992,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 58.036494460430035,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}
