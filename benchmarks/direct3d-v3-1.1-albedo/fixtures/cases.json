@@ -1,0 +1,322 @@
+[
+  {
+    "id": "A01",
+    "category": "ceramic mug",
+    "description": "blue mug red handle yellow rim",
+    "task": "albedo_texture_only",
+    "mesh_file": "A01/mesh.obj",
+    "mesh_sha256": "e85bfdc6d973a86591ad4f77a7a3b1d30eb000b241a1cec3d70d9b5ef4afbe18",
+    "reference_file": "A01/reference.png",
+    "reference_sha256": "7caa159d33b1fe0b0da53a4c2ae7bfb4b2389de7b6b532060b2f2571ca9bd43c",
+    "vertices": 1600,
+    "triangles": 3072,
+    "camera": {
+      "position_y_up": [
+        5.886000156402588,
+        5.244999885559082,
+        8.326000213623047
+      ],
+      "target_y_up": [
+        0.27500003576278687,
+        0.7200000286102295,
+        -0.0
+      ],
+      "orthographic_scale": 2.44350004196167
+    },
+    "seed": 42,
+    "texture_size": 2048,
+    "texture_grid": 1024,
+    "steps": 15,
+    "cfg": 2.0,
+    "time_shift": 2.0,
+    "provenance": "Synthetic Blender source geometry and matching colored render. Not model-generated; no person/trademark."
+  },
+  {
+    "id": "A02",
+    "category": "sneaker",
+    "description": "blue upper red heel white laces",
+    "task": "albedo_texture_only",
+    "mesh_file": "A02/mesh.obj",
+    "mesh_sha256": "8383bd618cd5370f8c023131d8655ea97d682fa9ee168427099260e89af90c18",
+    "reference_file": "A02/reference.png",
+    "reference_sha256": "862251ab6851f4d454690b47e7bc967a0e027e784015337fed66708244858b9c",
+    "vertices": 1012,
+    "triangles": 1996,
+    "camera": {
+      "position_y_up": [
+        6.912999153137207,
+        6.149999141693115,
+        10.272998809814453
+      ],
+      "target_y_up": [
+        0.0,
+        0.574999988079071,
+        0.014999866485595703
+      ],
+      "orthographic_scale": 3.0104997158050537
+    },
+    "seed": 42,
+    "texture_size": 2048,
+    "texture_grid": 1024,
+    "steps": 15,
+    "cfg": 2.0,
+    "time_shift": 2.0,
+    "provenance": "Synthetic Blender source geometry and matching colored render. Not model-generated; no person/trademark."
+  },
+  {
+    "id": "A03",
+    "category": "wooden chair",
+    "description": "wooden seat and legs blue back",
+    "task": "albedo_texture_only",
+    "mesh_file": "A03/mesh.obj",
+    "mesh_sha256": "a4c92580bb0aae4d775218239bb0f4ea7dec9dbbe53305d4b4041ff3d83969b9",
+    "reference_file": "A03/reference.png",
+    "reference_sha256": "acced37a863fe5867cc74b7c6d170900f3367e90b85f425890df171145778f2e",
+    "vertices": 672,
+    "triangles": 1312,
+    "camera": {
+      "position_y_up": [
+        6.38599967956543,
+        6.229999542236328,
+        9.453499794006348
+      ],
+      "target_y_up": [
+        0.0,
+        1.0799999237060547,
+        -0.02250000834465027
+      ],
+      "orthographic_scale": 2.7809998989105225
+    },
+    "seed": 42,
+    "texture_size": 2048,
+    "texture_grid": 1024,
+    "steps": 15,
+    "cfg": 2.0,
+    "time_shift": 2.0,
+    "provenance": "Synthetic Blender source geometry and matching colored render. Not model-generated; no person/trademark."
+  },
+  {
+    "id": "A04",
+    "category": "potted plant",
+    "description": "terracotta pot green leaves",
+    "task": "albedo_texture_only",
+    "mesh_file": "A04/mesh.obj",
+    "mesh_sha256": "8d0f54b0ad208bf02346772887b881e19c2359c1ead3ece3b8bf217b775d9abc",
+    "reference_file": "A04/reference.png",
+    "reference_sha256": "743eb1cfc39e79879bb733e2d7293c27f3c16a31dcefed40d3707c5a13ca0e72",
+    "vertices": 2950,
+    "triangles": 5712,
+    "camera": {
+      "position_y_up": [
+        5.085007667541504,
+        4.9800004959106445,
+        7.54561710357666
+      ],
+      "target_y_up": [
+        0.0010073184967041016,
+        0.8799999952316284,
+        0.0016169548034667969
+      ],
+      "orthographic_scale": 2.2140002250671387
+    },
+    "seed": 42,
+    "texture_size": 2048,
+    "texture_grid": 1024,
+    "steps": 15,
+    "cfg": 2.0,
+    "time_shift": 2.0,
+    "provenance": "Synthetic Blender source geometry and matching colored render. Not model-generated; no person/trademark."
+  },
+  {
+    "id": "A05",
+    "category": "toy robot",
+    "description": "blue body yellow head red arms",
+    "task": "albedo_texture_only",
+    "mesh_file": "A05/mesh.obj",
+    "mesh_sha256": "c0661e322970fd4b0b7db5df44c92128de4ab4de9edb9ace938953bd99003268",
+    "reference_file": "A05/reference.png",
+    "reference_sha256": "44f6df6820b839a3c88c1c67805ef173a3053df48c0a6ca2506fea89ad47ffd2",
+    "vertices": 1896,
+    "triangles": 3740,
+    "camera": {
+      "position_y_up": [
+        5.765999794006348,
+        5.630000114440918,
+        8.576000213623047
+      ],
+      "target_y_up": [
+        0.0,
+        0.9799999594688416,
+        0.019999995827674866
+      ],
+      "orthographic_scale": 2.510999917984009
+    },
+    "seed": 42,
+    "texture_size": 2048,
+    "texture_grid": 1024,
+    "steps": 15,
+    "cfg": 2.0,
+    "time_shift": 2.0,
+    "provenance": "Synthetic Blender source geometry and matching colored render. Not model-generated; no person/trademark."
+  },
+  {
+    "id": "A06",
+    "category": "toy vehicle",
+    "description": "red car blue cabin black tires",
+    "task": "albedo_texture_only",
+    "mesh_file": "A06/mesh.obj",
+    "mesh_sha256": "fc5571faf924dd4dfb8a3f3937c6f478990a25ed90154cf0c878ae582572678c",
+    "reference_file": "A06/reference.png",
+    "reference_sha256": "54944ace781f60f9a14fc85426c9aecca22f428974540921ae43e8d3bb1b74da",
+    "vertices": 1460,
+    "triangles": 2868,
+    "camera": {
+      "position_y_up": [
+        6.8354997634887695,
+        6.057499885559082,
+        10.145499229431152
+      ],
+      "target_y_up": [
+        0.0,
+        0.5449999570846558,
+        0.0024999380111694336
+      ],
+      "orthographic_scale": 2.976749897003174
+    },
+    "seed": 42,
+    "texture_size": 2048,
+    "texture_grid": 1024,
+    "steps": 15,
+    "cfg": 2.0,
+    "time_shift": 2.0,
+    "provenance": "Synthetic Blender source geometry and matching colored render. Not model-generated; no person/trademark."
+  },
+  {
+    "id": "A07",
+    "category": "fruit",
+    "description": "red apple green leaf",
+    "task": "albedo_texture_only",
+    "mesh_file": "A07/mesh.obj",
+    "mesh_sha256": "4200e5f0a6ca837dd750a615cd6f766be6c90306b14bc5d3bb43713fdffc44f0",
+    "reference_file": "A07/reference.png",
+    "reference_sha256": "2e3badd2aad7951fcb63ecb4dd3ef45dcf37d0b033306c577e0a48e8b2c445a0",
+    "vertices": 1144,
+    "triangles": 2268,
+    "camera": {
+      "position_y_up": [
+        4.495787143707275,
+        4.370761871337891,
+        6.671168327331543
+      ],
+      "target_y_up": [
+        8.940696716308594e-08,
+        0.7451270818710327,
+        -8.940696716308594e-08
+      ],
+      "orthographic_scale": 1.9578428268432617
+    },
+    "seed": 42,
+    "texture_size": 2048,
+    "texture_grid": 1024,
+    "steps": 15,
+    "cfg": 2.0,
+    "time_shift": 2.0,
+    "provenance": "Synthetic Blender source geometry and matching colored render. Not model-generated; no person/trademark."
+  },
+  {
+    "id": "A08",
+    "category": "animal figurine",
+    "description": "orange fox cream muzzle dark paws",
+    "task": "albedo_texture_only",
+    "mesh_file": "A08/mesh.obj",
+    "mesh_sha256": "c431edeef5d16667652e8a481d4013d27bc8db28c6e5b7a4ff921e98e041be01",
+    "reference_file": "A08/reference.png",
+    "reference_sha256": "82827e2543c0279825087b99c5881c2ac61cf2ac2a7c513068c0550a158e63e6",
+    "vertices": 2232,
+    "triangles": 4412,
+    "camera": {
+      "position_y_up": [
+        7.457265377044678,
+        6.8139238357543945,
+        10.812834739685059
+      ],
+      "target_y_up": [
+        0.0,
+        0.800000011920929,
+        -0.2527849078178406
+      ],
+      "orthographic_scale": 3.247519016265869
+    },
+    "seed": 42,
+    "texture_size": 2048,
+    "texture_grid": 1024,
+    "steps": 15,
+    "cfg": 2.0,
+    "time_shift": 2.0,
+    "provenance": "Synthetic Blender source geometry and matching colored render. Not model-generated; no person/trademark."
+  },
+  {
+    "id": "A09",
+    "category": "travel bag",
+    "description": "green bag brown pocket gold zipper",
+    "task": "albedo_texture_only",
+    "mesh_file": "A09/mesh.obj",
+    "mesh_sha256": "8adc06c6ece535515742de40a2dc87d21633616c2b3d95be25b517c1503e0015",
+    "reference_file": "A09/reference.png",
+    "reference_sha256": "baf093d399c8d6c138343967961783604a2e0d43996698d5e5e2668a1a250cc2",
+    "vertices": 1056,
+    "triangles": 2092,
+    "camera": {
+      "position_y_up": [
+        4.603499412536621,
+        4.59499979019165,
+        6.895999431610107
+      ],
+      "target_y_up": [
+        0.0,
+        0.8825000524520874,
+        0.06499999761581421
+      ],
+      "orthographic_scale": 2.0047497749328613
+    },
+    "seed": 42,
+    "texture_size": 2048,
+    "texture_grid": 1024,
+    "steps": 15,
+    "cfg": 2.0,
+    "time_shift": 2.0,
+    "provenance": "Synthetic Blender source geometry and matching colored render. Not model-generated; no person/trademark."
+  },
+  {
+    "id": "A10",
+    "category": "stone sculpture",
+    "description": "teal loop gray base gold inlay sphere",
+    "task": "albedo_texture_only",
+    "mesh_file": "A10/mesh.obj",
+    "mesh_sha256": "4913b9e83d92355de23470950f4d3fff54de5efe509f4e43b6848b05a142fe30",
+    "reference_file": "A10/reference.png",
+    "reference_sha256": "bb6b05175e8b6c3744028bf00ec6b0d0feadcc02ddd7e45b2f7371c477c3c185",
+    "vertices": 1188,
+    "triangles": 2364,
+    "camera": {
+      "position_y_up": [
+        4.960000038146973,
+        4.800000190734863,
+        7.360000133514404
+      ],
+      "target_y_up": [
+        0.0,
+        0.800000011920929,
+        -0.0
+      ],
+      "orthographic_scale": 2.1600000858306885
+    },
+    "seed": 42,
+    "texture_size": 2048,
+    "texture_grid": 1024,
+    "steps": 15,
+    "cfg": 2.0,
+    "time_shift": 2.0,
+    "provenance": "Synthetic Blender source geometry and matching colored render. Not model-generated; no person/trademark."
+  }
+]
