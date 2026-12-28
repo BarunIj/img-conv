@@ -1,0 +1,82 @@
+{
+  "C01": {
+    "winner": "l",
+    "reason": "Warm fur, green eyes and warm background are most coherent; it is also closest to the reference."
+  },
+  "C02": {
+    "winner": "b",
+    "reason": "The red-and-blue flag is distinguished and clothing is relatively neutral. None recovered the distinctive orange suit, so this is a limited preference."
+  },
+  "C03": {
+    "winner": "l",
+    "reason": "Coffee and wood have the most coherent warm color. The cup remains olive instead of red in the reference; its true color cannot be determined from gray."
+  },
+  "C04": {
+    "winner": "l",
+    "reason": "A dark blue-toned sky and bright warm rocket preserve the night-launch atmosphere most closely."
+  },
+  "C05": {
+    "winner": "b",
+    "reason": "Cool blue star colors appear more plausible than the predominantly green or yellow predictions; no variant recovers the actual diverse star hues."
+  },
+  "C06": {
+    "winner": "tiny",
+    "reason": "Warm brown stain and pale tissue are closest to the supplied reference. This visual preference is not diagnostic or clinically valid."
+  },
+  "C07": {
+    "winner": "l",
+    "reason": "Warm brown mane and realistic facial shading feel cohesive; all predictions are much less golden than the reference."
+  },
+  "C08": {
+    "winner": "b",
+    "reason": "Snow remains neutral white with a cool mountain and sky rather than the unnatural yellow-green Tiny cast."
+  },
+  "C09": {
+    "winner": "l",
+    "reason": "Warm reddish brick and wood feel plausible for the cafe scene, although the very warm reference lighting is not recovered."
+  },
+  "C10": {
+    "winner": "l",
+    "reason": "Cool street perspective with warmer cars provides clearer and coherent subject-specific separation."
+  },
+  "C11": {
+    "winner": "l",
+    "reason": "Cool blue-metal shading on the robot with neutral facial/chest plates reads naturally; the true material colors are ambiguous."
+  },
+  "C12": {
+    "winner": "l",
+    "reason": "Only L clearly predicts the characteristic red sports-car body while retaining the road and sky."
+  },
+  "C13": {
+    "winner": "b",
+    "reason": "Natural earth tones avoid strong pink skies and green casts; closest to the original warm elephants."
+  },
+  "C14": {
+    "winner": "tiny",
+    "reason": "Dark muted scales preserve the low-color fantasy reference more effectively; the dragon's color is inherently arbitrary."
+  },
+  "C15": {
+    "winner": "l",
+    "reason": "Warm colored fruit and table stand apart from the background, but the reference red, yellow and green fruit palette is not recovered."
+  },
+  "C16": {
+    "winner": "b",
+    "reason": "Warm roof and doorway are separated from the walls; none restore the original red roof and green grass. Arbitrary synthetic palette."
+  },
+  "C17": {
+    "winner": "s",
+    "reason": "Neutral mountain and water regions remain distinct and avoid an overall brown cast. None recover the synthetic blue sky/water palette."
+  },
+  "C18": {
+    "winner": "tiny",
+    "reason": "A pale blue-gray sky and clean white sails are coherent; all fail the red boat and blue ocean reference colors."
+  },
+  "C19": {
+    "winner": "s",
+    "reason": "Coherent cloth and contrasting chest pocket without an excessive green cast. None predict the original blue clothing."
+  },
+  "C20": {
+    "winner": "l",
+    "reason": "Clearer distinction between multiple swatches, including blue, yellow and green. No variant can recover the arbitrary original swatch mapping from grayscale."
+  }
+}

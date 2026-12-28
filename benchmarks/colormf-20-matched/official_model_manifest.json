@@ -1,0 +1,86 @@
+{
+  "tiny": {
+    "repo": "AdelZakirov/ColorMF",
+    "revision": "26e1e6b96bc44fe7e691896b9d7d70005809c2fe",
+    "files": {
+      "config.json": {
+        "rfilename": "tiny/config.json",
+        "blobId": "c70984acdaeb2fe7d4035276efaff4ef8c315620",
+        "size": 749
+      },
+      "model.safetensors": {
+        "rfilename": "tiny/model.safetensors",
+        "blobId": "e17f0d4c8a62eec188f67d74ba31121ad61bd05f",
+        "size": 24425256,
+        "lfs": {
+          "sha256": "6397321ad263e40e55cb86da939a97c2d90a0767c8b5913b77327a3e993b9f55",
+          "size": 24425256,
+          "pointerSize": 133
+        }
+      }
+    }
+  },
+  "s": {
+    "repo": "AdelZakirov/ColorMF",
+    "revision": "26e1e6b96bc44fe7e691896b9d7d70005809c2fe",
+    "files": {
+      "config.json": {
+        "rfilename": "s/config.json",
+        "blobId": "ec81dc1494ae4e0da6bc93af3de8431a7106bcfe",
+        "size": 749
+      },
+      "model.safetensors": {
+        "rfilename": "s/model.safetensors",
+        "blobId": "7a43421f0d71d777ea2b51ceeff0a22d6ce4be41",
+        "size": 134892640,
+        "lfs": {
+          "sha256": "f458ddc4359527bfd9d40387afdfd5e0a7d61dde6f2adf061bf4e0ed425e65f5",
+          "size": 134892640,
+          "pointerSize": 134
+        }
+      }
+    }
+  },
+  "b": {
+    "repo": "AdelZakirov/ColorMF",
+    "revision": "26e1e6b96bc44fe7e691896b9d7d70005809c2fe",
+    "files": {
+      "config.json": {
+        "rfilename": "b/config.json",
+        "blobId": "8a23805466b16f45fd3581c2f501c074e601775e",
+        "size": 752
+      },
+      "model.safetensors": {
+        "rfilename": "b/model.safetensors",
+        "blobId": "ebb77593cd2221dc2d52a103cd09dc89f655e58e",
+        "size": 700023888,
+        "lfs": {
+          "sha256": "5edd7e6153bd0f299f1d918e506805cfe93e39502b2f45eeb1b91c5e77e19dce",
+          "size": 700023888,
+          "pointerSize": 134
+        }
+      }
+    }
+  },
+  "l": {
+    "repo": "AdelZakirov/ColorMF",
+    "revision": "26e1e6b96bc44fe7e691896b9d7d70005809c2fe",
+    "files": {
+      "config.json": {
+        "rfilename": "l/config.json",
+        "blobId": "7a16bfebdfb5a912e0a9cbe67123a6da9cdcfaec",
+        "size": 753
+      },
+      "model.safetensors": {
+        "rfilename": "l/model.safetensors",
+        "blobId": "742d8dec9976a56c6492e6edef2cf9ec1e03846a",
+        "size": 2045788600,
+        "lfs": {
+          "sha256": "f84e25e95cdfc964df4e7b09b0ac321636570d186fe9db1ef712ac3f7707687b",
+          "size": 2045788600,
+          "pointerSize": 135
+        }
+      }
+    }
+  }
+}
