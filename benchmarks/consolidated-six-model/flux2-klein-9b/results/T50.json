@@ -1,0 +1,40 @@
+{
+  "id": "T50",
+  "task": "text_to_image",
+  "prompt": "A photorealistic pair of hands arranging colorful origami paper cranes on a wooden craft table",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "extension": "new_text_only_case",
+  "model": "black-forest-labs/FLUX.2-klein-9B",
+  "model_revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-9B",
+    "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+    "precision_path": "NF4 transformer+text encoder (double quant), torch.float16 compute; official base weights; GPU0",
+    "steps": 4,
+    "guidance_scale": 1.0,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 21.49554685999965,
+  "wall_seconds_including_reference_prep_and_save": 22.332082185000218,
+  "output": "outputs/T50.png",
+  "output_sha256": "9d1c8bad93c805e952c568851f1c3692d4ecabe7a592089891982a9fb953fecb",
+  "output_bytes": 1624493,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 13533090304,
+  "peak_cuda_reserved_bytes": 15208546304,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 67.20067161773923,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "T44",
+  "task": "text_to_image",
+  "prompt": "A vibrant comic-book illustration of two friendly robots playing chess on a wooden table",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "extension": "new_text_only_case",
+  "model": "black-forest-labs/FLUX.2-klein-9B",
+  "model_revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-9B",
+    "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+    "precision_path": "NF4 transformer+text encoder (double quant), torch.float16 compute; official base weights; GPU0",
+    "steps": 4,
+    "guidance_scale": 1.0,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 21.439445043000433,
+  "wall_seconds_including_reference_prep_and_save": 22.13084839999965,
+  "output": "outputs/T44.png",
+  "output_sha256": "3f596fe9d39121c9020661ae7991eb51c0e1c1a07e825718e6fc7cf6363c6087",
+  "output_bytes": 2017698,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 13533090304,
+  "peak_cuda_reserved_bytes": 15208546304,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 82.0611560098038,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

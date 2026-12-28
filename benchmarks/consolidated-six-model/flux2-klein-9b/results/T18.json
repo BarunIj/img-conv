@@ -1,0 +1,40 @@
+{
+  "id": "T18",
+  "task": "text_to_image",
+  "prompt": "A watercolor painting of a rainy old city alley with umbrellas",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "prior_moss_case_id": "T18",
+  "model": "black-forest-labs/FLUX.2-klein-9B",
+  "model_revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-9B",
+    "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+    "precision_path": "NF4 transformer+text encoder (double quant), torch.float16 compute; official base weights; GPU0",
+    "steps": 4,
+    "guidance_scale": 1.0,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 21.496397286000047,
+  "wall_seconds_including_reference_prep_and_save": 22.116082804000143,
+  "output": "outputs/T18.png",
+  "output_sha256": "acd11d2df3f427055ba3d79d96ff92b081de8a0abefe2cd331bf8560f182c530",
+  "output_bytes": 2258958,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 13533090304,
+  "peak_cuda_reserved_bytes": 15208546304,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 67.73355586146822,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "T46",
+  "task": "text_to_image",
+  "prompt": "A simple coffee shop window sign reading exactly \"OPEN TODAY\", black letters on a white sign",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "extension": "new_text_only_case",
+  "model": "black-forest-labs/FLUX.2-klein-9B",
+  "model_revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-9B",
+    "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+    "precision_path": "NF4 transformer+text encoder (double quant), torch.float16 compute; official base weights; GPU0",
+    "steps": 4,
+    "guidance_scale": 1.0,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 21.515961914999934,
+  "wall_seconds_including_reference_prep_and_save": 22.306581561999792,
+  "output": "outputs/T46.png",
+  "output_sha256": "74cb9dca1e1c4b4fd2770027696161b37a950cd099e9497a3d61316c81f56977",
+  "output_bytes": 1508479,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 13533090304,
+  "peak_cuda_reserved_bytes": 15208546304,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 76.87464546403413,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

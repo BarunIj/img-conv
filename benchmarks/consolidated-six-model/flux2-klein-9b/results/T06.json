@@ -1,0 +1,40 @@
+{
+  "id": "T06",
+  "task": "text_to_image",
+  "prompt": "mountain",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "prior_prompt_id": "S06",
+  "model": "black-forest-labs/FLUX.2-klein-9B",
+  "model_revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-9B",
+    "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+    "precision_path": "NF4 transformer+text encoder (double quant), torch.float16 compute; official base weights; GPU0",
+    "steps": 4,
+    "guidance_scale": 1.0,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 21.458595306999996,
+  "wall_seconds_including_reference_prep_and_save": 22.109862456999963,
+  "output": "outputs/T06.png",
+  "output_sha256": "ccaeb74c95d2ef93ae85bc872c6075df95e4bf5897c3d1f1b1055053ceb8d333",
+  "output_bytes": 1937874,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 13533090304,
+  "peak_cuda_reserved_bytes": 15208546304,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 71.2751857448209,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

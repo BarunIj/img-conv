@@ -1,0 +1,40 @@
+{
+  "id": "T33",
+  "task": "text_to_image",
+  "prompt": "A claymation-style miniature cafe kitchen with a steaming kettle, cups and shelves",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "extension": "new_text_only_case",
+  "model": "black-forest-labs/FLUX.2-klein-9B",
+  "model_revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-9B",
+    "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+    "precision_path": "NF4 transformer+text encoder (double quant), torch.float16 compute; official base weights; GPU0",
+    "steps": 4,
+    "guidance_scale": 1.0,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 21.55010428599985,
+  "wall_seconds_including_reference_prep_and_save": 22.42392639600007,
+  "output": "outputs/T33.png",
+  "output_sha256": "0b992b4945fd9724076a28292b423f1ad0edc6b61afcf673548c5b16b5ab9b39",
+  "output_bytes": 1507716,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 13533090304,
+  "peak_cuda_reserved_bytes": 15208546304,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 63.87250624601746,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "T25",
+  "task": "text_to_image",
+  "prompt": "A red apple on the left of a green pear, both on a plain white table against a blue wall",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "extension": "new_text_only_case",
+  "model": "black-forest-labs/FLUX.2-klein-9B",
+  "model_revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-9B",
+    "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+    "precision_path": "NF4 transformer+text encoder (double quant), torch.float16 compute; official base weights; GPU0",
+    "steps": 4,
+    "guidance_scale": 1.0,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 21.4591305859999,
+  "wall_seconds_including_reference_prep_and_save": 22.324900815999854,
+  "output": "outputs/T25.png",
+  "output_sha256": "0ed626a18768e28d6d0329b29406dd995a7a64d482b2cb4d16625226040463f7",
+  "output_bytes": 1476966,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 13533090304,
+  "peak_cuda_reserved_bytes": 15208546304,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 63.99766003357897,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}
