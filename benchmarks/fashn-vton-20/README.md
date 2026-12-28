@@ -1,33 +1,42 @@
-# FASHN VTON v1.5 — 20-case local CPU virtual try-on benchmark
+# FASHN VTON v1.5 — 20-case exact-pair CPU and GPU fallback virtual try-on benchmark
 
-**Status: PARTIAL CHECKPOINT — benchmark in progress. Verified actual output images: 7/20.** This is a maskless virtual try-on task (no text-prompt model input), not a generic image-editing benchmark. Each case received the exact target person and garment PNGs shown. Expected task descriptions below are human-readable criteria only. No image generator supplied any evaluation outputs.
+**Status: PARTIAL CHECKPOINT — benchmark in progress. Verified actual output images: 8/20.** This is maskless virtual try-on (not text-conditioned image editing). Each case received exact person and garment PNGs shown below. Human-readable task descriptions define assessment criteria only. No external image generator supplied any evaluation outputs.
 
 ## Model and methodology
 
 - Official pinned [FASHN VTON v1.5](https://github.com/fashn-AI/fashn-vton-1.5/tree/194a30deb69ebf9acc445a13a8695a0d85aa16ea), Apache-2.0 model; main 971,813,808 learned parameters. Official parser adds 64,006,866 parameters, and DWPose/YOLOX ONNX pose stack runs on CPU. The parser inherits NVIDIA SegFormer terms; research testing is not blanket commercial clearance.
-- Native 576×864, official fast Euler 20 steps, CFG1.5, seed42, skip CFG final step=1, segmentation_free=true. CPU BF16 checkpoint with strict meta load (unchanged model weights); parser FP32, Torch 2.8 CPU and ORT thread caps. No GPU or runtime external service.
-- Exactly 20 distinct pairs. Two official example photos (same archived original) and 14 new deterministic synthetic garment product illustrations. 15 tops, 3 bottoms and 2 one-pieces; one historical case retained with exact SHA and separately reported time. Other 19 cases are current CPU tests. This tests controlled fabric shape/pattern/style transfer and two target poses, not broad person diversity or photographic product performance. Synthetic garment illustrations are explicitly not garment photos.
+- Native 576×864, official fast Euler 20 steps, CFG1.5, seed42, skip CFG final step=1, segmentation_free=true. CPU runs use original BF16 checkpoint with strict meta state assignment, parser FP32, Torch 2.8 CPU and ORT thread caps. GPU fallback uses native BF16 on compatible hardware or official source FP32 on pre-Ampere T4 (not an unverified FP16 cast). Exact source/garment bytes and sampling settings remain unchanged; pinned CPU FP32 pose/parser preprocess. GPU and CPU timings are separate and stochastic tensors can differ across devices.
+- Exactly 20 distinct pairs. Two official sample photos and 14 deterministic synthetic garment product illustrations: 15 tops, 3 bottoms, 2 one-pieces. One historical CPU case retained with exact raw image SHA and separately reported time. 6 fresh CPU cases and 1 actual GPU fallback cases now available, with the seven prior CPU originals retained. This is controlled garment style/shape transfer across two poses, not comprehensive person diversity or photographic product fidelity; synthetic illustrations are explicitly not real garment photos.
 - Source photo [upstream examples](https://github.com/fashn-AI/fashn-vton-1.5/tree/194a30deb69ebf9acc445a13a8695a0d85aa16ea/examples/data) included in Apache-licensed project. No additional person images or user personal data. Original synthetic fixtures and provenance/hashes in [cases.json](cases.json) and [fixture_provenance.json](fixture_provenance.json).
-- No paired ground truth exists. Human visual review grades garment match (0 wrong,1 partial,2 expected category/color/design visibly transferred) and subject preservation (0 large drift,1 notable local drift,2 broadly preserved). Strict pass requires both 2. Fixed-region RGB MAE compares resized source and output on manually chosen stable face/hat/hair/background/non-target-pants patches; lower is better only as a diagnostic, not validated face identity or segmentation metric. MAE can be affected by geometry and resizing.
+- No paired ground truth exists. Visual review grades garment match (0 wrong,1 partial,2 expected category/color/design visibly transferred) and subject preservation (0 large drift,1 notable local drift,2 broadly preserved). Strict pass requires both 2. Fixed-region RGB MAE compares resized source and output on manually chosen stable face/hat/hair/background/non-target-pants patches: lower is better only as a diagnostic, not a validated face identity or segmentation metric; MAE can be affected by geometry and resizing.
 
 ## Summary
 
 | Status | Count |
 |---|---:|
-| Actual output images SHA verified | 7/20 |
-| Current local CPU results | 6/19 |
-| Historical verified prior result | 1 |
+| Actual output images SHA verified | 8/20 |
+| Fresh local CPU results | 6 |
+| Historical verified CPU result | 1 |
+| Actual GPU fallback results | 1 |
 | Failed attempts (not generated) | 0 |
-| Not yet generated | 13 |
-| Strict visual pass | 0/7 reviewed |
+| Not yet generated | 12 |
+| Strict visual pass | 0/8 reviewed |
 
-| Timing | Seconds |
+| Timing / resource metric | Value |
 |---|---:|
-| New inference mean | 2288.091 |
-| New load mean | 3.493 |
-| Total new inference | 13728.547 |
-| Peak new RSS (GiB) | 4.483 |
-| Historical V01 inference (separate) | 1235.941 |
+| Fresh CPU inference mean (s) | 2288.091 |
+| Fresh CPU per-case model-load mean (s) | 3.493 |
+| Total fresh CPU inference (s) | 13728.547 |
+| Peak fresh CPU RSS (GiB) | 4.483 |
+| Historical V01 inference (s, separate) | 1235.941 |
+| Tesla T4 / torch.float32: actual outputs | 1 |
+| Tesla T4 / torch.float32: mean inference incl CPU preprocess (s) | 187.369 |
+| Tesla T4 / torch.float32: total inference (s) | 187.369 |
+| Tesla T4 / torch.float32: observed shared model loads (s, not per-case) | 3.123 |
+| Tesla T4 / torch.float32: peak allocated GPU VRAM (MiB) | 5426.0 |
+| Tesla T4 / torch.float32: peak reserved GPU VRAM (MiB) | 6544.0 |
+
+Do not pool CPU and GPU speeds: GPU model load is shared across cases and precision/hardware differ. Equal seed does not imply identical noise tensors across devices.
 
 ## Individual outputs
 
@@ -41,7 +50,7 @@
 <td><img alt="V01 original FASHN result" src="results/V01/output.png" width="250"></td>
 </tr></table>
 
-**Time:** 1235.941s inference (pose + parsing included), 2.992s model load; output 576×864; peak RSS 4.557GiB.
+**Runtime:** local CPU BF16, 1235.941s inference (pose + parsing included), 2.992s model load, peak RSS 4.557GiB, output 576×864.
 **Historical original:** separately timed prior CPU session, not pooled with fresh performance.
 
 **Verdict:** Partial — convincing transfer, identity/detail drift (garment 2/2; preservation 1/2). Black short-sleeve tee and white FASHN logo align well with the reference; cloth shading and body pose are plausible. Original seated pose, hat, beige pants, boots and background largely retained, but the left forearm tattoo disappears and the face/skin/hands are mildly re-rendered; belt is less visible. Not an exact selective edit.
@@ -63,7 +72,7 @@
 <td><img alt="V02 original FASHN result" src="results/V02/output.png" width="250"></td>
 </tr></table>
 
-**Time:** 2100.717s inference (pose + parsing included), 5.785s model load; output 576×864; peak RSS 4.273GiB.
+**Runtime:** local CPU BF16, 2100.717s inference (pose + parsing included), 5.785s model load, peak RSS 4.273GiB, output 576×864.
 
 **Verdict:** Partial — clean garment transfer, minor fit and pose drift (garment 2/2; preservation 1/2). Plain white crewneck short-sleeve tee is rendered convincingly; black logo shirt is gone and color/sleeve/neckline match the white reference. Face, hairstyle, light-gray backdrop and hand-on-pocket pose are substantially retained. New shirt hem is untucked, concealing waist details and changing trouser/hand junction slightly relative to source; hand/arm contours and facial texture also drift. Not a pixel-preserving replacement.
 
@@ -84,7 +93,7 @@
 <td><img alt="V03 original FASHN result" src="results/V03/output.png" width="250"></td>
 </tr></table>
 
-**Time:** 2007.052s inference (pose + parsing included), 2.420s model load; output 576×864; peak RSS 4.474GiB.
+**Runtime:** local CPU BF16, 2007.052s inference (pose + parsing included), 2.420s model load, peak RSS 4.474GiB, output 576×864.
 
 **Verdict:** Partial — synthetic red panel tee transferred, non-target details redrawn (garment 2/2; preservation 1/2). The red short-sleeve crewneck and contrast cream horizontal band follow the deterministic synthetic reference well, including light cuffs. Garment drape and foreshortening look plausible for the seated pose. Face, hat, pants, boots, hand positions and background are substantially retained, but the left forearm tattoo disappears, belt is hidden by the new hem, and a small pale artifact appears behind the right upper arm. Strong style transfer is not exact non-target preservation.
 
@@ -105,7 +114,7 @@
 <td><img alt="V04 original FASHN result" src="results/V04/output.png" width="250"></td>
 </tr></table>
 
-**Time:** 2122.593s inference (pose + parsing included), 2.439s model load; output 576×864; peak RSS 4.453GiB.
+**Runtime:** local CPU BF16, 2122.593s inference (pose + parsing included), 2.439s model load, peak RSS 4.453GiB, output 576×864.
 
 **Verdict:** Partial — same panel tee transferred to second pose with minor artifacts (garment 2/2; preservation 1/2). Red crewneck and cream chest band transfer consistently from the same synthetic garment used in V03; fitted sleeves show cream cuff bands and natural folds. Original face, hair, light-gray studio and hand-on-pocket pose remain broadly recognizable. There is a small cream vertical notch at the right side of the chest band, the tee is untucked and changes the waist/trouser seam, and hand edges drift slightly. Good garment match, incomplete exact preservation.
 
@@ -126,7 +135,7 @@
 <td><img alt="V05 original FASHN result" src="results/V05/output.png" width="250"></td>
 </tr></table>
 
-**Time:** 2820.140s inference (pose + parsing included), 2.832s model load; output 576×864; peak RSS 4.464GiB.
+**Runtime:** local CPU BF16, 2820.140s inference (pose + parsing included), 2.832s model load, peak RSS 4.464GiB, output 576×864.
 
 **Verdict:** Partial — teal sweater matches color/style but shortened cuffs and texture (garment 1/2; preservation 1/2). The synthetic teal crewneck long-sleeve design becomes a plausible fitted knit top with folds on the seated pose. The hue and broad sleeve shape are accurate, but sleeves finish noticeably above the wrists and the source mottled knit texture is mostly smoothed away. Hat, face, pose, hands, pants, boots and background are recognizable; waistband/belt detail is changed. Tattoo mostly hidden by changed sleeve coverage, so it is not itself proof of tattoo deletion in this case.
 
@@ -147,7 +156,7 @@
 <td><img alt="V06 original FASHN result" src="results/V06/output.png" width="250"></td>
 </tr></table>
 
-**Time:** 2440.685s inference (pose + parsing included), 4.783s model load; output 576×864; peak RSS 4.483GiB.
+**Runtime:** local CPU BF16, 2440.685s inference (pose + parsing included), 4.783s model load, peak RSS 4.483GiB, output 576×864.
 
 **Verdict:** Partial — teal crewneck consistent across pose, sleeves shortened (garment 1/2; preservation 1/2). The same synthetic teal knit garment used in V05 is rendered with a convincing color, crewneck and fitted long-sleeve shape on the second model; fabric shading and elbow folds are plausible. Both sleeves end well above the wrists and the original mottled knit texture is smoothed out. Face, hair, studio background and hand pose are broadly retained, while new untucked hem, waist seam and hand edge differ from the original. Good try-on preview rather than exact garment/pixel-preserving transfer.
 
@@ -168,7 +177,7 @@
 <td><img alt="V07 original FASHN result" src="results/V07/output.png" width="250"></td>
 </tr></table>
 
-**Time:** 2237.359s inference (pose + parsing included), 2.702s model load; output 576×864; peak RSS 4.394GiB.
+**Runtime:** local CPU BF16, 2237.359s inference (pose + parsing included), 2.702s model load, peak RSS 4.394GiB, output 576×864.
 
 **Verdict:** Partial — strong striped button-up transfer, some fine details drift (garment 2/2; preservation 1/2). Cobalt short-sleeve shirt with vertical cream pinstripes, visible contrasting buttons and chest pocket matches the synthetic garment convincingly; folded stripes track the seated posture. Collar becomes simplified and a small notch appears at the shoulder/neck edge. Hat, face, pose, pants/boots and background remain broadly recognizable, and the left forearm tattoo is more retained than V01/V03, but its fine shape and contrast are altered, belt detail changes and hand contours shift slightly.
 
@@ -186,10 +195,17 @@
 <table><tr><th>Exact person input</th><th>Exact garment input</th><th>Actual FASHN output</th></tr><tr>
 <td><img alt="V08 target person" src="fixtures/P02.png" width="250"></td>
 <td><img alt="V08 garment reference" src="fixtures/G03.png" width="250"></td>
-<td>Not generated yet</td>
+<td><img alt="V08 original FASHN result" src="results/V08/output.png" width="250"></td>
 </tr></table>
 
-**Status:** pending. No result has been claimed.
+**Runtime:** Tesla T4, torch.float32 diffusion, pinned CPU FP32 pose/parser; 187.369s inference (including CPU preprocessing), shared model load 3.123s (not per-case), peak GPU allocated/reserved 5426.0/6544.0MiB, peak CPU RSS 3.632GiB, actual 576×864.
+
+**Verdict:** Partial — strong stripes/design, unrequested open placket (garment 1/2; preservation 1/2). Official T4 FP32 output transfers the cobalt blue pinstripes, contrast buttons, collar, short sleeves and chest pocket very convincingly onto the second model. However the source flat-lay is buttoned closed whereas the generated shirt opens broadly at the chest with irregular extra button details and an untucked hem. The face, hairstyle, background and pose remain recognizable, but the waist/hand junction and shirt fit are re-rendered. Strong visual style transfer, not exact garment construction or non-target preservation.
+
+**Fixed-region RGB MAE (0–255):** face 0.64, hair 0.54, background_topleft 0.32, background_topright 0.27, pants_if_tops 30.44.
+
+**Output SHA256:** `241fa092f89914df97b9c898f3942cee570e5bf109deb73a0e8fb2fca28d1903`
+[Actual metrics and settings JSON](results/V08/result.json)
 
 **Input SHA256:** person `9065b0c73c31f08b1fe332c47e04e1dc2afca34724433768cc9de17a3dac86a2`; garment `3b38f15f33623fefd52ffb7e356e1e52742ceaaca6f0925415dc6c43e8816570`.
 
@@ -361,11 +377,15 @@
 
 **Input SHA256:** person `d32bde1c4db5412a1d4202b548c437a29e380e444474bd4fade4f4fabafd218b`; garment `5f9a4e2ca1f01172c8398b55e28f45322584c64e2edbcbaed5e525c7707356b4`.
 
-## Reproduction
+## GPU fallback reproduction
+
+The [exact remaining13 Kaggle/Colab notebook](FASHN_VTON_Exact_Remaining_13_GPU_Fallback.ipynb) uses unchanged source references and pinned model weights. Archive raw originals, verify every SHA-256 and retain the seven actual CPU outputs; the [GPU ingest script](ingest_gpu_checkpoint.py) validates evidence without replacing any different existing result.
+
+## CPU reproduction
 
 1. Materialize the immutable fixture files using this report directory. For source code and assets, use the revisions in each case JSON.
-2. Install Torch 2.8 CPU and matching torchvision, ONNX Runtime 1.23.2, transformers 4.57.6, einops, scipy, OpenCV, Pillow, pytorch dependencies, and pinned upstream source. Use [bootstrap.sh](bootstrap.sh) and [requirements_cpu.txt](requirements_cpu.txt) for CPU setup and [download.py](download.py) for verified checkpoint downloads; [model_manifest.json](model_manifest.json) lists exact pinned files and hashes.
+2. Install Torch 2.8 CPU and matching torchvision, ONNX Runtime 1.23.2, transformers 4.57.6, einops, scipy, OpenCV, Pillow and pinned upstream source. Use [bootstrap.sh](bootstrap.sh) and [requirements_cpu.txt](requirements_cpu.txt) for CPU setup and [download.py](download.py) for exact checkpoint downloads; [model_manifest.json](model_manifest.json) lists pinned files and hashes.
 3. Run [run_single.py](run_single.py) with a case ID on CPU. Run [checkpoint.py](checkpoint.py) to validate each completed case and build a local recovery archive. The runner uses original checkpoint BF16 CPU and does not modify checkpoint tensors.
-4. [make_cases.py](make_cases.py) recreates synthetic fixture illustrations from the archived upstream sample photos; provided fixture PNG bytes are canonical. Review scores and observations are in [reviews.json](reviews.json).
+4. [make_cases.py](make_cases.py) recreates the synthetic garment illustrations from archived upstream sample photos; the provided fixture PNG bytes are canonical. Review scores and observations are in [reviews.json](reviews.json).
 
 Full original output PNGs, not screenshots or re-encoded previews, are embedded above.

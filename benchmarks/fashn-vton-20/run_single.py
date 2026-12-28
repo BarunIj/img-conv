@@ -4,7 +4,21 @@ import pathlib,sys
 if pathlib.Path(__file__).resolve().with_name("pause_after_current").exists() and len(sys.argv)>1:
     print("Coordinator pause: permit other queued benchmark cases first",flush=True)
     raise SystemExit(75)
-import time,torch,hashlib,json,resource,os,platform
+import time
+def cpu_mem_available_kib():
+    return int(next(x.split()[1] for x in pathlib.Path("/proc/meminfo").read_text().splitlines() if x.startswith("MemAvailable:")))
+# Measured individual case peak ~4.5 GiB. Never load a new model when
+# other processes have consumed memory; shared lock is already held.
+for _ in range(7):
+    mem_before_kib=cpu_mem_available_kib()
+    if mem_before_kib >= int(5.25*1024**2):
+        break
+    print(f"Safety wait before model load: MemAvailable={mem_before_kib/1024**2:.2f}GiB; need 5.25GiB",flush=True)
+    time.sleep(5)
+else:
+    print("Safety pause before model load (insufficient RAM); no case attempted",flush=True)
+    raise SystemExit(75)
+import torch,hashlib,json,resource,os,platform
 from importlib.metadata import version
 root=pathlib.Path(__file__).resolve().parent
 sys.path[:0]=[str(root/'code/src'),str(root/'parser_code/src'),str(root/'pydeps')]
@@ -64,6 +78,7 @@ if (res/'result.json').exists():
 keys=['model','source_commit','parser_source_commit','model_revision','dwpose_revision','parser_revision','weight_hashes','native_resolution','license_note']
 meta={k:base[k] for k in keys}
 meta.update(case)
+meta['memory_available_before_model_kib']=mem_before_kib
 meta.update({'status':'starting','precision':'original checkpoint BF16 (CPU compatibility override); parser FP32','backend':'official PyTorch CPU flash SDPA; strict meta state assignment, local pinned parser and ORT thread limits; unchanged model weights','hardware':platform.machine()+' CPU local cloud; 8 Torch threads and 4 ORT threads','cpu_model':next((v.strip() for k,sep,v in (s.partition(':') for s in pathlib.Path('/proc/cpuinfo').read_text().splitlines()) if k.strip()=='model name'),'unknown'),'torch':torch.__version__,'torchvision':version('torchvision'),'transformers':version('transformers'),'onnxruntime':ort.__version__,'opencv':__import__('cv2').__version__,'numpy':np.__version__,'native_resolution':[576,864],'run_type':'new current local CPU inference','sampling':'fast Euler (official 20 steps)'})
 try:
  start=time.perf_counter()

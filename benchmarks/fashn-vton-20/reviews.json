@@ -40,5 +40,11 @@
     "preservation_score": 1,
     "verdict": "Partial \u2014 strong striped button-up transfer, some fine details drift",
     "reason": "Cobalt short-sleeve shirt with vertical cream pinstripes, visible contrasting buttons and chest pocket matches the synthetic garment convincingly; folded stripes track the seated posture. Collar becomes simplified and a small notch appears at the shoulder/neck edge. Hat, face, pose, pants/boots and background remain broadly recognizable, and the left forearm tattoo is more retained than V01/V03, but its fine shape and contrast are altered, belt detail changes and hand contours shift slightly."
+  },
+  "V08": {
+    "garment_score": 1,
+    "preservation_score": 1,
+    "verdict": "Partial \u2014 strong stripes/design, unrequested open placket",
+    "reason": "Official T4 FP32 output transfers the cobalt blue pinstripes, contrast buttons, collar, short sleeves and chest pocket very convincingly onto the second model. However the source flat-lay is buttoned closed whereas the generated shirt opens broadly at the chest with irregular extra button details and an untucked hem. The face, hairstyle, background and pose remain recognizable, but the waist/hand junction and shirt fit are re-rendered. Strong visual style transfer, not exact garment construction or non-target preservation."
   }
 }
