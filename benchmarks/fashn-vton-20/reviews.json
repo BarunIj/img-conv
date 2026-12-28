@@ -112,5 +112,11 @@
     "preservation_score": 1,
     "verdict": "Fail \u2014 utility coverall rendered as short bodysuit over original trousers",
     "reason": "Teal short sleeves and two subtle chest-pocket outlines match broad reference cues, but the requested full-leg utility coverall becomes an extremely fitted short bodysuit layered over the unchanged tan trouser legs. Darkened hue, missing zipper, missing full-length legs and altered waist construction are major garment errors. Facial features, hat, seated pose, boots and tattoo remain recognizable, while exposed arm shape/skin shading and hand edges are visibly resynthesized. Full-body garment fidelity fails."
+  },
+  "V20": {
+    "garment_score": 0,
+    "preservation_score": 1,
+    "verdict": "Fail \u2014 rust pinstriped jumpsuit becomes short garment over tan trousers",
+    "reason": "Rust/brown base color, white stripes, short sleeves and dark chest-pocket outlines transfer visibly; some stripes distort or break sharply across the waist and bent thigh. The reference full-length jumpsuit is instead rendered as a fitted striped romper over the original tan trouser legs, with no continuous full-leg design, distinct closure or faithful pocket geometry. Facial features, hat, tattoo, boots and seated background remain recognizable, but the hands, skin shading and sleeve/waist boundaries are re-rendered. Major full-body garment-length and pattern failure."
   }
 }

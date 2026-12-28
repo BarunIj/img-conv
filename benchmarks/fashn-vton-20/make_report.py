@@ -42,6 +42,18 @@ if gpu:
   lines.append(f'| {k}: peak allocated GPU VRAM (MiB) | {max(m["peak_gpu_memory_allocated_mib"] for m in ms):.1f} |')
   lines.append(f'| {k}: peak reserved GPU VRAM (MiB) | {max(m["peak_gpu_memory_reserved_mib"] for m in ms):.1f} |')
  lines+=['','Do not pool CPU and GPU speeds: GPU model load is shared across cases and precision/hardware differ. Equal seed does not imply identical noise tensors across devices.']
+lines+=['','## Visual assessment by garment category','',
+ '| Category | Reviewed | Garment strong (2/2) | Partial (1/2) | Major garment failure (0/2) | Preservation strong (2/2) | Strict both strong |',
+ '|---|---:|---:|---:|---:|---:|---:|']
+for category in dict.fromkeys(c['category'] for c in cases):
+ rs=[reviews[c['id']] for c in cases if c['category']==category and c['id'] in reviews and results.get(c['id'],{}).get('status')=='generated']
+ if not rs:continue
+ counts=[sum(r['garment_score']==score for r in rs) for score in (2,1,0)]
+ pres=sum(r['preservation_score']==2 for r in rs)
+ strict=sum(r['preservation_score']==2 and r['garment_score']==2 for r in rs)
+ lines.append(f'| {category} | {len(rs)} | {counts[0]} | {counts[1]} | {counts[2]} | {pres} | {strict} |')
+if n==20:
+ lines+=['','**Interpretation:** All 20 cases generated valid original images, but zero satisfied this intentionally strict visual rubric. The strongest use case in these exact fixtures is tops (broad color, shape and neckline transfers); subjects/backgrounds often remain recognizable, but hems, fingers, waist and garment fine details frequently drift. All five bottoms/one-piece cases exhibit major or partial garment-length/layering errors. This is not evidence of reliable full-body virtual try-on or accurate product-detail reproduction. Recommend testing real photographed garment flat-lays and broader person poses before production, especially bottoms and one-piece garments. These scores describe these controlled synthetic and official sample cases only, not a general population or paired ground-truth benchmark.']
 lines+=['','## Individual outputs','']
 for c in cases:
  i=c['id'];m=results.get(i,{});r=reviews.get(i)
