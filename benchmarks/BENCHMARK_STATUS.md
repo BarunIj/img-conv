@@ -1,0 +1,33 @@
+# Benchmark status — 29 December 2026 (IST)
+
+This index records **actual generated outputs** separately from fixture preparation, smoke failures, and hardware/access gates. Original output images, matched input fixtures, prompts, timings, model revisions, and notebooks are stored in the linked reports. No generated frames from conditioning are counted as new results.
+
+## 10-scenario world/texture model suite
+
+| Model | Actual distinct scenarios | Result / blocked reason | Report |
+|---|---:|---|---|
+| LingBot-World-V2 1.3B Causal-Fast | 10/10 | 21 frames per clip, 832×464; mean 81.50s, 0.258 generated FPS; not real-time | [Report](lingbot-world-v2-1.3b/README.md) |
+| WorldCam 1.3B | 10/10 | 4 new generated tail frames per case; mean 306.14s, 4.94 GiB peak allocated; bounded short horizon only | [Report](world-models-preflight/worldcam/T4_SHORT10_SCENE_CONTROL_COMPARISON.md) |
+| GE-Sim 2.0 | 0/10 | G01 official denoising completed on T4 but required VAE decode OOM, even after transformer offload. G02 requires native BF16. | [Attempt 3](ge-sim-v2/G01_T4_Actual_Attempt3_Staged_VAE_OOM.md) |
+| Seoul World Model | 0/10 | Official H100/BF16 runtime and required gated Cosmos guardrail; no output | [Preflight](world-models-preflight/) |
+| FlashWorld | 0/10 | T4 incompatible with native requirements; two hosted FP8 attempts failed CUDA allocator; checkpoint license noncommercial | [Report](flashworld/README.md) |
+| Direct3D-V3 1.1 albedo | 0/10 | Required DINOv3 checkpoint returns HTTP 403; 10 fixtures available, model not run | [Report](direct3d-v3-1.1-albedo/README.md) |
+
+## Specialist matched-input tests
+
+| Model | Actual outputs | Finding | Report |
+|---|---:|---|---|
+| ColorMF Tiny/S/B/L | 80/80 | 20 per variant; L best color error, Tiny fastest CPU | [Report](colormf-20-matched/README.md) |
+| Moebius | 20/20 | All 20 improved masked error and preserved exterior pixels | [Report](moebius-20/MOEBIUS_BENCHMARK_REPORT.md) |
+| PixText MeanFlow/Teacher | 40/40 | 20 each; strict ROI OCR exact 8/20 vs 5/20; matched T4 mean 3.316s vs 23.778s | [Report](pixtext-20-matched/README.md) |
+| FASHN VTON 1.5 | 20/20 | 7 CPU + 13 T4; 0/20 strict combined visual pass, tops better than bottoms/full body | [Report](fashn-vton-20/README.md) |
+
+## Image generation and editing
+
+- [MOSS and FLUX.3 matched reports](MODEL_COMPARISON.md)
+- [Four-variant 50 matched generation comparison](consolidated-six-model/GENERATION_COMPARISON.md)
+- [Four-variant 10 matched general edit comparison](consolidated-six-model/GENERAL_EDIT_COMPARISON.md)
+- [Six-variant 20 matched tiny text edits](consolidated-six-model/TINY_TEXT_COMPARISON.md)
+- Consolidated suite: 280 actual originals from FLUX.2 Klein 4B, 9B, DreamLite Mobile and Base. FLUX.3 Image Klein scored 85.5/100 on matched tiny-text edits; FLUX.2 Klein 9B 77.5, 4B 56, MOSS 18. DreamLite Base/Mobile 0. Native SeFi 5B RL and Pruna DWD remain blocked on available pre-Ampere GPUs.
+
+All successful results are preserved. Blocked runs are **not** scored or described as successful. Resume Direct3D only with authorized access to the required DINOv3 checkpoint; other hardware-blocked tests require a genuinely compatible environment. No paid resources or substitute models were used.
