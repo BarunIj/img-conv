@@ -1,0 +1,42 @@
+{
+  "id": "WC01",
+  "trajectory": "straight forward",
+  "description": "Forward 2.4 m from the common conditioning endpoint.",
+  "prompt": "An empty peaceful stylized 3D architectural game environment, first-person camera exploring a clean indoor courtyard with geometric teal and ochre sculptures, softly lit walls and tiled floor. Keep architecture, geometry and object appearance stable as the viewpoint changes.",
+  "seed": 42,
+  "cond_video": "common_conditioning.mp4",
+  "cond_frames": 65,
+  "pose_frames": 233,
+  "pose_path": "WC01_poses_palindrome.npy",
+  "intrinsics_path": "WC01_intrinsics_palindrome.npy",
+  "pose_sha256": "4cd85a0b948828cc826e5112937b4d09925dfdca04ca5b0f53032207acfd1953",
+  "intrinsics_sha256": "0d671232b6b0fcc75a586a3d3c1d6ee4efdc155db9d6d37c40b63305d21d2443",
+  "width": 832,
+  "height": 480,
+  "fps": "30/1",
+  "camera_convention": "RDF/OpenCV camera-to-world 4x4; K=(fx,fy,cx,cy) in original 1920x1080 units (scaled to rendered view)",
+  "mode": "smoke",
+  "text_encoding_seconds": 264.090948312,
+  "precision": "exact_original_CPU_BF16_text_encoding_experimental_FP16_context_and_denoiser",
+  "sdpa_probe_max_abs_error": 0.0002986788749694824,
+  "ar_rollouts": 1,
+  "inference_seconds": 302.86143098,
+  "peak_allocated_gib": 4.940002918243408,
+  "video_sha256": "6e0250d07e8bd5aa4e40cc3e5dcead999d9cceb87dc3ac21f14360ce839ae291",
+  "frames": 37,
+  "audio_streams": 0,
+  "decoded_frames": {
+    "decoded_000.png": "4bca683d2f6aa4bf82b2d10dc903778e567c6e8d4017d00ac9484800a6bf05dd",
+    "decoded_018.png": "83afd7d8dc3e07c27cd02d4c639d6046d1fe753363729a25217d6618656a2b83",
+    "decoded_036.png": "1a019ed005b65e72fa8f9c40ef92d06d3b1ef71b5938724d1867be56536481d8"
+  },
+  "new_generated_tail_frames": 4,
+  "tail_note": "Frames after 33 decoded retained prior frames; 65-frame input includes noisy guide. This is one rollout smoke, not continuation beyond full input.",
+  "new_tail_frame_hashes": {
+    "new_generated_033.png": "101edcbb6f385fda7ceb00d1b9613ba7c8f076d16fdf7ec7843aa205bc36126e",
+    "new_generated_034.png": "93b31ab8b4464c6aeafef8966ae5a21878717975fa601f6a3ec4a5ea6a834d95",
+    "new_generated_035.png": "eb77dd506b61fdb29e7640938c4c88af9941a69ee5e64b64102263cd15c1d3e5",
+    "new_generated_036.png": "1a019ed005b65e72fa8f9c40ef92d06d3b1ef71b5938724d1867be56536481d8"
+  },
+  "status": "generated_unreviewed"
+}
