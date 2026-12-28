@@ -1,0 +1,1962 @@
+{
+  "fixture_kind": "original synthetic neutral source only; NOT model output",
+  "render_calibration": {
+    "width": 832,
+    "height": 480,
+    "fps": 30,
+    "condition_frames": 65,
+    "pose_frames": 233
+  },
+  "cases": [
+    {
+      "id": "WC01",
+      "trajectory": "straight forward",
+      "description": "Forward 2.4 m from the common conditioning endpoint.",
+      "prompt": "An empty peaceful stylized 3D architectural game environment, first-person camera exploring a clean indoor courtyard with geometric teal and ochre sculptures, softly lit walls and tiled floor. Keep architecture, geometry and object appearance stable as the viewpoint changes.",
+      "seed": 42,
+      "cond_video": "WC01_conditioning.mp4",
+      "cond_frames": 65,
+      "pose_frames": 233,
+      "pose_path": "WC01_poses_palindrome.npy",
+      "intrinsics_path": "WC01_intrinsics_palindrome.npy",
+      "pose_sha256": "c71369ce150772d6dc25dabba634f733be06ec5c8a1c4d323ec74ef355233954",
+      "intrinsics_sha256": "0d671232b6b0fcc75a586a3d3c1d6ee4efdc155db9d6d37c40b63305d21d2443",
+      "width": 832,
+      "height": 480,
+      "fps": 30,
+      "camera_convention": "RDF/OpenCV camera-to-world 4x4; K=(fx,fy,cx,cy) in original 1920x1080 units (scaled to rendered view)",
+      "bounded_control_divergence_frame": 33,
+      "expected_one_AR_generated_frame_indices": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "target_pose_displacement_32_to_36_m": [
+        0.0,
+        0.0,
+        0.3
+      ],
+      "target_yaw_32_to_36_deg": 0.0,
+      "scene": "Open gallery",
+      "scene_geometry": {
+        "objects": [
+          [
+            [
+              -3.5,
+              -2.6,
+              5.3
+            ],
+            [
+              -2.6,
+              0,
+              6.2
+            ],
+            [
+              35,
+              141,
+              147
+            ]
+          ],
+          [
+            [
+              2.8,
+              -1.8,
+              7.5
+            ],
+            [
+              3.8,
+              0,
+              8.6
+            ],
+            [
+              203,
+              137,
+              60
+            ]
+          ],
+          [
+            [
+              -4.4,
+              -3.2,
+              11.8
+            ],
+            [
+              -3.75,
+              0,
+              12.5
+            ],
+            [
+              166,
+              181,
+              189
+            ]
+          ],
+          [
+            [
+              3.7,
+              -3.2,
+              12.2
+            ],
+            [
+              4.35,
+              0,
+              12.9
+            ],
+            [
+              166,
+              181,
+              189
+            ]
+          ],
+          [
+            [
+              -1.1,
+              -0.41250000000000003,
+              11.8
+            ],
+            [
+              1.1,
+              0,
+              13.2
+            ],
+            [
+              112,
+              145,
+              177
+            ]
+          ],
+          [
+            [
+              -4.9,
+              -2,
+              2.2
+            ],
+            [
+              -4.3,
+              0,
+              3.6
+            ],
+            [
+              134,
+              164,
+              166
+            ]
+          ]
+        ],
+        "room_bounds": [
+          [
+            -6.0,
+            -5.0,
+            -4.0
+          ],
+          [
+            6.0,
+            0.0,
+            20.0
+          ]
+        ],
+        "wall_rgb": [
+          [
+            211,
+            219,
+            221
+          ],
+          [
+            220,
+            221,
+            208
+          ],
+          [
+            185,
+            198,
+            205
+          ]
+        ],
+        "floor_rgb": [
+          [
+            175,
+            184,
+            181
+          ],
+          [
+            162,
+            171,
+            170
+          ]
+        ],
+        "ceil_rgb": [
+          223,
+          225,
+          225
+        ],
+        "band_rgb": [
+          102,
+          157,
+          168
+        ]
+      },
+      "conditioning_sha256": "b51bc54990a9493ec0def712d900305646b0ae67ac3db8e5142f3d2bb9832991",
+      "decoded_reference_frames": {
+        "WC01_conditioning_decoded_000.png": "c859216dd4dcc8d11c4e4d516bb0d9b91534e8476ce054a1a176e054f9f6ed5b",
+        "WC01_conditioning_decoded_032.png": "1c7c2226d7a984fd439bbbad9bc8e9583101a4d0b36a46d19a8676d99579f4b3",
+        "WC01_conditioning_decoded_064.png": "68e5d82b7f9f68112c1cdfac7dfbe1614ab29eedc09f1c8bf5bf9fb0b4c195b5"
+      }
+    },
+    {
+      "id": "WC02",
+      "trajectory": "strafe left",
+      "description": "Translate 1.5 m left while keeping forward heading.",
+      "prompt": "An empty peaceful stylized 3D architectural game environment, first-person camera exploring a clean indoor courtyard with geometric teal and ochre sculptures, softly lit walls and tiled floor. Keep architecture, geometry and object appearance stable as the viewpoint changes.",
+      "seed": 42,
+      "cond_video": "WC02_conditioning.mp4",
+      "cond_frames": 65,
+      "pose_frames": 233,
+      "pose_path": "WC02_poses_palindrome.npy",
+      "intrinsics_path": "WC02_intrinsics_palindrome.npy",
+      "pose_sha256": "78938fef5f1156b04e7f16bfd286d77ae7973e7f792927b45834641f6aff4308",
+      "intrinsics_sha256": "0d671232b6b0fcc75a586a3d3c1d6ee4efdc155db9d6d37c40b63305d21d2443",
+      "width": 832,
+      "height": 480,
+      "fps": 30,
+      "camera_convention": "RDF/OpenCV camera-to-world 4x4; K=(fx,fy,cx,cy) in original 1920x1080 units (scaled to rendered view)",
+      "bounded_control_divergence_frame": 33,
+      "expected_one_AR_generated_frame_indices": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "target_pose_displacement_32_to_36_m": [
+        -0.1875,
+        0.0,
+        0.0
+      ],
+      "target_yaw_32_to_36_deg": 0.0,
+      "scene": "Narrow sculpture hall",
+      "scene_geometry": {
+        "objects": [
+          [
+            [
+              -4.1,
+              -3.25,
+              3.9
+            ],
+            [
+              -3.2,
+              0,
+              4.800000000000001
+            ],
+            [
+              35,
+              141,
+              147
+            ]
+          ],
+          [
+            [
+              2.4,
+              -1.62,
+              8.3
+            ],
+            [
+              3.4,
+              0,
+              9.4
+            ],
+            [
+              203,
+              137,
+              60
+            ]
+          ],
+          [
+            [
+              -4.4,
+              -3.2,
+              11.8
+            ],
+            [
+              -3.75,
+              0,
+              12.5
+            ],
+            [
+              166,
+              181,
+              189
+            ]
+          ],
+          [
+            [
+              3.7,
+              -3.2,
+              12.2
+            ],
+            [
+              4.35,
+              0,
+              12.9
+            ],
+            [
+              166,
+              181,
+              189
+            ]
+          ],
+          [
+            [
+              -1.4200000000000002,
+              -0.45100000000000007,
+              11.950000000000001
+            ],
+            [
+              0.78,
+              0,
+              13.35
+            ],
+            [
+              112,
+              145,
+              177
+            ]
+          ],
+          [
+            [
+              -4.9,
+              -2,
+              2.2
+            ],
+            [
+              -4.3,
+              0,
+              3.6
+            ],
+            [
+              134,
+              164,
+              166
+            ]
+          ]
+        ],
+        "room_bounds": [
+          [
+            -6.0,
+            -5.0,
+            -4.0
+          ],
+          [
+            6.0,
+            0.0,
+            20.0
+          ]
+        ],
+        "wall_rgb": [
+          [
+            225,
+            214,
+            198
+          ],
+          [
+            220,
+            221,
+            208
+          ],
+          [
+            200,
+            182,
+            155
+          ]
+        ],
+        "floor_rgb": [
+          [
+            180,
+            170,
+            157
+          ],
+          [
+            165,
+            152,
+            140
+          ]
+        ],
+        "ceil_rgb": [
+          223,
+          225,
+          225
+        ],
+        "band_rgb": [
+          102,
+          157,
+          168
+        ]
+      },
+      "conditioning_sha256": "de49a597818673d0f4de08bcfa5a149260546c71fd97227fb47ff4a3425501bf",
+      "decoded_reference_frames": {
+        "WC02_conditioning_decoded_000.png": "9c0336077ef90cc83f0ec11f9a014f48f69eea7c7109ed2a11d006f38e32ce77",
+        "WC02_conditioning_decoded_032.png": "025ed05e44d045c6d0f6e171316e0d7f5f481f638096968f79be5fc95d2a1538",
+        "WC02_conditioning_decoded_064.png": "740091f740b8a0ac6669622b0a7ba6952b60d3a65517f344a1dfa91e4cd3a4e2"
+      }
+    },
+    {
+      "id": "WC03",
+      "trajectory": "strafe right",
+      "description": "Translate 1.5 m right while keeping forward heading.",
+      "prompt": "An empty peaceful stylized 3D architectural game environment, first-person camera exploring a clean indoor courtyard with geometric teal and ochre sculptures, softly lit walls and tiled floor. Keep architecture, geometry and object appearance stable as the viewpoint changes.",
+      "seed": 42,
+      "cond_video": "WC03_conditioning.mp4",
+      "cond_frames": 65,
+      "pose_frames": 233,
+      "pose_path": "WC03_poses_palindrome.npy",
+      "intrinsics_path": "WC03_intrinsics_palindrome.npy",
+      "pose_sha256": "7e74d8fa2c28822008beec0f833d0d47ba6c7aeb46287e1731bee6af438b6e2b",
+      "intrinsics_sha256": "0d671232b6b0fcc75a586a3d3c1d6ee4efdc155db9d6d37c40b63305d21d2443",
+      "width": 832,
+      "height": 480,
+      "fps": 30,
+      "camera_convention": "RDF/OpenCV camera-to-world 4x4; K=(fx,fy,cx,cy) in original 1920x1080 units (scaled to rendered view)",
+      "bounded_control_divergence_frame": 33,
+      "expected_one_AR_generated_frame_indices": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "target_pose_displacement_32_to_36_m": [
+        0.1875,
+        0.0,
+        0.0
+      ],
+      "target_yaw_32_to_36_deg": 0.0,
+      "scene": "Wide exhibition aisle",
+      "scene_geometry": {
+        "objects": [
+          [
+            [
+              -3.15,
+              -2.08,
+              6.5
+            ],
+            [
+              -2.25,
+              0,
+              7.4
+            ],
+            [
+              35,
+              141,
+              147
+            ]
+          ],
+          [
+            [
+              3.5,
+              -2.07,
+              6.7
+            ],
+            [
+              4.5,
+              0,
+              7.8
+            ],
+            [
+              203,
+              137,
+              60
+            ]
+          ],
+          [
+            [
+              -4.4,
+              -3.2,
+              11.8
+            ],
+            [
+              -3.75,
+              0,
+              12.5
+            ],
+            [
+              166,
+              181,
+              189
+            ]
+          ],
+          [
+            [
+              3.7,
+              -3.2,
+              12.2
+            ],
+            [
+              4.35,
+              0,
+              12.9
+            ],
+            [
+              166,
+              181,
+              189
+            ]
+          ],
+          [
+            [
+              -0.4600000000000001,
+              -0.48950000000000005,
+              12.100000000000001
+            ],
+            [
+              1.7400000000000002,
+              0,
+              13.5
+            ],
+            [
+              112,
+              145,
+              177
+            ]
+          ],
+          [
+            [
+              -4.9,
+              -2,
+              2.2
+            ],
+            [
+              -4.3,
+              0,
+              3.6
+            ],
+            [
+              134,
+              164,
+              166
+            ]
+          ]
+        ],
+        "room_bounds": [
+          [
+            -6.0,
+            -5.0,
+            -4.0
+          ],
+          [
+            6.0,
+            0.0,
+            20.0
+          ]
+        ],
+        "wall_rgb": [
+          [
+            199,
+            218,
+            228
+          ],
+          [
+            220,
+            221,
+            208
+          ],
+          [
+            165,
+            193,
+            206
+          ]
+        ],
+        "floor_rgb": [
+          [
+            177,
+            193,
+            196
+          ],
+          [
+            145,
+            164,
+            170
+          ]
+        ],
+        "ceil_rgb": [
+          223,
+          225,
+          225
+        ],
+        "band_rgb": [
+          102,
+          157,
+          168
+        ]
+      },
+      "conditioning_sha256": "48ff91d19fda012c2d24af9e731bbd865cc4421bfc6a82ad7fca28fa10ae9ce8",
+      "decoded_reference_frames": {
+        "WC03_conditioning_decoded_000.png": "a3169eb4e663d9af6e44d78ff61c3b0a3d4071593b9c70308154ab08ddebcf1e",
+        "WC03_conditioning_decoded_032.png": "be3cc07566e05e0dbaf3d40fe9667cad797b1baad7cab7c41e740ae5bcbfde0e",
+        "WC03_conditioning_decoded_064.png": "538c98124eb329e284473c138ce314ddb229c0849c17c18b4a0bc82989b0e677"
+      }
+    },
+    {
+      "id": "WC04",
+      "trajectory": "gentle left arc",
+      "description": "Move forward 1.6 m while shifting 0.9 m left and turning left 25 degrees.",
+      "prompt": "An empty peaceful stylized 3D architectural game environment, first-person camera exploring a clean indoor courtyard with geometric teal and ochre sculptures, softly lit walls and tiled floor. Keep architecture, geometry and object appearance stable as the viewpoint changes.",
+      "seed": 42,
+      "cond_video": "WC04_conditioning.mp4",
+      "cond_frames": 65,
+      "pose_frames": 233,
+      "pose_path": "WC04_poses_palindrome.npy",
+      "intrinsics_path": "WC04_intrinsics_palindrome.npy",
+      "pose_sha256": "d14d9226b4587d4c27819c1734db289b0f2f58a597cd15a2647de1b00dc90bed",
+      "intrinsics_sha256": "0d671232b6b0fcc75a586a3d3c1d6ee4efdc155db9d6d37c40b63305d21d2443",
+      "width": 832,
+      "height": 480,
+      "fps": 30,
+      "camera_convention": "RDF/OpenCV camera-to-world 4x4; K=(fx,fy,cx,cy) in original 1920x1080 units (scaled to rendered view)",
+      "bounded_control_divergence_frame": 33,
+      "expected_one_AR_generated_frame_indices": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "target_pose_displacement_32_to_36_m": [
+        -0.1125,
+        0.0,
+        0.2
+      ],
+      "target_yaw_32_to_36_deg": -3.125,
+      "scene": "Staggered atrium",
+      "scene_geometry": {
+        "objects": [
+          [
+            [
+              -3.9,
+              -2.8600000000000003,
+              6.3
+            ],
+            [
+              -3.0,
+              0,
+              7.2
+            ],
+            [
+              35,
+              141,
+              147
+            ]
+          ],
+          [
+            [
+              2.1999999999999997,
+              -1.4400000000000002,
+              5.7
+            ],
+            [
+              3.1999999999999997,
+              0,
+              6.8
+            ],
+            [
+              203,
+              137,
+              60
+            ]
+          ],
+          [
+            [
+              -4.4,
+              -3.2,
+              11.8
+            ],
+            [
+              -3.75,
+              0,
+              12.5
+            ],
+            [
+              166,
+              181,
+              189
+            ]
+          ],
+          [
+            [
+              3.7,
+              -3.2,
+              12.2
+            ],
+            [
+              4.35,
+              0,
+              12.9
+            ],
+            [
+              166,
+              181,
+              189
+            ]
+          ],
+          [
+            [
+              -2.06,
+              -0.528,
+              12.25
+            ],
+            [
+              0.14000000000000012,
+              0,
+              13.649999999999999
+            ],
+            [
+              112,
+              145,
+              177
+            ]
+          ],
+          [
+            [
+              -4.9,
+              -2,
+              2.2
+            ],
+            [
+              -4.3,
+              0,
+              3.6
+            ],
+            [
+              134,
+              164,
+              166
+            ]
+          ]
+        ],
+        "room_bounds": [
+          [
+            -6.0,
+            -5.0,
+            -4.0
+          ],
+          [
+            6.0,
+            0.0,
+            20.0
+          ]
+        ],
+        "wall_rgb": [
+          [
+            234,
+            229,
+            213
+          ],
+          [
+            220,
+            221,
+            208
+          ],
+          [
+            197,
+            206,
+            190
+          ]
+        ],
+        "floor_rgb": [
+          [
+            191,
+            187,
+            170
+          ],
+          [
+            166,
+            171,
+            153
+          ]
+        ],
+        "ceil_rgb": [
+          223,
+          225,
+          225
+        ],
+        "band_rgb": [
+          102,
+          157,
+          168
+        ]
+      },
+      "conditioning_sha256": "07d0ab6e2fa54bddf2c27f3a07beca7e5ff2a2615d7f5450a8b4ffc9716b3ab7",
+      "decoded_reference_frames": {
+        "WC04_conditioning_decoded_000.png": "e5ac0cd16988c6aff1d026330cc9fe2424b331d00e116fa0d8b1723844b9640c",
+        "WC04_conditioning_decoded_032.png": "6f73fc36f7d98cf909e6b4e6b515b03685a042e89c0b75fab20853ac5b9a7201",
+        "WC04_conditioning_decoded_064.png": "ba59a870db5daca99cd3d256b3df1bea25b19363c46c55712c88413988f1076e"
+      }
+    },
+    {
+      "id": "WC05",
+      "trajectory": "gentle right arc",
+      "description": "Move forward 1.6 m while shifting 0.9 m right and turning right 25 degrees.",
+      "prompt": "An empty peaceful stylized 3D architectural game environment, first-person camera exploring a clean indoor courtyard with geometric teal and ochre sculptures, softly lit walls and tiled floor. Keep architecture, geometry and object appearance stable as the viewpoint changes.",
+      "seed": 42,
+      "cond_video": "WC05_conditioning.mp4",
+      "cond_frames": 65,
+      "pose_frames": 233,
+      "pose_path": "WC05_poses_palindrome.npy",
+      "intrinsics_path": "WC05_intrinsics_palindrome.npy",
+      "pose_sha256": "bb308155ee29ebb807518a92f65cb9a8acb0b20838c5df2aafd76ecd1bda44c2",
+      "intrinsics_sha256": "0d671232b6b0fcc75a586a3d3c1d6ee4efdc155db9d6d37c40b63305d21d2443",
+      "width": 832,
+      "height": 480,
+      "fps": 30,
+      "camera_convention": "RDF/OpenCV camera-to-world 4x4; K=(fx,fy,cx,cy) in original 1920x1080 units (scaled to rendered view)",
+      "bounded_control_divergence_frame": 33,
+      "expected_one_AR_generated_frame_indices": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "target_pose_displacement_32_to_36_m": [
+        0.1125,
+        0.0,
+        0.2
+      ],
+      "target_yaw_32_to_36_deg": 3.125,
+      "scene": "Central plinth room",
+      "scene_geometry": {
+        "objects": [
+          [
+            [
+              -3.0,
+              -1.8199999999999998,
+              3.3
+            ],
+            [
+              -2.1,
+              0,
+              4.2
+            ],
+            [
+              35,
+              141,
+              147
+            ]
+          ],
+          [
+            [
+              2.0999999999999996,
+              -2.3400000000000003,
+              6.5
+            ],
+            [
+              3.0999999999999996,
+              0,
+              7.6
+            ],
+            [
+              203,
+              137,
+              60
+            ]
+          ],
+          [
+            [
+              -4.4,
+              -3.2,
+              11.8
+            ],
+            [
+              -3.75,
+              0,
+              12.5
+            ],
+            [
+              166,
+              181,
+              189
+            ]
+          ],
+          [
+            [
+              3.7,
+              -3.2,
+              12.2
+            ],
+            [
+              4.35,
+              0,
+              12.9
+            ],
+            [
+              166,
+              181,
+              189
+            ]
+          ],
+          [
+            [
+              0.17999999999999994,
+              -0.5665000000000001,
+              12.4
+            ],
+            [
+              2.38,
+              0,
+              13.799999999999999
+            ],
+            [
+              112,
+              145,
+              177
+            ]
+          ],
+          [
+            [
+              -4.9,
+              -2,
+              2.2
+            ],
+            [
+              -4.3,
+              0,
+              3.6
+            ],
+            [
+              134,
+              164,
+              166
+            ]
+          ]
+        ],
+        "room_bounds": [
+          [
+            -6.0,
+            -5.0,
+            -4.0
+          ],
+          [
+            6.0,
+            0.0,
+            20.0
+          ]
+        ],
+        "wall_rgb": [
+          [
+            198,
+            208,
+            192
+          ],
+          [
+            220,
+            221,
+            208
+          ],
+          [
+            182,
+            196,
+            178
+          ]
+        ],
+        "floor_rgb": [
+          [
+            174,
+            187,
+            159
+          ],
+          [
+            156,
+            173,
+            146
+          ]
+        ],
+        "ceil_rgb": [
+          223,
+          225,
+          225
+        ],
+        "band_rgb": [
+          102,
+          157,
+          168
+        ]
+      },
+      "conditioning_sha256": "758699e60b5ddc859dc343e91f51c58f11977f6752724862582224f8d6bbd55a",
+      "decoded_reference_frames": {
+        "WC05_conditioning_decoded_000.png": "7dbb616b325641dafb28c9f9e8f32ab90969dc9d66bdd822277a034800c477da",
+        "WC05_conditioning_decoded_032.png": "8bf0a08e41d58f2200c5a12efb54850bab893fef1b62bd7d1362af9c6dae93f8",
+        "WC05_conditioning_decoded_064.png": "66268e308720aeb1089935473d6fcee196d8ab88e14af4bb6d37d2e6ddedf50c"
+      }
+    },
+    {
+      "id": "WC06",
+      "trajectory": "stationary right turn",
+      "description": "Rotate 45 degrees right around the same camera center.",
+      "prompt": "An empty peaceful stylized 3D architectural game environment, first-person camera exploring a clean indoor courtyard with geometric teal and ochre sculptures, softly lit walls and tiled floor. Keep architecture, geometry and object appearance stable as the viewpoint changes.",
+      "seed": 42,
+      "cond_video": "WC06_conditioning.mp4",
+      "cond_frames": 65,
+      "pose_frames": 233,
+      "pose_path": "WC06_poses_palindrome.npy",
+      "intrinsics_path": "WC06_intrinsics_palindrome.npy",
+      "pose_sha256": "4c114e53858e8f52fae72211e65b60f68f787fc1b2f15f043200c233d062484b",
+      "intrinsics_sha256": "0d671232b6b0fcc75a586a3d3c1d6ee4efdc155db9d6d37c40b63305d21d2443",
+      "width": 832,
+      "height": 480,
+      "fps": 30,
+      "camera_convention": "RDF/OpenCV camera-to-world 4x4; K=(fx,fy,cx,cy) in original 1920x1080 units (scaled to rendered view)",
+      "bounded_control_divergence_frame": 33,
+      "expected_one_AR_generated_frame_indices": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "target_pose_displacement_32_to_36_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_yaw_32_to_36_deg": 5.625,
+      "scene": "Tall pillars",
+      "scene_geometry": {
+        "objects": [
+          [
+            [
+              -4.2,
+              -3.5100000000000002,
+              4.8
+            ],
+            [
+              -3.3,
+              0,
+              5.7
+            ],
+            [
+              35,
+              141,
+              147
+            ]
+          ],
+          [
+            [
+              3.3,
+              -1.296,
+              8.8
+            ],
+            [
+              4.3,
+              0,
+              9.9
+            ],
+            [
+              203,
+              137,
+              60
+            ]
+          ],
+          [
+            [
+              -4.4,
+              -3.2,
+              11.8
+            ],
+            [
+              -3.75,
+              0,
+              12.5
+            ],
+            [
+              166,
+              181,
+              189
+            ]
+          ],
+          [
+            [
+              3.7,
+              -3.2,
+              12.2
+            ],
+            [
+              4.35,
+              0,
+              12.9
+            ],
+            [
+              166,
+              181,
+              189
+            ]
+          ],
+          [
+            [
+              -2.7,
+              -0.6050000000000001,
+              12.55
+            ],
+            [
+              -0.5,
+              0,
+              13.95
+            ],
+            [
+              112,
+              145,
+              177
+            ]
+          ],
+          [
+            [
+              -4.9,
+              -2,
+              2.2
+            ],
+            [
+              -4.3,
+              0,
+              3.6
+            ],
+            [
+              134,
+              164,
+              166
+            ]
+          ]
+        ],
+        "room_bounds": [
+          [
+            -6.0,
+            -5.0,
+            -4.0
+          ],
+          [
+            6.0,
+            0.0,
+            20.0
+          ]
+        ],
+        "wall_rgb": [
+          [
+            218,
+            222,
+            231
+          ],
+          [
+            220,
+            221,
+            208
+          ],
+          [
+            189,
+            197,
+            217
+          ]
+        ],
+        "floor_rgb": [
+          [
+            186,
+            189,
+            209
+          ],
+          [
+            154,
+            163,
+            181
+          ]
+        ],
+        "ceil_rgb": [
+          223,
+          225,
+          225
+        ],
+        "band_rgb": [
+          102,
+          157,
+          168
+        ]
+      },
+      "conditioning_sha256": "c4ecc28a8511eb1d22cb41b09f5133bb881a73ecf3f1067a3e1ae4e211a87fab",
+      "decoded_reference_frames": {
+        "WC06_conditioning_decoded_000.png": "fd9c670437ece0b57fc03ed1aede304fb10b531d7b995308a1c97341d00772f4",
+        "WC06_conditioning_decoded_032.png": "b2ca42c54536904a421a76b0adbb826ec49bb1a142ff2154ba9df065d335d67a",
+        "WC06_conditioning_decoded_064.png": "20f275c40695ada6b0030fb46ce6889962ae0eee19ed3579e2d4e0fbd7cac9fa"
+      }
+    },
+    {
+      "id": "WC07",
+      "trajectory": "stationary left turn",
+      "description": "Rotate 45 degrees left around the same camera center.",
+      "prompt": "An empty peaceful stylized 3D architectural game environment, first-person camera exploring a clean indoor courtyard with geometric teal and ochre sculptures, softly lit walls and tiled floor. Keep architecture, geometry and object appearance stable as the viewpoint changes.",
+      "seed": 42,
+      "cond_video": "WC07_conditioning.mp4",
+      "cond_frames": 65,
+      "pose_frames": 233,
+      "pose_path": "WC07_poses_palindrome.npy",
+      "intrinsics_path": "WC07_intrinsics_palindrome.npy",
+      "pose_sha256": "7c5edf26d26fae4d40daa87a806ede092469c3d7b1a9f8667ce8e985b3926891",
+      "intrinsics_sha256": "0d671232b6b0fcc75a586a3d3c1d6ee4efdc155db9d6d37c40b63305d21d2443",
+      "width": 832,
+      "height": 480,
+      "fps": 30,
+      "camera_convention": "RDF/OpenCV camera-to-world 4x4; K=(fx,fy,cx,cy) in original 1920x1080 units (scaled to rendered view)",
+      "bounded_control_divergence_frame": 33,
+      "expected_one_AR_generated_frame_indices": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "target_pose_displacement_32_to_36_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_yaw_32_to_36_deg": -5.625,
+      "scene": "Low geometric seats",
+      "scene_geometry": {
+        "objects": [
+          [
+            [
+              -2.8,
+              -1.4300000000000002,
+              5.8999999999999995
+            ],
+            [
+              -1.9000000000000001,
+              0,
+              6.8
+            ],
+            [
+              35,
+              141,
+              147
+            ]
+          ],
+          [
+            [
+              2.55,
+              -1.08,
+              7.1
+            ],
+            [
+              3.55,
+              0,
+              8.2
+            ],
+            [
+              203,
+              137,
+              60
+            ]
+          ],
+          [
+            [
+              -4.4,
+              -3.2,
+              11.8
+            ],
+            [
+              -3.75,
+              0,
+              12.5
+            ],
+            [
+              166,
+              181,
+              189
+            ]
+          ],
+          [
+            [
+              3.7,
+              -3.2,
+              12.2
+            ],
+            [
+              4.35,
+              0,
+              12.9
+            ],
+            [
+              166,
+              181,
+              189
+            ]
+          ],
+          [
+            [
+              0.8199999999999998,
+              -0.6435,
+              12.700000000000001
+            ],
+            [
+              3.02,
+              0,
+              14.1
+            ],
+            [
+              112,
+              145,
+              177
+            ]
+          ],
+          [
+            [
+              -4.9,
+              -2,
+              2.2
+            ],
+            [
+              -4.3,
+              0,
+              3.6
+            ],
+            [
+              134,
+              164,
+              166
+            ]
+          ]
+        ],
+        "room_bounds": [
+          [
+            -6.0,
+            -5.0,
+            -4.0
+          ],
+          [
+            6.0,
+            0.0,
+            20.0
+          ]
+        ],
+        "wall_rgb": [
+          [
+            231,
+            222,
+            210
+          ],
+          [
+            220,
+            221,
+            208
+          ],
+          [
+            207,
+            194,
+            170
+          ]
+        ],
+        "floor_rgb": [
+          [
+            195,
+            184,
+            171
+          ],
+          [
+            171,
+            154,
+            138
+          ]
+        ],
+        "ceil_rgb": [
+          223,
+          225,
+          225
+        ],
+        "band_rgb": [
+          102,
+          157,
+          168
+        ]
+      },
+      "conditioning_sha256": "fcde688efba194b7e7d53de92c420730adeb7527967d1b8ce8a729486be25b93",
+      "decoded_reference_frames": {
+        "WC07_conditioning_decoded_000.png": "06fadcfac47034821e3d38b00755c1ae16a73b9ff9749883c6e3de5329c0e9ce",
+        "WC07_conditioning_decoded_032.png": "1d00953e2ca4dc4b2aa6fc6af2874a7606738ca5e232462a056168e7a07fb1f3",
+        "WC07_conditioning_decoded_064.png": "091af8e38ba7a1f2f4ee3ad1182aa2f304fc0af411649b4d95fc9555c6964f59"
+      }
+    },
+    {
+      "id": "WC08",
+      "trajectory": "rise slowly",
+      "description": "Raise camera 0.35 m while moving forward 1.2 m.",
+      "prompt": "An empty peaceful stylized 3D architectural game environment, first-person camera exploring a clean indoor courtyard with geometric teal and ochre sculptures, softly lit walls and tiled floor. Keep architecture, geometry and object appearance stable as the viewpoint changes.",
+      "seed": 42,
+      "cond_video": "WC08_conditioning.mp4",
+      "cond_frames": 65,
+      "pose_frames": 233,
+      "pose_path": "WC08_poses_palindrome.npy",
+      "intrinsics_path": "WC08_intrinsics_palindrome.npy",
+      "pose_sha256": "8400f733212ff8659469ef0cfd908759923affd8dae1243dc8f968d8e37f7b9e",
+      "intrinsics_sha256": "0d671232b6b0fcc75a586a3d3c1d6ee4efdc155db9d6d37c40b63305d21d2443",
+      "width": 832,
+      "height": 480,
+      "fps": 30,
+      "camera_convention": "RDF/OpenCV camera-to-world 4x4; K=(fx,fy,cx,cy) in original 1920x1080 units (scaled to rendered view)",
+      "bounded_control_divergence_frame": 33,
+      "expected_one_AR_generated_frame_indices": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "target_pose_displacement_32_to_36_m": [
+        0.0,
+        -0.043749999999999956,
+        0.14999999999999997
+      ],
+      "target_yaw_32_to_36_deg": 0.0,
+      "scene": "Compact display corridor",
+      "scene_geometry": {
+        "objects": [
+          [
+            [
+              -4.0,
+              -2.3400000000000003,
+              3.0999999999999996
+            ],
+            [
+              -3.1,
+              0,
+              4.0
+            ],
+            [
+              35,
+              141,
+              147
+            ]
+          ],
+          [
+            [
+              3.3,
+              -1.53,
+              5.5
+            ],
+            [
+              4.3,
+              0,
+              6.6
+            ],
+            [
+              203,
+              137,
+              60
+            ]
+          ],
+          [
+            [
+              -4.4,
+              -3.2,
+              11.8
+            ],
+            [
+              -3.75,
+              0,
+              12.5
+            ],
+            [
+              166,
+              181,
+              189
+            ]
+          ],
+          [
+            [
+              3.7,
+              -3.2,
+              12.2
+            ],
+            [
+              4.35,
+              0,
+              12.9
+            ],
+            [
+              166,
+              181,
+              189
+            ]
+          ],
+          [
+            [
+              -3.3400000000000003,
+              -0.682,
+              12.850000000000001
+            ],
+            [
+              -1.1400000000000001,
+              0,
+              14.25
+            ],
+            [
+              112,
+              145,
+              177
+            ]
+          ],
+          [
+            [
+              -4.9,
+              -2,
+              2.2
+            ],
+            [
+              -4.3,
+              0,
+              3.6
+            ],
+            [
+              134,
+              164,
+              166
+            ]
+          ]
+        ],
+        "room_bounds": [
+          [
+            -6.0,
+            -5.0,
+            -4.0
+          ],
+          [
+            6.0,
+            0.0,
+            20.0
+          ]
+        ],
+        "wall_rgb": [
+          [
+            205,
+            220,
+            213
+          ],
+          [
+            220,
+            221,
+            208
+          ],
+          [
+            174,
+            195,
+            188
+          ]
+        ],
+        "floor_rgb": [
+          [
+            179,
+            192,
+            184
+          ],
+          [
+            142,
+            164,
+            151
+          ]
+        ],
+        "ceil_rgb": [
+          223,
+          225,
+          225
+        ],
+        "band_rgb": [
+          102,
+          157,
+          168
+        ]
+      },
+      "conditioning_sha256": "08069d5bfd4e3fbaf421b9d327b999f75b3fcbcb998e6f8225982eb98dc6ad47",
+      "decoded_reference_frames": {
+        "WC08_conditioning_decoded_000.png": "0e2fb51542f1dcc4a89010c952143ca5e6df4604fa3bdecc0a33ef5bf1d62530",
+        "WC08_conditioning_decoded_032.png": "726999ca4f122bd3b3b5f8297eb02b1416f9e256055df7dafba5ff9935f47a79",
+        "WC08_conditioning_decoded_064.png": "658c8f4b176f5da29fe7c426fb1fa1055afd05585f3341b86ea739e082244542"
+      }
+    },
+    {
+      "id": "WC09",
+      "trajectory": "lower slightly",
+      "description": "Lower camera 0.3 m while moving forward 1.2 m.",
+      "prompt": "An empty peaceful stylized 3D architectural game environment, first-person camera exploring a clean indoor courtyard with geometric teal and ochre sculptures, softly lit walls and tiled floor. Keep architecture, geometry and object appearance stable as the viewpoint changes.",
+      "seed": 42,
+      "cond_video": "WC09_conditioning.mp4",
+      "cond_frames": 65,
+      "pose_frames": 233,
+      "pose_path": "WC09_poses_palindrome.npy",
+      "intrinsics_path": "WC09_intrinsics_palindrome.npy",
+      "pose_sha256": "778ef41c3e779737e53b9d6367f75665f02dc9f03f3ffdc2269d6fd7a04ee4b1",
+      "intrinsics_sha256": "0d671232b6b0fcc75a586a3d3c1d6ee4efdc155db9d6d37c40b63305d21d2443",
+      "width": 832,
+      "height": 480,
+      "fps": 30,
+      "camera_convention": "RDF/OpenCV camera-to-world 4x4; K=(fx,fy,cx,cy) in original 1920x1080 units (scaled to rendered view)",
+      "bounded_control_divergence_frame": 33,
+      "expected_one_AR_generated_frame_indices": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "target_pose_displacement_32_to_36_m": [
+        0.0,
+        0.03750000000000009,
+        0.14999999999999997
+      ],
+      "target_yaw_32_to_36_deg": 0.0,
+      "scene": "Symmetric installation",
+      "scene_geometry": {
+        "objects": [
+          [
+            [
+              -3.25,
+              -2.7300000000000004,
+              6.8
+            ],
+            [
+              -2.35,
+              0,
+              7.7
+            ],
+            [
+              35,
+              141,
+              147
+            ]
+          ],
+          [
+            [
+              2.55,
+              -1.8900000000000001,
+              6.0
+            ],
+            [
+              3.55,
+              0,
+              7.1
+            ],
+            [
+              203,
+              137,
+              60
+            ]
+          ],
+          [
+            [
+              -4.4,
+              -3.2,
+              11.8
+            ],
+            [
+              -3.75,
+              0,
+              12.5
+            ],
+            [
+              166,
+              181,
+              189
+            ]
+          ],
+          [
+            [
+              3.7,
+              -3.2,
+              12.2
+            ],
+            [
+              4.35,
+              0,
+              12.9
+            ],
+            [
+              166,
+              181,
+              189
+            ]
+          ],
+          [
+            [
+              1.46,
+              -0.7205000000000001,
+              13.0
+            ],
+            [
+              3.66,
+              0,
+              14.399999999999999
+            ],
+            [
+              112,
+              145,
+              177
+            ]
+          ],
+          [
+            [
+              -4.9,
+              -2,
+              2.2
+            ],
+            [
+              -4.3,
+              0,
+              3.6
+            ],
+            [
+              134,
+              164,
+              166
+            ]
+          ]
+        ],
+        "room_bounds": [
+          [
+            -6.0,
+            -5.0,
+            -4.0
+          ],
+          [
+            6.0,
+            0.0,
+            20.0
+          ]
+        ],
+        "wall_rgb": [
+          [
+            224,
+            217,
+            231
+          ],
+          [
+            220,
+            221,
+            208
+          ],
+          [
+            192,
+            183,
+            206
+          ]
+        ],
+        "floor_rgb": [
+          [
+            185,
+            175,
+            199
+          ],
+          [
+            155,
+            145,
+            174
+          ]
+        ],
+        "ceil_rgb": [
+          223,
+          225,
+          225
+        ],
+        "band_rgb": [
+          102,
+          157,
+          168
+        ]
+      },
+      "conditioning_sha256": "85cb2f14c77f9e80e6c4c3ebf14dcffa246bb678e05183d70f7b201833cee47f",
+      "decoded_reference_frames": {
+        "WC09_conditioning_decoded_000.png": "756ed68ad0e5601b3d843b59169cb46bff9bbe24c4999ce05dfe2bb8ecef6ead",
+        "WC09_conditioning_decoded_032.png": "9c68f9bcab46c363c8d7ce7328154db7e089d01d3db7ea27c5587b93da283338",
+        "WC09_conditioning_decoded_064.png": "151204c1edc45bc645a0c0e73534292e83ce51596a35463cba7864c530f57baa"
+      }
+    },
+    {
+      "id": "WC10",
+      "trajectory": "forward and return",
+      "description": "Move forward then back to the same spot, with gentle heading deviation returning to zero.",
+      "prompt": "An empty peaceful stylized 3D architectural game environment, first-person camera exploring a clean indoor courtyard with geometric teal and ochre sculptures, softly lit walls and tiled floor. Keep architecture, geometry and object appearance stable as the viewpoint changes.",
+      "seed": 42,
+      "cond_video": "WC10_conditioning.mp4",
+      "cond_frames": 65,
+      "pose_frames": 233,
+      "pose_path": "WC10_poses_palindrome.npy",
+      "intrinsics_path": "WC10_intrinsics_palindrome.npy",
+      "pose_sha256": "6fee684e0fe19f2a0fea5c4f9150964eaed0d8b5c5bcb59c40f9b2e8f68c8cf9",
+      "intrinsics_sha256": "0d671232b6b0fcc75a586a3d3c1d6ee4efdc155db9d6d37c40b63305d21d2443",
+      "width": 832,
+      "height": 480,
+      "fps": 30,
+      "camera_convention": "RDF/OpenCV camera-to-world 4x4; K=(fx,fy,cx,cy) in original 1920x1080 units (scaled to rendered view)",
+      "bounded_control_divergence_frame": 33,
+      "expected_one_AR_generated_frame_indices": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "target_pose_displacement_32_to_36_m": [
+        0.0,
+        0.0,
+        0.21249999999999997
+      ],
+      "target_yaw_32_to_36_deg": 1.875,
+      "scene": "Offset sculpture passage",
+      "scene_geometry": {
+        "objects": [
+          [
+            [
+              -4.2,
+              -2.9899999999999998,
+              6.5
+            ],
+            [
+              -3.3,
+              0,
+              7.4
+            ],
+            [
+              35,
+              141,
+              147
+            ]
+          ],
+          [
+            [
+              2.5,
+              -2.16,
+              5.3
+            ],
+            [
+              3.5,
+              0,
+              6.3999999999999995
+            ],
+            [
+              203,
+              137,
+              60
+            ]
+          ],
+          [
+            [
+              -4.4,
+              -3.2,
+              11.8
+            ],
+            [
+              -3.75,
+              0,
+              12.5
+            ],
+            [
+              166,
+              181,
+              189
+            ]
+          ],
+          [
+            [
+              3.7,
+              -3.2,
+              12.2
+            ],
+            [
+              4.35,
+              0,
+              12.9
+            ],
+            [
+              166,
+              181,
+              189
+            ]
+          ],
+          [
+            [
+              -3.98,
+              -0.7590000000000001,
+              13.15
+            ],
+            [
+              -1.7799999999999998,
+              0,
+              14.549999999999999
+            ],
+            [
+              112,
+              145,
+              177
+            ]
+          ],
+          [
+            [
+              -4.9,
+              -2,
+              2.2
+            ],
+            [
+              -4.3,
+              0,
+              3.6
+            ],
+            [
+              134,
+              164,
+              166
+            ]
+          ]
+        ],
+        "room_bounds": [
+          [
+            -6.0,
+            -5.0,
+            -4.0
+          ],
+          [
+            6.0,
+            0.0,
+            20.0
+          ]
+        ],
+        "wall_rgb": [
+          [
+            222,
+            228,
+            210
+          ],
+          [
+            220,
+            221,
+            208
+          ],
+          [
+            196,
+            203,
+            181
+          ]
+        ],
+        "floor_rgb": [
+          [
+            187,
+            195,
+            169
+          ],
+          [
+            156,
+            170,
+            146
+          ]
+        ],
+        "ceil_rgb": [
+          223,
+          225,
+          225
+        ],
+        "band_rgb": [
+          102,
+          157,
+          168
+        ]
+      },
+      "conditioning_sha256": "38ad7766e4675d3f8dc27a66614defde9b8f8300e374787e5754e113522f9348",
+      "decoded_reference_frames": {
+        "WC10_conditioning_decoded_000.png": "9e57565464620b9b2841ede4fe6584ad470df69369ebf89d11908c48d4eb9707",
+        "WC10_conditioning_decoded_032.png": "a315cb47785ea6093e6c4ecc1f8b4eea1f101f98cca4e8cb51c19229219321a7",
+        "WC10_conditioning_decoded_064.png": "6508ec389c0dfe9cd016c808c44cd0fa63f6112efa8d067425c791e4786526e2"
+      }
+    }
+  ]
+}
