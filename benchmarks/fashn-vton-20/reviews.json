@@ -46,5 +46,11 @@
     "preservation_score": 1,
     "verdict": "Partial \u2014 strong stripes/design, unrequested open placket",
     "reason": "Official T4 FP32 output transfers the cobalt blue pinstripes, contrast buttons, collar, short sleeves and chest pocket very convincingly onto the second model. However the source flat-lay is buttoned closed whereas the generated shirt opens broadly at the chest with irregular extra button details and an untucked hem. The face, hairstyle, background and pose remain recognizable, but the waist/hand junction and shirt fit are re-rendered. Strong visual style transfer, not exact garment construction or non-target preservation."
+  },
+  "V09": {
+    "garment_score": 2,
+    "preservation_score": 1,
+    "verdict": "Partial \u2014 polo stripes and collar strongly transferred, localized pattern drift",
+    "reason": "Navy and cream horizontal stripes, short sleeves, polo collar and front placket are recognizable and the shirt conforms naturally to the seated posture. Shoulder and lower-left stripe segments are warped or interrupted compared with the synthetic flat-lay, and button spacing changes. Hat, face, seated pose, beige trousers and boots remain largely recognizable; tattoo is partly retained, belt is hidden under the new hem, hand and tattoo fine details vary. Strong garment appearance, not exact preservation."
   }
 }
