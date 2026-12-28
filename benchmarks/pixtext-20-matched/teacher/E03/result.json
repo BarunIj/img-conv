@@ -1,0 +1,90 @@
+{
+  "id": "E03",
+  "input": "inputs/E03.png",
+  "old_text": "OPEN",
+  "new_text": "CLOSED",
+  "prompt": "Replace only the exact text \"OPEN\" with \"CLOSED\". Preserve all remaining text, color, style and layout.",
+  "bbox": [
+    56,
+    118,
+    178,
+    155
+  ],
+  "controls": [
+    "BOOK SHOP",
+    "HOURS 09-18",
+    "FICTION AND ARTS"
+  ],
+  "fixture": "synthetic book shop",
+  "seed": 42,
+  "sample_id": "E03",
+  "source_sha256": "5f723ff0927f61a805cd1f2a2f0f456b7a10cb0428669ae376e4fa6b35dd9cd9",
+  "historical": false,
+  "target_font_size": 30,
+  "mask": "masks/E03.png",
+  "mask_sha256": "7e14c3f843dd9e30065919bd9f49695c0e688394d91b94340b76fd8c0bf5f5a9",
+  "variant": "teacher",
+  "status": "generated",
+  "steps": 25,
+  "guidance_scale": 3.3,
+  "precision": "CPU FP32",
+  "threads": 4,
+  "torch": "2.8.0+cpu",
+  "hardware": "Dot CPU",
+  "source_commit": "3ba8100171ab54ce26271590332ddb5481664d7b",
+  "model_revision": "f0630bd03a83a0b3e9012e306359fbb09a8bc491",
+  "weight_sha256": "4717506a7934334fd04755e5d5f22f398fd31c170cc6f3ea76b48cd99458ec28",
+  "model_load_seconds": 9.369006351998905,
+  "inference_seconds": 781.8052780269991,
+  "loaded_parameters": 951979840,
+  "peak_rss_kib": 5288612,
+  "official_metadata": {
+    "model_id": "PixText-Teacher",
+    "variant": "teacher",
+    "seed": 42,
+    "sample_id": "E03",
+    "steps": 25,
+    "guidance_scale": 3.3,
+    "guidance_interval": [
+      0.1,
+      1.0
+    ],
+    "precision": "torch.float32",
+    "geometry": [
+      {
+        "offset": 0,
+        "selected_font_indices": [
+          0
+        ],
+        "reference_size": [
+          512,
+          320
+        ],
+        "crops": [
+          [
+            53,
+            113,
+            128,
+            48
+          ]
+        ]
+      }
+    ]
+  },
+  "output_sha256": "6de261b01b61b50e32a4559fcf78fe981a2b935ef727dabec22df985e47ac93d",
+  "changed_pixels_total": 4731,
+  "changed_pixels_outside_actual_crop": 0,
+  "changed_pixels_outside_target_bbox": 1033,
+  "outside_actual_crop_mae": 0.0,
+  "ocr": {
+    "input_roi_raw": "OPEN",
+    "target_roi_raw": "",
+    "target_exact": false,
+    "full_raw": "OSE\n\nHOURS 09-18\n\nFICTION AND ARTS",
+    "controls": {
+      "BOOK SHOP": false,
+      "HOURS 09-18": true,
+      "FICTION AND ARTS": true
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "model": "PixText Teacher",
+  "source_commit": "3ba8100171ab54ce26271590332ddb5481664d7b",
+  "model_revision": "f0630bd03a83a0b3e9012e306359fbb09a8bc491",
+  "backend": "CPU compatibility adapter: upstream exact dense routing mask, eager chunked FP32 SDPA; remove CUDA-only guard and accept boolean CPU mask, no checkpoint modifications",
+  "fixture": "Exact saved MeanFlow equipment-card input from prior fresh test (not historical input)",
+  "historical_task_description": "Replace only the exact text \"A7X-25\" with \"A7X-29\". Keep the same position, font, color, size, and background. Preserve every other word and graphic exactly. Do not add or delete any other text. Keep the letters A7X and hyphen. Change only final digit 5 to 9.",
+  "target_text": "A7X-29",
+  "steps": 25,
+  "guidance_scale": 3.3,
+  "seed": 42,
+  "precision": "FP32",
+  "threads": 4,
+  "torch": "2.8.0+cpu",
+  "hardware": "AMD EPYC 9V74, CPU only",
+  "bbox": [
+    36,
+    129,
+    218,
+    180
+  ],
+  "input_resolution": [
+    512,
+    320
+  ],
+  "load_seconds": 2.8168528159999937,
+  "loaded_parameters": 951979840,
+  "inference_seconds": 450.92621505999995,
+  "official_metadata": {
+    "model_id": "PixText-Teacher",
+    "variant": "teacher",
+    "seed": 42,
+    "sample_id": "T02",
+    "steps": 25,
+    "guidance_scale": 3.3,
+    "guidance_interval": [
+      0.1,
+      1.0
+    ],
+    "precision": "torch.float32",
+    "geometry": [
+      {
+        "offset": 0,
+        "selected_font_indices": [
+          0
+        ],
+        "reference_size": [
+          512,
+          320
+        ],
+        "crops": [
+          [
+            31,
+            123,
+            192,
+            64
+          ]
+        ]
+      }
+    ]
+  },
+  "peak_RSS_KiB": 6064644,
+  "files_sha256": {
+    "PixText_Teacher_CPU_output.png": "7ddcefff0a328db6690b01c3a5570cda78cb1ebdfcbcb2c5bf9161eaadcf5ab9",
+    "PixText_input.png": "ed51bf357299c2ecaa65c48e698f1614d3b1164a88b47633157db4dc60cc8ee3"
+  },
+  "status": "generated",
+  "changed_pixels_outside_actual_crop": 0,
+  "changed_pixels_total": 9326,
+  "visual_inspection": "Target A7X-29 readable, lower Reference A7X-25 unchanged; small white blemish on the final digit 9 persists, comparable to MeanFlow.",
+  "verified_weight_sha256": "4717506a7934334fd04755e5d5f22f398fd31c170cc6f3ea76b48cd99458ec28",
+  "same_input_meanflow_comparison": {
+    "meanflow_inference_seconds": 68.6236667610001,
+    "teacher_inference_seconds": 450.92621505999995,
+    "teacher_over_meanflow": 6.57100146849437
+  },
+  "case_id": "E01",
+  "historical": true,
+  "input_sha256": "ed51bf357299c2ecaa65c48e698f1614d3b1164a88b47633157db4dc60cc8ee3",
+  "output_sha256": "7ddcefff0a328db6690b01c3a5570cda78cb1ebdfcbcb2c5bf9161eaadcf5ab9",
+  "changed_pixels_outside_target_bbox": 1414,
+  "outside_actual_crop_mae": 0.0,
+  "ocr": {
+    "input_roi_raw": "A7/X-25",
+    "target_roi_raw": "A7X-29",
+    "target_exact": true,
+    "full_raw": "A7X-23\n\nReference A7X-25",
+    "controls": {
+      "EQUIPMENT ID": false,
+      "Reference A7X-25": true
+    }
+  }
+}

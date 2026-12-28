@@ -1,0 +1,9 @@
+# PixText 20-case matched CPU benchmark
+Status at setup: recovered historical matched E01 actual prior originals; E02–E20 generated synthetic signage fixtures, no personal identity material. 19 new cases each have one target bbox; the rectangular mask is evaluation-only. Official PixText uses TextEdit(bbox,text); no natural-language instruction passed to the model. User-readable prompt records exact requested edit. All use seed42, CFG3.3, FP32 CPU4 threads; MeanFlow4 and Teacher25 official steps. The CPU compatibility patch uses upstream exact dense routing mask and eager chunked CPU SDPA; no checkpoint changed. Historical E01 prior timings must not be presented as new runs.
+## Setup
+- Python3.12, torch2.8.0+cpu, torchvision0.23.0+cpu, Pillow13.0.0 with RAQM, NumPy, safetensors0.8.0, opencv-python-headless5.1.0.95, tesseract executable.
+- Official upstream code https://github.com/ATH-MaaS/PixText at 3ba8100171ab54ce26271590332ddb5481664d7b. Extract into code/ and apply CPU_adapter.patch (patch -p1 from code/).
+- Official public HF ATH-MaaS/PixText rev f0630bd03a83a0b3e9012e306359fbb09a8bc491. Manifests in model/meanflow/ and model/teacher/. Run download.py; it checks SHA256 before renaming each final file. Checkpoints not in evidence ZIP.
+- Exact inputs/masks and prior E01 originals are already in evidence/. Do not regenerate if these files are present.
+- Run each case separately with flock ../benchmark_cpu.lock ../.venv/bin/python run.py meanflow 2 2 (or teacher 2 2); run_all.sh loops one case per lock. Inference excludes model load, timing recorded separately. Result JSON records exact output hash, actual crop, outside-crop pixel changes, and OCR target+controls diagnostic.
+- No further inference claim until original PNG and successful result JSON exist. OCR is imperfect and must be checked visually; outside actual crop exact zero change does not guarantee target correctness.

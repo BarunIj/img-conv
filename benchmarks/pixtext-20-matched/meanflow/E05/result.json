@@ -1,0 +1,90 @@
+{
+  "id": "E05",
+  "input": "inputs/E05.png",
+  "old_text": "LEMON",
+  "new_text": "PEACH",
+  "prompt": "Replace only the exact text \"LEMON\" with \"PEACH\". Preserve all remaining text, color, style and layout.",
+  "bbox": [
+    56,
+    136,
+    164,
+    171
+  ],
+  "controls": [
+    "BEVERAGE LABEL",
+    "SPARKLING",
+    "250 mL"
+  ],
+  "fixture": "synthetic beverage label",
+  "seed": 42,
+  "sample_id": "E05",
+  "source_sha256": "a1f17f0f551fc700f11e7b660942b54fb5d0809c14a91042fe6734ef000ead64",
+  "historical": false,
+  "target_font_size": 28,
+  "mask": "masks/E05.png",
+  "mask_sha256": "7c10ba9dec1a710334996deff1ce76a799452577d32eaabba3f5e97a7edbf8bd",
+  "variant": "meanflow",
+  "status": "generated",
+  "steps": 4,
+  "guidance_scale": 3.3,
+  "precision": "CPU FP32",
+  "threads": 4,
+  "torch": "2.8.0+cpu",
+  "hardware": "Dot CPU",
+  "source_commit": "3ba8100171ab54ce26271590332ddb5481664d7b",
+  "model_revision": "f0630bd03a83a0b3e9012e306359fbb09a8bc491",
+  "weight_sha256": "d622bb403165c17853bcb9050e6df97330617df7d22516840f2be719240a08ea",
+  "model_load_seconds": 15.83703328699994,
+  "inference_seconds": 111.77438633599922,
+  "loaded_parameters": 953948480,
+  "peak_rss_kib": 5046920,
+  "official_metadata": {
+    "model_id": "PixText-MeanFlow",
+    "variant": "meanflow",
+    "seed": 42,
+    "sample_id": "E05",
+    "steps": 4,
+    "guidance_scale": 3.3,
+    "guidance_interval": [
+      0.1,
+      1.0
+    ],
+    "precision": "torch.float32",
+    "geometry": [
+      {
+        "offset": 0,
+        "selected_font_indices": [
+          0
+        ],
+        "reference_size": [
+          512,
+          320
+        ],
+        "crops": [
+          [
+            54,
+            130,
+            112,
+            48
+          ]
+        ]
+      }
+    ]
+  },
+  "output_sha256": "621a3d389128e2fd7fbbb26740490aa5dccdb0cb91746c0f6bfeb9379f2153e2",
+  "changed_pixels_total": 4913,
+  "changed_pixels_outside_actual_crop": 0,
+  "changed_pixels_outside_target_bbox": 1299,
+  "outside_actual_crop_mae": 0.0,
+  "ocr": {
+    "input_roi_raw": "LEMON",
+    "target_roi_raw": "Fe cone Lo |",
+    "target_exact": false,
+    "full_raw": "SPARKLING\n\n250 mL.",
+    "controls": {
+      "BEVERAGE LABEL": false,
+      "SPARKLING": true,
+      "250 mL": true
+    }
+  }
+}

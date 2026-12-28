@@ -1,0 +1,90 @@
+{
+  "id": "E02",
+  "input": "inputs/E02.png",
+  "old_text": "Espresso",
+  "new_text": "Mocha",
+  "prompt": "Replace only the exact text \"Espresso\" with \"Mocha\". Preserve all remaining text, color, style and layout.",
+  "bbox": [
+    36,
+    133,
+    150,
+    171
+  ],
+  "controls": [
+    "CAFE MENU",
+    "$3.50",
+    "Freshly brewed"
+  ],
+  "fixture": "synthetic cafe menu",
+  "seed": 42,
+  "sample_id": "E02",
+  "source_sha256": "802a910710e280551fb07a4c8c9b1d833fb47976ceee4c207cadb74df6ba3bca",
+  "historical": false,
+  "target_font_size": 24,
+  "mask": "masks/E02.png",
+  "mask_sha256": "fefad129ae7955f7869fcc9a24ec7626b87f3b3fd0fbc4a2ef19489d10da2308",
+  "variant": "teacher",
+  "status": "generated",
+  "steps": 25,
+  "guidance_scale": 3.3,
+  "precision": "CPU FP32",
+  "threads": 4,
+  "torch": "2.8.0+cpu",
+  "hardware": "Dot CPU",
+  "source_commit": "3ba8100171ab54ce26271590332ddb5481664d7b",
+  "model_revision": "f0630bd03a83a0b3e9012e306359fbb09a8bc491",
+  "weight_sha256": "4717506a7934334fd04755e5d5f22f398fd31c170cc6f3ea76b48cd99458ec28",
+  "model_load_seconds": 11.51821806099997,
+  "inference_seconds": 742.0657680940003,
+  "loaded_parameters": 951979840,
+  "peak_rss_kib": 5062804,
+  "official_metadata": {
+    "model_id": "PixText-Teacher",
+    "variant": "teacher",
+    "seed": 42,
+    "sample_id": "E02",
+    "steps": 25,
+    "guidance_scale": 3.3,
+    "guidance_interval": [
+      0.1,
+      1.0
+    ],
+    "precision": "torch.float32",
+    "geometry": [
+      {
+        "offset": 0,
+        "selected_font_indices": [
+          0
+        ],
+        "reference_size": [
+          512,
+          320
+        ],
+        "crops": [
+          [
+            29,
+            128,
+            128,
+            48
+          ]
+        ]
+      }
+    ]
+  },
+  "output_sha256": "24c515ed345500628b7fc167eed1f8567947f38f2c38c94122cc2fcc9433b0c5",
+  "changed_pixels_total": 4815,
+  "changed_pixels_outside_actual_crop": 0,
+  "changed_pixels_outside_target_bbox": 1226,
+  "outside_actual_crop_mae": 0.0,
+  "ocr": {
+    "input_roi_raw": "Espresso",
+    "target_roi_raw": "MORAL",
+    "target_exact": false,
+    "full_raw": "MOoRAwW\n\n$3.50\n\nFreshly brewed",
+    "controls": {
+      "CAFE MENU": false,
+      "$3.50": true,
+      "Freshly brewed": true
+    }
+  }
+}

@@ -1,0 +1,520 @@
+[
+  {
+    "id": "E01",
+    "input": "inputs/E01.png",
+    "old_text": "A7X-25",
+    "new_text": "A7X-29",
+    "prompt": "Replace only the exact text \"A7X-25\" with \"A7X-29\". Keep the same position, font, color, size, and background. Preserve every other word and graphic exactly. Do not add or delete any other text. Keep the letters A7X and hyphen. Change only final digit 5 to 9.",
+    "bbox": [
+      36,
+      129,
+      218,
+      180
+    ],
+    "controls": [
+      "EQUIPMENT ID",
+      "Reference A7X-25"
+    ],
+    "fixture": "prior exact matched synthetic equipment label",
+    "seed": 42,
+    "sample_id": "T02",
+    "source_sha256": "ed51bf357299c2ecaa65c48e698f1614d3b1164a88b47633157db4dc60cc8ee3",
+    "historical": true,
+    "mask": "masks/E01.png",
+    "mask_sha256": "5faa878635f4222f07a1bc44e8547ed9aa575465622ba293eabacd14d796ac35"
+  },
+  {
+    "id": "E02",
+    "input": "inputs/E02.png",
+    "old_text": "Espresso",
+    "new_text": "Mocha",
+    "prompt": "Replace only the exact text \"Espresso\" with \"Mocha\". Preserve all remaining text, color, style and layout.",
+    "bbox": [
+      36,
+      133,
+      150,
+      171
+    ],
+    "controls": [
+      "CAFE MENU",
+      "$3.50",
+      "Freshly brewed"
+    ],
+    "fixture": "synthetic cafe menu",
+    "seed": 42,
+    "sample_id": "E02",
+    "source_sha256": "802a910710e280551fb07a4c8c9b1d833fb47976ceee4c207cadb74df6ba3bca",
+    "historical": false,
+    "target_font_size": 24,
+    "mask": "masks/E02.png",
+    "mask_sha256": "fefad129ae7955f7869fcc9a24ec7626b87f3b3fd0fbc4a2ef19489d10da2308"
+  },
+  {
+    "id": "E03",
+    "input": "inputs/E03.png",
+    "old_text": "OPEN",
+    "new_text": "CLOSED",
+    "prompt": "Replace only the exact text \"OPEN\" with \"CLOSED\". Preserve all remaining text, color, style and layout.",
+    "bbox": [
+      56,
+      118,
+      178,
+      155
+    ],
+    "controls": [
+      "BOOK SHOP",
+      "HOURS 09-18",
+      "FICTION AND ARTS"
+    ],
+    "fixture": "synthetic book shop",
+    "seed": 42,
+    "sample_id": "E03",
+    "source_sha256": "5f723ff0927f61a805cd1f2a2f0f456b7a10cb0428669ae376e4fa6b35dd9cd9",
+    "historical": false,
+    "target_font_size": 30,
+    "mask": "masks/E03.png",
+    "mask_sha256": "7e14c3f843dd9e30065919bd9f49695c0e688394d91b94340b76fd8c0bf5f5a9"
+  },
+  {
+    "id": "E04",
+    "input": "inputs/E04.png",
+    "old_text": "BASIL",
+    "new_text": "MINT",
+    "prompt": "Replace only the exact text \"BASIL\" with \"MINT\". Preserve all remaining text, color, style and layout.",
+    "bbox": [
+      36,
+      127,
+      124,
+      162
+    ],
+    "controls": [
+      "PLANT POT",
+      "Herb garden",
+      "Water gently"
+    ],
+    "fixture": "synthetic plant pot",
+    "seed": 42,
+    "sample_id": "E04",
+    "source_sha256": "78f28f5772186f554c3e60fb142b500b0a6078262de98b5159926e84301d9e39",
+    "historical": false,
+    "target_font_size": 28,
+    "mask": "masks/E04.png",
+    "mask_sha256": "395579d478413ad85e9db66f136873c6b5e20db74c54bf7e4bc7dbb14e7c44f5"
+  },
+  {
+    "id": "E05",
+    "input": "inputs/E05.png",
+    "old_text": "LEMON",
+    "new_text": "PEACH",
+    "prompt": "Replace only the exact text \"LEMON\" with \"PEACH\". Preserve all remaining text, color, style and layout.",
+    "bbox": [
+      56,
+      136,
+      164,
+      171
+    ],
+    "controls": [
+      "BEVERAGE LABEL",
+      "SPARKLING",
+      "250 mL"
+    ],
+    "fixture": "synthetic beverage label",
+    "seed": 42,
+    "sample_id": "E05",
+    "source_sha256": "a1f17f0f551fc700f11e7b660942b54fb5d0809c14a91042fe6734ef000ead64",
+    "historical": false,
+    "target_font_size": 28,
+    "mask": "masks/E05.png",
+    "mask_sha256": "7c10ba9dec1a710334996deff1ce76a799452577d32eaabba3f5e97a7edbf8bd"
+  },
+  {
+    "id": "E06",
+    "input": "inputs/E06.png",
+    "old_text": "ROOM 2",
+    "new_text": "ROOM 4",
+    "prompt": "Replace only the exact text \"ROOM 2\" with \"ROOM 4\". Preserve all remaining text, color, style and layout.",
+    "bbox": [
+      36,
+      117,
+      147,
+      151
+    ],
+    "controls": [
+      "GALLERY SIGN",
+      "EXHIBITION",
+      "East wing"
+    ],
+    "fixture": "synthetic gallery sign",
+    "seed": 42,
+    "sample_id": "E06",
+    "source_sha256": "6cab9f10a776cab69b71300455a533c79cd616a72be718e684ce9e1ba2384a18",
+    "historical": false,
+    "target_font_size": 26,
+    "mask": "masks/E06.png",
+    "mask_sha256": "3448c83579b126271b9fd9acc68933b2f3b896053b9bbb69284403f1f7757a99"
+  },
+  {
+    "id": "E07",
+    "input": "inputs/E07.png",
+    "old_text": "LINE 5",
+    "new_text": "LINE 8",
+    "prompt": "Replace only the exact text \"LINE 5\" with \"LINE 8\". Preserve all remaining text, color, style and layout.",
+    "bbox": [
+      56,
+      126,
+      143,
+      159
+    ],
+    "controls": [
+      "BUS STOP",
+      "Local route",
+      "Every 15 min"
+    ],
+    "fixture": "synthetic bus stop",
+    "seed": 42,
+    "sample_id": "E07",
+    "source_sha256": "00bed3ab5e820a715f64654c355de04b464e3d0ee7b0aacc8a59b161d3d582cf",
+    "historical": false,
+    "target_font_size": 25,
+    "mask": "masks/E07.png",
+    "mask_sha256": "5958dcc786b303411ef14d17f9c90c695cdb0c088a273f361ec3b6d4b2d4c53d"
+  },
+  {
+    "id": "E08",
+    "input": "inputs/E08.png",
+    "old_text": "08:30",
+    "new_text": "08:45",
+    "prompt": "Replace only the exact text \"08:30\" with \"08:45\". Preserve all remaining text, color, style and layout.",
+    "bbox": [
+      36,
+      135,
+      114,
+      167
+    ],
+    "controls": [
+      "SAMPLE TIMER",
+      "Workshop timer",
+      "DEMO ONLY"
+    ],
+    "fixture": "synthetic sample timer",
+    "seed": 42,
+    "sample_id": "E08",
+    "source_sha256": "bed3d8521b40b171eb130321fe1394a6d2e0071923d3c3ada3a129f3fe4783ea",
+    "historical": false,
+    "target_font_size": 24,
+    "mask": "masks/E08.png",
+    "mask_sha256": "20e5744176a8c215b21df3ad0a642dd42ffe503eab7f96e1a809c2c1f1c36140"
+  },
+  {
+    "id": "E09",
+    "input": "inputs/E09.png",
+    "old_text": "$4.20",
+    "new_text": "$4.80",
+    "prompt": "Replace only the exact text \"$4.20\" with \"$4.80\". Preserve all remaining text, color, style and layout.",
+    "bbox": [
+      56,
+      115,
+      132,
+      152
+    ],
+    "controls": [
+      "BAKERY MENU",
+      "Chocolate cake",
+      "Daily special"
+    ],
+    "fixture": "synthetic bakery menu",
+    "seed": 42,
+    "sample_id": "E09",
+    "source_sha256": "4136ba38b2f0aa9d5778ab059ab10851b1b0372ead5a164d2e19373014e3a6bb",
+    "historical": false,
+    "target_font_size": 24,
+    "mask": "masks/E09.png",
+    "mask_sha256": "8837c117be0a7f7af7cece87de8877d3ac6895ce761a2a64e7733eb163ec5b04"
+  },
+  {
+    "id": "E10",
+    "input": "inputs/E10.png",
+    "old_text": "OCEAN",
+    "new_text": "FOREST",
+    "prompt": "Replace only the exact text \"OCEAN\" with \"FOREST\". Preserve all remaining text, color, style and layout.",
+    "bbox": [
+      36,
+      127,
+      149,
+      162
+    ],
+    "controls": [
+      "TRAVEL POSTER",
+      "VISIT THE COAST",
+      "Art print"
+    ],
+    "fixture": "synthetic travel poster",
+    "seed": 42,
+    "sample_id": "E10",
+    "source_sha256": "29e4e3d713b237996d09c777f10bb829c8f4fa814b3b9547b7e2bbd69b3f7861",
+    "historical": false,
+    "target_font_size": 28,
+    "mask": "masks/E10.png",
+    "mask_sha256": "01a989ee3bf84aa2896609b8738d604cceded733e9e38c1327a1d55362b723ee"
+  },
+  {
+    "id": "E11",
+    "input": "inputs/E11.png",
+    "old_text": "BLUE",
+    "new_text": "GREEN",
+    "prompt": "Replace only the exact text \"BLUE\" with \"GREEN\". Preserve all remaining text, color, style and layout.",
+    "bbox": [
+      56,
+      135,
+      155,
+      170
+    ],
+    "controls": [
+      "MUSEUM LABEL",
+      "Ceramic collection",
+      "Object study"
+    ],
+    "fixture": "synthetic museum label",
+    "seed": 42,
+    "sample_id": "E11",
+    "source_sha256": "8ef8452c82fd6b1f983c40a847e0f6e67c4c2811a8141115340985025ebfa870",
+    "historical": false,
+    "target_font_size": 27,
+    "mask": "masks/E11.png",
+    "mask_sha256": "44391c09d8cf818cd45b0ad4cff76ba96a81247a1693824ac07d3a6b5297cd0a"
+  },
+  {
+    "id": "E12",
+    "input": "inputs/E12.png",
+    "old_text": "R-017",
+    "new_text": "R-019",
+    "prompt": "Replace only the exact text \"R-017\" with \"R-019\". Preserve all remaining text, color, style and layout.",
+    "bbox": [
+      36,
+      117,
+      119,
+      150
+    ],
+    "controls": [
+      "WORKSHOP LABEL",
+      "TOOL BOX",
+      "Sample equipment"
+    ],
+    "fixture": "synthetic workshop label",
+    "seed": 42,
+    "sample_id": "E12",
+    "source_sha256": "acdc88065fe896be264bd537ddf48b9c05e4f79b4dc29c994cdf6e22a126472a",
+    "historical": false,
+    "target_font_size": 25,
+    "mask": "masks/E12.png",
+    "mask_sha256": "591496cc7ba33b9b8e5449aba2dbd74158310739a388704947bd0bbc11544714"
+  },
+  {
+    "id": "E13",
+    "input": "inputs/E13.png",
+    "old_text": "SUNSET",
+    "new_text": "SUNRISE",
+    "prompt": "Replace only the exact text \"SUNSET\" with \"SUNRISE\". Preserve all remaining text, color, style and layout.",
+    "bbox": [
+      56,
+      126,
+      178,
+      161
+    ],
+    "controls": [
+      "RECORD SLEEVE",
+      "VOL. 01",
+      "Instrumental"
+    ],
+    "fixture": "synthetic record sleeve",
+    "seed": 42,
+    "sample_id": "E13",
+    "source_sha256": "b25585ff4d65fafeae1dd60f935b69faaac703e62d7e31911f6d88fbcf8bb250",
+    "historical": false,
+    "target_font_size": 27,
+    "mask": "masks/E13.png",
+    "mask_sha256": "83d6f0459cfe11522edd401059c03f595a7fd51920ab6388ba4910351ea6fa07"
+  },
+  {
+    "id": "E14",
+    "input": "inputs/E14.png",
+    "old_text": "JASMINE",
+    "new_text": "OOLONG",
+    "prompt": "Replace only the exact text \"JASMINE\" with \"OOLONG\". Preserve all remaining text, color, style and layout.",
+    "bbox": [
+      34,
+      135,
+      148,
+      171
+    ],
+    "controls": [
+      "TEA PACKAGE",
+      "LOOSE LEAF",
+      "50 grams"
+    ],
+    "fixture": "synthetic tea package",
+    "seed": 42,
+    "sample_id": "E14",
+    "source_sha256": "aaf93908dcd19af171a637e6c618f58a39bb6730df3c9baf54052b309217bb6f",
+    "historical": false,
+    "target_font_size": 24,
+    "mask": "masks/E14.png",
+    "mask_sha256": "4d51e2ec496c9af07f5a05486a50bcd64a482ccc8b65c7015f7a6bf303570a87"
+  },
+  {
+    "id": "E15",
+    "input": "inputs/E15.png",
+    "old_text": "MONDAY",
+    "new_text": "FRIDAY",
+    "prompt": "Replace only the exact text \"MONDAY\" with \"FRIDAY\". Preserve all remaining text, color, style and layout.",
+    "bbox": [
+      56,
+      117,
+      171,
+      149
+    ],
+    "controls": [
+      "DESK NOTEPAD",
+      "Weekly list",
+      "Keep notes here"
+    ],
+    "fixture": "synthetic desk notepad",
+    "seed": 42,
+    "sample_id": "E15",
+    "source_sha256": "56998cce7db6413c1979f7eae6885590a54924eeb36fd45098ee5c7ade3f60fd",
+    "historical": false,
+    "target_font_size": 24,
+    "mask": "masks/E15.png",
+    "mask_sha256": "9dcfebbd924edf5a250e876acddb64e601b9b5e0ea8af37423eea5d4fa4a59c0"
+  },
+  {
+    "id": "E16",
+    "input": "inputs/E16.png",
+    "old_text": "ROBOT",
+    "new_text": "ROVER",
+    "prompt": "Replace only the exact text \"ROBOT\" with \"ROVER\". Preserve all remaining text, color, style and layout.",
+    "bbox": [
+      36,
+      127,
+      139,
+      162
+    ],
+    "controls": [
+      "TOY BOX",
+      "PLAY SERIES",
+      "Ages 8+"
+    ],
+    "fixture": "synthetic toy box",
+    "seed": 42,
+    "sample_id": "E16",
+    "source_sha256": "8847b042554592d7fdf23e443a6b9567cf1f391a0cf17536d31788a739dc3949",
+    "historical": false,
+    "target_font_size": 28,
+    "mask": "masks/E16.png",
+    "mask_sha256": "a3f98028d04312f3b6593638b38a2bbc5a6abdbd7c59024d40330a223684fc89"
+  },
+  {
+    "id": "E17",
+    "input": "inputs/E17.png",
+    "old_text": "QUIET",
+    "new_text": "SILENT",
+    "prompt": "Replace only the exact text \"QUIET\" with \"SILENT\". Preserve all remaining text, color, style and layout.",
+    "bbox": [
+      56,
+      135,
+      153,
+      172
+    ],
+    "controls": [
+      "LIBRARY SIGN",
+      "READING AREA",
+      "Books welcome"
+    ],
+    "fixture": "synthetic library sign",
+    "seed": 42,
+    "sample_id": "E17",
+    "source_sha256": "cf4217d26d6e85fff808520e61b80c085c3b63a372ca284e5d41118969c84149",
+    "historical": false,
+    "target_font_size": 26,
+    "mask": "masks/E17.png",
+    "mask_sha256": "2bffc8a76ba0117af972254b799dd58427cd5d3949435d2942642e8328844c35"
+  },
+  {
+    "id": "E18",
+    "input": "inputs/E18.png",
+    "old_text": "NOVA",
+    "new_text": "ORION",
+    "prompt": "Replace only the exact text \"NOVA\" with \"ORION\". Preserve all remaining text, color, style and layout.",
+    "bbox": [
+      36,
+      118,
+      143,
+      155
+    ],
+    "controls": [
+      "FICTION POSTER",
+      "SCIENCE FAIR",
+      "Illustrated demo"
+    ],
+    "fixture": "synthetic fiction poster",
+    "seed": 42,
+    "sample_id": "E18",
+    "source_sha256": "711274a55301e53484afc79010a8c57e35aab03d8400257a09668a5ddd8f53cd",
+    "historical": false,
+    "target_font_size": 30,
+    "mask": "masks/E18.png",
+    "mask_sha256": "c01c499647ef82aec6168bf3c86c0c5689de5c4472ec8a7bd96dbfd2d823b176"
+  },
+  {
+    "id": "E19",
+    "input": "inputs/E19.png",
+    "old_text": "SALT",
+    "new_text": "SUGAR",
+    "prompt": "Replace only the exact text \"SALT\" with \"SUGAR\". Preserve all remaining text, color, style and layout.",
+    "bbox": [
+      56,
+      127,
+      164,
+      163
+    ],
+    "controls": [
+      "JAR LABEL",
+      "PANTRY",
+      "Store dry"
+    ],
+    "fixture": "synthetic jar label",
+    "seed": 42,
+    "sample_id": "E19",
+    "source_sha256": "e33fb733a0698b5a983d28a7825d5bd4bc722b7f5153b1d4c7690e311edabe4a",
+    "historical": false,
+    "target_font_size": 29,
+    "mask": "masks/E19.png",
+    "mask_sha256": "7b5e63bb6b50d4ae6f819a7550e2d78d5c843877576008f550a15c49fa538343"
+  },
+  {
+    "id": "E20",
+    "input": "inputs/E20.png",
+    "old_text": "MIX 03",
+    "new_text": "MIX 07",
+    "prompt": "Replace only the exact text \"MIX 03\" with \"MIX 07\". Preserve all remaining text, color, style and layout.",
+    "bbox": [
+      36,
+      135,
+      125,
+      167
+    ],
+    "controls": [
+      "ART STUDIO",
+      "COLOR STUDY",
+      "Test swatch"
+    ],
+    "fixture": "synthetic art studio",
+    "seed": 42,
+    "sample_id": "E20",
+    "source_sha256": "a404d09c3689d794dd71889245f7094d4a4e85418c7a6b12bcb1a291fa18c928",
+    "historical": false,
+    "target_font_size": 24,
+    "mask": "masks/E20.png",
+    "mask_sha256": "1cc18bdce04923a96cf9ae6c59d58f852b21a4bf4df51993fb2702c231e0f335"
+  }
+]

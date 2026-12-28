@@ -1,0 +1,29 @@
+diff --git a/src/pixtext/modeling/attention.py b/src/pixtext/modeling/attention.py
+index 78910f0..2dd5583 100644
+--- a/src/pixtext/modeling/attention.py
++++ b/src/pixtext/modeling/attention.py
+@@ -512,7 +512,7 @@ class GroupSelfAttention(nn.Module):
+             )
+         if not tokens.is_floating_point():
+             raise ValueError(f"tokens must be floating point, got {tokens.dtype}")
+-        if not isinstance(block_mask, BlockMask):
++        if not (isinstance(block_mask, BlockMask) or (isinstance(block_mask, torch.Tensor) and block_mask.dtype == torch.bool and tokens.device.type == "cpu")):
+             raise TypeError(f"block_mask must be a BlockMask, got {type(block_mask).__name__}")
+         token_count = tokens.shape[0]
+         if block_mask.shape[-2:] != (token_count, token_count):
+diff --git a/src/pixtext/pipeline.py b/src/pixtext/pipeline.py
+index 32566c8..c85837b 100644
+--- a/src/pixtext/pipeline.py
++++ b/src/pixtext/pipeline.py
+@@ -236,10 +236,7 @@ class PixTextPipeline:
+                         ],
+                     }
+                 )
+-            if self.device.type != "cuda":
+-                raise RuntimeError(
+-                    "PixText editing requires CUDA FlexAttention; CPU supports package loading only"
+-                )
++            # CPU dense-routing adapter explicitly supplied by benchmark runner.
+             generated = sampler(
+                 None,
+                 None,

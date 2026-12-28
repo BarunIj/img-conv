@@ -1,0 +1,90 @@
+{
+  "id": "E04",
+  "input": "inputs/E04.png",
+  "old_text": "BASIL",
+  "new_text": "MINT",
+  "prompt": "Replace only the exact text \"BASIL\" with \"MINT\". Preserve all remaining text, color, style and layout.",
+  "bbox": [
+    36,
+    127,
+    124,
+    162
+  ],
+  "controls": [
+    "PLANT POT",
+    "Herb garden",
+    "Water gently"
+  ],
+  "fixture": "synthetic plant pot",
+  "seed": 42,
+  "sample_id": "E04",
+  "source_sha256": "78f28f5772186f554c3e60fb142b500b0a6078262de98b5159926e84301d9e39",
+  "historical": false,
+  "target_font_size": 28,
+  "mask": "masks/E04.png",
+  "mask_sha256": "395579d478413ad85e9db66f136873c6b5e20db74c54bf7e4bc7dbb14e7c44f5",
+  "variant": "teacher",
+  "status": "generated",
+  "steps": 25,
+  "guidance_scale": 3.3,
+  "precision": "CPU FP32",
+  "threads": 4,
+  "torch": "2.8.0+cpu",
+  "hardware": "Dot CPU",
+  "source_commit": "3ba8100171ab54ce26271590332ddb5481664d7b",
+  "model_revision": "f0630bd03a83a0b3e9012e306359fbb09a8bc491",
+  "weight_sha256": "4717506a7934334fd04755e5d5f22f398fd31c170cc6f3ea76b48cd99458ec28",
+  "model_load_seconds": 17.727023558998553,
+  "inference_seconds": 666.7939513429992,
+  "loaded_parameters": 951979840,
+  "peak_rss_kib": 5082120,
+  "official_metadata": {
+    "model_id": "PixText-Teacher",
+    "variant": "teacher",
+    "seed": 42,
+    "sample_id": "E04",
+    "steps": 25,
+    "guidance_scale": 3.3,
+    "guidance_interval": [
+      0.1,
+      1.0
+    ],
+    "precision": "torch.float32",
+    "geometry": [
+      {
+        "offset": 0,
+        "selected_font_indices": [
+          0
+        ],
+        "reference_size": [
+          512,
+          320
+        ],
+        "crops": [
+          [
+            32,
+            121,
+            96,
+            48
+          ]
+        ]
+      }
+    ]
+  },
+  "output_sha256": "b6dc8d6755006b3e55d05bcf347f1750514c16d4df7e65e6dee6ebf653663362",
+  "changed_pixels_total": 3974,
+  "changed_pixels_outside_actual_crop": 0,
+  "changed_pixels_outside_target_bbox": 1100,
+  "outside_actual_crop_mae": 0.0,
+  "ocr": {
+    "input_roi_raw": "BASIL",
+    "target_roi_raw": "",
+    "target_exact": false,
+    "full_raw": "Herb garden\n\nWater gently",
+    "controls": {
+      "PLANT POT": false,
+      "Herb garden": true,
+      "Water gently": true
+    }
+  }
+}
