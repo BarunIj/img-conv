@@ -1,0 +1,10 @@
+W01	2	2	2	2	2	Tree silhouette and mountain shoreline remain recognizable; slight view shift and rippled water reflection. Official pose replay looks plausible, not metrically assessed.
+W02	2	2	2	1	2	Street geometry and road vanishing point remain coherent; nearby parked car enlarges and side features move as camera advances. Some small changes to pedestrian and car details across frames.
+W03	2	2	1	2	1	Mountains and cloud palette remain very stable, with subtle shift. Requested upward tilt and drifting clouds are too small to confidently confirm from representative frames.
+W04	2	1	2	1	2	Seated subjects and counter stay recognizable with lateral view shift consistent with left pan, though faces and hands subtly change; no exact identity tracking.
+W05	2	2	2	2	2	Staircase and bookshelves stay coherent while central stair moves relative to frame and right side parallax emerges, consistent with forward/right-yaw request.
+W06	2	2	2	2	1	Red bridge and watercolor style stable, background shifts laterally as requested. Individual drifting petals difficult to distinguish; event adherence partial.
+W07	2	2	2	2	2	Greenhouse structure and dunes remain consistent with sidewise parallax; viewed panels shift relative to nearer dunes.
+W08	2	2	1	2	2	Sea turtle and colorful reef persist, turtle shifts with slight apparent swimming; down tilt is not unambiguously visible independently of subject movement.
+W09	2	2	2	2	1	Camera and lunar horizon stay almost fixed, two astronauts persist and shift posture slightly. Clear forward walking is weak; nearly static clip.
+W10	2	1	2	1	1	Neon crossing retains wet pavement and recognizable building positions, pedestrians and car positions shift with motion. Small crowd details and sign glyphs evolve; falling rain not clearly resolved.

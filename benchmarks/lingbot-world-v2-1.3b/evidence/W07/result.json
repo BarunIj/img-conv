@@ -1,0 +1,47 @@
+{
+  "id": "W07",
+  "prompt": "A futuristic glass greenhouse among desert dunes. The viewpoint slowly moves right sideways, revealing parallax in the greenhouse and dunes.",
+  "action": "strafe right",
+  "provenance": {
+    "source": "user-authorized prior synthetic FLUX.2 Klein 4B benchmark output",
+    "case": "T31",
+    "original_sha256": "4342f32ac213786ae27755f99a914b69e03d6d4a9ca7c6c83172482a314c2420",
+    "url": "https://github.com/BarunIj/img-conv/blob/main/benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T31.png",
+    "source_model": "black-forest-labs/FLUX.2-klein-4B",
+    "source_model_revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+    "source_model_license": "Apache-2.0"
+  },
+  "source_processing": "center crop and Lanczos resize to exact 832x480 JPEG quality93, subsampling0",
+  "fps": 16.0,
+  "frames": 21,
+  "seed": 42,
+  "input": "W07/input.jpg",
+  "poses": "W07/poses.npy",
+  "intrinsics": "W07/intrinsics.npy",
+  "input_sha256": "44cb796edf1d776e8dcb197964fe59331f7a363cca9321ca7b3ece7815dac08f",
+  "poses_sha256": "a337648cffbc5fe255bd0bcce9a512b4e7265adb11520b56a26ea0c1fbd6ee81",
+  "intrinsics_sha256": "5393aabc896e3cd52c5fae6cb21562937b355d01a2316138f061920c1fb9dd96",
+  "control": "OpenCV camera-to-world pose and intrinsics; official code normalizes relative translations, so not calibrated absolute distances. Text events are prompt-only; no explicit WASD/event conditioning in causal-fast source.",
+  "status": "generated",
+  "output": "original.mp4",
+  "output_sha256": "849a80cdf231e3d4321dd49259758b689118f886c8e8d8239d37a8f97ecc414a",
+  "inference_seconds": 81.46993418900001,
+  "peak_cuda_allocated_bytes": 9546758144,
+  "requested_max_area": 399360,
+  "precision": "torch.float16",
+  "decoded_frames": 21,
+  "duration_seconds": 1.3125,
+  "output_dimensions": [
+    832,
+    464
+  ],
+  "mean_consecutive_RGB_MAE": 10.009369850158691,
+  "rgb_std": 54.62809004849059,
+  "decoded_frame_indices": [
+    0,
+    5,
+    10,
+    15,
+    20
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "W03",
+  "prompt": "A clear alpine landscape. The camera gently tilts upward toward the rocky mountain peaks as clouds drift slowly.",
+  "action": "tilt up",
+  "provenance": {
+    "source": "user-authorized prior synthetic FLUX.2 Klein 4B benchmark output",
+    "case": "T06",
+    "original_sha256": "c2348c4c0978b732e4781f599af990549233693cb1d3b64e761874fe738680d4",
+    "url": "https://github.com/BarunIj/img-conv/blob/main/benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T06.png",
+    "source_model": "black-forest-labs/FLUX.2-klein-4B",
+    "source_model_revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+    "source_model_license": "Apache-2.0"
+  },
+  "source_processing": "center crop and Lanczos resize to exact 832x480 JPEG quality93, subsampling0",
+  "fps": 16.0,
+  "frames": 21,
+  "seed": 42,
+  "input": "W03/input.jpg",
+  "poses": "W03/poses.npy",
+  "intrinsics": "W03/intrinsics.npy",
+  "input_sha256": "af11725aa12622974cceb4ac80475feb9f13e5caff546b9b1ceb770ec81629e3",
+  "poses_sha256": "37d5c35871d252fca6bd9af8d5572be9e9345144db70f9530effc9e9794cb1f8",
+  "intrinsics_sha256": "5393aabc896e3cd52c5fae6cb21562937b355d01a2316138f061920c1fb9dd96",
+  "control": "OpenCV camera-to-world pose and intrinsics; official code normalizes relative translations, so not calibrated absolute distances. Text events are prompt-only; no explicit WASD/event conditioning in causal-fast source.",
+  "status": "generated",
+  "output": "original.mp4",
+  "output_sha256": "4b97b822683c311ac2f5bb97a8d57285d2fda4f2c2f7b93b7df04543a78d82f6",
+  "inference_seconds": 81.47102597499998,
+  "peak_cuda_allocated_bytes": 9546758144,
+  "requested_max_area": 399360,
+  "precision": "torch.float16",
+  "decoded_frames": 21,
+  "duration_seconds": 1.3125,
+  "output_dimensions": [
+    832,
+    464
+  ],
+  "mean_consecutive_RGB_MAE": 2.1749322414398193,
+  "rgb_std": 66.83312560876784,
+  "decoded_frame_indices": [
+    0,
+    5,
+    10,
+    15,
+    20
+  ]
+}

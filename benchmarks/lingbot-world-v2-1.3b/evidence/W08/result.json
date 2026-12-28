@@ -1,0 +1,47 @@
+{
+  "id": "W08",
+  "prompt": "An underwater coral reef with a sea turtle and colorful fish. The turtle swims slowly while the camera tilts down slightly.",
+  "action": "tilt down",
+  "provenance": {
+    "source": "user-authorized prior synthetic FLUX.2 Klein 4B benchmark output",
+    "case": "T42",
+    "original_sha256": "0625777a04a919f7bd40a8bed3fe44f5dcd9cd28e0ff73f8d6acf09c47708ba3",
+    "url": "https://github.com/BarunIj/img-conv/blob/main/benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T42.png",
+    "source_model": "black-forest-labs/FLUX.2-klein-4B",
+    "source_model_revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+    "source_model_license": "Apache-2.0"
+  },
+  "source_processing": "center crop and Lanczos resize to exact 832x480 JPEG quality93, subsampling0",
+  "fps": 16.0,
+  "frames": 21,
+  "seed": 42,
+  "input": "W08/input.jpg",
+  "poses": "W08/poses.npy",
+  "intrinsics": "W08/intrinsics.npy",
+  "input_sha256": "c0fe6c744dc52f0ab472381e63bdcfa9df8733b0020ea18e8b234458316c0346",
+  "poses_sha256": "46c336b9f8a5e237b93882ae5544c766e17d68c47cb2eb02358cbc5cfccfd701",
+  "intrinsics_sha256": "5393aabc896e3cd52c5fae6cb21562937b355d01a2316138f061920c1fb9dd96",
+  "control": "OpenCV camera-to-world pose and intrinsics; official code normalizes relative translations, so not calibrated absolute distances. Text events are prompt-only; no explicit WASD/event conditioning in causal-fast source.",
+  "status": "generated",
+  "output": "original.mp4",
+  "output_sha256": "94fccee490d384dc9ffb40362a7d3c9562018b44a12dba8fa2eb9afb08907d54",
+  "inference_seconds": 81.33057239200002,
+  "peak_cuda_allocated_bytes": 9546758144,
+  "requested_max_area": 399360,
+  "precision": "torch.float16",
+  "decoded_frames": 21,
+  "duration_seconds": 1.3125,
+  "output_dimensions": [
+    832,
+    464
+  ],
+  "mean_consecutive_RGB_MAE": 4.192442893981934,
+  "rgb_std": 74.77336848533686,
+  "decoded_frame_indices": [
+    0,
+    5,
+    10,
+    15,
+    20
+  ]
+}

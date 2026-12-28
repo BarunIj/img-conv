@@ -1,0 +1,47 @@
+{
+  "id": "W02",
+  "prompt": "A realistic city street. The camera walks smoothly forward down the road, preserving the buildings and traffic layout.",
+  "action": "forward dolly",
+  "provenance": {
+    "source": "user-authorized prior synthetic FLUX.2 Klein 4B benchmark output",
+    "case": "T08",
+    "original_sha256": "6df067271151c2dfed57562b7529200c6f5ddfad54a274e84291dcee9e3fa4c5",
+    "url": "https://github.com/BarunIj/img-conv/blob/main/benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T08.png",
+    "source_model": "black-forest-labs/FLUX.2-klein-4B",
+    "source_model_revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+    "source_model_license": "Apache-2.0"
+  },
+  "source_processing": "center crop and Lanczos resize to exact 832x480 JPEG quality93, subsampling0",
+  "fps": 16.0,
+  "frames": 21,
+  "seed": 42,
+  "input": "W02/input.jpg",
+  "poses": "W02/poses.npy",
+  "intrinsics": "W02/intrinsics.npy",
+  "input_sha256": "e59a8d7edeeafdfc7caad64c9b98e9bf3751f611bc42654f70405c83780e251b",
+  "poses_sha256": "b8dfa56153de0a1659c4f007f342b71e49b1587ac6fa0294dd40697301c2ace1",
+  "intrinsics_sha256": "5393aabc896e3cd52c5fae6cb21562937b355d01a2316138f061920c1fb9dd96",
+  "control": "OpenCV camera-to-world pose and intrinsics; official code normalizes relative translations, so not calibrated absolute distances. Text events are prompt-only; no explicit WASD/event conditioning in causal-fast source.",
+  "status": "generated",
+  "output": "original.mp4",
+  "output_sha256": "615bcf71ee87d232bd64a05f0897972f6ac57f312975554cfe23e856db818a4e",
+  "inference_seconds": 82.08257225499995,
+  "peak_cuda_allocated_bytes": 9546758144,
+  "requested_max_area": 399360,
+  "precision": "torch.float16",
+  "decoded_frames": 21,
+  "duration_seconds": 1.3125,
+  "output_dimensions": [
+    832,
+    464
+  ],
+  "mean_consecutive_RGB_MAE": 13.2227783203125,
+  "rgb_std": 68.12098943616779,
+  "decoded_frame_indices": [
+    0,
+    5,
+    10,
+    15,
+    20
+  ]
+}

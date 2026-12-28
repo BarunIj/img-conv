@@ -1,0 +1,8 @@
+{
+  "weights": 1071,
+  "parameters": 1709502016,
+  "dtype": "torch.float16",
+  "fp32_modules": "time_embedding,time_projection,head,norm3",
+  "missing": [],
+  "unexpected": []
+}

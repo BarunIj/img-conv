@@ -1,0 +1,47 @@
+{
+  "id": "W06",
+  "prompt": "A watercolor Japanese garden with red bridge, koi pond and cherry blossoms. A few petals drift as the camera gently pans right.",
+  "action": "pan right",
+  "provenance": {
+    "source": "user-authorized prior synthetic FLUX.2 Klein 4B benchmark output",
+    "case": "T30",
+    "original_sha256": "4da1f13bd88b73e29e42c40c390eca6ebcc7aca2e23d5f0a7dd981813979697b",
+    "url": "https://github.com/BarunIj/img-conv/blob/main/benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T30.png",
+    "source_model": "black-forest-labs/FLUX.2-klein-4B",
+    "source_model_revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+    "source_model_license": "Apache-2.0"
+  },
+  "source_processing": "center crop and Lanczos resize to exact 832x480 JPEG quality93, subsampling0",
+  "fps": 16.0,
+  "frames": 21,
+  "seed": 42,
+  "input": "W06/input.jpg",
+  "poses": "W06/poses.npy",
+  "intrinsics": "W06/intrinsics.npy",
+  "input_sha256": "e7a00e111221e6a4f67cd40d066654d46a7e4759731d7211b558956523da8b89",
+  "poses_sha256": "674528605b60c1d49d1b1b16104b8f4953fda8621a5724b4cb776d856e13e2f8",
+  "intrinsics_sha256": "5393aabc896e3cd52c5fae6cb21562937b355d01a2316138f061920c1fb9dd96",
+  "control": "OpenCV camera-to-world pose and intrinsics; official code normalizes relative translations, so not calibrated absolute distances. Text events are prompt-only; no explicit WASD/event conditioning in causal-fast source.",
+  "status": "generated",
+  "output": "original.mp4",
+  "output_sha256": "7854eeab1d6ae4c2921251860867d4d00d114e7952e8bf1ec2d1c6b6626218f2",
+  "inference_seconds": 81.25143089400012,
+  "peak_cuda_allocated_bytes": 9546758144,
+  "requested_max_area": 399360,
+  "precision": "torch.float16",
+  "decoded_frames": 21,
+  "duration_seconds": 1.3125,
+  "output_dimensions": [
+    832,
+    464
+  ],
+  "mean_consecutive_RGB_MAE": 11.836760520935059,
+  "rgb_std": 64.19756247848609,
+  "decoded_frame_indices": [
+    0,
+    5,
+    10,
+    15,
+    20
+  ]
+}

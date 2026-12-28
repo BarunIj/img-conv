@@ -1,0 +1,82 @@
+{
+  "W01": {
+    "input_fidelity": 2,
+    "geometry": 2,
+    "camera_control": 2,
+    "temporal_sample_consistency": 2,
+    "prompt_event_or_scene": 2,
+    "reason": "Tree silhouette and mountain shoreline remain recognizable; slight view shift and rippled water reflection. Official pose replay looks plausible, not metrically assessed."
+  },
+  "W02": {
+    "input_fidelity": 2,
+    "geometry": 2,
+    "camera_control": 2,
+    "temporal_sample_consistency": 1,
+    "prompt_event_or_scene": 2,
+    "reason": "Street geometry and road vanishing point remain coherent; nearby parked car enlarges and side features move as camera advances. Some small changes to pedestrian and car details across frames."
+  },
+  "W03": {
+    "input_fidelity": 2,
+    "geometry": 2,
+    "camera_control": 1,
+    "temporal_sample_consistency": 2,
+    "prompt_event_or_scene": 1,
+    "reason": "Mountains and cloud palette remain very stable, with subtle shift. Requested upward tilt and drifting clouds are too small to confidently confirm from representative frames."
+  },
+  "W04": {
+    "input_fidelity": 2,
+    "geometry": 1,
+    "camera_control": 2,
+    "temporal_sample_consistency": 1,
+    "prompt_event_or_scene": 2,
+    "reason": "Seated subjects and counter stay recognizable with lateral view shift consistent with left pan, though faces and hands subtly change; no exact identity tracking."
+  },
+  "W05": {
+    "input_fidelity": 2,
+    "geometry": 2,
+    "camera_control": 2,
+    "temporal_sample_consistency": 2,
+    "prompt_event_or_scene": 2,
+    "reason": "Staircase and bookshelves stay coherent while central stair moves relative to frame and right side parallax emerges, consistent with forward/right-yaw request."
+  },
+  "W06": {
+    "input_fidelity": 2,
+    "geometry": 2,
+    "camera_control": 2,
+    "temporal_sample_consistency": 2,
+    "prompt_event_or_scene": 1,
+    "reason": "Red bridge and watercolor style stable, background shifts laterally as requested. Individual drifting petals difficult to distinguish; event adherence partial."
+  },
+  "W07": {
+    "input_fidelity": 2,
+    "geometry": 2,
+    "camera_control": 2,
+    "temporal_sample_consistency": 2,
+    "prompt_event_or_scene": 2,
+    "reason": "Greenhouse structure and dunes remain consistent with sidewise parallax; viewed panels shift relative to nearer dunes."
+  },
+  "W08": {
+    "input_fidelity": 2,
+    "geometry": 2,
+    "camera_control": 1,
+    "temporal_sample_consistency": 2,
+    "prompt_event_or_scene": 2,
+    "reason": "Sea turtle and colorful reef persist, turtle shifts with slight apparent swimming; down tilt is not unambiguously visible independently of subject movement."
+  },
+  "W09": {
+    "input_fidelity": 2,
+    "geometry": 2,
+    "camera_control": 2,
+    "temporal_sample_consistency": 2,
+    "prompt_event_or_scene": 1,
+    "reason": "Camera and lunar horizon stay almost fixed, two astronauts persist and shift posture slightly. Clear forward walking is weak; nearly static clip."
+  },
+  "W10": {
+    "input_fidelity": 2,
+    "geometry": 1,
+    "camera_control": 2,
+    "temporal_sample_consistency": 1,
+    "prompt_event_or_scene": 1,
+    "reason": "Neon crossing retains wet pavement and recognizable building positions, pedestrians and car positions shift with motion. Small crowd details and sign glyphs evolve; falling rain not clearly resolved."
+  }
+}

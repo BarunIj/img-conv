@@ -1,0 +1,47 @@
+{
+  "id": "W05",
+  "prompt": "An empty wooden library with sweeping staircases. The camera glides forward slightly while preserving the architectural geometry.",
+  "action": "forward + yaw right",
+  "provenance": {
+    "source": "user-authorized prior synthetic FLUX.2 Klein 4B benchmark output",
+    "case": "T15",
+    "original_sha256": "4bfc62b6ba771ca4b8709619bc2963eef3b36cc3be0a5b0763bcc80eca73a0cc",
+    "url": "https://github.com/BarunIj/img-conv/blob/main/benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T15.png",
+    "source_model": "black-forest-labs/FLUX.2-klein-4B",
+    "source_model_revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+    "source_model_license": "Apache-2.0"
+  },
+  "source_processing": "center crop and Lanczos resize to exact 832x480 JPEG quality93, subsampling0",
+  "fps": 16.0,
+  "frames": 21,
+  "seed": 42,
+  "input": "W05/input.jpg",
+  "poses": "W05/poses.npy",
+  "intrinsics": "W05/intrinsics.npy",
+  "input_sha256": "91ef4fbc6dfdc653871b888b180d97a76da93aefb3a0bbb2f0f449ffce2189f5",
+  "poses_sha256": "7c6d36d8f083fdb83ae9bbc27f7cc54a639b1abbaac48d9e63a35a2a47599040",
+  "intrinsics_sha256": "5393aabc896e3cd52c5fae6cb21562937b355d01a2316138f061920c1fb9dd96",
+  "control": "OpenCV camera-to-world pose and intrinsics; official code normalizes relative translations, so not calibrated absolute distances. Text events are prompt-only; no explicit WASD/event conditioning in causal-fast source.",
+  "status": "generated",
+  "output": "original.mp4",
+  "output_sha256": "85c2abb8563777a95c04e62c7dc26715b27735719b41a2805dbaff4a4f2b6733",
+  "inference_seconds": 81.21138623800005,
+  "peak_cuda_allocated_bytes": 9546758144,
+  "requested_max_area": 399360,
+  "precision": "torch.float16",
+  "decoded_frames": 21,
+  "duration_seconds": 1.3125,
+  "output_dimensions": [
+    832,
+    464
+  ],
+  "mean_consecutive_RGB_MAE": 11.789887428283691,
+  "rgb_std": 68.39361551745526,
+  "decoded_frame_indices": [
+    0,
+    5,
+    10,
+    15,
+    20
+  ]
+}

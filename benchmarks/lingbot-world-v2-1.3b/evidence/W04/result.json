@@ -1,0 +1,47 @@
+{
+  "id": "W04",
+  "prompt": "A warm cozy coffee shop. The camera slowly pans to the left across tables and the counter; people remain naturally seated.",
+  "action": "pan left",
+  "provenance": {
+    "source": "user-authorized prior synthetic FLUX.2 Klein 4B benchmark output",
+    "case": "T07",
+    "original_sha256": "c04bcae077e60d0b86695f9ea4fa1a211a51559854258008fb095ef6a7fc73a0",
+    "url": "https://github.com/BarunIj/img-conv/blob/main/benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T07.png",
+    "source_model": "black-forest-labs/FLUX.2-klein-4B",
+    "source_model_revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+    "source_model_license": "Apache-2.0"
+  },
+  "source_processing": "center crop and Lanczos resize to exact 832x480 JPEG quality93, subsampling0",
+  "fps": 16.0,
+  "frames": 21,
+  "seed": 42,
+  "input": "W04/input.jpg",
+  "poses": "W04/poses.npy",
+  "intrinsics": "W04/intrinsics.npy",
+  "input_sha256": "7014910d48f75ea20125b55324442feeb7e0fbd056c89d6c1840d39799d97926",
+  "poses_sha256": "ee484f2a695f3d8f1b2a1e8b0bebfcc41c0947b482c768e7cdbfa7b6438f8662",
+  "intrinsics_sha256": "5393aabc896e3cd52c5fae6cb21562937b355d01a2316138f061920c1fb9dd96",
+  "control": "OpenCV camera-to-world pose and intrinsics; official code normalizes relative translations, so not calibrated absolute distances. Text events are prompt-only; no explicit WASD/event conditioning in causal-fast source.",
+  "status": "generated",
+  "output": "original.mp4",
+  "output_sha256": "5b91a573a36bfd02d2e436305a85ace5fc65cad61cc81f71e4ae91d874557b23",
+  "inference_seconds": 81.18536447899999,
+  "peak_cuda_allocated_bytes": 9546758144,
+  "requested_max_area": 399360,
+  "precision": "torch.float16",
+  "decoded_frames": 21,
+  "duration_seconds": 1.3125,
+  "output_dimensions": [
+    832,
+    464
+  ],
+  "mean_consecutive_RGB_MAE": 13.297229766845703,
+  "rgb_std": 77.22902139727412,
+  "decoded_frame_indices": [
+    0,
+    5,
+    10,
+    15,
+    20
+  ]
+}

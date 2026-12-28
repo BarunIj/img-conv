@@ -1,0 +1,47 @@
+{
+  "id": "W10",
+  "prompt": "A neon-lit city crossing at night with wet pavement. A light rain continues as the camera slowly tracks forward and left.",
+  "action": "forward-left dolly",
+  "provenance": {
+    "source": "user-authorized prior synthetic FLUX.2 Klein 4B benchmark output",
+    "case": "T43",
+    "original_sha256": "e5d6758b0824d44b1fedb3c10ac154783b8f47b88888ebb7e63aef9944370fd0",
+    "url": "https://github.com/BarunIj/img-conv/blob/main/benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T43.png",
+    "source_model": "black-forest-labs/FLUX.2-klein-4B",
+    "source_model_revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+    "source_model_license": "Apache-2.0"
+  },
+  "source_processing": "center crop and Lanczos resize to exact 832x480 JPEG quality93, subsampling0",
+  "fps": 16.0,
+  "frames": 21,
+  "seed": 42,
+  "input": "W10/input.jpg",
+  "poses": "W10/poses.npy",
+  "intrinsics": "W10/intrinsics.npy",
+  "input_sha256": "0ec4a73b96d6e8e7d80d25b28c9de30baade165a10591d3f5e4a8d794efaf8fe",
+  "poses_sha256": "4568f28f279139c2131caf9556a9465fa8f48bafb7283ce7e84b319ad9d6df89",
+  "intrinsics_sha256": "5393aabc896e3cd52c5fae6cb21562937b355d01a2316138f061920c1fb9dd96",
+  "control": "OpenCV camera-to-world pose and intrinsics; official code normalizes relative translations, so not calibrated absolute distances. Text events are prompt-only; no explicit WASD/event conditioning in causal-fast source.",
+  "status": "generated",
+  "output": "original.mp4",
+  "output_sha256": "d50a12b43211aadf7710f251d648811b27c4bd3454c254f7e8f008ab03c9a36c",
+  "inference_seconds": 81.33823591600003,
+  "peak_cuda_allocated_bytes": 9546758144,
+  "requested_max_area": 399360,
+  "precision": "torch.float16",
+  "decoded_frames": 21,
+  "duration_seconds": 1.3125,
+  "output_dimensions": [
+    832,
+    464
+  ],
+  "mean_consecutive_RGB_MAE": 16.87750816345215,
+  "rgb_std": 70.09282720264561,
+  "decoded_frame_indices": [
+    0,
+    5,
+    10,
+    15,
+    20
+  ]
+}

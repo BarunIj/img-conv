@@ -1,0 +1,32 @@
+{
+  "source": "1895d300d8ac936401689b26389f51cbd36530eb",
+  "model_revision": "7e36a5f919f86cb4255cc9bfc30adb44963fbde1",
+  "shared_assets_revision": "5c33dd40b213598c418fd25bff30fdbd23fd38a7",
+  "gpu": "Tesla T4",
+  "compute_cap": [
+    7,
+    5
+  ],
+  "vram_bytes": 15636037632,
+  "torch": "2.11.0+cu130",
+  "dtype": "torch.float16",
+  "seed": 42,
+  "frames": 21,
+  "fps": 16,
+  "chunk_size": 3,
+  "steps_per_chunk": 4,
+  "timesteps_index": [
+    0,
+    250,
+    500,
+    750
+  ],
+  "sample_shift": 5,
+  "attention": "exact query-chunked SDPA, global 6 latent frames",
+  "T5": "official BF16 CPU, mask-preserving crop padding, precomputed all prompts",
+  "vae": "official FP32",
+  "download_verify_seconds": 264.94083439999997,
+  "model_setup_and_prompt_contexts_seconds": 146.67452171600002,
+  "license": "CC BY-NC-SA 4.0",
+  "compatibility_status": "experimental single GPU path, success only if original video verifies"
+}

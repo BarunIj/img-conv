@@ -1,0 +1,132 @@
+[
+  {
+    "repo": "robbyant/lingbot-world-v2-1.3b-causal-fast",
+    "revision": "7e36a5f919f86cb4255cc9bfc30adb44963fbde1",
+    "file": "model-00001-of-00006.safetensors",
+    "bytes": 1101302873,
+    "sha256": "4169eaf504fc63c235f4b66c95887951ecd71ba4ca9492e8528b6709d63ed9b2",
+    "blob_id": "752570913656440407da20b46aec3312aa78bc1b",
+    "actual_sha256": "4169eaf504fc63c235f4b66c95887951ecd71ba4ca9492e8528b6709d63ed9b2",
+    "verified": true
+  },
+  {
+    "repo": "robbyant/lingbot-world-v2-1.3b-causal-fast",
+    "revision": "7e36a5f919f86cb4255cc9bfc30adb44963fbde1",
+    "file": "model-00002-of-00006.safetensors",
+    "bytes": 1227848825,
+    "sha256": "e6745d1e600f697f2285ca435de09c49d2082303b7f9a2bb39003fc87b354d2f",
+    "blob_id": "2700b0ad60c414b73c5354645e788a1aa76134fa",
+    "actual_sha256": "e6745d1e600f697f2285ca435de09c49d2082303b7f9a2bb39003fc87b354d2f",
+    "verified": true
+  },
+  {
+    "repo": "robbyant/lingbot-world-v2-1.3b-causal-fast",
+    "revision": "7e36a5f919f86cb4255cc9bfc30adb44963fbde1",
+    "file": "model-00003-of-00006.safetensors",
+    "bytes": 1136593160,
+    "sha256": "20f9b226fcfcfb4dead5c1e3ff1b77da182787442ebabfdaf23d3c68aca44ceb",
+    "blob_id": "7a081e348446e3779137525325d425d2b81352bb",
+    "actual_sha256": "20f9b226fcfcfb4dead5c1e3ff1b77da182787442ebabfdaf23d3c68aca44ceb",
+    "verified": true
+  },
+  {
+    "repo": "robbyant/lingbot-world-v2-1.3b-causal-fast",
+    "revision": "7e36a5f919f86cb4255cc9bfc30adb44963fbde1",
+    "file": "model-00004-of-00006.safetensors",
+    "bytes": 1136623879,
+    "sha256": "5b5c18cc18a4de976002f45777f59b4d27d30786c6db94e134d0af5a031f5272",
+    "blob_id": "422ba8fa4679b9a1f5c7ac88f6ab4756449ac9b2",
+    "actual_sha256": "5b5c18cc18a4de976002f45777f59b4d27d30786c6db94e134d0af5a031f5272",
+    "verified": true
+  },
+  {
+    "repo": "robbyant/lingbot-world-v2-1.3b-causal-fast",
+    "revision": "7e36a5f919f86cb4255cc9bfc30adb44963fbde1",
+    "file": "model-00005-of-00006.safetensors",
+    "bytes": 1146024211,
+    "sha256": "089575f86c3c62e12566a79c5e0afd663415aa4376e193b45ee2bb2ac65a9cbe",
+    "blob_id": "60640f3ca1b235b4d44ee7d040b5224f1dc1b61d",
+    "actual_sha256": "089575f86c3c62e12566a79c5e0afd663415aa4376e193b45ee2bb2ac65a9cbe",
+    "verified": true
+  },
+  {
+    "repo": "robbyant/lingbot-world-v2-1.3b-causal-fast",
+    "revision": "7e36a5f919f86cb4255cc9bfc30adb44963fbde1",
+    "file": "model-00006-of-00006.safetensors",
+    "bytes": 1089732112,
+    "sha256": "c0d3d8643d07b6d6e26d614f80cf3538a562f575937a759c64a71d5575f2f915",
+    "blob_id": "12b77a32b0b784330f1f383a0702f901f8df4ad7",
+    "actual_sha256": "c0d3d8643d07b6d6e26d614f80cf3538a562f575937a759c64a71d5575f2f915",
+    "verified": true
+  },
+  {
+    "repo": "robbyant/lingbot-world-v2-1.3b-causal-fast",
+    "revision": "7e36a5f919f86cb4255cc9bfc30adb44963fbde1",
+    "file": "model.safetensors.index.json",
+    "bytes": 76865,
+    "sha256": null,
+    "blob_id": "ac3449ed408457e0a4ea6ebe24d5b5aaa0cfbd6a",
+    "actual_sha256": "b0409d663b57810af19443c9e8d8dde43320193c8dbb979d86f6618102922e42",
+    "verified": true
+  },
+  {
+    "repo": "robbyant/lingbot-world-v2-14b-causal-fast",
+    "revision": "5c33dd40b213598c418fd25bff30fdbd23fd38a7",
+    "file": "Wan2.1_VAE.pth",
+    "bytes": 507609880,
+    "sha256": "38071ab59bd94681c686fa51d75a1968f64e470262043be31f7a094e442fd981",
+    "blob_id": "5897fba405232a6b07a947d6188d19a8e050ccfb",
+    "actual_sha256": "38071ab59bd94681c686fa51d75a1968f64e470262043be31f7a094e442fd981",
+    "verified": true
+  },
+  {
+    "repo": "robbyant/lingbot-world-v2-14b-causal-fast",
+    "revision": "5c33dd40b213598c418fd25bff30fdbd23fd38a7",
+    "file": "google/umt5-xxl/special_tokens_map.json",
+    "bytes": 6623,
+    "sha256": null,
+    "blob_id": "14855e7052ffbb595057dfd791d293c1c940db2c",
+    "actual_sha256": "7b8a9f5040adb67b5805abdfd42c1f8d0f3d0e711f10726580eb3789cd0ad61d",
+    "verified": true
+  },
+  {
+    "repo": "robbyant/lingbot-world-v2-14b-causal-fast",
+    "revision": "5c33dd40b213598c418fd25bff30fdbd23fd38a7",
+    "file": "google/umt5-xxl/spiece.model",
+    "bytes": 4548313,
+    "sha256": "e3909a67b780650b35cf529ac782ad2b6b26e6d1f849d3fbb6a872905f452458",
+    "blob_id": "2fe5f347e9f9367585589ae89e997dfbd5cf802c",
+    "actual_sha256": "e3909a67b780650b35cf529ac782ad2b6b26e6d1f849d3fbb6a872905f452458",
+    "verified": true
+  },
+  {
+    "repo": "robbyant/lingbot-world-v2-14b-causal-fast",
+    "revision": "5c33dd40b213598c418fd25bff30fdbd23fd38a7",
+    "file": "google/umt5-xxl/tokenizer.json",
+    "bytes": 16837417,
+    "sha256": "6e197b4d3dbd71da14b4eb255f4fa91c9c1f2068b20a2de2472967ca3d22602b",
+    "blob_id": "7bd4ee3cf5633e49c0e06a3aac2a621559e6222a",
+    "actual_sha256": "6e197b4d3dbd71da14b4eb255f4fa91c9c1f2068b20a2de2472967ca3d22602b",
+    "verified": true
+  },
+  {
+    "repo": "robbyant/lingbot-world-v2-14b-causal-fast",
+    "revision": "5c33dd40b213598c418fd25bff30fdbd23fd38a7",
+    "file": "google/umt5-xxl/tokenizer_config.json",
+    "bytes": 61728,
+    "sha256": null,
+    "blob_id": "4e1cc1cd85599ce0b47fd0a746af188fe4043ff2",
+    "actual_sha256": "ed9a3a8b0faa71a70a32847e0435fe036e6e112d4df4edb7bb48a921e344dc05",
+    "verified": true
+  },
+  {
+    "repo": "robbyant/lingbot-world-v2-14b-causal-fast",
+    "revision": "5c33dd40b213598c418fd25bff30fdbd23fd38a7",
+    "file": "models_t5_umt5-xxl-enc-bf16.pth",
+    "bytes": 11361920418,
+    "sha256": "7cace0da2b446bbbbc57d031ab6cf163a3d59b366da94e5afe36745b746fd81d",
+    "blob_id": "d5dad910304ab4b909a2c8a225a71840606e6de4",
+    "actual_sha256": "7cace0da2b446bbbbc57d031ab6cf163a3d59b366da94e5afe36745b746fd81d",
+    "verified": true
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "id": "W01",
+  "prompt": "A serene lakeside scene with a lone tree standing in calm water, surrounded by distant snow-capped mountains under a bright blue sky with drifting white clouds \u2014 gentle ripples reflect the tree and sky, creating a tranquil, meditative atmosphere.",
+  "action": "official camera first 21 frames",
+  "provenance": {
+    "source": "official example03",
+    "license": "CC BY-NC-SA 4.0",
+    "url": "https://github.com/Robbyant/lingbot-world-v2/tree/1895d300d8ac936401689b26389f51cbd36530eb/examples/03",
+    "original_sha256": "6ee3dacfef32cfef504dd698adb8a660cf15f686535c52fed4903fef27c0edd0"
+  },
+  "source_processing": "center crop and Lanczos resize to exact 832x480 JPEG quality93, subsampling0",
+  "fps": 16.0,
+  "frames": 21,
+  "seed": 42,
+  "input": "W01/input.jpg",
+  "poses": "W01/poses.npy",
+  "intrinsics": "W01/intrinsics.npy",
+  "input_sha256": "46347ee43ff4fe464c90a7b069f954cb5d658cf9fd564f1b58ad154d1a3efc6d",
+  "poses_sha256": "184689c2d930fb35d6110648fca85c478bed4256e33f2716cb0fb7bc00aa4ab9",
+  "intrinsics_sha256": "5393aabc896e3cd52c5fae6cb21562937b355d01a2316138f061920c1fb9dd96",
+  "control": "OpenCV camera-to-world pose and intrinsics; official code normalizes relative translations, so not calibrated absolute distances. Text events are prompt-only; no explicit WASD/event conditioning in causal-fast source.",
+  "status": "generated",
+  "output": "original.mp4",
+  "output_sha256": "89e12db67d2e85c78c23755a205945236d1554dc76119f4d3f398be4d6b1234e",
+  "inference_seconds": 82.27645518600002,
+  "peak_cuda_allocated_bytes": 9544660992,
+  "requested_max_area": 399360,
+  "precision": "torch.float16",
+  "decoded_frames": 21,
+  "duration_seconds": 1.3125,
+  "output_dimensions": [
+    832,
+    464
+  ],
+  "mean_consecutive_RGB_MAE": 9.560989379882812,
+  "rgb_std": 55.96438807503838,
+  "decoded_frame_indices": [
+    0,
+    5,
+    10,
+    15,
+    20
+  ]
+}

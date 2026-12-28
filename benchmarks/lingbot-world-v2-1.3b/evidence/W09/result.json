@@ -1,0 +1,47 @@
+{
+  "id": "W09",
+  "prompt": "Two astronauts on a rocky moon beneath a pale planet. The camera stays still while the astronauts walk gently forward.",
+  "action": "static camera + scene event",
+  "provenance": {
+    "source": "user-authorized prior synthetic FLUX.2 Klein 4B benchmark output",
+    "case": "T16",
+    "original_sha256": "9a99e5778f8fdfc6af725cb48f1f741a3b7d36020b510a3e08cc2c948ca7161d",
+    "url": "https://github.com/BarunIj/img-conv/blob/main/benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T16.png",
+    "source_model": "black-forest-labs/FLUX.2-klein-4B",
+    "source_model_revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+    "source_model_license": "Apache-2.0"
+  },
+  "source_processing": "center crop and Lanczos resize to exact 832x480 JPEG quality93, subsampling0",
+  "fps": 16.0,
+  "frames": 21,
+  "seed": 42,
+  "input": "W09/input.jpg",
+  "poses": "W09/poses.npy",
+  "intrinsics": "W09/intrinsics.npy",
+  "input_sha256": "6d99a4a165fb1c76be3cf9c20a82c58e7b0f91318c60e4c76da3cb0b4fb93482",
+  "poses_sha256": "e37164c2421bbb03d265d9319743b11789bf38afc346af99e0b82305ea890340",
+  "intrinsics_sha256": "5393aabc896e3cd52c5fae6cb21562937b355d01a2316138f061920c1fb9dd96",
+  "control": "OpenCV camera-to-world pose and intrinsics; official code normalizes relative translations, so not calibrated absolute distances. Text events are prompt-only; no explicit WASD/event conditioning in causal-fast source.",
+  "status": "generated",
+  "output": "original.mp4",
+  "output_sha256": "8edd4e8f0cff71f9fbc14675595483f29c3dfbb8805ff3ec45b2f16c80cabd73",
+  "inference_seconds": 81.34044652600005,
+  "peak_cuda_allocated_bytes": 9546758144,
+  "requested_max_area": 399360,
+  "precision": "torch.float16",
+  "decoded_frames": 21,
+  "duration_seconds": 1.3125,
+  "output_dimensions": [
+    832,
+    464
+  ],
+  "mean_consecutive_RGB_MAE": 1.728886604309082,
+  "rgb_std": 65.22110915739633,
+  "decoded_frame_indices": [
+    0,
+    5,
+    10,
+    15,
+    20
+  ]
+}
