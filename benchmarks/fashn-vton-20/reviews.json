@@ -70,5 +70,11 @@
     "preservation_score": 1,
     "verdict": "Partial \u2014 clear V-neck and yellow tee, exact hue and waist differ",
     "reason": "The mustard short-sleeved V-neck design transfers cleanly with a recognizable V neckline, sleeve hems and smooth drape. Yellow is slightly brighter/more saturated than the illustrated mustard fixture and the fitted garment is rendered longer and untucked. Face, hairstyle, studio background and frontal hand pose remain close, but waist/hand contours and original trouser waistband are changed. Strong garment category/neckline match, incomplete exact preservation."
+  },
+  "V13": {
+    "garment_score": 1,
+    "preservation_score": 1,
+    "verdict": "Partial \u2014 burgundy jacket appearance, closure details lost",
+    "reason": "The dark burgundy/plum color, structured pointed collar and fitted long-sleeve jacket shape broadly resemble the synthetic zip-front source. The contrasting zipper becomes a faint central seam with no clearly defined zipper hardware, sleeves are shorter than the source, and surface texture is heavily smoothed. Face, hairstyle, gray studio and hand pose remain recognizable, but the untucked hem, waist seam and fingers are re-rendered. Garment closure not faithfully transferred."
   }
 }
