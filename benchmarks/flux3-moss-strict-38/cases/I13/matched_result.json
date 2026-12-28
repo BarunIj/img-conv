@@ -1,0 +1,20 @@
+{
+  "id": "I13",
+  "task": "img2img",
+  "prompt": "A blue sphere beside a golden cube on a wooden desk, preserve object placement",
+  "input_sha256": "61b69d1937a0aedc89fb72c6ef42a99fd64727ad53c063685b9e2c4f02ba17ab",
+  "flux_sha256": "502b0e5ccbe6a027026f8d0e01ffb3b4c676f6bb6f0e28ef806707b0bf423456",
+  "moss_sha256": "c9aad86b760d7ca6c1d27e8253105c5b2f52e8b586fcbb919b395400edafab7f",
+  "flux_pup_seconds": 33.42091303400002,
+  "flux_generation_seconds": 26.113886753000088,
+  "flux_graph_seconds": 59.53479978700011,
+  "flux_wall_seconds": 63.64309388599986,
+  "moss_wall_seconds": 96.74088686200002,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 9.330860137939453,
+  "moss_full_input_mae": 10.552523295084635
+}

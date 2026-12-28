@@ -1,0 +1,50 @@
+{
+  "id": "I09",
+  "task": "img2img",
+  "prompt": "A vivid watercolor rendering of the mountain and forest scene",
+  "input": "inputs/mountain.png",
+  "width": 512,
+  "height": 512,
+  "moss_case_id": "I09",
+  "moss_variant": "sft",
+  "moss_task": "img2img",
+  "moss_output_sha256": "e6488be34714b6ef45d0dfea57b26e9c9c2cf22a17b625bcdba5d5e89403079e",
+  "moss_output_filename": "sft_I09.png",
+  "moss_wall_seconds_including_model_load": 97.10098782100022,
+  "moss_steps": 50,
+  "moss_cfg": 3.0,
+  "moss_sampler": "euler",
+  "moss_output_mode": "RGB",
+  "input_sha256": "aadb9f068a835032f27f40b2a2d64258d6345a94beef60f7a69da8bbc6bda93e",
+  "moss_strength": 0.55,
+  "kind": "native_reference_edit",
+  "refs": [
+    "inputs/mountain.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "sequence": 17,
+  "status": "generated",
+  "gpu_memory_before_mib": "225\n107",
+  "pup_seconds": 35.47119625900018,
+  "generation_seconds": 26.103864741000052,
+  "total_graph_seconds": 61.57506100000023,
+  "output_sha256": "b94428fc78aa2922e1aabf63619cab2c3bc2e47fbe49af8156ea292a2ed32d93",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "aadb9f068a835032f27f40b2a2d64258d6345a94beef60f7a69da8bbc6bda93e"
+    }
+  ],
+  "gpu_memory_after_mib": "225\n107",
+  "wall_seconds_including_reference_prep": 65.62048394700014,
+  "ocr": {
+    "status": "not_applicable"
+  }
+}

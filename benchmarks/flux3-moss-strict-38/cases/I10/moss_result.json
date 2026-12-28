@@ -1,0 +1,23 @@
+{
+  "variant": "sft",
+  "id": "I10",
+  "task": "img2img",
+  "prompt": "A photorealistic white cottage with a red roof, preserve building geometry and path",
+  "input": "house.png",
+  "strength": 0.55,
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 50,
+  "cfg": 3.0,
+  "sampler": "euler",
+  "gpu": "Tesla T4, 15360 MiB, 7.5\nTesla T4, 15360 MiB, 7.5",
+  "checkpoint_sha": "efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f",
+  "status": "complete",
+  "png": "sft_I10.png",
+  "input_sha256": "a829cc2f2f51a66274177e8d159615ed7d6d7c6017548383c81ca7b58cb4239b",
+  "returncode": 0,
+  "output_mode": "RGB",
+  "sha256": "df9bc52dd22317ab092a3fd07e5380607d4f3a91ff510a538276666b3fdf0288",
+  "wall_seconds_including_model_load": 97.69327227700023
+}

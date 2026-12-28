@@ -1,0 +1,23 @@
+{
+  "variant": "sft",
+  "id": "I11",
+  "task": "img2img",
+  "prompt": "A cozy cottage at nighttime with warm lit windows and a starry sky",
+  "input": "house.png",
+  "strength": 0.55,
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 50,
+  "cfg": 3.0,
+  "sampler": "euler",
+  "gpu": "Tesla T4, 15360 MiB, 7.5\nTesla T4, 15360 MiB, 7.5",
+  "checkpoint_sha": "efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f",
+  "status": "complete",
+  "png": "sft_I11.png",
+  "input_sha256": "a829cc2f2f51a66274177e8d159615ed7d6d7c6017548383c81ca7b58cb4239b",
+  "returncode": 0,
+  "output_mode": "RGB",
+  "sha256": "59d9b96212433e6d9f156e0b1f56caa52a9d19b0b66f96f641158546c93ef604",
+  "wall_seconds_including_model_load": 96.93730082599996
+}

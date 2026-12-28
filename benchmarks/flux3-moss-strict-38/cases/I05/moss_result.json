@@ -1,0 +1,23 @@
+{
+  "variant": "sft",
+  "id": "I05",
+  "task": "img2img",
+  "prompt": "A vintage dark green sports car on the same road, preserve composition",
+  "input": "car.png",
+  "strength": 0.55,
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 50,
+  "cfg": 3.0,
+  "sampler": "euler",
+  "gpu": "Tesla T4, 15360 MiB, 7.5\nTesla T4, 15360 MiB, 7.5",
+  "checkpoint_sha": "efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f",
+  "status": "complete",
+  "png": "sft_I05.png",
+  "input_sha256": "b66cfe3bcd557892b2e97aab30f45514eef34b7e5866f8b3c8601e16dbf5c0ad",
+  "returncode": 0,
+  "output_mode": "RGB",
+  "sha256": "9330065bbd6674b28b72bfc5c57729fda167ec23c32941249296078d24af4014",
+  "wall_seconds_including_model_load": 96.89322613299964
+}

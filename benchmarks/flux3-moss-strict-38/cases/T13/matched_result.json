@@ -1,0 +1,18 @@
+{
+  "id": "T13",
+  "task": "txt2img",
+  "prompt": "Portrait photograph of a woman with curly hair wearing a green jacket in soft window light",
+  "input_sha256": null,
+  "flux_sha256": "aae4eacb7d8da8673c931c1e086f4e3f3ec8983adbbdab57289a785c3242b0d4",
+  "moss_sha256": "a9eb3eec2df015238a6aef66468fd52951524792e62a173cfdc8c4e4abfad78f",
+  "flux_pup_seconds": 35.17319049700001,
+  "flux_generation_seconds": 45.16305176100002,
+  "flux_graph_seconds": 80.33624225800003,
+  "flux_wall_seconds": 84.38371738900008,
+  "moss_wall_seconds": 131.87062051199996,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0
+}

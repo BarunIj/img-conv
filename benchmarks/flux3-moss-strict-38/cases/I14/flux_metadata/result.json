@@ -1,0 +1,50 @@
+{
+  "id": "I14",
+  "task": "img2img",
+  "prompt": "A silver metallic sphere and a red cube in studio lighting, same composition",
+  "input": "inputs/shapes.png",
+  "width": 512,
+  "height": 512,
+  "moss_case_id": "I14",
+  "moss_variant": "sft",
+  "moss_task": "img2img",
+  "moss_output_sha256": "ffcce430f913ca48640ae2047a84324646cf1fba4a70236d0c9de428531229c6",
+  "moss_output_filename": "sft_I14.png",
+  "moss_wall_seconds_including_model_load": 96.1765713079999,
+  "moss_steps": 50,
+  "moss_cfg": 3.0,
+  "moss_sampler": "euler",
+  "moss_output_mode": "RGB",
+  "input_sha256": "61b69d1937a0aedc89fb72c6ef42a99fd64727ad53c063685b9e2c4f02ba17ab",
+  "moss_strength": 0.55,
+  "kind": "native_reference_edit",
+  "refs": [
+    "inputs/shapes.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "sequence": 22,
+  "status": "generated",
+  "gpu_memory_before_mib": "225\n107",
+  "pup_seconds": 36.44706648400006,
+  "generation_seconds": 26.0971301940001,
+  "total_graph_seconds": 62.54419667800016,
+  "output_sha256": "babf6e4d474078fa9423235f54eac648d30ab18b1889314ef3ea0129e1dea6e8",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "61b69d1937a0aedc89fb72c6ef42a99fd64727ad53c063685b9e2c4f02ba17ab"
+    }
+  ],
+  "gpu_memory_after_mib": "225\n107",
+  "wall_seconds_including_reference_prep": 66.58742201600012,
+  "ocr": {
+    "status": "not_applicable"
+  }
+}

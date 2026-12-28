@@ -1,0 +1,18 @@
+{
+  "id": "T15",
+  "task": "txt2img",
+  "prompt": "An empty modern library with sweeping wooden staircases and natural light",
+  "input_sha256": null,
+  "flux_sha256": "f1dcd6a2236016224d1a3d5557e15d781ca20302b76499cdea12bb252822a66d",
+  "moss_sha256": "85d7ffcae3e86827963b9ec8eaf3f80d9940319245b53465012518f8bfa7b68f",
+  "flux_pup_seconds": 49.57213371399996,
+  "flux_generation_seconds": 25.108046559999934,
+  "flux_graph_seconds": 74.6801802739999,
+  "flux_wall_seconds": 78.731049601,
+  "moss_wall_seconds": 130.67657726800007,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0
+}

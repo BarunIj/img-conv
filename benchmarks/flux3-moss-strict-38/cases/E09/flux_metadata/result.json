@@ -1,0 +1,60 @@
+{
+  "id": "E09",
+  "task": "hq_text_edit",
+  "prompt": "Replace only the exact centered text \"sparrows\" with \"swallows\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+  "input": "inputs/E09_reference.png",
+  "old_text": "sparrows",
+  "new_text": "swallows",
+  "width": 512,
+  "height": 512,
+  "moss_case_id": "E09",
+  "moss_variant": "sft",
+  "moss_task": "hq_text_edit",
+  "moss_output_sha256": "ef0458e5fdf62a8f64e8ae698c97cfdc245709b632e5385f9c2edf1daa7a46b6",
+  "moss_output_filename": "sft_E09.png",
+  "moss_wall_seconds_including_model_load": 305.86980631999995,
+  "moss_steps": 50,
+  "moss_cfg": 3.0,
+  "moss_sampler": "euler",
+  "moss_output_mode": "RGB",
+  "input_sha256": "0a25ce0f2c2c2aec4685b2072c3edbc9b40edfda0df91ae4184137131e2f2b2f",
+  "moss_adapter": "armV5-moss-edit-lora:1.0",
+  "kind": "native_reference_edit",
+  "refs": [
+    "inputs/E09_reference.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "sequence": 32,
+  "status": "generated",
+  "gpu_memory_before_mib": "227\n109",
+  "pup_seconds": 31.5664247159998,
+  "generation_seconds": 26.109273222999946,
+  "total_graph_seconds": 57.67569793899975,
+  "output_sha256": "cd3e45ea1d8664f5a9b96cda7c067a7fae128ac406a27ffa3a6a7fd4ed3ff43b",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "0a25ce0f2c2c2aec4685b2072c3edbc9b40edfda0df91ae4184137131e2f2b2f"
+    }
+  ],
+  "gpu_memory_after_mib": "227\n109",
+  "wall_seconds_including_reference_prep": 61.7196828619999,
+  "ocr": {
+    "status": "complete",
+    "method": "whole-image OCR, approximate diagnostic only",
+    "raw": {
+      "input": "sparrows\nCONTROL: KEEP\nREFERENCE CARD.",
+      "output": "swallows\nCONTROL: KEEP\nREFERENCE CARD."
+    },
+    "new_text_found": true,
+    "old_text_found": false,
+    "source_old_text_found": true
+  }
+}

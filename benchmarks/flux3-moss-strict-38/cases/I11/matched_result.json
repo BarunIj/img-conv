@@ -1,0 +1,20 @@
+{
+  "id": "I11",
+  "task": "img2img",
+  "prompt": "A cozy cottage at nighttime with warm lit windows and a starry sky",
+  "input_sha256": "a829cc2f2f51a66274177e8d159615ed7d6d7c6017548383c81ca7b58cb4239b",
+  "flux_sha256": "45e31833abefe612a9373c7985c7f62e8c1228a4151fd83d51bd6073db1c2de3",
+  "moss_sha256": "59d9b96212433e6d9f156e0b1f56caa52a9d19b0b66f96f641158546c93ef604",
+  "flux_pup_seconds": 35.397125750999976,
+  "flux_generation_seconds": 26.10959568899989,
+  "flux_graph_seconds": 61.506721439999865,
+  "flux_wall_seconds": 65.55031938000002,
+  "moss_wall_seconds": 96.93730082599996,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 128.45584360758463,
+  "moss_full_input_mae": 11.461201985677084
+}

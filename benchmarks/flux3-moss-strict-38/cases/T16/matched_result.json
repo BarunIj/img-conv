@@ -1,0 +1,18 @@
+{
+  "id": "T16",
+  "task": "txt2img",
+  "prompt": "A cinematic shot of two astronauts walking on a rocky moon beneath a pale planet",
+  "input_sha256": null,
+  "flux_sha256": "bd91df781617db4e64b638c9dedd3a62f9a9ccdc69fac96e5863fdb7e3a54fc5",
+  "moss_sha256": "ba49b163ce32a3583e6d6ca6138115545cea4e6f6eb4f69a78fa2816038eeaa0",
+  "flux_pup_seconds": 49.6505435009999,
+  "flux_generation_seconds": 22.08300825599997,
+  "flux_graph_seconds": 71.73355175699987,
+  "flux_wall_seconds": 75.77626076999991,
+  "moss_wall_seconds": 130.74762889199997,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0
+}

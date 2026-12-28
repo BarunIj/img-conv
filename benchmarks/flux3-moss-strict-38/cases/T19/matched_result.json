@@ -1,0 +1,18 @@
+{
+  "id": "T19",
+  "task": "txt2img",
+  "prompt": "A poster with the exact title \"NIGHT GARDEN\" and subtitle \"OPEN SATURDAY\"",
+  "input_sha256": null,
+  "flux_sha256": "9290937049fdedbe18bd4572a7a5bc87ad4fa373af377490996daebbd470b05d",
+  "moss_sha256": "ca1fa9c25ef59fea654fb6a670fef2507794f9b6c6c551f6500ec15ef5e164fd",
+  "flux_pup_seconds": 40.805471603,
+  "flux_generation_seconds": 19.09015070199996,
+  "flux_graph_seconds": 59.89562230499996,
+  "flux_wall_seconds": 63.93784731900007,
+  "moss_wall_seconds": 131.73132998000006,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0
+}

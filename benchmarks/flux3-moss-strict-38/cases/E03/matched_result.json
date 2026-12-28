@@ -1,0 +1,41 @@
+{
+  "id": "E03",
+  "task": "hq_text_edit",
+  "prompt": "Replace only the exact centered text \"126 ms\" with \"128 ms\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+  "input_sha256": "a0c5fa7a785049c45c024aecadce94808a4b095d962604cf656aa748e294226d",
+  "flux_sha256": "03ad8d8b579bd8e4f70c9c4e0831fbd7ba436c21d81dad65145ce8240d2f1b1e",
+  "moss_sha256": "697fb29a92ebac8b2399ea5f71d434f44dbf3a1b78bdf1ce63a224270ca0b314",
+  "flux_pup_seconds": 30.424237160999837,
+  "flux_generation_seconds": 26.124689645000217,
+  "flux_graph_seconds": 56.548926806000054,
+  "flux_wall_seconds": 60.65940243099976,
+  "moss_wall_seconds": 305.7282972050007,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 2.0784174601236978,
+  "moss_full_input_mae": 8.040517171223959,
+  "old_text": "126 ms",
+  "new_text": "128 ms",
+  "moss_ocr": {
+    "id": "E03",
+    "old_text": "126 ms",
+    "new_text": "128 ms",
+    "ocr_text": "PLEROB LATEKST\nCONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": false,
+    "exact_original_found": false
+  },
+  "flux_ocr": {
+    "status": "complete",
+    "method": "whole-image OCR, approximate diagnostic only",
+    "raw": {
+      "input": "126 ms\nCONTROL: KEEP\nREFERENCE CARD",
+      "output": "128 ms\nCONTROL: KEEP\nREFERENCE CARD."
+    },
+    "new_text_found": true,
+    "old_text_found": false,
+    "source_old_text_found": true
+  }
+}

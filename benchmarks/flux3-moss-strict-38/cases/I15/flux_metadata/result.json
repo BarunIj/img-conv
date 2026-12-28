@@ -1,0 +1,50 @@
+{
+  "id": "I15",
+  "task": "img2img",
+  "prompt": "A claymation sphere and cube on the same table with soft shadows",
+  "input": "inputs/shapes.png",
+  "width": 512,
+  "height": 512,
+  "moss_case_id": "I15",
+  "moss_variant": "sft",
+  "moss_task": "img2img",
+  "moss_output_sha256": "7dd11650db25ef03022355eddb67160c16766c58b57b6604dab968ca720a59a4",
+  "moss_output_filename": "sft_I15.png",
+  "moss_wall_seconds_including_model_load": 96.83134520800013,
+  "moss_steps": 50,
+  "moss_cfg": 3.0,
+  "moss_sampler": "euler",
+  "moss_output_mode": "RGB",
+  "input_sha256": "61b69d1937a0aedc89fb72c6ef42a99fd64727ad53c063685b9e2c4f02ba17ab",
+  "moss_strength": 0.55,
+  "kind": "native_reference_edit",
+  "refs": [
+    "inputs/shapes.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "sequence": 23,
+  "status": "generated",
+  "gpu_memory_before_mib": "225\n107",
+  "pup_seconds": 32.45897661999993,
+  "generation_seconds": 26.08792369400021,
+  "total_graph_seconds": 58.54690031400014,
+  "output_sha256": "25e175b6d4407b3cec37a2e5a041240d87a51967ea6642e866b74fb51d4cb003",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "61b69d1937a0aedc89fb72c6ef42a99fd64727ad53c063685b9e2c4f02ba17ab"
+    }
+  ],
+  "gpu_memory_after_mib": "225\n107",
+  "wall_seconds_including_reference_prep": 62.59123745400029,
+  "ocr": {
+    "status": "not_applicable"
+  }
+}

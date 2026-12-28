@@ -1,0 +1,41 @@
+{
+  "id": "E09",
+  "task": "hq_text_edit",
+  "prompt": "Replace only the exact centered text \"sparrows\" with \"swallows\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+  "input_sha256": "0a25ce0f2c2c2aec4685b2072c3edbc9b40edfda0df91ae4184137131e2f2b2f",
+  "flux_sha256": "cd3e45ea1d8664f5a9b96cda7c067a7fae128ac406a27ffa3a6a7fd4ed3ff43b",
+  "moss_sha256": "ef0458e5fdf62a8f64e8ae698c97cfdc245709b632e5385f9c2edf1daa7a46b6",
+  "flux_pup_seconds": 31.5664247159998,
+  "flux_generation_seconds": 26.109273222999946,
+  "flux_graph_seconds": 57.67569793899975,
+  "flux_wall_seconds": 61.7196828619999,
+  "moss_wall_seconds": 305.86980631999995,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 3.137526194254557,
+  "moss_full_input_mae": 7.854769388834636,
+  "old_text": "sparrows",
+  "new_text": "swallows",
+  "moss_ocr": {
+    "id": "E09",
+    "old_text": "sparrows",
+    "new_text": "swallows",
+    "ocr_text": "epachnows\nswallows\n\nCONTROL: KEEP\n\nREFERENCE CARD",
+    "exact_target_found": true,
+    "exact_original_found": false
+  },
+  "flux_ocr": {
+    "status": "complete",
+    "method": "whole-image OCR, approximate diagnostic only",
+    "raw": {
+      "input": "sparrows\nCONTROL: KEEP\nREFERENCE CARD.",
+      "output": "swallows\nCONTROL: KEEP\nREFERENCE CARD."
+    },
+    "new_text_found": true,
+    "old_text_found": false,
+    "source_old_text_found": true
+  }
+}

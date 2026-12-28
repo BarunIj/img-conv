@@ -1,0 +1,60 @@
+{
+  "id": "E07",
+  "task": "hq_text_edit",
+  "prompt": "Replace only the exact centered text \"Quiet zone\" with \"Rest zone\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+  "input": "inputs/E07_reference.png",
+  "old_text": "Quiet zone",
+  "new_text": "Rest zone",
+  "width": 512,
+  "height": 512,
+  "moss_case_id": "E07",
+  "moss_variant": "sft",
+  "moss_task": "hq_text_edit",
+  "moss_output_sha256": "354d9f9cdfdbc11682a71ce61e0848a2bace47a89034b711f9475b4740b4abab",
+  "moss_output_filename": "sft_E07.png",
+  "moss_wall_seconds_including_model_load": 307.0566352189999,
+  "moss_steps": 50,
+  "moss_cfg": 3.0,
+  "moss_sampler": "euler",
+  "moss_output_mode": "RGB",
+  "input_sha256": "00f36374b317b8df04b583151b78cb116b9cf272d2f5ca2ab57d955cb258a62f",
+  "moss_adapter": "armV5-moss-edit-lora:1.0",
+  "kind": "native_reference_edit",
+  "refs": [
+    "inputs/E07_reference.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "sequence": 30,
+  "status": "generated",
+  "gpu_memory_before_mib": "227\n109",
+  "pup_seconds": 30.473149093999837,
+  "generation_seconds": 26.12466996100011,
+  "total_graph_seconds": 56.597819054999945,
+  "output_sha256": "b2e43801c2b90f8cc1f273a89184a93b6971cfdcab2001c0fe1981fec25b49b9",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "00f36374b317b8df04b583151b78cb116b9cf272d2f5ca2ab57d955cb258a62f"
+    }
+  ],
+  "gpu_memory_after_mib": "227\n109",
+  "wall_seconds_including_reference_prep": 60.719936184999824,
+  "ocr": {
+    "status": "complete",
+    "method": "whole-image OCR, approximate diagnostic only",
+    "raw": {
+      "input": "Quiet zone\nCONTROL: KEEP\nREFERENCE CARD",
+      "output": "Rest zone\nCONTROL: KEEP\nREFERENCE CARD."
+    },
+    "new_text_found": true,
+    "old_text_found": false,
+    "source_old_text_found": true
+  }
+}

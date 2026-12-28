@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "method": "whole-image OCR, approximate diagnostic only",
+  "raw": {
+    "input": "Quiet zone\nCONTROL: KEEP\nREFERENCE CARD",
+    "output": "Rest zone\nCONTROL: KEEP\nREFERENCE CARD."
+  },
+  "new_text_found": true,
+  "old_text_found": false,
+  "source_old_text_found": true
+}

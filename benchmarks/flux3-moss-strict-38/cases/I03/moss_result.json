@@ -1,0 +1,23 @@
+{
+  "variant": "sft",
+  "id": "I03",
+  "task": "img2img",
+  "prompt": "A matte white mug beside a small plant, bright morning window light",
+  "input": "mug.png",
+  "strength": 0.55,
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 50,
+  "cfg": 3.0,
+  "sampler": "euler",
+  "gpu": "Tesla T4, 15360 MiB, 7.5\nTesla T4, 15360 MiB, 7.5",
+  "checkpoint_sha": "efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f",
+  "status": "complete",
+  "png": "sft_I03.png",
+  "input_sha256": "af3edcd077d95ed5bd7b0c5097263bdf1b3166320d5bd141be39c99fdb7284a9",
+  "returncode": 0,
+  "output_mode": "RGB",
+  "sha256": "5cff13aa3dd8c161f8dc0a0bf72655bd80b8d36550e362cfc3a2e4ba69f7c0ca",
+  "wall_seconds_including_model_load": 95.81836096400002
+}

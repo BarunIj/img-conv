@@ -1,0 +1,50 @@
+{
+  "id": "I02",
+  "task": "img2img",
+  "prompt": "A red ceramic mug in a watercolor illustration, preserve the original composition",
+  "input": "inputs/mug.png",
+  "width": 512,
+  "height": 512,
+  "moss_case_id": "I02",
+  "moss_variant": "sft",
+  "moss_task": "img2img",
+  "moss_output_sha256": "5a6cac7e88258e6c41d68c380b21ab8960a4d35de3c2a80ceda03d71fd3fd111",
+  "moss_output_filename": "sft_I02.png",
+  "moss_wall_seconds_including_model_load": 96.31479818099979,
+  "moss_steps": 50,
+  "moss_cfg": 3.0,
+  "moss_sampler": "euler",
+  "moss_output_mode": "RGB",
+  "input_sha256": "af3edcd077d95ed5bd7b0c5097263bdf1b3166320d5bd141be39c99fdb7284a9",
+  "moss_strength": 0.55,
+  "kind": "native_reference_edit",
+  "refs": [
+    "inputs/mug.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "sequence": 10,
+  "status": "generated",
+  "gpu_memory_before_mib": "225\n107",
+  "pup_seconds": 35.646975613999984,
+  "generation_seconds": 28.164893327000073,
+  "total_graph_seconds": 63.81186894100006,
+  "output_sha256": "9cba605b3a28be382f434d1356f6b566d8f953db8e9c414ccb9c45e46c5195a9",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "af3edcd077d95ed5bd7b0c5097263bdf1b3166320d5bd141be39c99fdb7284a9"
+    }
+  ],
+  "gpu_memory_after_mib": "225\n107",
+  "wall_seconds_including_reference_prep": 67.85505069399983,
+  "ocr": {
+    "status": "not_applicable"
+  }
+}

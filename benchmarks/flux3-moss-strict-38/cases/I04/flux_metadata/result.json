@@ -1,0 +1,50 @@
+{
+  "id": "I04",
+  "task": "img2img",
+  "prompt": "A sleek bright yellow sports car on a grey road, preserve side profile and road layout",
+  "input": "inputs/car.png",
+  "width": 512,
+  "height": 512,
+  "moss_case_id": "I04",
+  "moss_variant": "sft",
+  "moss_task": "img2img",
+  "moss_output_sha256": "3697d2f3a71c10366c9749b942a6738ef10cfbc0db6f01e931374afc5489253b",
+  "moss_output_filename": "sft_I04.png",
+  "moss_wall_seconds_including_model_load": 96.00779313200019,
+  "moss_steps": 50,
+  "moss_cfg": 3.0,
+  "moss_sampler": "euler",
+  "moss_output_mode": "RGB",
+  "input_sha256": "b66cfe3bcd557892b2e97aab30f45514eef34b7e5866f8b3c8601e16dbf5c0ad",
+  "moss_strength": 0.55,
+  "kind": "native_reference_edit",
+  "refs": [
+    "inputs/car.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "sequence": 12,
+  "status": "generated",
+  "gpu_memory_before_mib": "225\n107",
+  "pup_seconds": 35.61930775799988,
+  "generation_seconds": 27.12047414199992,
+  "total_graph_seconds": 62.7397818999998,
+  "output_sha256": "05a93e1849d75b91f6bf68bdad5f002c953fed2c82ca86675c0dcb72c9539c58",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "b66cfe3bcd557892b2e97aab30f45514eef34b7e5866f8b3c8601e16dbf5c0ad"
+    }
+  ],
+  "gpu_memory_after_mib": "225\n107",
+  "wall_seconds_including_reference_prep": 66.92432586099994,
+  "ocr": {
+    "status": "not_applicable"
+  }
+}

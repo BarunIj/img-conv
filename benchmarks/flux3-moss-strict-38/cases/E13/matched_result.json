@@ -1,0 +1,41 @@
+{
+  "id": "E13",
+  "task": "hq_text_edit",
+  "prompt": "Replace only the exact centered text \"Nova\" with \"Orion\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+  "input_sha256": "ae65a830280d9c7787890d89f9480488d25779ed43c17295808d50986030f14a",
+  "flux_sha256": "71e6d87749abe23cdb43a26773aec0bb1eaa3287740fe019e868cc15a0599b88",
+  "moss_sha256": "651853f58924017e6fa101ff39844efd38c47682b9a7c787d94cc621cac71e50",
+  "flux_pup_seconds": 31.429129211000145,
+  "flux_generation_seconds": 26.11516151500018,
+  "flux_graph_seconds": 57.54429072600033,
+  "flux_wall_seconds": 61.586917653,
+  "moss_wall_seconds": 305.8230391270008,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 2.5465011596679688,
+  "moss_full_input_mae": 8.017658233642578,
+  "old_text": "Nova",
+  "new_text": "Orion",
+  "moss_ocr": {
+    "id": "E13",
+    "old_text": "Nova",
+    "new_text": "Orion",
+    "ocr_text": "Orion\nCONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": true,
+    "exact_original_found": false
+  },
+  "flux_ocr": {
+    "status": "complete",
+    "method": "whole-image OCR, approximate diagnostic only",
+    "raw": {
+      "input": "Nova\nCONTROL: KEEP\nREFERENCE CARD",
+      "output": "Orion\nCONTROL: KEEP\nREFERENCE CARD"
+    },
+    "new_text_found": true,
+    "old_text_found": false,
+    "source_old_text_found": true
+  }
+}

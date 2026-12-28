@@ -1,0 +1,100 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "flux3-image-klein-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Full-color indoor photograph, close-up still life shot from a high three-quarter angle with a deep depth of field, lit by warm directional window light from the upper left. A dark walnut desk fills the frame, its broad wood grain, shallow scratches, and worn front edge clearly defined. An antique map lies open across the center and left side, its yellowed parchment marked with faded coastlines, mountain symbols, winding rivers, and fine brown cartographic lines. The map bears the title \"Chart of the Western Seas\" in an ornate serif typeface, with \"North Atlantic\", \"Mediterranean Sea\", and \"West Indies\" legible among smaller illegible place names. Its curled corners are held flat by creases and a small brass weight, while a frayed fold crosses the lower portion. Beside the map on the right rests a round brass compass in a tarnished case, its hinged lid folded open behind it. The compass face has a cream dial with black cardinal letters, fine degree markings, and a dark blue-and-red magnetic needle beneath scratched glass. A small engraved label reading \"N\" sits above the needle. The brass casing catches a bright highlight along its upper rim, with darker oxidation around the hinge and hinge pin. In the foreground, the compass overlaps the map’s lower-right corner, casting a compact shadow across the parchment. Near the upper edge, a brass divider lies diagonally beside a short length of faded red cord, while the surrounding desk remains bare except for a few scattered wax crumbs near the map’s left margin.",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 42,
+      "steps": 16,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "benchmark/T14_output",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  }
+}

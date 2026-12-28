@@ -1,0 +1,41 @@
+{
+  "id": "E08",
+  "task": "hq_text_edit",
+  "prompt": "Replace only the exact centered text \"15 min\" with \"10 min\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+  "input_sha256": "8646dc170ffc3b965322ee2005f84915311b362ddd5d6b1448db05dc3cd34681",
+  "flux_sha256": "4a8d387cdff35f4605cb34ba006b6a920bcb54079a51e7482a921a52d09eb34d",
+  "moss_sha256": "926653eeb0c692f9fb27a28fb37202ac781e6713b8f808d120992b9a1642b9fc",
+  "flux_pup_seconds": 30.72291232200041,
+  "flux_generation_seconds": 26.123195243999817,
+  "flux_graph_seconds": 56.84610756600023,
+  "flux_wall_seconds": 60.95053029200017,
+  "moss_wall_seconds": 306.65110034899953,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 2.1185455322265625,
+  "moss_full_input_mae": 8.692668914794922,
+  "old_text": "15 min",
+  "new_text": "10 min",
+  "moss_ocr": {
+    "id": "E08",
+    "old_text": "15 min",
+    "new_text": "10 min",
+    "ocr_text": "10 min\nCONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": true,
+    "exact_original_found": false
+  },
+  "flux_ocr": {
+    "status": "complete",
+    "method": "whole-image OCR, approximate diagnostic only",
+    "raw": {
+      "input": "15 min\nCONTROL: KEEP\nREFERENCE CARD",
+      "output": "10 min\nCONTROL: KEEP\nREFERENCE CARD"
+    },
+    "new_text_found": true,
+    "old_text_found": false,
+    "source_old_text_found": true
+  }
+}

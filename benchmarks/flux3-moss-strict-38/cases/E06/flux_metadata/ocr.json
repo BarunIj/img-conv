@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "method": "whole-image OCR, approximate diagnostic only",
+  "raw": {
+    "input": "MIRA SEN\nCONTROL: KEEP\nREFERENCE CARD",
+    "output": "MIRA DAS\nCONTROL: KEEP\nREFERENCE CARD"
+  },
+  "new_text_found": true,
+  "old_text_found": false,
+  "source_old_text_found": true
+}

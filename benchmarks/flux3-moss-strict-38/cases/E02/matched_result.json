@@ -1,0 +1,41 @@
+{
+  "id": "E02",
+  "task": "hq_text_edit",
+  "prompt": "Replace only the exact centered text \"A7X-25\" with \"A7X-29\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+  "input_sha256": "056212f6ac5db02de8dcd025a16ffdb7ae0e956f629d08cbff0f2a95f45c483c",
+  "flux_sha256": "47ec4895ff8137b172cd0bc6dcf9752c32f54aac389817f3b52c08ed05047c81",
+  "moss_sha256": "7bd3e104f1529fcebd82a9b8eda5acf2bc59c8f4227dc338c5b23d3b8486fb40",
+  "flux_pup_seconds": 27.50736774699999,
+  "flux_generation_seconds": 28.117654460000267,
+  "flux_graph_seconds": 55.62502220700026,
+  "flux_wall_seconds": 59.66787033100036,
+  "moss_wall_seconds": 305.4331429060003,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 3.247941335042318,
+  "moss_full_input_mae": 8.789357503255209,
+  "old_text": "A7X-25",
+  "new_text": "A7X-29",
+  "moss_ocr": {
+    "id": "E02",
+    "old_text": "A7X-25",
+    "new_text": "A7X-29",
+    "ocr_text": "ATX-29\nCONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": false,
+    "exact_original_found": false
+  },
+  "flux_ocr": {
+    "status": "complete",
+    "method": "whole-image OCR, approximate diagnostic only",
+    "raw": {
+      "input": "A7X-25\nCONTROL: KEEP\nREFERENCE CARD",
+      "output": "A7X-29\nCONTROL: KEEP\nREFERENCE CARD"
+    },
+    "new_text_found": true,
+    "old_text_found": false,
+    "source_old_text_found": true
+  }
+}

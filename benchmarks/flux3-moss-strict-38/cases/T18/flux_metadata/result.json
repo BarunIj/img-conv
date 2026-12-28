@@ -1,0 +1,40 @@
+{
+  "id": "T18",
+  "task": "txt2img",
+  "prompt": "A watercolor painting of a rainy old city alley with umbrellas",
+  "width": 512,
+  "height": 512,
+  "moss_case_id": "T18",
+  "moss_variant": "sft",
+  "moss_task": "txt2img",
+  "moss_output_sha256": "aebfd6e9df1a8646b685f3c76a6c2e9d2d293527f42792646b14b9545ed42816",
+  "moss_output_filename": "sft_T18.png",
+  "moss_wall_seconds_including_model_load": 130.70663005999995,
+  "moss_steps": 50,
+  "moss_cfg": 3.0,
+  "moss_sampler": "euler",
+  "moss_output_mode": "RGB",
+  "kind": "txt2img",
+  "refs": [],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "sequence": 6,
+  "status": "generated",
+  "gpu_memory_before_mib": "193\n107",
+  "pup_seconds": 49.72679145899997,
+  "generation_seconds": 20.097973024999988,
+  "total_graph_seconds": 69.82476448399996,
+  "output_sha256": "c6f9c6d7fc5b83d60fcbd8bc367cba793783508afa448523c803a1270bbd872f",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [],
+  "gpu_memory_after_mib": "193\n107",
+  "wall_seconds_including_reference_prep": 73.866873908,
+  "ocr": {
+    "status": "not_applicable"
+  }
+}

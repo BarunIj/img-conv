@@ -1,0 +1,60 @@
+{
+  "id": "E06",
+  "task": "hq_text_edit",
+  "prompt": "Replace only the exact centered text \"MIRA SEN\" with \"MIRA DAS\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+  "input": "inputs/E06_reference.png",
+  "old_text": "MIRA SEN",
+  "new_text": "MIRA DAS",
+  "width": 512,
+  "height": 512,
+  "moss_case_id": "E06",
+  "moss_variant": "sft",
+  "moss_task": "hq_text_edit",
+  "moss_output_sha256": "c79223e6d95fd4a3ed7fd8b5874d790b3d60dfa978ffc7557564b109dd39c856",
+  "moss_output_filename": "sft_E06.png",
+  "moss_wall_seconds_including_model_load": 305.9256535450004,
+  "moss_steps": 50,
+  "moss_cfg": 3.0,
+  "moss_sampler": "euler",
+  "moss_output_mode": "RGB",
+  "input_sha256": "0f2c4902d24cc82e940214f6d0a84c490751ab51d909de8226ba9ff178da5240",
+  "moss_adapter": "armV5-moss-edit-lora:1.0",
+  "kind": "native_reference_edit",
+  "refs": [
+    "inputs/E06_reference.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "sequence": 29,
+  "status": "generated",
+  "gpu_memory_before_mib": "227\n109",
+  "pup_seconds": 29.68829391899999,
+  "generation_seconds": 26.14139743900023,
+  "total_graph_seconds": 55.82969135800022,
+  "output_sha256": "6a7d9329a7ca7f049e4dca779dc727313ddc5484bf84ca177052b59ade573624",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "0f2c4902d24cc82e940214f6d0a84c490751ab51d909de8226ba9ff178da5240"
+    }
+  ],
+  "gpu_memory_after_mib": "227\n109",
+  "wall_seconds_including_reference_prep": 59.94542798800012,
+  "ocr": {
+    "status": "complete",
+    "method": "whole-image OCR, approximate diagnostic only",
+    "raw": {
+      "input": "MIRA SEN\nCONTROL: KEEP\nREFERENCE CARD",
+      "output": "MIRA DAS\nCONTROL: KEEP\nREFERENCE CARD"
+    },
+    "new_text_found": true,
+    "old_text_found": false,
+    "source_old_text_found": true
+  }
+}

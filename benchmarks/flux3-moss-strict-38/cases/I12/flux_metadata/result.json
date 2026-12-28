@@ -1,0 +1,50 @@
+{
+  "id": "I12",
+  "task": "img2img",
+  "prompt": "An architectural watercolor cottage, same roof, door, windows and path",
+  "input": "inputs/house.png",
+  "width": 512,
+  "height": 512,
+  "moss_case_id": "I12",
+  "moss_variant": "sft",
+  "moss_task": "img2img",
+  "moss_output_sha256": "e69109216f8989a282add13a85f377cb20d912e4dfe40cfd88c047c00a4cbcc5",
+  "moss_output_filename": "sft_I12.png",
+  "moss_wall_seconds_including_model_load": 95.82369417499967,
+  "moss_steps": 50,
+  "moss_cfg": 3.0,
+  "moss_sampler": "euler",
+  "moss_output_mode": "RGB",
+  "input_sha256": "a829cc2f2f51a66274177e8d159615ed7d6d7c6017548383c81ca7b58cb4239b",
+  "moss_strength": 0.55,
+  "kind": "native_reference_edit",
+  "refs": [
+    "inputs/house.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "sequence": 20,
+  "status": "generated",
+  "gpu_memory_before_mib": "225\n107",
+  "pup_seconds": 34.38796657900002,
+  "generation_seconds": 26.091438229999994,
+  "total_graph_seconds": 60.479404809000016,
+  "output_sha256": "3ffcf8c479f3c8f4fb2fd7de32e155ce8c1510e3ef41aac3f77c8de0ac0208e1",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "a829cc2f2f51a66274177e8d159615ed7d6d7c6017548383c81ca7b58cb4239b"
+    }
+  ],
+  "gpu_memory_after_mib": "225\n107",
+  "wall_seconds_including_reference_prep": 64.52419336399998,
+  "ocr": {
+    "status": "not_applicable"
+  }
+}

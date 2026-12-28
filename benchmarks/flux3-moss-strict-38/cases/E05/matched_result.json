@@ -1,0 +1,41 @@
+{
+  "id": "E05",
+  "task": "hq_text_edit",
+  "prompt": "Replace only the exact centered text \"$4.50\" with \"$5.50\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+  "input_sha256": "0c9de78f64854fe4400229bd665f075074274281782c6a45600027d2dd74e4bc",
+  "flux_sha256": "d0f273568c28f5901a24239cf5d18c630fbd880ddb5b7b1d339e1f7aae9db8cf",
+  "moss_sha256": "6714d92ff9509161fd6a8779b13f8ad6803301f433225d6d7c78217e7b4fea40",
+  "flux_pup_seconds": 27.7457753220001,
+  "flux_generation_seconds": 26.133362170000055,
+  "flux_graph_seconds": 53.879137492000154,
+  "flux_wall_seconds": 57.99379654099994,
+  "moss_wall_seconds": 305.2345419860003,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 2.4141769409179688,
+  "moss_full_input_mae": 5.127905527750651,
+  "old_text": "$4.50",
+  "new_text": "$5.50",
+  "moss_ocr": {
+    "id": "E05",
+    "old_text": "$4.50",
+    "new_text": "$5.50",
+    "ocr_text": "CONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": false,
+    "exact_original_found": false
+  },
+  "flux_ocr": {
+    "status": "complete",
+    "method": "whole-image OCR, approximate diagnostic only",
+    "raw": {
+      "input": "CONTROL: KEEP\nREFERENCE CARD.",
+      "output": "CONTROL: KEEP\nREFERENCE CARD."
+    },
+    "new_text_found": false,
+    "old_text_found": false,
+    "source_old_text_found": false
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "T15",
+  "task": "txt2img",
+  "prompt": "An empty modern library with sweeping wooden staircases and natural light",
+  "width": 512,
+  "height": 512,
+  "moss_case_id": "T15",
+  "moss_variant": "sft",
+  "moss_task": "txt2img",
+  "moss_output_sha256": "85d7ffcae3e86827963b9ec8eaf3f80d9940319245b53465012518f8bfa7b68f",
+  "moss_output_filename": "sft_T15.png",
+  "moss_wall_seconds_including_model_load": 130.67657726800007,
+  "moss_steps": 50,
+  "moss_cfg": 3.0,
+  "moss_sampler": "euler",
+  "moss_output_mode": "RGB",
+  "kind": "txt2img",
+  "refs": [],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "sequence": 3,
+  "status": "generated",
+  "gpu_memory_before_mib": "193\n107",
+  "pup_seconds": 49.57213371399996,
+  "generation_seconds": 25.108046559999934,
+  "total_graph_seconds": 74.6801802739999,
+  "output_sha256": "f1dcd6a2236016224d1a3d5557e15d781ca20302b76499cdea12bb252822a66d",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [],
+  "gpu_memory_after_mib": "193\n107",
+  "wall_seconds_including_reference_prep": 78.731049601,
+  "ocr": {
+    "status": "not_applicable"
+  }
+}

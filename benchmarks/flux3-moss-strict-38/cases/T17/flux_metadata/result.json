@@ -1,0 +1,40 @@
+{
+  "id": "T17",
+  "task": "txt2img",
+  "prompt": "A white porcelain teapot and two cups on a blue linen cloth",
+  "width": 512,
+  "height": 512,
+  "moss_case_id": "T17",
+  "moss_variant": "sft",
+  "moss_task": "txt2img",
+  "moss_output_sha256": "83151b39c6de4587bdec6e111e480cb3db1670e48570896a19609b8e5a54664d",
+  "moss_output_filename": "sft_T17.png",
+  "moss_wall_seconds_including_model_load": 131.37126575999991,
+  "moss_steps": 50,
+  "moss_cfg": 3.0,
+  "moss_sampler": "euler",
+  "moss_output_mode": "RGB",
+  "kind": "txt2img",
+  "refs": [],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "sequence": 5,
+  "status": "generated",
+  "gpu_memory_before_mib": "193\n107",
+  "pup_seconds": 39.397896903999936,
+  "generation_seconds": 18.25102583599994,
+  "total_graph_seconds": 57.648922739999875,
+  "output_sha256": "684d9645bab6fdfbb566946b752d4aaa066fa9dbc2484dd80d977f12fd1dbd75",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [],
+  "gpu_memory_after_mib": "3015\n107",
+  "wall_seconds_including_reference_prep": 61.706805121,
+  "ocr": {
+    "status": "not_applicable"
+  }
+}

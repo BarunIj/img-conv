@@ -1,0 +1,41 @@
+{
+  "id": "E01",
+  "task": "hq_text_edit",
+  "prompt": "Replace only the exact centered text \"REJOAN\" with \"MOJAM\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+  "input_sha256": "bfc08f41cf2a304e292ca9109a6d5a91c0ae74a1c9a4a292bd953a3094ae7efb",
+  "flux_sha256": "14d805ea9c9c6ad183ddf0c6b3da514955ccf0b5eb583c883c9e0c9aed83d519",
+  "moss_sha256": "67407d8bbeb95f2656cdf3c4478c64bddd6bcfd6239af215ac2b66b3c75f298f",
+  "flux_pup_seconds": 41.56790793299979,
+  "flux_generation_seconds": 26.097914032999597,
+  "flux_graph_seconds": 67.66582196599938,
+  "flux_wall_seconds": 71.71208661999981,
+  "moss_wall_seconds": 307.3214455289999,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 3.1021817525227866,
+  "moss_full_input_mae": 8.410199483235678,
+  "old_text": "REJOAN",
+  "new_text": "MOJAM",
+  "moss_ocr": {
+    "id": "E01",
+    "old_text": "REJOAN",
+    "new_text": "MOJAM",
+    "ocr_text": "MOJAM\nCONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": true,
+    "exact_original_found": false
+  },
+  "flux_ocr": {
+    "status": "complete",
+    "method": "whole-image OCR, approximate diagnostic only",
+    "raw": {
+      "input": "REJOAN\nCONTROL: KEEP\nREFERENCE CARD",
+      "output": "MOJAM\nCONTROL: KEEP\nREFERENCE CARD"
+    },
+    "new_text_found": true,
+    "old_text_found": false,
+    "source_old_text_found": true
+  }
+}

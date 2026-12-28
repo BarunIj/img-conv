@@ -1,0 +1,100 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "flux3-image-klein-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Photorealistic 3D render of two astronauts walking across a rocky moon, framed as a wide cinematic shot from a low, ground-level perspective. Hard white sunlight enters from the upper left, casting long black shadows across the cratered terrain while the sky remains a deep, empty black. In the foreground, jagged grey stones, shallow impact pits, and fractured slabs of regolith cover the uneven surface. Two astronauts walk side by side through the center of the scene. On the left, a white male astronaut in his thirties with fair skin visible through a clear helmet visor wears a bulky white extravehicular suit with grey joint panels, a rectangular life-support pack, and a reflective gold visor; his face is seen in profile beneath the visor. He steps over a raised ridge with one gloved hand near his chest. On the right, a Black female astronaut in her thirties with dark skin visible through her helmet visor wears the same white extravehicular suit and walks half a stride ahead, her body turned toward the path. Her helmet catches a narrow reflection of the pale planet above. Both astronauts carry compact life-support packs with small red and blue equipment markings, and their boots leave a broken trail of footprints behind them. Their long shadows stretch diagonally toward the lower right. In the background, a huge pale planet hangs above the horizon, its chalk-white surface crossed by muted beige cloud bands and a thin grey shadow along its lower rim. Low ridges and scattered boulders form a dark silhouette beneath the planet, with fine dust and small rocks catching sharp highlights around the astronauts’ legs.",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 42,
+      "steps": 16,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "benchmark/T16_output",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  }
+}

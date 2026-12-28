@@ -1,0 +1,41 @@
+{
+  "id": "E07",
+  "task": "hq_text_edit",
+  "prompt": "Replace only the exact centered text \"Quiet zone\" with \"Rest zone\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+  "input_sha256": "00f36374b317b8df04b583151b78cb116b9cf272d2f5ca2ab57d955cb258a62f",
+  "flux_sha256": "b2e43801c2b90f8cc1f273a89184a93b6971cfdcab2001c0fe1981fec25b49b9",
+  "moss_sha256": "354d9f9cdfdbc11682a71ce61e0848a2bace47a89034b711f9475b4740b4abab",
+  "flux_pup_seconds": 30.473149093999837,
+  "flux_generation_seconds": 26.12466996100011,
+  "flux_graph_seconds": 56.597819054999945,
+  "flux_wall_seconds": 60.719936184999824,
+  "moss_wall_seconds": 307.0566352189999,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 3.536210378011068,
+  "moss_full_input_mae": 7.919292449951172,
+  "old_text": "Quiet zone",
+  "new_text": "Rest zone",
+  "moss_ocr": {
+    "id": "E07",
+    "old_text": "Quiet zone",
+    "new_text": "Rest zone",
+    "ocr_text": "Rest zone\nCONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": true,
+    "exact_original_found": false
+  },
+  "flux_ocr": {
+    "status": "complete",
+    "method": "whole-image OCR, approximate diagnostic only",
+    "raw": {
+      "input": "Quiet zone\nCONTROL: KEEP\nREFERENCE CARD",
+      "output": "Rest zone\nCONTROL: KEEP\nREFERENCE CARD."
+    },
+    "new_text_found": true,
+    "old_text_found": false,
+    "source_old_text_found": true
+  }
+}

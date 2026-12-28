@@ -1,0 +1,60 @@
+{
+  "id": "E11",
+  "task": "hq_text_edit",
+  "prompt": "Replace only the exact centered text \"ZX-731\" with \"ZX-738\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+  "input": "inputs/E11_reference.png",
+  "old_text": "ZX-731",
+  "new_text": "ZX-738",
+  "width": 512,
+  "height": 512,
+  "moss_case_id": "E11",
+  "moss_variant": "sft",
+  "moss_task": "hq_text_edit",
+  "moss_output_sha256": "b1bcd32d379c69054d7cc41b7b4dacc5b36f052e8138176b05a85120407161b4",
+  "moss_output_filename": "sft_E11.png",
+  "moss_wall_seconds_including_model_load": 306.64008771299996,
+  "moss_steps": 50,
+  "moss_cfg": 3.0,
+  "moss_sampler": "euler",
+  "moss_output_mode": "RGB",
+  "input_sha256": "61a830f4670ab0a91ca5a57574b060527c1b74057ef7caa79f7ef1b6b0f86c6e",
+  "moss_adapter": "armV5-moss-edit-lora:1.0",
+  "kind": "native_reference_edit",
+  "refs": [
+    "inputs/E11_reference.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "sequence": 34,
+  "status": "generated",
+  "gpu_memory_before_mib": "227\n109",
+  "pup_seconds": 29.621503151999605,
+  "generation_seconds": 26.117297409000003,
+  "total_graph_seconds": 55.73880056099961,
+  "output_sha256": "f911a767bf9f2a280fb823307123f10ad0b1dc4066950f748b8ee4b962194d42",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "61a830f4670ab0a91ca5a57574b060527c1b74057ef7caa79f7ef1b6b0f86c6e"
+    }
+  ],
+  "gpu_memory_after_mib": "227\n109",
+  "wall_seconds_including_reference_prep": 59.85529546199996,
+  "ocr": {
+    "status": "complete",
+    "method": "whole-image OCR, approximate diagnostic only",
+    "raw": {
+      "input": "ZX-731\nCONTROL: KEEP\nREFERENCE CARD",
+      "output": "ZX-738\nCONTROL: KEEP\nREFERENCE CARD"
+    },
+    "new_text_found": true,
+    "old_text_found": false,
+    "source_old_text_found": true
+  }
+}

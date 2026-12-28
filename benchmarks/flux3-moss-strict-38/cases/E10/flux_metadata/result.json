@@ -1,0 +1,60 @@
+{
+  "id": "E10",
+  "task": "hq_text_edit",
+  "prompt": "Replace only the exact centered text \"Volume One\" with \"Volume Two\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+  "input": "inputs/E10_reference.png",
+  "old_text": "Volume One",
+  "new_text": "Volume Two",
+  "width": 512,
+  "height": 512,
+  "moss_case_id": "E10",
+  "moss_variant": "sft",
+  "moss_task": "hq_text_edit",
+  "moss_output_sha256": "e3ef54056d8f5ffd94c853ce33998b2cc6cfca90e74c61130771a9dccd81bcb6",
+  "moss_output_filename": "sft_E10.png",
+  "moss_wall_seconds_including_model_load": 306.2729497700002,
+  "moss_steps": 50,
+  "moss_cfg": 3.0,
+  "moss_sampler": "euler",
+  "moss_output_mode": "RGB",
+  "input_sha256": "6e28ef7990237ed124020033741203cc5cd67ff6038f6337f1fd265e9e1be1cb",
+  "moss_adapter": "armV5-moss-edit-lora:1.0",
+  "kind": "native_reference_edit",
+  "refs": [
+    "inputs/E10_reference.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "sequence": 33,
+  "status": "generated",
+  "gpu_memory_before_mib": "227\n109",
+  "pup_seconds": 29.471637827999984,
+  "generation_seconds": 26.129327167000156,
+  "total_graph_seconds": 55.60096499500014,
+  "output_sha256": "f4e9c04d728a915ad42cef1f544d8bb96396a0a7a0d0800969ee25523006d5e9",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "6e28ef7990237ed124020033741203cc5cd67ff6038f6337f1fd265e9e1be1cb"
+    }
+  ],
+  "gpu_memory_after_mib": "227\n109",
+  "wall_seconds_including_reference_prep": 59.70916486199985,
+  "ocr": {
+    "status": "complete",
+    "method": "whole-image OCR, approximate diagnostic only",
+    "raw": {
+      "input": "Volume One\nCONTROL: KEEP\nREFERENCE CARD",
+      "output": "Volume Two\nCONTROL: KEEP\nREFERENCE CARD"
+    },
+    "new_text_found": true,
+    "old_text_found": false,
+    "source_old_text_found": true
+  }
+}

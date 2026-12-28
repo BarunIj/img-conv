@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "method": "whole-image OCR, approximate diagnostic only",
+  "raw": {
+    "input": "ZX-731\nCONTROL: KEEP\nREFERENCE CARD",
+    "output": "ZX-738\nCONTROL: KEEP\nREFERENCE CARD"
+  },
+  "new_text_found": true,
+  "old_text_found": false,
+  "source_old_text_found": true
+}

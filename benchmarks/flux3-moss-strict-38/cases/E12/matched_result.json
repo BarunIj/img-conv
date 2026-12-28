@@ -1,0 +1,41 @@
+{
+  "id": "E12",
+  "task": "hq_text_edit",
+  "prompt": "Replace only the exact centered text \"OPEN\" with \"CLOSED\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+  "input_sha256": "08d47e8428a1da75551652fb9014ca723346cd56cec727e771b8d4e9a5ac8c0a",
+  "flux_sha256": "1d85c62403c0746fb7baa9243e367091e4d3327c7deed9a02382b3e03dfe5b58",
+  "moss_sha256": "ddf537ade1914525fd0e4f18c2085cde62e1cbf8bb67e4160342c4e4a8d8f3e9",
+  "flux_pup_seconds": 30.471754798000347,
+  "flux_generation_seconds": 26.114494137999827,
+  "flux_graph_seconds": 56.586248936000175,
+  "flux_wall_seconds": 60.692035597000086,
+  "moss_wall_seconds": 306.3765460599998,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 6.062630971272786,
+  "moss_full_input_mae": 8.316605885823568,
+  "old_text": "OPEN",
+  "new_text": "CLOSED",
+  "moss_ocr": {
+    "id": "E12",
+    "old_text": "OPEN",
+    "new_text": "CLOSED",
+    "ocr_text": "CLOSED\nCONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": true,
+    "exact_original_found": false
+  },
+  "flux_ocr": {
+    "status": "complete",
+    "method": "whole-image OCR, approximate diagnostic only",
+    "raw": {
+      "input": "CONTROL: KEEP\nREFERENCE CARD.",
+      "output": "CLOSED\nCONTROL: KEEP\nREFERENCE CARD"
+    },
+    "new_text_found": true,
+    "old_text_found": false,
+    "source_old_text_found": false
+  }
+}

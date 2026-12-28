@@ -1,0 +1,20 @@
+{
+  "id": "I12",
+  "task": "img2img",
+  "prompt": "An architectural watercolor cottage, same roof, door, windows and path",
+  "input_sha256": "a829cc2f2f51a66274177e8d159615ed7d6d7c6017548383c81ca7b58cb4239b",
+  "flux_sha256": "3ffcf8c479f3c8f4fb2fd7de32e155ce8c1510e3ef41aac3f77c8de0ac0208e1",
+  "moss_sha256": "e69109216f8989a282add13a85f377cb20d912e4dfe40cfd88c047c00a4cbcc5",
+  "flux_pup_seconds": 34.38796657900002,
+  "flux_generation_seconds": 26.091438229999994,
+  "flux_graph_seconds": 60.479404809000016,
+  "flux_wall_seconds": 64.52419336399998,
+  "moss_wall_seconds": 95.82369417499967,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 26.822912851969402,
+  "moss_full_input_mae": 15.6204833984375
+}

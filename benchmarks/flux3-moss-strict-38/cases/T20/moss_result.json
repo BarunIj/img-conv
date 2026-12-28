@@ -1,0 +1,20 @@
+{
+  "variant": "sft",
+  "id": "T20",
+  "task": "txt2img",
+  "prompt": "A colorful tropical fruit market with pineapples, mangoes and baskets of oranges",
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 50,
+  "cfg": 3.0,
+  "sampler": "euler",
+  "gpu": "Tesla T4, 15360 MiB, 7.5\nTesla T4, 15360 MiB, 7.5",
+  "checkpoint_sha": "efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f",
+  "status": "complete",
+  "png": "sft_T20.png",
+  "returncode": 0,
+  "output_mode": "RGB",
+  "sha256": "ba15174105448913b788a231b556a90b5225a418be659e7ed264e5442ef44f1e",
+  "wall_seconds_including_model_load": 131.05398530899993
+}

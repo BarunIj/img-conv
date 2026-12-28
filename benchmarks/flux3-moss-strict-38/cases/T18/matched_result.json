@@ -1,0 +1,18 @@
+{
+  "id": "T18",
+  "task": "txt2img",
+  "prompt": "A watercolor painting of a rainy old city alley with umbrellas",
+  "input_sha256": null,
+  "flux_sha256": "c6f9c6d7fc5b83d60fcbd8bc367cba793783508afa448523c803a1270bbd872f",
+  "moss_sha256": "aebfd6e9df1a8646b685f3c76a6c2e9d2d293527f42792646b14b9545ed42816",
+  "flux_pup_seconds": 49.72679145899997,
+  "flux_generation_seconds": 20.097973024999988,
+  "flux_graph_seconds": 69.82476448399996,
+  "flux_wall_seconds": 73.866873908,
+  "moss_wall_seconds": 130.70663005999995,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0
+}

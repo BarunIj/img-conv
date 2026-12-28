@@ -1,0 +1,41 @@
+{
+  "id": "E11",
+  "task": "hq_text_edit",
+  "prompt": "Replace only the exact centered text \"ZX-731\" with \"ZX-738\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+  "input_sha256": "61a830f4670ab0a91ca5a57574b060527c1b74057ef7caa79f7ef1b6b0f86c6e",
+  "flux_sha256": "f911a767bf9f2a280fb823307123f10ad0b1dc4066950f748b8ee4b962194d42",
+  "moss_sha256": "b1bcd32d379c69054d7cc41b7b4dacc5b36f052e8138176b05a85120407161b4",
+  "flux_pup_seconds": 29.621503151999605,
+  "flux_generation_seconds": 26.117297409000003,
+  "flux_graph_seconds": 55.73880056099961,
+  "flux_wall_seconds": 59.85529546199996,
+  "moss_wall_seconds": 306.64008771299996,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 2.2248153686523438,
+  "moss_full_input_mae": 7.30209223429362,
+  "old_text": "ZX-731",
+  "new_text": "ZX-738",
+  "moss_ocr": {
+    "id": "E11",
+    "old_text": "ZX-731",
+    "new_text": "ZX-738",
+    "ocr_text": "ZX-738\nCONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": true,
+    "exact_original_found": false
+  },
+  "flux_ocr": {
+    "status": "complete",
+    "method": "whole-image OCR, approximate diagnostic only",
+    "raw": {
+      "input": "ZX-731\nCONTROL: KEEP\nREFERENCE CARD",
+      "output": "ZX-738\nCONTROL: KEEP\nREFERENCE CARD"
+    },
+    "new_text_found": true,
+    "old_text_found": false,
+    "source_old_text_found": true
+  }
+}

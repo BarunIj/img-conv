@@ -1,0 +1,20 @@
+{
+  "id": "I15",
+  "task": "img2img",
+  "prompt": "A claymation sphere and cube on the same table with soft shadows",
+  "input_sha256": "61b69d1937a0aedc89fb72c6ef42a99fd64727ad53c063685b9e2c4f02ba17ab",
+  "flux_sha256": "25e175b6d4407b3cec37a2e5a041240d87a51967ea6642e866b74fb51d4cb003",
+  "moss_sha256": "7dd11650db25ef03022355eddb67160c16766c58b57b6604dab968ca720a59a4",
+  "flux_pup_seconds": 32.45897661999993,
+  "flux_generation_seconds": 26.08792369400021,
+  "flux_graph_seconds": 58.54690031400014,
+  "flux_wall_seconds": 62.59123745400029,
+  "moss_wall_seconds": 96.83134520800013,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 18.64767837524414,
+  "moss_full_input_mae": 10.52826182047526
+}

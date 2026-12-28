@@ -1,0 +1,20 @@
+{
+  "id": "I08",
+  "task": "img2img",
+  "prompt": "A misty green mountain landscape in spring, preserve the scene geometry",
+  "input_sha256": "aadb9f068a835032f27f40b2a2d64258d6345a94beef60f7a69da8bbc6bda93e",
+  "flux_sha256": "8e56770244a5c50f456fdb14e378fd159f6445f1abc1780d6a07f55f5b229b7f",
+  "moss_sha256": "971ed95458d25da068b93e4ab8bab97fc274d57853f0163ddd6f115a961547bc",
+  "flux_pup_seconds": 36.42606385299996,
+  "flux_generation_seconds": 26.37514373299996,
+  "flux_graph_seconds": 62.80120758599992,
+  "flux_wall_seconds": 66.85185140499993,
+  "moss_wall_seconds": 97.66281012199988,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 47.06773249308268,
+  "moss_full_input_mae": 13.476262410481771
+}

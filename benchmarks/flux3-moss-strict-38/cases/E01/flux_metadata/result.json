@@ -1,0 +1,60 @@
+{
+  "id": "E01",
+  "task": "hq_text_edit",
+  "prompt": "Replace only the exact centered text \"REJOAN\" with \"MOJAM\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+  "input": "inputs/E01_reference.png",
+  "old_text": "REJOAN",
+  "new_text": "MOJAM",
+  "width": 512,
+  "height": 512,
+  "moss_case_id": "E01",
+  "moss_variant": "sft",
+  "moss_task": "hq_text_edit",
+  "moss_output_sha256": "67407d8bbeb95f2656cdf3c4478c64bddd6bcfd6239af215ac2b66b3c75f298f",
+  "moss_output_filename": "sft_E01.png",
+  "moss_wall_seconds_including_model_load": 307.3214455289999,
+  "moss_steps": 50,
+  "moss_cfg": 3.0,
+  "moss_sampler": "euler",
+  "moss_output_mode": "RGB",
+  "input_sha256": "bfc08f41cf2a304e292ca9109a6d5a91c0ae74a1c9a4a292bd953a3094ae7efb",
+  "moss_adapter": "armV5-moss-edit-lora:1.0",
+  "kind": "native_reference_edit",
+  "refs": [
+    "inputs/E01_reference.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "sequence": 24,
+  "status": "generated",
+  "gpu_memory_before_mib": "105\n105",
+  "pup_seconds": 41.56790793299979,
+  "generation_seconds": 26.097914032999597,
+  "total_graph_seconds": 67.66582196599938,
+  "output_sha256": "14d805ea9c9c6ad183ddf0c6b3da514955ccf0b5eb583c883c9e0c9aed83d519",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "bfc08f41cf2a304e292ca9109a6d5a91c0ae74a1c9a4a292bd953a3094ae7efb"
+    }
+  ],
+  "gpu_memory_after_mib": "227\n109",
+  "wall_seconds_including_reference_prep": 71.71208661999981,
+  "ocr": {
+    "status": "complete",
+    "method": "whole-image OCR, approximate diagnostic only",
+    "raw": {
+      "input": "REJOAN\nCONTROL: KEEP\nREFERENCE CARD",
+      "output": "MOJAM\nCONTROL: KEEP\nREFERENCE CARD"
+    },
+    "new_text_found": true,
+    "old_text_found": false,
+    "source_old_text_found": true
+  }
+}

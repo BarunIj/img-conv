@@ -1,0 +1,18 @@
+{
+  "id": "T20",
+  "task": "txt2img",
+  "prompt": "A colorful tropical fruit market with pineapples, mangoes and baskets of oranges",
+  "input_sha256": null,
+  "flux_sha256": "f325cfb19799817260953386de21a9395a45894815b23285c2bcec788d031bd8",
+  "moss_sha256": "ba15174105448913b788a231b556a90b5225a418be659e7ed264e5442ef44f1e",
+  "flux_pup_seconds": 49.56785033799997,
+  "flux_generation_seconds": 19.07837471100015,
+  "flux_graph_seconds": 68.64622504900012,
+  "flux_wall_seconds": 72.68682609200005,
+  "moss_wall_seconds": 131.05398530899993,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0
+}

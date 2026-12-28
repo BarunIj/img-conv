@@ -1,0 +1,23 @@
+{
+  "variant": "sft",
+  "id": "I14",
+  "task": "img2img",
+  "prompt": "A silver metallic sphere and a red cube in studio lighting, same composition",
+  "input": "shapes.png",
+  "strength": 0.55,
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 50,
+  "cfg": 3.0,
+  "sampler": "euler",
+  "gpu": "Tesla T4, 15360 MiB, 7.5\nTesla T4, 15360 MiB, 7.5",
+  "checkpoint_sha": "efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f",
+  "status": "complete",
+  "png": "sft_I14.png",
+  "input_sha256": "61b69d1937a0aedc89fb72c6ef42a99fd64727ad53c063685b9e2c4f02ba17ab",
+  "returncode": 0,
+  "output_mode": "RGB",
+  "sha256": "ffcce430f913ca48640ae2047a84324646cf1fba4a70236d0c9de428531229c6",
+  "wall_seconds_including_model_load": 96.1765713079999
+}

@@ -1,0 +1,100 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "flux3-image-klein-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Full-color indoor architectural photograph of an empty modern library, shot from a standing wide-angle perspective with a deep depth of field. Natural daylight enters through tall floor-to-ceiling windows along the right wall, casting broad rectangular patches of light across pale oak flooring and leaving the recesses beneath the stairs in shadow. In the foreground, an open reading area stretches across the lower frame with long rows of low, built-in bookcases made from light wood, their shelves filled with muted bands of books in varied colors. Several unoccupied oak tables sit between the shelves, each fitted with slim black reading lamps that are switched off; the tabletops remain bare except for a few closed books and a small stack of blank paper. Sweeping wooden staircases dominate the center and left side. A broad staircase rises from the lower left, curves upward in a wide arc, and divides into two flights that spiral around an open central atrium. The steps have thick oak treads, rounded edges, and continuous handrails formed from smooth timber, with slender black metal supports beneath them. A second staircase sweeps from the center toward the upper right, crossing the first at a glass-railed mezzanine. The railings are transparent, with narrow metal joints and clear balustrades. Behind the stairs, tall bookcases climb the walls in orderly horizontal tiers, interrupted by open balconies and pale concrete columns. In the background, the upper gallery wraps around the atrium beneath a high ceiling of exposed wooden beams and white acoustic panels. Sunlight illuminates the far shelves and the upper landing, while the window view resolves into pale sky and soft green tree shapes. The library contains no people, chairs, or personal belongings, only the vacant reading tables, bookcases, and sweeping staircases.",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 42,
+      "steps": 16,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "benchmark/T15_output",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  }
+}

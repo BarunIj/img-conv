@@ -1,0 +1,100 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "flux3-image-klein-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Watercolor painting of a rainy old city alley, rendered with translucent washes, granulating pigments, loose ink outlines, and visible paper texture. The narrow alley recedes between tall, weathered stone buildings toward a pale grey opening in the distance. On the left, faded ochre and brown façades rise above shuttered windows, iron balconies, drainpipes, and crooked awnings; on the right, muted blue-grey masonry is interrupted by dark green wooden doors, recessed archways, and small shopfronts with striped fabric canopies. Rain falls diagonally across the scene in long blue strokes, splashing from roof edges and running in uneven streams down the walls. In the foreground, wet cobblestones reflect broken patches of amber, burgundy, and indigo light. Three pedestrians carrying umbrellas move through the alley. On the left, a figure in a long brown coat holds a large burgundy umbrella above their head, its fabric darkened by rain. In the center, a woman in a charcoal cloak walks beneath a tilted cream umbrella patterned with red flowers, one hand holding the umbrella shaft while the other gathers her cloak near her chest. On the right, a man in a dark green overcoat carries a broad navy umbrella, with a small black cat tucked beneath its edge beside his leg. Farther back, two more umbrellas in rust red and muted yellow overlap above silhouetted figures. Shallow puddles collect between the cobbles, carrying rippling reflections of the umbrellas and upper windows. A narrow gutter crosses the lower foreground, where rainwater spills around a dented metal bucket and scattered leaves. The distant end of the alley dissolves into cool blue-grey washes beneath a pale overcast sky.",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 42,
+      "steps": 16,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "benchmark/T18_output",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "E05",
+  "task": "hq_text_edit",
+  "prompt": "Replace only the exact centered text \"$4.50\" with \"$5.50\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+  "input": "inputs/E05_reference.png",
+  "old_text": "$4.50",
+  "new_text": "$5.50",
+  "width": 512,
+  "height": 512,
+  "moss_case_id": "E05",
+  "moss_variant": "sft",
+  "moss_task": "hq_text_edit",
+  "moss_output_sha256": "6714d92ff9509161fd6a8779b13f8ad6803301f433225d6d7c78217e7b4fea40",
+  "moss_output_filename": "sft_E05.png",
+  "moss_wall_seconds_including_model_load": 305.2345419860003,
+  "moss_steps": 50,
+  "moss_cfg": 3.0,
+  "moss_sampler": "euler",
+  "moss_output_mode": "RGB",
+  "input_sha256": "0c9de78f64854fe4400229bd665f075074274281782c6a45600027d2dd74e4bc",
+  "moss_adapter": "armV5-moss-edit-lora:1.0",
+  "kind": "native_reference_edit",
+  "refs": [
+    "inputs/E05_reference.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "sequence": 28,
+  "status": "generated",
+  "gpu_memory_before_mib": "227\n109",
+  "pup_seconds": 27.7457753220001,
+  "generation_seconds": 26.133362170000055,
+  "total_graph_seconds": 53.879137492000154,
+  "output_sha256": "d0f273568c28f5901a24239cf5d18c630fbd880ddb5b7b1d339e1f7aae9db8cf",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "0c9de78f64854fe4400229bd665f075074274281782c6a45600027d2dd74e4bc"
+    }
+  ],
+  "gpu_memory_after_mib": "227\n109",
+  "wall_seconds_including_reference_prep": 57.99379654099994,
+  "ocr": {
+    "status": "complete",
+    "method": "whole-image OCR, approximate diagnostic only",
+    "raw": {
+      "input": "CONTROL: KEEP\nREFERENCE CARD.",
+      "output": "CONTROL: KEEP\nREFERENCE CARD."
+    },
+    "new_text_found": false,
+    "old_text_found": false,
+    "source_old_text_found": false
+  }
+}

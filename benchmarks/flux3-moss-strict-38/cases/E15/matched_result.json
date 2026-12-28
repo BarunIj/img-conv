@@ -1,0 +1,41 @@
+{
+  "id": "E15",
+  "task": "hq_text_edit",
+  "prompt": "Replace only the exact centered text \"BLUE\" with \"RED\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+  "input_sha256": "a695eb439dfeaf54fa41208e618b6656c02faa2348ef68c68cc5a836b0c086e9",
+  "flux_sha256": "4ab1d6f282a2b777ce5a3115e2f3148e79ae1074ddc0a010203fb107a86346ff",
+  "moss_sha256": "f8c553482e33ff9dc7ca6ee9de63ff6383a8f9ee25bd1d6a763b05a765bb9a1b",
+  "flux_pup_seconds": 28.416722019999725,
+  "flux_generation_seconds": 26.134114786000282,
+  "flux_graph_seconds": 54.55083680600001,
+  "flux_wall_seconds": 58.661769665000065,
+  "moss_wall_seconds": 306.3562306169988,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 4.027258555094401,
+  "moss_full_input_mae": 7.051100413004558,
+  "old_text": "BLUE",
+  "new_text": "RED",
+  "moss_ocr": {
+    "id": "E15",
+    "old_text": "BLUE",
+    "new_text": "RED",
+    "ocr_text": "CONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": false,
+    "exact_original_found": false
+  },
+  "flux_ocr": {
+    "status": "complete",
+    "method": "whole-image OCR, approximate diagnostic only",
+    "raw": {
+      "input": "BLUE\nCONTROL: KEEP\nREFERENCE CARD",
+      "output": "CONTROL: KEEP\nREFERENCE CARD"
+    },
+    "new_text_found": false,
+    "old_text_found": false,
+    "source_old_text_found": true
+  }
+}

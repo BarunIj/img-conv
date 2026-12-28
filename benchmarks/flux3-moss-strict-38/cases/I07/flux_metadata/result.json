@@ -1,0 +1,50 @@
+{
+  "id": "I07",
+  "task": "img2img",
+  "prompt": "A snow-covered mountain landscape at sunset, preserve mountain silhouette and trees",
+  "input": "inputs/mountain.png",
+  "width": 512,
+  "height": 512,
+  "moss_case_id": "I07",
+  "moss_variant": "sft",
+  "moss_task": "img2img",
+  "moss_output_sha256": "1a641ed56978c24f9eac2effd53328365345812d86ed928e7b263ffffe6d24de",
+  "moss_output_filename": "sft_I07.png",
+  "moss_wall_seconds_including_model_load": 97.24613390900004,
+  "moss_steps": 50,
+  "moss_cfg": 3.0,
+  "moss_sampler": "euler",
+  "moss_output_mode": "RGB",
+  "input_sha256": "aadb9f068a835032f27f40b2a2d64258d6345a94beef60f7a69da8bbc6bda93e",
+  "moss_strength": 0.55,
+  "kind": "native_reference_edit",
+  "refs": [
+    "inputs/mountain.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "sequence": 15,
+  "status": "generated",
+  "gpu_memory_before_mib": "225\n107",
+  "pup_seconds": 34.40861415999984,
+  "generation_seconds": 26.10299089199998,
+  "total_graph_seconds": 60.51160505199982,
+  "output_sha256": "be08fecc7f0af2559a1dff09ce221cb03318fb50bca6621a1b4c360af5c08827",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "aadb9f068a835032f27f40b2a2d64258d6345a94beef60f7a69da8bbc6bda93e"
+    }
+  ],
+  "gpu_memory_after_mib": "225\n107",
+  "wall_seconds_including_reference_prep": 64.62827614100001,
+  "ocr": {
+    "status": "not_applicable"
+  }
+}

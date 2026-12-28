@@ -1,0 +1,20 @@
+{
+  "id": "I01",
+  "task": "img2img",
+  "prompt": "A realistic blue ceramic mug on a wooden table, preserve the mug and table positions",
+  "input_sha256": "af3edcd077d95ed5bd7b0c5097263bdf1b3166320d5bd141be39c99fdb7284a9",
+  "flux_sha256": "55b914585a03e4a2715553f688d104b7fc85e6f0f20151f4f9d809ea063032ec",
+  "moss_sha256": "b49036b463ff6339e0793a1488f533b352ea21948b1a9ef5089da9ad00809824",
+  "flux_pup_seconds": 36.56312168699992,
+  "flux_generation_seconds": 28.359431520000044,
+  "flux_graph_seconds": 64.92255320699996,
+  "flux_wall_seconds": 69.13079170300011,
+  "moss_wall_seconds": 95.41967951400011,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 43.68664042154948,
+  "moss_full_input_mae": 14.262090047200521
+}

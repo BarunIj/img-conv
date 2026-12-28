@@ -1,0 +1,50 @@
+{
+  "id": "I03",
+  "task": "img2img",
+  "prompt": "A matte white mug beside a small plant, bright morning window light",
+  "input": "inputs/mug.png",
+  "width": 512,
+  "height": 512,
+  "moss_case_id": "I03",
+  "moss_variant": "sft",
+  "moss_task": "img2img",
+  "moss_output_sha256": "5cff13aa3dd8c161f8dc0a0bf72655bd80b8d36550e362cfc3a2e4ba69f7c0ca",
+  "moss_output_filename": "sft_I03.png",
+  "moss_wall_seconds_including_model_load": 95.81836096400002,
+  "moss_steps": 50,
+  "moss_cfg": 3.0,
+  "moss_sampler": "euler",
+  "moss_output_mode": "RGB",
+  "input_sha256": "af3edcd077d95ed5bd7b0c5097263bdf1b3166320d5bd141be39c99fdb7284a9",
+  "moss_strength": 0.55,
+  "kind": "native_reference_edit",
+  "refs": [
+    "inputs/mug.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "sequence": 11,
+  "status": "generated",
+  "gpu_memory_before_mib": "225\n107",
+  "pup_seconds": 33.692065863999915,
+  "generation_seconds": 26.115344579999828,
+  "total_graph_seconds": 59.80741044399974,
+  "output_sha256": "85dd848f22bfcf8baa76e6fec593d7ec6306d1df340276cadd4d72eebb2990ce",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "af3edcd077d95ed5bd7b0c5097263bdf1b3166320d5bd141be39c99fdb7284a9"
+    }
+  ],
+  "gpu_memory_after_mib": "225\n107",
+  "wall_seconds_including_reference_prep": 63.849291729000015,
+  "ocr": {
+    "status": "not_applicable"
+  }
+}

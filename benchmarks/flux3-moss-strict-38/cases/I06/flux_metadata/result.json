@@ -1,0 +1,50 @@
+{
+  "id": "I06",
+  "task": "img2img",
+  "prompt": "A detailed pencil sketch of a red sports car on the same road",
+  "input": "inputs/car.png",
+  "width": 512,
+  "height": 512,
+  "moss_case_id": "I06",
+  "moss_variant": "sft",
+  "moss_task": "img2img",
+  "moss_output_sha256": "f58071fec95dd897a1a06f81e130531d75a199fca41461b0b75f7aef1af5e01c",
+  "moss_output_filename": "sft_I06.png",
+  "moss_wall_seconds_including_model_load": 96.2895148309999,
+  "moss_steps": 50,
+  "moss_cfg": 3.0,
+  "moss_sampler": "euler",
+  "moss_output_mode": "RGB",
+  "input_sha256": "b66cfe3bcd557892b2e97aab30f45514eef34b7e5866f8b3c8601e16dbf5c0ad",
+  "moss_strength": 0.55,
+  "kind": "native_reference_edit",
+  "refs": [
+    "inputs/car.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "sequence": 14,
+  "status": "generated",
+  "gpu_memory_before_mib": "225\n107",
+  "pup_seconds": 35.393556665999995,
+  "generation_seconds": 26.14245320000009,
+  "total_graph_seconds": 61.536009866000086,
+  "output_sha256": "6a97667404d10fe805688bc5cb179f2a4d726b3e627b7657328d90288d0ff2cf",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "b66cfe3bcd557892b2e97aab30f45514eef34b7e5866f8b3c8601e16dbf5c0ad"
+    }
+  ],
+  "gpu_memory_after_mib": "225\n107",
+  "wall_seconds_including_reference_prep": 65.58041946200001,
+  "ocr": {
+    "status": "not_applicable"
+  }
+}

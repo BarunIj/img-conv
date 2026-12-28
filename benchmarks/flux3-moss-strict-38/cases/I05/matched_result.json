@@ -1,0 +1,20 @@
+{
+  "id": "I05",
+  "task": "img2img",
+  "prompt": "A vintage dark green sports car on the same road, preserve composition",
+  "input_sha256": "b66cfe3bcd557892b2e97aab30f45514eef34b7e5866f8b3c8601e16dbf5c0ad",
+  "flux_sha256": "58a7e68325a02b2c257f3480326c0aa2f72a5948a0b4ebb99650e214f13c100e",
+  "moss_sha256": "9330065bbd6674b28b72bfc5c57729fda167ec23c32941249296078d24af4014",
+  "flux_pup_seconds": 35.38419792400009,
+  "flux_generation_seconds": 26.243482745999927,
+  "flux_graph_seconds": 61.62768067000002,
+  "flux_wall_seconds": 65.67534627300006,
+  "moss_wall_seconds": 96.89322613299964,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 21.184062957763672,
+  "moss_full_input_mae": 12.422157287597656
+}

@@ -1,0 +1,60 @@
+{
+  "id": "E08",
+  "task": "hq_text_edit",
+  "prompt": "Replace only the exact centered text \"15 min\" with \"10 min\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+  "input": "inputs/E08_reference.png",
+  "old_text": "15 min",
+  "new_text": "10 min",
+  "width": 512,
+  "height": 512,
+  "moss_case_id": "E08",
+  "moss_variant": "sft",
+  "moss_task": "hq_text_edit",
+  "moss_output_sha256": "926653eeb0c692f9fb27a28fb37202ac781e6713b8f808d120992b9a1642b9fc",
+  "moss_output_filename": "sft_E08.png",
+  "moss_wall_seconds_including_model_load": 306.65110034899953,
+  "moss_steps": 50,
+  "moss_cfg": 3.0,
+  "moss_sampler": "euler",
+  "moss_output_mode": "RGB",
+  "input_sha256": "8646dc170ffc3b965322ee2005f84915311b362ddd5d6b1448db05dc3cd34681",
+  "moss_adapter": "armV5-moss-edit-lora:1.0",
+  "kind": "native_reference_edit",
+  "refs": [
+    "inputs/E08_reference.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "sequence": 31,
+  "status": "generated",
+  "gpu_memory_before_mib": "227\n109",
+  "pup_seconds": 30.72291232200041,
+  "generation_seconds": 26.123195243999817,
+  "total_graph_seconds": 56.84610756600023,
+  "output_sha256": "4a8d387cdff35f4605cb34ba006b6a920bcb54079a51e7482a921a52d09eb34d",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "8646dc170ffc3b965322ee2005f84915311b362ddd5d6b1448db05dc3cd34681"
+    }
+  ],
+  "gpu_memory_after_mib": "227\n109",
+  "wall_seconds_including_reference_prep": 60.95053029200017,
+  "ocr": {
+    "status": "complete",
+    "method": "whole-image OCR, approximate diagnostic only",
+    "raw": {
+      "input": "15 min\nCONTROL: KEEP\nREFERENCE CARD",
+      "output": "10 min\nCONTROL: KEEP\nREFERENCE CARD"
+    },
+    "new_text_found": true,
+    "old_text_found": false,
+    "source_old_text_found": true
+  }
+}

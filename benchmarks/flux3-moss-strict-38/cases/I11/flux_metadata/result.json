@@ -1,0 +1,50 @@
+{
+  "id": "I11",
+  "task": "img2img",
+  "prompt": "A cozy cottage at nighttime with warm lit windows and a starry sky",
+  "input": "inputs/house.png",
+  "width": 512,
+  "height": 512,
+  "moss_case_id": "I11",
+  "moss_variant": "sft",
+  "moss_task": "img2img",
+  "moss_output_sha256": "59d9b96212433e6d9f156e0b1f56caa52a9d19b0b66f96f641158546c93ef604",
+  "moss_output_filename": "sft_I11.png",
+  "moss_wall_seconds_including_model_load": 96.93730082599996,
+  "moss_steps": 50,
+  "moss_cfg": 3.0,
+  "moss_sampler": "euler",
+  "moss_output_mode": "RGB",
+  "input_sha256": "a829cc2f2f51a66274177e8d159615ed7d6d7c6017548383c81ca7b58cb4239b",
+  "moss_strength": 0.55,
+  "kind": "native_reference_edit",
+  "refs": [
+    "inputs/house.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "sequence": 19,
+  "status": "generated",
+  "gpu_memory_before_mib": "225\n107",
+  "pup_seconds": 35.397125750999976,
+  "generation_seconds": 26.10959568899989,
+  "total_graph_seconds": 61.506721439999865,
+  "output_sha256": "45e31833abefe612a9373c7985c7f62e8c1228a4151fd83d51bd6073db1c2de3",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "a829cc2f2f51a66274177e8d159615ed7d6d7c6017548383c81ca7b58cb4239b"
+    }
+  ],
+  "gpu_memory_after_mib": "225\n107",
+  "wall_seconds_including_reference_prep": 65.55031938000002,
+  "ocr": {
+    "status": "not_applicable"
+  }
+}

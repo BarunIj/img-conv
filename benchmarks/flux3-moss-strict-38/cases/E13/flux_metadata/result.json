@@ -1,0 +1,60 @@
+{
+  "id": "E13",
+  "task": "hq_text_edit",
+  "prompt": "Replace only the exact centered text \"Nova\" with \"Orion\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+  "input": "inputs/E13_reference.png",
+  "old_text": "Nova",
+  "new_text": "Orion",
+  "width": 512,
+  "height": 512,
+  "moss_case_id": "E13",
+  "moss_variant": "sft",
+  "moss_task": "hq_text_edit",
+  "moss_output_sha256": "651853f58924017e6fa101ff39844efd38c47682b9a7c787d94cc621cac71e50",
+  "moss_output_filename": "sft_E13.png",
+  "moss_wall_seconds_including_model_load": 305.8230391270008,
+  "moss_steps": 50,
+  "moss_cfg": 3.0,
+  "moss_sampler": "euler",
+  "moss_output_mode": "RGB",
+  "input_sha256": "ae65a830280d9c7787890d89f9480488d25779ed43c17295808d50986030f14a",
+  "moss_adapter": "armV5-moss-edit-lora:1.0",
+  "kind": "native_reference_edit",
+  "refs": [
+    "inputs/E13_reference.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "sequence": 36,
+  "status": "generated",
+  "gpu_memory_before_mib": "227\n109",
+  "pup_seconds": 31.429129211000145,
+  "generation_seconds": 26.11516151500018,
+  "total_graph_seconds": 57.54429072600033,
+  "output_sha256": "71e6d87749abe23cdb43a26773aec0bb1eaa3287740fe019e868cc15a0599b88",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "ae65a830280d9c7787890d89f9480488d25779ed43c17295808d50986030f14a"
+    }
+  ],
+  "gpu_memory_after_mib": "227\n109",
+  "wall_seconds_including_reference_prep": 61.586917653,
+  "ocr": {
+    "status": "complete",
+    "method": "whole-image OCR, approximate diagnostic only",
+    "raw": {
+      "input": "Nova\nCONTROL: KEEP\nREFERENCE CARD",
+      "output": "Orion\nCONTROL: KEEP\nREFERENCE CARD"
+    },
+    "new_text_found": true,
+    "old_text_found": false,
+    "source_old_text_found": true
+  }
+}

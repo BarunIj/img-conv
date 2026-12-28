@@ -1,0 +1,43 @@
+{
+  "model": "black-forest-labs/flux-3-image-klein-comfy",
+  "revision": "09192d1abae1e57e1a2fcbc5b701cd1d9e2abd51",
+  "comfy_commit": "798b234e81e0ef4de497c88937c9bacc536d6986",
+  "pup_system_revision": "a57899549f8f6f64c6c4d88db30827d496ff76d0",
+  "bbox_source_commit": "bfc8889a4497f846416f253a3972a1941ac698b9",
+  "model_files": {
+    "diffusion_models/flux3-image-klein-int8-convrot.safetensors": {
+      "size_bytes": 5827874779,
+      "actual_sha256": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+      "official_sha256_verified": true
+    },
+    "text_encoders/qwen3vl_4b_int8_convrot.safetensors": {
+      "size_bytes": 4858559240,
+      "actual_sha256": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+      "official_sha256_verified": true
+    },
+    "text_encoders/qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors": {
+      "size_bytes": 6724090780,
+      "actual_sha256": "e5d85a7421d197bf5a12474511936ecabce19a833252f16e9310a983194a4458",
+      "official_sha256_verified": true
+    },
+    "vae/flux2-vae.safetensors": {
+      "size_bytes": 336211292,
+      "actual_sha256": "868fe7b343cc8f3a19dbcfcafbc3d5f888802be3f89bd81b65b3621a066ce8f3",
+      "official_sha256_verified": true
+    }
+  },
+  "download_seconds": 51.23149979699974,
+  "setup_seconds": 4.507408387000396,
+  "gpu": "Tesla T4, 15360 MiB, 580.178.04\nTesla T4, 15360 MiB, 580.178.04",
+  "steps": 16,
+  "cfg": 1,
+  "seed": 42,
+  "precision": "official INT8 DiT/encoder, W4A8 PUP, FP16 T4 compute, official VAE",
+  "pip_versions": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "safetensors": "0.8.0",
+    "comfy-kitchen": "0.2.45",
+    "comfy-aimdo": "0.6.2"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "variant": "sft",
+  "id": "I08",
+  "task": "img2img",
+  "prompt": "A misty green mountain landscape in spring, preserve the scene geometry",
+  "input": "mountain.png",
+  "strength": 0.55,
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 50,
+  "cfg": 3.0,
+  "sampler": "euler",
+  "gpu": "Tesla T4, 15360 MiB, 7.5\nTesla T4, 15360 MiB, 7.5",
+  "checkpoint_sha": "efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f",
+  "status": "complete",
+  "png": "sft_I08.png",
+  "input_sha256": "aadb9f068a835032f27f40b2a2d64258d6345a94beef60f7a69da8bbc6bda93e",
+  "returncode": 0,
+  "output_mode": "RGB",
+  "sha256": "971ed95458d25da068b93e4ab8bab97fc274d57853f0163ddd6f115a961547bc",
+  "wall_seconds_including_model_load": 97.66281012199988
+}

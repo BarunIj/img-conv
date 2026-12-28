@@ -1,0 +1,20 @@
+{
+  "id": "I02",
+  "task": "img2img",
+  "prompt": "A red ceramic mug in a watercolor illustration, preserve the original composition",
+  "input_sha256": "af3edcd077d95ed5bd7b0c5097263bdf1b3166320d5bd141be39c99fdb7284a9",
+  "flux_sha256": "9cba605b3a28be382f434d1356f6b566d8f953db8e9c414ccb9c45e46c5195a9",
+  "moss_sha256": "5a6cac7e88258e6c41d68c380b21ab8960a4d35de3c2a80ceda03d71fd3fd111",
+  "flux_pup_seconds": 35.646975613999984,
+  "flux_generation_seconds": 28.164893327000073,
+  "flux_graph_seconds": 63.81186894100006,
+  "flux_wall_seconds": 67.85505069399983,
+  "moss_wall_seconds": 96.31479818099979,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 18.49343744913737,
+  "moss_full_input_mae": 15.130386352539062
+}

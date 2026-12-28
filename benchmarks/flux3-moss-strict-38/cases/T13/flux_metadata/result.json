@@ -1,0 +1,40 @@
+{
+  "id": "T13",
+  "task": "txt2img",
+  "prompt": "Portrait photograph of a woman with curly hair wearing a green jacket in soft window light",
+  "width": 512,
+  "height": 512,
+  "moss_case_id": "T13",
+  "moss_variant": "sft",
+  "moss_task": "txt2img",
+  "moss_output_sha256": "a9eb3eec2df015238a6aef66468fd52951524792e62a173cfdc8c4e4abfad78f",
+  "moss_output_filename": "sft_T13.png",
+  "moss_wall_seconds_including_model_load": 131.87062051199996,
+  "moss_steps": 50,
+  "moss_cfg": 3.0,
+  "moss_sampler": "euler",
+  "moss_output_mode": "RGB",
+  "kind": "txt2img",
+  "refs": [],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "sequence": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "105\n105",
+  "pup_seconds": 35.17319049700001,
+  "generation_seconds": 45.16305176100002,
+  "total_graph_seconds": 80.33624225800003,
+  "output_sha256": "aae4eacb7d8da8673c931c1e086f4e3f3ec8983adbbdab57289a785c3242b0d4",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [],
+  "gpu_memory_after_mib": "193\n107",
+  "wall_seconds_including_reference_prep": 84.38371738900008,
+  "ocr": {
+    "status": "not_applicable"
+  }
+}

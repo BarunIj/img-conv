@@ -1,0 +1,40 @@
+{
+  "id": "T14",
+  "task": "txt2img",
+  "prompt": "A brass compass beside an antique map on a walnut desk",
+  "width": 512,
+  "height": 512,
+  "moss_case_id": "T14",
+  "moss_variant": "sft",
+  "moss_task": "txt2img",
+  "moss_output_sha256": "0c0b1e192a3b8df281510b40a32681d735e3ad3787f17f4fda085fbaae640c5a",
+  "moss_output_filename": "sft_T14.png",
+  "moss_wall_seconds_including_model_load": 130.65068232299996,
+  "moss_steps": 50,
+  "moss_cfg": 3.0,
+  "moss_sampler": "euler",
+  "moss_output_mode": "RGB",
+  "kind": "txt2img",
+  "refs": [],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "sequence": 2,
+  "status": "generated",
+  "gpu_memory_before_mib": "193\n107",
+  "pup_seconds": 49.51044504499998,
+  "generation_seconds": 33.11399748600002,
+  "total_graph_seconds": 82.624442531,
+  "output_sha256": "a6d190b60e440ce3dfe86261a14573ff54d1df35217f91193ef04a356cd391fa",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [],
+  "gpu_memory_after_mib": "193\n107",
+  "wall_seconds_including_reference_prep": 86.67948589499997,
+  "ocr": {
+    "status": "not_applicable"
+  }
+}

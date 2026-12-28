@@ -1,0 +1,20 @@
+{
+  "id": "I10",
+  "task": "img2img",
+  "prompt": "A photorealistic white cottage with a red roof, preserve building geometry and path",
+  "input_sha256": "a829cc2f2f51a66274177e8d159615ed7d6d7c6017548383c81ca7b58cb4239b",
+  "flux_sha256": "203cd39ceb4d5f42886ef80a9185d8932961097321b7e1682afb574af8f5f5f0",
+  "moss_sha256": "df9bc52dd22317ab092a3fd07e5380607d4f3a91ff510a538276666b3fdf0288",
+  "flux_pup_seconds": 35.391854771,
+  "flux_generation_seconds": 26.437423844000023,
+  "flux_graph_seconds": 61.82927861500002,
+  "flux_wall_seconds": 65.99611489600011,
+  "moss_wall_seconds": 97.69327227700023,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 30.13170115152995,
+  "moss_full_input_mae": 18.09717305501302
+}

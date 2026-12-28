@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "method": "whole-image OCR, approximate diagnostic only",
+  "raw": {
+    "input": "126 ms\nCONTROL: KEEP\nREFERENCE CARD",
+    "output": "128 ms\nCONTROL: KEEP\nREFERENCE CARD."
+  },
+  "new_text_found": true,
+  "old_text_found": false,
+  "source_old_text_found": true
+}

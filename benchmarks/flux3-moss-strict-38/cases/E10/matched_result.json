@@ -1,0 +1,41 @@
+{
+  "id": "E10",
+  "task": "hq_text_edit",
+  "prompt": "Replace only the exact centered text \"Volume One\" with \"Volume Two\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+  "input_sha256": "6e28ef7990237ed124020033741203cc5cd67ff6038f6337f1fd265e9e1be1cb",
+  "flux_sha256": "f4e9c04d728a915ad42cef1f544d8bb96396a0a7a0d0800969ee25523006d5e9",
+  "moss_sha256": "e3ef54056d8f5ffd94c853ce33998b2cc6cfca90e74c61130771a9dccd81bcb6",
+  "flux_pup_seconds": 29.471637827999984,
+  "flux_generation_seconds": 26.129327167000156,
+  "flux_graph_seconds": 55.60096499500014,
+  "flux_wall_seconds": 59.70916486199985,
+  "moss_wall_seconds": 306.2729497700002,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 3.2213160196940103,
+  "moss_full_input_mae": 7.843177795410156,
+  "old_text": "Volume One",
+  "new_text": "Volume Two",
+  "moss_ocr": {
+    "id": "E10",
+    "old_text": "Volume One",
+    "new_text": "Volume Two",
+    "ocr_text": "Volume Two\nCONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": true,
+    "exact_original_found": false
+  },
+  "flux_ocr": {
+    "status": "complete",
+    "method": "whole-image OCR, approximate diagnostic only",
+    "raw": {
+      "input": "Volume One\nCONTROL: KEEP\nREFERENCE CARD",
+      "output": "Volume Two\nCONTROL: KEEP\nREFERENCE CARD"
+    },
+    "new_text_found": true,
+    "old_text_found": false,
+    "source_old_text_found": true
+  }
+}

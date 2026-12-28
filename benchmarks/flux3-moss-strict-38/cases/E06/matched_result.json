@@ -1,0 +1,41 @@
+{
+  "id": "E06",
+  "task": "hq_text_edit",
+  "prompt": "Replace only the exact centered text \"MIRA SEN\" with \"MIRA DAS\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+  "input_sha256": "0f2c4902d24cc82e940214f6d0a84c490751ab51d909de8226ba9ff178da5240",
+  "flux_sha256": "6a7d9329a7ca7f049e4dca779dc727313ddc5484bf84ca177052b59ade573624",
+  "moss_sha256": "c79223e6d95fd4a3ed7fd8b5874d790b3d60dfa978ffc7557564b109dd39c856",
+  "flux_pup_seconds": 29.68829391899999,
+  "flux_generation_seconds": 26.14139743900023,
+  "flux_graph_seconds": 55.82969135800022,
+  "flux_wall_seconds": 59.94542798800012,
+  "moss_wall_seconds": 305.9256535450004,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 3.020771026611328,
+  "moss_full_input_mae": 10.256340026855469,
+  "old_text": "MIRA SEN",
+  "new_text": "MIRA DAS",
+  "moss_ocr": {
+    "id": "E06",
+    "old_text": "MIRA SEN",
+    "new_text": "MIRA DAS",
+    "ocr_text": "MIRA DAS\nCONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": true,
+    "exact_original_found": false
+  },
+  "flux_ocr": {
+    "status": "complete",
+    "method": "whole-image OCR, approximate diagnostic only",
+    "raw": {
+      "input": "MIRA SEN\nCONTROL: KEEP\nREFERENCE CARD",
+      "output": "MIRA DAS\nCONTROL: KEEP\nREFERENCE CARD"
+    },
+    "new_text_found": true,
+    "old_text_found": false,
+    "source_old_text_found": true
+  }
+}

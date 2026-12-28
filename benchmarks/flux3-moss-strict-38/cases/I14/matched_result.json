@@ -1,0 +1,20 @@
+{
+  "id": "I14",
+  "task": "img2img",
+  "prompt": "A silver metallic sphere and a red cube in studio lighting, same composition",
+  "input_sha256": "61b69d1937a0aedc89fb72c6ef42a99fd64727ad53c063685b9e2c4f02ba17ab",
+  "flux_sha256": "babf6e4d474078fa9423235f54eac648d30ab18b1889314ef3ea0129e1dea6e8",
+  "moss_sha256": "ffcce430f913ca48640ae2047a84324646cf1fba4a70236d0c9de428531229c6",
+  "flux_pup_seconds": 36.44706648400006,
+  "flux_generation_seconds": 26.0971301940001,
+  "flux_graph_seconds": 62.54419667800016,
+  "flux_wall_seconds": 66.58742201600012,
+  "moss_wall_seconds": 96.1765713079999,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 18.702816009521484,
+  "moss_full_input_mae": 18.19020716349284
+}

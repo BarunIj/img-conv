@@ -1,0 +1,50 @@
+{
+  "id": "I05",
+  "task": "img2img",
+  "prompt": "A vintage dark green sports car on the same road, preserve composition",
+  "input": "inputs/car.png",
+  "width": 512,
+  "height": 512,
+  "moss_case_id": "I05",
+  "moss_variant": "sft",
+  "moss_task": "img2img",
+  "moss_output_sha256": "9330065bbd6674b28b72bfc5c57729fda167ec23c32941249296078d24af4014",
+  "moss_output_filename": "sft_I05.png",
+  "moss_wall_seconds_including_model_load": 96.89322613299964,
+  "moss_steps": 50,
+  "moss_cfg": 3.0,
+  "moss_sampler": "euler",
+  "moss_output_mode": "RGB",
+  "input_sha256": "b66cfe3bcd557892b2e97aab30f45514eef34b7e5866f8b3c8601e16dbf5c0ad",
+  "moss_strength": 0.55,
+  "kind": "native_reference_edit",
+  "refs": [
+    "inputs/car.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "sequence": 13,
+  "status": "generated",
+  "gpu_memory_before_mib": "225\n107",
+  "pup_seconds": 35.38419792400009,
+  "generation_seconds": 26.243482745999927,
+  "total_graph_seconds": 61.62768067000002,
+  "output_sha256": "58a7e68325a02b2c257f3480326c0aa2f72a5948a0b4ebb99650e214f13c100e",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "b66cfe3bcd557892b2e97aab30f45514eef34b7e5866f8b3c8601e16dbf5c0ad"
+    }
+  ],
+  "gpu_memory_after_mib": "4039\n107",
+  "wall_seconds_including_reference_prep": 65.67534627300006,
+  "ocr": {
+    "status": "not_applicable"
+  }
+}

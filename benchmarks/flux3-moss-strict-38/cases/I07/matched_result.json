@@ -1,0 +1,20 @@
+{
+  "id": "I07",
+  "task": "img2img",
+  "prompt": "A snow-covered mountain landscape at sunset, preserve mountain silhouette and trees",
+  "input_sha256": "aadb9f068a835032f27f40b2a2d64258d6345a94beef60f7a69da8bbc6bda93e",
+  "flux_sha256": "be08fecc7f0af2559a1dff09ce221cb03318fb50bca6621a1b4c360af5c08827",
+  "moss_sha256": "1a641ed56978c24f9eac2effd53328365345812d86ed928e7b263ffffe6d24de",
+  "flux_pup_seconds": 34.40861415999984,
+  "flux_generation_seconds": 26.10299089199998,
+  "flux_graph_seconds": 60.51160505199982,
+  "flux_wall_seconds": 64.62827614100001,
+  "moss_wall_seconds": 97.24613390900004,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 72.45212809244792,
+  "moss_full_input_mae": 11.065928141276041
+}

@@ -1,0 +1,20 @@
+{
+  "id": "I04",
+  "task": "img2img",
+  "prompt": "A sleek bright yellow sports car on a grey road, preserve side profile and road layout",
+  "input_sha256": "b66cfe3bcd557892b2e97aab30f45514eef34b7e5866f8b3c8601e16dbf5c0ad",
+  "flux_sha256": "05a93e1849d75b91f6bf68bdad5f002c953fed2c82ca86675c0dcb72c9539c58",
+  "moss_sha256": "3697d2f3a71c10366c9749b942a6738ef10cfbc0db6f01e931374afc5489253b",
+  "flux_pup_seconds": 35.61930775799988,
+  "flux_generation_seconds": 27.12047414199992,
+  "flux_graph_seconds": 62.7397818999998,
+  "flux_wall_seconds": 66.92432586099994,
+  "moss_wall_seconds": 96.00779313200019,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 22.068482716878254,
+  "moss_full_input_mae": 26.925467173258465
+}

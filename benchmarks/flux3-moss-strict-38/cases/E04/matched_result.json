@@ -1,0 +1,41 @@
+{
+  "id": "E04",
+  "task": "hq_text_edit",
+  "prompt": "Replace only the exact centered text \"19:30\" with \"19:45\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+  "input_sha256": "ed7aa1ffea5d55d7999130e06dd7f47af50e5668e2b6cfdc915eecdc90e9765a",
+  "flux_sha256": "a9db2494405046e8f229d8652041ef7eb1eb47ed9e4541d62fb5d2463dea7a1f",
+  "moss_sha256": "c2722115f2468ef80e9fb70377de8b0a2bdca056256e3a4538fafb00f9533dee",
+  "flux_pup_seconds": 30.446850022000035,
+  "flux_generation_seconds": 25.246416994000356,
+  "flux_graph_seconds": 55.69326701600039,
+  "flux_wall_seconds": 59.74301169599994,
+  "moss_wall_seconds": 306.15792952800075,
+  "seed": 42,
+  "flux_steps": 16,
+  "moss_steps": 50,
+  "flux_cfg": 1,
+  "moss_cfg": 3.0,
+  "flux_full_input_mae": 2.261542002360026,
+  "moss_full_input_mae": 9.116605122884115,
+  "old_text": "19:30",
+  "new_text": "19:45",
+  "moss_ocr": {
+    "id": "E04",
+    "old_text": "19:30",
+    "new_text": "19:45",
+    "ocr_text": "CONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": false,
+    "exact_original_found": false
+  },
+  "flux_ocr": {
+    "status": "complete",
+    "method": "whole-image OCR, approximate diagnostic only",
+    "raw": {
+      "input": "CONTROL: KEEP\nREFERENCE CARD.",
+      "output": "CONTROL: KEEP\nREFERENCE CARD."
+    },
+    "new_text_found": false,
+    "old_text_found": false,
+    "source_old_text_found": false
+  }
+}
