@@ -100,5 +100,11 @@
     "preservation_score": 1,
     "verdict": "Fail \u2014 pinstriped trousers rendered as shorts with bare calves",
     "reason": "Brown/tan color and white vertical stripes resemble the source, and the stripes follow some fold directions. However, full-length trousers become knee-length shorts, both calves are artificially rendered as bare skin, and the reference pockets, button and hem design are lost. The face, hat, seated position, tattoo, shirt, boots and original backdrop stay recognizable, but removal of the long-leg fabric and altered calf/tan trouser boundaries fail exact preservation. Major garment-length error."
+  },
+  "V18": {
+    "garment_score": 1,
+    "preservation_score": 2,
+    "verdict": "Partial \u2014 teal shorts transferred but original trousers remain underneath",
+    "reason": "Teal color, short fitted silhouette, waist seam and slight front seam transfer. The requested knee-length shorts become a much shorter garment worn over the original tan trousers, rather than replacing the previous bottoms; pockets, button and hems are indistinct. Face, hairstyle, hat, white tee, original tattoo, hands, boots, seated pose and background are preserved very well. Layering and length undermine garment fidelity despite excellent non-target preservation."
   }
 }
