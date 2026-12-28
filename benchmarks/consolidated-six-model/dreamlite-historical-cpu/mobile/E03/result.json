@@ -1,0 +1,70 @@
+{
+  "id": "E03",
+  "prompt": "Replace only the exact text \"Cedar Gallery\" with \"Dune Gallery\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/E03.png",
+  "old_text": "Cedar Gallery",
+  "new_text": "Dune Gallery",
+  "unchanged_text": [
+    "Nilan Cove",
+    "DEMO-072",
+    "Ink: blue",
+    "Version 3.1",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    267,
+    478,
+    284
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "022988bbfa0d536b8fc16f03228c72430d828b7c00cd4b62b2332a7fd4d79d01",
+  "expected": "expected/E03.png",
+  "expected_sha256": "aeac537127c7b92961bf8e3717b82bda43bd6da1979aac09dbcbd1bc5b6805fc",
+  "text_size_px": 12,
+  "edit_type": "replace",
+  "variant": "mobile",
+  "repo": "carlofkl/DreamLite-mobile",
+  "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "seed": 42,
+  "steps": 4,
+  "guidance_scale": null,
+  "image_guidance_scale": null,
+  "sampler": "FlowMatchEulerDiscreteScheduler",
+  "dtype": "BF16 official unquantized CPU weights",
+  "hardware": "Dot CPU, no GPU",
+  "threads": 8,
+  "torch_version": "2.8.0+cpu",
+  "transformers_version": "4.57.3",
+  "diffusers_version": "0.39.0",
+  "model_load_seconds": 2.640594220999901,
+  "status": "generated",
+  "inference_seconds": 21.44118543700006,
+  "output_sha256": "9cba78c033ae1be6c6a6e276656bc6f8589b2ddbb60b50be8358bfb2cfa60d6b",
+  "output_mode": "RGB",
+  "per_case_wall_seconds_excluding_shared_model_load": 21.499101540000083,
+  "process_peak_rss_kib": 5801320,
+  "ocr": {
+    "input": {
+      "target_roi_raw": "Cedar Gallery",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB.\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\nCedar Gallery\n\nDESIGN NOTE\n\nILLUSTRATED.\n\nInk: blue\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nVersion 2.1\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+    },
+    "output": {
+      "target_roi_raw": "pees) \\oie",
+      "full_raw": "—s\n\nLOATH tC\n\n(> nae\n\nak\n\nSOU J SEL\n\niw\n\ntae\n\nFass\n\nry\n\nx1\n\nSeabldhies\n\n2 how\n\nrot\n\n>\n\n(x FAN LR bROanicniy,\n\n—_\n\nTW SCOR CL"
+    },
+    "status": "complete",
+    "method": "OCR diagnostic only",
+    "target_old_detected": false,
+    "target_new_detected": false,
+    "target_removal_diagnostic": null,
+    "unchanged_text_detected": {
+      "Nilan Cove": false,
+      "DEMO-072": false,
+      "Ink: blue": false,
+      "Version 3.1": false,
+      "DEMO / NOT IDENTIFICATION": false
+    }
+  }
+}

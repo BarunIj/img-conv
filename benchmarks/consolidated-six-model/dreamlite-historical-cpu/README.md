@@ -1,0 +1,3 @@
+# DreamLite historical CPU tiny-text edits
+
+All 40 original CPU output images (20 Base and 20 Mobile), associated original result metadata, input SHA and prompts are verified against the same 20 synthetic demonstration cards used by FLUX and MOSS. CPU backend is historical, not a Kaggle GPU benchmark. These are exact original BF16 CPU outputs using model-native 28 and 4 steps respectively. All source bytes can be audited in the original tiny-text shared fixture folder; no personal identification documents are involved. This report does not claim GPU results or infer missing FLUX.2 9B results. See [the consolidated editing comparison](../TINY_TEXT_COMPARISON.md).

@@ -1,0 +1,70 @@
+{
+  "id": "E11",
+  "prompt": "Replace only the exact text \"Kael Reed\" with \"Sena Moss\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/E11.png",
+  "old_text": "Kael Reed",
+  "new_text": "Sena Moss",
+  "unchanged_text": [
+    "TEST-950",
+    "Orchard Room",
+    "Grid: 08",
+    "Edition B",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    193,
+    478,
+    213
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "fea7fedcc8c421e7040ada9f4aa3a2d3cc5feaa5a897a5697a622843cf258518",
+  "expected": "expected/E11.png",
+  "expected_sha256": "0718231dc3c5c309ba40f22db257058c27c01c0dee7a5046475444ddd4028c27",
+  "text_size_px": 15,
+  "edit_type": "replace",
+  "variant": "base",
+  "repo": "carlofkl/DreamLite-base",
+  "revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+  "seed": 42,
+  "steps": 28,
+  "guidance_scale": 3.5,
+  "image_guidance_scale": 1.5,
+  "sampler": "FlowMatchEulerDiscreteScheduler",
+  "dtype": "BF16 official unquantized CPU weights",
+  "hardware": "Dot CPU, no GPU",
+  "threads": 8,
+  "torch_version": "2.8.0+cpu",
+  "transformers_version": "4.57.3",
+  "diffusers_version": "0.39.0",
+  "model_load_seconds": 4.335542492000059,
+  "status": "generated",
+  "inference_seconds": 227.526504122,
+  "output_sha256": "238f4c6b34051b748f83ba545d2fd664e7c4c51e3f5b7e299ccb7c514d8e98ac",
+  "output_mode": "RGB",
+  "per_case_wall_seconds_excluding_shared_model_load": 227.57084615500025,
+  "process_peak_rss_kib": 6333360,
+  "ocr": {
+    "input": {
+      "target_roi_raw": "Kael Reed",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORK\n\nDISPLAY LABEL\n\nKael Reed\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nOrchard Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nGrid: 08\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nEdition 8\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+    },
+    "output": {
+      "target_roi_raw": "Buel Paxat",
+      "full_raw": "oiorte\n\nwi\n\nKel Bova\n\nsolic\n\nin\n\nfore alle\n\noeaeatan\n\nae\n\naT\n\nets\n\nasdeos\n\nive:\n\nmata\n\nan\n\na\n\nau i\n\n;aa00"
+    },
+    "status": "complete",
+    "method": "OCR diagnostic only",
+    "target_old_detected": false,
+    "target_new_detected": false,
+    "target_removal_diagnostic": null,
+    "unchanged_text_detected": {
+      "TEST-950": false,
+      "Orchard Room": false,
+      "Grid: 08": false,
+      "Edition B": false,
+      "DEMO / NOT IDENTIFICATION": false
+    }
+  }
+}

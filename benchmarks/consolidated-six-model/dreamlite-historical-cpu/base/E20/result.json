@@ -1,0 +1,70 @@
+{
+  "id": "E20",
+  "prompt": "Remove only the exact text \"Revision 12\" and fill the small area with the existing card background. Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/E20.png",
+  "old_text": "Revision 12",
+  "new_text": "",
+  "unchanged_text": [
+    "Ari Flint",
+    "MOCK-264",
+    "Quartz Studio",
+    "Type: serif",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    343,
+    478,
+    358
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "d6aff2dc63e5e4e8c1bdf7ab172b1654ed7e2d9f6e77c10b571d9af48120b6d4",
+  "expected": "expected/E20.png",
+  "expected_sha256": "42774e056c8566a562a6e6e80810ae866dcf0a5ea1771b293079777e52f00293",
+  "text_size_px": 10,
+  "edit_type": "remove",
+  "variant": "base",
+  "repo": "carlofkl/DreamLite-base",
+  "revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+  "seed": 42,
+  "steps": 28,
+  "guidance_scale": 3.5,
+  "image_guidance_scale": 1.5,
+  "sampler": "FlowMatchEulerDiscreteScheduler",
+  "dtype": "BF16 official unquantized CPU weights",
+  "hardware": "Dot CPU, no GPU",
+  "threads": 8,
+  "torch_version": "2.8.0+cpu",
+  "transformers_version": "4.57.3",
+  "diffusers_version": "0.39.0",
+  "model_load_seconds": 4.335542492000059,
+  "status": "generated",
+  "inference_seconds": 263.6169934009995,
+  "output_sha256": "0569a5f2ae1cc591956ca40f100cd173dfd35a0bf09d3aea46e46cb70ad79e2d",
+  "output_mode": "RGB",
+  "per_case_wall_seconds_excluding_shared_model_load": 263.67415826399974,
+  "process_peak_rss_kib": 6333360,
+  "ocr": {
+    "input": {
+      "target_roi_raw": "Revision 12",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nDISPLAY LABEL\n\nAri Flint\n\nSAMPLE CODE\n\nMOCK264\n\nCOLLECTION\n\nQuartz Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nType: serif\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nRevision 12\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+    },
+    "output": {
+      "target_roi_raw": "FoAadast&",
+      "full_raw": "watey\n\nal! uss\n\nAT fix\n\naoudat\n\n5 2888\n\nHot:\n\n2s\n\n“ince TEER\n\nBug\n\nihe\n\nEy\n\nz\n\n1\n\ncuaidros aroee\n\n=\n\net\n\nsa at\n\n496.15,\n\na\n\nsame B\n\ne\n\nrole\n\na\n\nnepal"
+    },
+    "status": "complete",
+    "method": "OCR diagnostic only",
+    "target_old_detected": false,
+    "target_new_detected": null,
+    "target_removal_diagnostic": true,
+    "unchanged_text_detected": {
+      "Ari Flint": false,
+      "MOCK-264": false,
+      "Quartz Studio": false,
+      "Type: serif": false,
+      "DEMO / NOT IDENTIFICATION": false
+    }
+  }
+}

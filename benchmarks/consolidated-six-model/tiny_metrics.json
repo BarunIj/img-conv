@@ -1,0 +1,2362 @@
+[
+  {
+    "id": "E01",
+    "consolidated_case": "C01",
+    "prompt": "Replace only the exact text \"Nilan Cove\" with \"Mira Vale\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+    "old_text": "Nilan Cove",
+    "new_text": "Mira Vale",
+    "edit_type": "replace",
+    "input_sha256": "022988bbfa0d536b8fc16f03228c72430d828b7c00cd4b62b2332a7fd4d79d01",
+    "bbox": [
+      173,
+      193,
+      478,
+      213
+    ],
+    "unchanged_text": [
+      "DEMO-072",
+      "Cedar Gallery",
+      "Ink: blue",
+      "Version 3.1",
+      "DEMO / NOT IDENTIFICATION"
+    ],
+    "input_ocr": {
+      "target_roi_ocr": "Nilan Cove",
+      "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\nCedar Gallery\n\n——\n\nDESIGN NOTE\n\nILLUSTRATED\n\nInk: blue\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nVersion 3.1\n\nTYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork; not valid for identification.",
+      "old_detected_roi": true,
+      "new_detected_roi": false,
+      "protected_ocr": {
+        "DEMO-072": true,
+        "Cedar Gallery": true,
+        "Ink: blue": true,
+        "Version 3.1": true,
+        "DEMO / NOT IDENTIFICATION": true
+      },
+      "non_target_rgb_mae": 0.0
+    },
+    "models": {
+      "flux2": {
+        "output_sha256": "3b76de3089075417f36ec67a3d0765993c6edc713207c54e5805741f6b686835",
+        "wall_seconds": 21.950299023999946,
+        "target_roi_ocr": "Niira Vale",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\n‘TLAS DESIGN LAB\n\nDISPLAY LABEL\n\nNiira Vale\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\nes\n\nCedar Gallery\n\nDESIGN NOTE\n\nILLUSTRATED\n\nInk: blue\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nVersion 3.1\n\nTYPE-EDIT BENCHMARK SAMPLE *« NOT A CREDENTIAL\n\nFictional demonstration artworl¢ not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "DEMO-072": true,
+          "Cedar Gallery": true,
+          "Ink: blue": true,
+          "Version 3.1": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.679956049220707
+      },
+      "flux3": {
+        "output_sha256": "1b20e103f3f9b4d61d18370a558ce3c71660c0ceef7ee734b5d3099a9596f3fe",
+        "wall_seconds": 98.54264745400002,
+        "target_roi_ocr": "Mira Vale",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB\n\nDISPLAY LABEL\n\nMira Vale\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\nme\n\nCedar Gallery\n\nDESIGN NOTE\n\nILLUSTRATED\n\nSAMPLE AVATAR\n\nInk: blue\n\nEXTRA NOTE\n\nVersion 3.1\n\nTYPE-EDIT BENCHMARK SAMPLE *« NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "DEMO-072": true,
+          "Cedar Gallery": true,
+          "Ink: blue": true,
+          "Version 3.1": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.5488158285294715
+      },
+      "moss": {
+        "output_sha256": "27b0f094cd35e1a9138da4361226a30318c58d4e367d133ba57f4b1e9a338156",
+        "wall_seconds": 293.78474577000003,
+        "target_roi_ocr": "Mira Vale",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB\n\nMira Vale\n\nDESIEN NOTE\n\nIOLGTIEIZS\n\nSWNLEWEVCE\n\nEXTRA NOTE\n\nSRV YOY\n\nTYPE-EDIT BENCHMADK SIAIPLE » NOT A CREDENTIAL\n\nFirtiore! dtmnondaction atwoith cat vals fu: iclhaiedosotvve",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "DEMO-072": false,
+          "Cedar Gallery": false,
+          "Ink: blue": false,
+          "Version 3.1": false,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 10.901841089812688
+      },
+      "base": {
+        "output_sha256": "2bc86dc649557b7b739fcea0ef38f7cdeb736a4138371dffa6caf680ab4d9b53",
+        "wall_seconds": 257.22347701800004,
+        "target_roi_ocr": "WWilan Cege",
+        "full_image_ocr": "Porro / NOT LOCA NHICANOK\n\n£0. DOVE WD\n\ntht ¢ of! 9386\n\nWilan Cege\n\nsHGalndsta\n\nSLOSS 07S\n\ntie 2am\n\nqu 0 eh)\n\nSS Hoth: oth\n\ndeal wI0OG\n\n$7g9 A oan\n\n6S) /a\n\n¥\n\naed FRU\n\nteed: i}",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "DEMO-072": false,
+          "Cedar Gallery": false,
+          "Ink: blue": false,
+          "Version 3.1": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 79.75822645066212
+      },
+      "mobile": {
+        "output_sha256": "efd1bc011737838f2fb2684b9ea44265f84ad1726a061660aa6afa9f0333f4c7",
+        "wall_seconds": 28.269874214999845,
+        "target_roi_ocr": "| omc —",
+        "full_image_ocr": "| Ura DAT AMATO\n\nAs inde\n\nAGA [AIM\n\nDiLim Cwiue\n\né\n\nawiloyo oe\n\nYale F!\n\nW474 TP ass\n\nke! 4] ery\n\nTORRONE >\n\nCR a hai let ct}\n\nut\n\nws\n\nUAEI GU IC. AGI IO\n\nom A feo,\n\nte me\n\n= I\n\nNy\n\na]\n\niS\n\nb |\n\nI",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "DEMO-072": false,
+          "Cedar Gallery": false,
+          "Ink: blue": false,
+          "Version 3.1": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 101.96912770200954
+      }
+    }
+  },
+  {
+    "id": "E02",
+    "consolidated_case": "C02",
+    "prompt": "Replace only the exact text \"DEMO-072\" with \"DEMO-079\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+    "old_text": "DEMO-072",
+    "new_text": "DEMO-079",
+    "edit_type": "replace",
+    "input_sha256": "022988bbfa0d536b8fc16f03228c72430d828b7c00cd4b62b2332a7fd4d79d01",
+    "bbox": [
+      173,
+      231,
+      478,
+      249
+    ],
+    "unchanged_text": [
+      "Nilan Cove",
+      "Cedar Gallery",
+      "Ink: blue",
+      "Version 3.1",
+      "DEMO / NOT IDENTIFICATION"
+    ],
+    "input_ocr": {
+      "target_roi_ocr": "DEMO-072",
+      "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\nCedar Gallery\n\n——\n\nDESIGN NOTE\n\nILLUSTRATED\n\nInk: blue\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nVersion 3.1\n\nTYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork; not valid for identification.",
+      "old_detected_roi": true,
+      "new_detected_roi": false,
+      "protected_ocr": {
+        "Nilan Cove": true,
+        "Cedar Gallery": true,
+        "Ink: blue": true,
+        "Version 3.1": true,
+        "DEMO / NOT IDENTIFICATION": true
+      },
+      "non_target_rgb_mae": 0.0
+    },
+    "models": {
+      "flux2": {
+        "output_sha256": "0286c3948a1ebc59030654d021ba9f0395398eac261aa9f29c5182f4a01fcf0a",
+        "wall_seconds": 22.17708346200004,
+        "target_roi_ocr": "DEMO-0792",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-0792\n\nCOLLECTION\n\nCedar Gallery\n\nmee\n\nDESIGN NOTE\n\nILLUSTRATED\n\nInk: blue\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nVersion 3.1\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "Nilan Cove": true,
+          "Cedar Gallery": true,
+          "Ink: blue": true,
+          "Version 3.1": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.503383283850372
+      },
+      "flux3": {
+        "output_sha256": "28a64d5174eb1ad12247aae7b6cbc9eb155b61ba33c02ed310b99f8503f57540",
+        "wall_seconds": 95.93124018199995,
+        "target_roi_ocr": "DEMO-079",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-079\n\nCOLLECTION\n\n=\n\nCedar Gallery\n\nDESIGN NOTE\n\nILLUSTRATED\n\nSAMPLE AVATAR\n\nInk: blue\n\nEXTRA NOTE\n\nVersion 3.1\n\nTYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "Nilan Cove": true,
+          "Cedar Gallery": true,
+          "Ink: blue": true,
+          "Version 3.1": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.543125504895047
+      },
+      "moss": {
+        "output_sha256": "8f6d4b33585b9a5b3e22260a4e3ffe17d8f396d73c1f649d26ac83c46e77ebc6",
+        "wall_seconds": 296.32786201199997,
+        "target_roi_ocr": "ae",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB\n\nNian Cove\n\nDEMO-079\n\nDESIEN NOTE\n\nIDLETIERS\n\nSUNLETEVGCER\n\nEXMRA NOTE\n\nBAX NY\n\nTYPE-EDIT BENCHMARK SARPIE + NOT A CREDENTIAL\n\nRaloral demonrtretion atwortk rat ceruannwtifles ov ove",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Nilan Cove": false,
+          "Cedar Gallery": false,
+          "Ink: blue": false,
+          "Version 3.1": false,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 10.623487912390482
+      },
+      "base": {
+        "output_sha256": "dff229c2f37d38a5bd6e9ddbe88563851ffd3fe2f334c195da083a2cfcb52144",
+        "wall_seconds": 279.94812086799993,
+        "target_roi_ocr": "BLIBOsS77E",
+        "full_image_ocr": "FOO / NOT IOEMTIOCANO\n\nMM €? DOVCOA ud\n\ntb ta 4 ol! 9 Ga!\n\nWWilan Cege\n\nHG\n\nsth\n\nVptcic IMG\n\n$f\n\n4 I\n\noh\n\nSC 150! wt\n\n19\n\nADI VF\n\nwot\n\n=)\n\nWak\n\nTa\n\nwie\n\nwiltada",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Nilan Cove": false,
+          "Cedar Gallery": false,
+          "Ink: blue": false,
+          "Version 3.1": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 77.05127136144381
+      },
+      "mobile": {
+        "output_sha256": "14445a9930b4c12355f91820d016b1e633c81715cea887c8a7083410169ddca4",
+        "wall_seconds": 31.009667663000073,
+        "target_roi_ocr": "So NY ew",
+        "full_image_ocr": "DE | OT IMEDATIMICAVIWI\n\nSee yi\n\nwo, Bie hk\n\n5SHidm Crbe\n\n1K, cbitie\n\nEW %\n\nGIG 5 re\n\nFue aM Mia\n\nORR Creda J\n\nWoe yer\n\ny\n\non\n\n5\n\nPAD CAI\n\ned al) Jashow\n\nRerrrem ty\n\nERACLA NM Aaniodisccmtun |",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Nilan Cove": false,
+          "Cedar Gallery": false,
+          "Ink: blue": false,
+          "Version 3.1": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 97.39553120803365
+      }
+    }
+  },
+  {
+    "id": "E03",
+    "consolidated_case": "C03",
+    "prompt": "Replace only the exact text \"Cedar Gallery\" with \"Dune Gallery\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+    "old_text": "Cedar Gallery",
+    "new_text": "Dune Gallery",
+    "edit_type": "replace",
+    "input_sha256": "022988bbfa0d536b8fc16f03228c72430d828b7c00cd4b62b2332a7fd4d79d01",
+    "bbox": [
+      173,
+      267,
+      478,
+      284
+    ],
+    "unchanged_text": [
+      "Nilan Cove",
+      "DEMO-072",
+      "Ink: blue",
+      "Version 3.1",
+      "DEMO / NOT IDENTIFICATION"
+    ],
+    "input_ocr": {
+      "target_roi_ocr": "Cedar Gallery",
+      "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\nCedar Gallery\n\n——\n\nDESIGN NOTE\n\nILLUSTRATED\n\nInk: blue\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nVersion 3.1\n\nTYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork; not valid for identification.",
+      "old_detected_roi": true,
+      "new_detected_roi": false,
+      "protected_ocr": {
+        "Nilan Cove": true,
+        "DEMO-072": true,
+        "Ink: blue": true,
+        "Version 3.1": true,
+        "DEMO / NOT IDENTIFICATION": true
+      },
+      "non_target_rgb_mae": 0.0
+    },
+    "models": {
+      "flux2": {
+        "output_sha256": "e4075e0b28cb5a319ae1c324d899c7e18300a93f0b169be2c880cb7105e0b90a",
+        "wall_seconds": 22.413664782999945,
+        "target_roi_ocr": "Colle",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB\n\nDISPLAY LABEL\n\nDune Gallery\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\nColle\n\nes\n\nDESIGN NOTE\n\nILLUSTRATED\n\nSAMPLE AVATAR\n\nInk: blue\n\nEXTRA NOTE\n\nVersion 3.1\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Nilan Cove": false,
+          "DEMO-072": true,
+          "Ink: blue": true,
+          "Version 3.1": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.7913052276822374
+      },
+      "flux3": {
+        "output_sha256": "ada131520789387421cbdcbcf9938980b559132c58d994e25678543e9c4d44e7",
+        "wall_seconds": 83.96321619599996,
+        "target_roi_ocr": "Dune Gallery",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\n‘TLAS DESIGN LAB\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\n==\n\nDune Gallery\n\nDESIGN NOTE\n\nILLUSTRATED\n\nInk: blue\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nVersion 3.1\n\nTYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid fer identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "Nilan Cove": true,
+          "DEMO-072": true,
+          "Ink: blue": true,
+          "Version 3.1": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.4932862181645064
+      },
+      "moss": {
+        "output_sha256": "490ae26aa5026fc7b7684a5eac1d3e68b4b7b82403ea0d4d974d4381fa6a56f6",
+        "wall_seconds": 296.06691690799994,
+        "target_roi_ocr": "",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB\n\nNan Covey\n\nCENIR DEMIE\n\nIDLGTIGSDE\n\nSUNESEVOER\n\nIEALIOA TIATE\n\nPRA HRY\n\nTYPE-EDIT BENCHMARK SARPIE » NOT A CREDENTIAL\n\nRational Pasonétetion atwoih oot vale fu thiaeiosatta",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Nilan Cove": false,
+          "DEMO-072": false,
+          "Ink: blue": false,
+          "Version 3.1": false,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 15.253101337826916
+      },
+      "base": {
+        "output_sha256": "fe66380fa5b4fc568d88992b5ef44809fe63c7e9bafabdba13caffcb1e2ebc71",
+        "wall_seconds": 238.807464709,
+        "target_roi_ocr": "Lye Fate",
+        "full_image_ocr": "BOO / NOT IOLA TINNCANOK\n\nX2© DCLG ud\n\nKb tga 4 ol! 9 (0%\n\nlyflan Cege\n\nLs]\n\na Ess)\n\nau\n\n51\n\nCUGG) at!\n\nBAI UFO\n\nSeta THA\n\n(ipa <}2\n\niat\n\nwale\n\n= PUAN A EAL!",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Nilan Cove": false,
+          "DEMO-072": false,
+          "Ink: blue": false,
+          "Version 3.1": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 76.35061624617157
+      },
+      "mobile": {
+        "output_sha256": "9cba78c033ae1be6c6a6e276656bc6f8589b2ddbb60b50be8358bfb2cfa60d6b",
+        "wall_seconds": 21.499101540000083,
+        "target_roi_ocr": "pees) \\oie",
+        "full_image_ocr": "perro | MOT LOHAN\n\nmamid novi Tob ase\n\nJOOUD A 4 66.2\n\nWw Cave\n\nem eGlae oats\n\nJara Bo\n\n4\n\n<3\n\nSPA Cy\n\na\n\nUW uit\n\nuf aie \\Qs\n\nPants one\n\nHe eas ak\n\nnl6d 2\n\nhoe\n\na\n\njrog\n\n>\n\n[SIAL OR OSMCUT RCC Malu ei FY LA Cae hy",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Nilan Cove": false,
+          "DEMO-072": false,
+          "Ink: blue": false,
+          "Version 3.1": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 97.6357330676619
+      }
+    }
+  },
+  {
+    "id": "E04",
+    "consolidated_case": "C04",
+    "prompt": "Replace only the exact text \"Ink: blue\" with \"Ink: teal\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+    "old_text": "Ink: blue",
+    "new_text": "Ink: teal",
+    "edit_type": "replace",
+    "input_sha256": "022988bbfa0d536b8fc16f03228c72430d828b7c00cd4b62b2332a7fd4d79d01",
+    "bbox": [
+      173,
+      305,
+      478,
+      321
+    ],
+    "unchanged_text": [
+      "Nilan Cove",
+      "DEMO-072",
+      "Cedar Gallery",
+      "Version 3.1",
+      "DEMO / NOT IDENTIFICATION"
+    ],
+    "input_ocr": {
+      "target_roi_ocr": "Ink: blue",
+      "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\nCedar Gallery\n\n——\n\nDESIGN NOTE\n\nILLUSTRATED\n\nInk: blue\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nVersion 3.1\n\nTYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork; not valid for identification.",
+      "old_detected_roi": true,
+      "new_detected_roi": false,
+      "protected_ocr": {
+        "Nilan Cove": true,
+        "DEMO-072": true,
+        "Cedar Gallery": true,
+        "Version 3.1": true,
+        "DEMO / NOT IDENTIFICATION": true
+      },
+      "non_target_rgb_mae": 0.0
+    },
+    "models": {
+      "flux2": {
+        "output_sha256": "664e739de8575a5293071067dfcdd5f476da4dacc1261181bc1df88353510e4d",
+        "wall_seconds": 22.293577733999996,
+        "target_roi_ocr": "Ink: teae",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\nCedar Gallery\n\nee\n\nDESIGN NOTE\n\nILLUSTRATED\n\nInk: teae\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nVersion 3.1\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Nilan Cove": true,
+          "DEMO-072": true,
+          "Cedar Gallery": true,
+          "Version 3.1": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.4857578207599973
+      },
+      "flux3": {
+        "output_sha256": "208c0ab2ea7ae5ce0cd1764bb88eeb83cbc206b019723327e00c95cbc1d57aa7",
+        "wall_seconds": 78.74704757400002,
+        "target_roi_ocr": "Ink: teal",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\n‘TLAS DESIGN LAB\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\nmE\n\nCedar Gallery\n\nDESIGN NOTE\n\nILLUSTRATED\n\nInk teal\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nVersion 3.1\n\nTYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "Nilan Cove": true,
+          "DEMO-072": true,
+          "Cedar Gallery": true,
+          "Version 3.1": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.4120980782386963
+      },
+      "moss": {
+        "output_sha256": "b0a81e6cc176d6b29a606e4e9c35a6b758a858f4e574b639dfe23b205556ea2c",
+        "wall_seconds": 296.41631957000004,
+        "target_roi_ocr": "Ink:",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB\n\nOLA IOSELS\n\nInk: blue\n\nSOOULE\n\nPlicevs a\n\nCloesk\n\nIDLETIEIDE\n\nSONDRA LOAGIE\n\nInk:\n\nSUNGEHAEVCER\n\nbloojdliesg,\n\nYAU RS\n\nTYPE-EDIT BENCHMARK GARPE + NOT A CREDENTIAL\n\nAitiore! Bemonttrotion atwoit cot wfuanp\n\nNeravewe",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Nilan Cove": false,
+          "DEMO-072": false,
+          "Cedar Gallery": false,
+          "Version 3.1": false,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 10.059343709185894
+      },
+      "base": {
+        "output_sha256": "bf8e09d5e7878956c04a7a1734fbdb94d491c34b25dc0c32cfd678c1707aa923",
+        "wall_seconds": 226.540664353,
+        "target_roi_ocr": "",
+        "full_image_ocr": "~\n\nBoho / NOT IOFATIFICANOK\n\nAL DEVON iD\n\na\n\ntab ta el! (eau\n\nWWilas Cege\n\nS&H 9S deta\n\nat be |\n\no£\n\n$\n\n‘antess 20 G\n\nSth\n\nTa Tens\n\nHoiael MIGOG\n\nSs.) u906\n\n38,\n\nI\n\nB\n\ngay\n\nahd BI\n\n(ecué\n\nh",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Nilan Cove": false,
+          "DEMO-072": false,
+          "Cedar Gallery": false,
+          "Version 3.1": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 67.09485975495988
+      },
+      "mobile": {
+        "output_sha256": "3e4387a313d20a25f1638d0937e8aa7c57187459fd80407fac093d669406ad09",
+        "wall_seconds": 20.224292185999957,
+        "target_roi_ocr": "a Tahal",
+        "full_image_ocr": "Ded / NOT IBMT ANON\n\nPru pERc ay bn\n\nbegam ii\n\n28%\n\nDI kala\n\n®\n\nuy\n\nane,\n\nca /Jel 28 FQ\n\nratowdeu\n\nba be Ng \\ry\n\npoe pall bre\n\nCure\n\n[Ow tSe.0y\n\nfia fbi\n\nnay ve\n\noii a Ge\n\nt",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Nilan Cove": false,
+          "DEMO-072": false,
+          "Cedar Gallery": false,
+          "Version 3.1": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 90.75637866160831
+      }
+    }
+  },
+  {
+    "id": "E05",
+    "consolidated_case": "C05",
+    "prompt": "Remove only the exact text \"Version 3.1\" and fill the small area with the existing card background. Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+    "old_text": "Version 3.1",
+    "new_text": "",
+    "edit_type": "remove",
+    "input_sha256": "022988bbfa0d536b8fc16f03228c72430d828b7c00cd4b62b2332a7fd4d79d01",
+    "bbox": [
+      173,
+      343,
+      478,
+      358
+    ],
+    "unchanged_text": [
+      "Nilan Cove",
+      "DEMO-072",
+      "Cedar Gallery",
+      "Ink: blue",
+      "DEMO / NOT IDENTIFICATION"
+    ],
+    "input_ocr": {
+      "target_roi_ocr": "Version 3.1",
+      "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\nCedar Gallery\n\n——\n\nDESIGN NOTE\n\nILLUSTRATED\n\nInk: blue\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nVersion 3.1\n\nTYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork; not valid for identification.",
+      "old_detected_roi": true,
+      "new_detected_roi": false,
+      "protected_ocr": {
+        "Nilan Cove": true,
+        "DEMO-072": true,
+        "Cedar Gallery": true,
+        "Ink: blue": true,
+        "DEMO / NOT IDENTIFICATION": true
+      },
+      "non_target_rgb_mae": 0.0
+    },
+    "models": {
+      "flux2": {
+        "output_sha256": "66bd8819de73d75807208c3ce97a563dd804a76c465bfa205dc575bd3cc1d92f",
+        "wall_seconds": 22.225921435999908,
+        "target_roi_ocr": "Version 3.1",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\nCedar Gallery\n\nes\n\nDESIGN NOTE\n\nILLUSTRATED\n\nInk: blue\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nVersion 3.1\n\nTYPE-EDIT BENCHMARK SAMPLE *« NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": true,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Nilan Cove": true,
+          "DEMO-072": true,
+          "Cedar Gallery": true,
+          "Ink: blue": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.83719831708526
+      },
+      "flux3": {
+        "output_sha256": "a450a3eb3e0ac3e9ee21f6bae43a0e083128d96ca307f096b09de48e86f37a33",
+        "wall_seconds": 71.873108151,
+        "target_roi_ocr": "",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\n=\n\nCedar Gallery\n\nDESIGN NOTE\n\nILLUSTRATED\n\nSAMPLE AVATAR\n\nInk: blue\n\nEXTRA NOTE\n\nTYPE-EDIT BENCHMARK SAMPLE + NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid for identification",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Nilan Cove": true,
+          "DEMO-072": true,
+          "Cedar Gallery": true,
+          "Ink: blue": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.3996922507496374
+      },
+      "moss": {
+        "output_sha256": "865f3d23ce0f666fd89985e72c23422c270fc07bad748df092faa4db3351afc3",
+        "wall_seconds": 296.7596919340001,
+        "target_roi_ocr": "EM Veen en Vena) |) 1 al",
+        "full_image_ocr": "TYPE-EDIT BENCHMARC\n\nBOT A CREDENTA",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Nilan Cove": false,
+          "DEMO-072": false,
+          "Cedar Gallery": false,
+          "Ink: blue": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 8.625001455920549
+      },
+      "base": {
+        "output_sha256": "379f0247be37efa0ba2c6c49a4e782052824e310af5526c4837670965ed55de7",
+        "wall_seconds": 251.99865330000011,
+        "target_roi_ocr": "(nexiGas 4 |",
+        "full_image_ocr": "—\n\n~\n\nDoro / NOT IOFATIFICANOK\n\nAL D\n\nWivsd\n\nWiwial\n\nsO\\S5\n\nivilan Cege\n\ns& Gal\n\nds8h\n\nn\n\n7 4\n\nwy\n\nVBE\n\niid\n\n2693.07! IDO\n\nt\n\naw As\n\nberi Ga\n\n\\",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Nilan Cove": false,
+          "DEMO-072": false,
+          "Cedar Gallery": false,
+          "Ink: blue": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 70.55976845039582
+      },
+      "mobile": {
+        "output_sha256": "c002f8bf65b205de9ea20d753401ff4f5f3d9b5a6b7fc4cc4433eb01162a4e3b",
+        "wall_seconds": 30.669847119999986,
+        "target_roi_ocr": "—~",
+        "full_image_ocr": "SLAG |\n\nfal aes UIA eh\n\ni\n\nOok\n\n{57 E> fee\n\nSW ye GY\n\nFF 9 Fe, Pape\n\nMra\n\noo\n\nws\n\nN i\n\ncri stitys\n\n‘\n\nGt\n\nSey\n\n2\n\nmis Olive\n\ni Nope SP\n\ntrot?\n\n~\n\n=\n\n2 vide Bah\n\nemGoo isle\n\naha",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Nilan Cove": false,
+          "DEMO-072": false,
+          "Cedar Gallery": false,
+          "Ink: blue": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 94.29848959566822
+      }
+    }
+  },
+  {
+    "id": "E06",
+    "consolidated_case": "C06",
+    "prompt": "Replace only the exact text \"Oren Pike\" with \"Tavi West\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+    "old_text": "Oren Pike",
+    "new_text": "Tavi West",
+    "edit_type": "replace",
+    "input_sha256": "fd356a79c44eac7ca641245fcdf1618ec082c50343a25d9afe438ba48103312c",
+    "bbox": [
+      173,
+      193,
+      478,
+      213
+    ],
+    "unchanged_text": [
+      "SAMPLE-418",
+      "Maple Annex",
+      "Panel: left",
+      "Draft 07",
+      "DEMO / NOT IDENTIFICATION"
+    ],
+    "input_ocr": {
+      "target_roi_ocr": "Oren Pike",
+      "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYPE STUDIO\n\nDISPLAY LABEL\n\nOren Pike\n\nSAMPLE CODE\n\nSAMPLE-418\n\nCOLLECTION\n\nMaple Annex\n\nDESIGN NOTE\n\nILLUSTRATED\n\nPanel: left\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nDraft 07\n\nTYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork; not valid for identification.",
+      "old_detected_roi": true,
+      "new_detected_roi": false,
+      "protected_ocr": {
+        "SAMPLE-418": true,
+        "Maple Annex": true,
+        "Panel: left": true,
+        "Draft 07": true,
+        "DEMO / NOT IDENTIFICATION": true
+      },
+      "non_target_rgb_mae": 0.0
+    },
+    "models": {
+      "flux2": {
+        "output_sha256": "fb7bd3c0d777c19d8fe2a38b3be1d8fc160e7f37a8b6c076de37509eeb475025",
+        "wall_seconds": 22.30511297199996,
+        "target_roi_ocr": "Tavi West",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYPE STUDIO\n\nDISPLAY LABEL\n\nTavi West\n\nSAMPLE CODE\n\nSAMPLE-418\n\nCOLLECTION\n\nMaple Annex\n\nDESIGN NOTE\n\nILLUSTRATED\n\nPanel: left\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nDraft 07\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "SAMPLE-418": true,
+          "Maple Annex": true,
+          "Panel: left": true,
+          "Draft 07": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.108115532226232
+      },
+      "flux3": {
+        "output_sha256": "5e78bd1966e4dae0a018ad4a6e07d0b4f8199d42ae150b6af1375e8643747724",
+        "wall_seconds": 72.76393763199997,
+        "target_roi_ocr": "Tavi West",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYPE STUDIO\n\nDISPLAY LABEL\n\nTavi West\n\nSAMPLE CODE\n\nSAMPLE-418\n\nCOLLECTION\n\na\n\nMaple Annex\n\nDESIGN NOTE\n\nILLUSTRATED\n\nPanel: left\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nDrak 07\n\nTYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "SAMPLE-418": true,
+          "Maple Annex": true,
+          "Panel: left": true,
+          "Draft 07": false,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.4387774497091645
+      },
+      "moss": {
+        "output_sha256": "24a389c81445134bb36ef004ba489315c0bf67820f2c427f772902f3c8855b48",
+        "wall_seconds": 296.86012346100006,
+        "target_roi_ocr": "Tavi West",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYFE STUDIO\n\nDISPAY LAE\n\nTavi West\n\nESIGN NOTE\n\nILLLISTEATED\n\nlets\n\nSUM EZAEVOSZE\n\nETQA NOTE\n\nO10 ov\n\nTYPE-EDIT BENCHMARK SAMPLE + NOT A CREDENTIAL\n\nReiotel ditional dexon srration rort vertuartAMefasaion.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "SAMPLE-418": false,
+          "Maple Annex": false,
+          "Panel: left": false,
+          "Draft 07": false,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 8.914863591153603
+      },
+      "base": {
+        "output_sha256": "90f46a4f4aedb3593bc65d7fed75f8b20e1c96c720a22664a7b0c5e742856d4b",
+        "wall_seconds": 228.16862416999993,
+        "target_roi_ocr": "faréel PS",
+        "full_image_ocr": "cael 6 ax.\n\nfarés PUP\n\nFi\n\n}\n\n1G:OSL6.¢s90\n\nrE\n\n4 AI\n\nF246 EM\n\nhans diotece\n\nSVR IT agp 5%,\n\nASU\n\nOrne) y\n\n4\n\nt\n\nHatt\n\nv8\n\nFI\n\n6\n\ntet\n\nAsaety! &\n\nhea",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "SAMPLE-418": false,
+          "Maple Annex": false,
+          "Panel: left": false,
+          "Draft 07": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 80.17268386162795
+      },
+      "mobile": {
+        "output_sha256": "b9835c7749312fd148183411187d24c3747ab274a44fee99aff390212398d642",
+        "wall_seconds": 29.714449975000207,
+        "target_roi_ocr": "",
+        "full_image_ocr": "SARE Y RUC OW ere vere\n\nPoe\n\nWade vos\n\n=~,\n\nz\n\nSs\n\n«\n\n&\n\nIYIEIC\n\nde\n\noe\n\nPres os\n\naawt, ¢\n\nASH Sets\n\nuf\n\nxy\n\no7ein\n\napa\n\n~\n\ny\\\n\nvy\n\n>\n\no",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "SAMPLE-418": false,
+          "Maple Annex": false,
+          "Panel: left": false,
+          "Draft 07": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 102.49704738248114
+      }
+    }
+  },
+  {
+    "id": "E07",
+    "consolidated_case": "C07",
+    "prompt": "Replace only the exact text \"SAMPLE-418\" with \"SAMPLE-416\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+    "old_text": "SAMPLE-418",
+    "new_text": "SAMPLE-416",
+    "edit_type": "replace",
+    "input_sha256": "fd356a79c44eac7ca641245fcdf1618ec082c50343a25d9afe438ba48103312c",
+    "bbox": [
+      173,
+      231,
+      478,
+      249
+    ],
+    "unchanged_text": [
+      "Oren Pike",
+      "Maple Annex",
+      "Panel: left",
+      "Draft 07",
+      "DEMO / NOT IDENTIFICATION"
+    ],
+    "input_ocr": {
+      "target_roi_ocr": "SAMPLE-418",
+      "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYPE STUDIO\n\nDISPLAY LABEL\n\nOren Pike\n\nSAMPLE CODE\n\nSAMPLE-418\n\nCOLLECTION\n\nMaple Annex\n\nDESIGN NOTE\n\nILLUSTRATED\n\nPanel: left\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nDraft 07\n\nTYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork; not valid for identification.",
+      "old_detected_roi": true,
+      "new_detected_roi": false,
+      "protected_ocr": {
+        "Oren Pike": true,
+        "Maple Annex": true,
+        "Panel: left": true,
+        "Draft 07": true,
+        "DEMO / NOT IDENTIFICATION": true
+      },
+      "non_target_rgb_mae": 0.0
+    },
+    "models": {
+      "flux2": {
+        "output_sha256": "a6b54de4f9ab7773664af607e72fe4628ba7784bde8f9f5027f7daf839822dcf",
+        "wall_seconds": 22.230367137999906,
+        "target_roi_ocr": "SAMPLE-416",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYPE STUDIO\n\nDISPLAY LABEL\n\nSAMPLE-416\n\nSAMPLE CODE\n\nSAMPLE-416\n\nCOLLECTION\n\nMaple Annex\n\nDESIGN NOTE\n\nILLUSTRATED\n\nPanel: left\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nDraft 07\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "Oren Pike": false,
+          "Maple Annex": true,
+          "Panel: left": true,
+          "Draft 07": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.011757723108413
+      },
+      "flux3": {
+        "output_sha256": "a380be1fa677754dc812795128006a18fe13afffecaf7eb3a0db493e4e91cf3e",
+        "wall_seconds": 62.72108329499997,
+        "target_roi_ocr": "SAMPLE.416",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYPE STUDIO\n\nDISPLAY LABEL\n\nOren Pike\n\nSAMPLE CODE\n\nSAMPLE.416\n\nCOLLECTION\n\nart\n\nMaple Annex\n\nDESIGN NOTE\n\nILLUSTRATED\n\nPanel: left\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nDrak 07\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Oren Pike": true,
+          "Maple Annex": true,
+          "Panel: left": true,
+          "Draft 07": false,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.25733088126427
+      },
+      "moss": {
+        "output_sha256": "3be734c3439d06c9f5e8faceedcc7d608839a876c886f9b0371e76d157d5c3cb",
+        "wall_seconds": 296.2357894940001,
+        "target_roi_ocr": "",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYFE STUD\n\nDISPAY LABZ\n\nDESIGN NOTE\n\nILILISTET3S\n\nSUNLEZEVCER\n\nfMQ0A NOTE\n\nOnde ov\n\nTYPE-EDIT BENCHMARK SAMPLE + NOT A CREDENTIAL\n\nReloral ditional dexonstration- zort vala Arise tasdion.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Oren Pike": false,
+          "Maple Annex": false,
+          "Panel: left": false,
+          "Draft 07": false,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 8.36195552507786
+      },
+      "base": {
+        "output_sha256": "4fe620091b5283ccbceeaebaf907cea1c36f4ed757da20b207f3ad599dc0acb0",
+        "wall_seconds": 283.50292361899983,
+        "target_roi_ocr": "#29 9564 47.3.8",
+        "full_image_ocr": "-\n\ntoM0 / NOT iDERTICKC Anam\n\nAHMIS TTPCAT Paap\n\n(\\eg1 ol! Onde\n\n(rte! FYS\n\nfr~\n\nHy\n\na-Hal.\n\ncso\n\na4\n\n328\n\nBAW SE VGISS\n\nLEAS Hoye\n\nPYOLEM agp 6%\n\nBy Show\n\non\n\nWig eS (aie\n\n“nit?\n\nAeasty! BIVI\n\nTc h.bt",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Oren Pike": false,
+          "Maple Annex": false,
+          "Panel: left": false,
+          "Draft 07": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 77.20068522862167
+      },
+      "mobile": {
+        "output_sha256": "5ff7cfd241673838a6c115df50b50e3387fc7d4095cb5120ddbbf02f8ad436bf",
+        "wall_seconds": 21.564456175000032,
+        "target_roi_ocr": "ory ss.",
+        "full_image_ocr": "WINI TERUTEAOY D\n\n(Wana >\n\nSTV Be?\n\noe\n\ni]\n\ni A/T Caapoul\n\noma AEE\n\ne\n\nAe\n\n4\n\n——\n\n—\n\noA\n\neos\n\nVuS\n\nGO",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Oren Pike": false,
+          "Maple Annex": false,
+          "Panel: left": false,
+          "Draft 07": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 111.21275465542455
+      }
+    }
+  },
+  {
+    "id": "E08",
+    "consolidated_case": "C08",
+    "prompt": "Replace only the exact text \"Maple Annex\" with \"Birch Annex\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+    "old_text": "Maple Annex",
+    "new_text": "Birch Annex",
+    "edit_type": "replace",
+    "input_sha256": "fd356a79c44eac7ca641245fcdf1618ec082c50343a25d9afe438ba48103312c",
+    "bbox": [
+      173,
+      267,
+      478,
+      284
+    ],
+    "unchanged_text": [
+      "Oren Pike",
+      "SAMPLE-418",
+      "Panel: left",
+      "Draft 07",
+      "DEMO / NOT IDENTIFICATION"
+    ],
+    "input_ocr": {
+      "target_roi_ocr": "Maple Annex",
+      "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYPE STUDIO\n\nDISPLAY LABEL\n\nOren Pike\n\nSAMPLE CODE\n\nSAMPLE-418\n\nCOLLECTION\n\nMaple Annex\n\nDESIGN NOTE\n\nILLUSTRATED\n\nPanel: left\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nDraft 07\n\nTYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork; not valid for identification.",
+      "old_detected_roi": true,
+      "new_detected_roi": false,
+      "protected_ocr": {
+        "Oren Pike": true,
+        "SAMPLE-418": true,
+        "Panel: left": true,
+        "Draft 07": true,
+        "DEMO / NOT IDENTIFICATION": true
+      },
+      "non_target_rgb_mae": 0.0
+    },
+    "models": {
+      "flux2": {
+        "output_sha256": "bae1275216b16175c993fa176f76749d4573bb4f8f1e7d51baf0e4bf438a0326",
+        "wall_seconds": 22.404858383000033,
+        "target_roi_ocr": "Flaple Annex",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYPE STUDIO\n\nDISPLAY LABEL\n\nBirch Ancenx\n\nSAMPLE CODE\n\nSAMPLE-418\n\nCOLLECTION\n\nFaple Annex\n\nDESIGN NOTE\n\nILLUSTRATED\n\nPanel: left\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nDraft 07\n\nTYPE-EDIT BENCHMARK SAMPLE *« NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Oren Pike": false,
+          "SAMPLE-418": true,
+          "Panel: left": true,
+          "Draft 07": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.20509886791278
+      },
+      "flux3": {
+        "output_sha256": "40fa4394f601074ea20c756e2fbbd5e75691bd56ea452816660ac5ce0eb434eb",
+        "wall_seconds": 71.75566508300005,
+        "target_roi_ocr": "Birch Annex",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYPE STUDIO\n\nDISPLAY LABEL\n\nOren Pike\n\nSAMPLE CODE\n\nSAMPLE 418\n\nCOLLECTION\n\net\n\nBirch Annex\n\nDESIGN NOTE\n\nILLUSTRATED\n\nSAMPLE AVATAR\n\nPanel: left\n\nEXTRA NOTE\n\nDraft 97\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "Oren Pike": true,
+          "SAMPLE-418": false,
+          "Panel: left": true,
+          "Draft 07": false,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.4437945353149724
+      },
+      "moss": {
+        "output_sha256": "5cd4fe92850ea0732a95ac3e9d074bcfbbad69544d32b1f27faa587bd59c09e9",
+        "wall_seconds": 295.96018542499996,
+        "target_roi_ocr": "",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYFE STUDIO\n\nDISPUAT LABDE\n\nBirch Annex\n\nBirch\n\nAnnex\n\nCOLLES\n\nDEOGN DYVTE\n\nILLLISTEATED\n\nletce\n\nSUMILEREVGAR\n\nEXTRA NOTE\n\nOwed 259)\n\nTYPE-EDIT BENCHMARK SAMPLE + NOT A CREDENTIAL\n\nReliorel ditional dexon stration rort vatudtkiclifie faortion.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Oren Pike": false,
+          "SAMPLE-418": false,
+          "Panel: left": false,
+          "Draft 07": false,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 8.666750986214403
+      },
+      "base": {
+        "output_sha256": "020c0928635118e0df417c65f8d82fc55482224e33fa900be676c5c59ddf69fd",
+        "wall_seconds": 261.15368574800004,
+        "target_roi_ocr": "hhairs Horan",
+        "full_image_ocr": "=\n\nJOLANCICANOK\n\niAog7el 9, @xe\n\nI »\n\n(arta! Pw\n\ni\n\nasl\n\nC899\n\n“ad\n\n7 A08\n\n“FLEE OM\n\n6\n\n»\n\nA\n\nayos\n\nae NO\n\ntor\n\nw\n\n?\n\n7\n\n6!\n\nta! 8\n\nia)\n\n0\n\nhM",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Oren Pike": false,
+          "SAMPLE-418": false,
+          "Panel: left": false,
+          "Draft 07": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 79.00754465368665
+      },
+      "mobile": {
+        "output_sha256": "49070724fb368e90b271b78f7eadb0e035c26a5d128ce0ab24649da679036c5c",
+        "wall_seconds": 14.046775583999988,
+        "target_roi_ocr": "—gp ra i wera",
+        "full_image_ocr": "HU TEGUTENCGED\n\nBane\n\nMOF Pr\n\nMul yerariw Vastew\n\nWem\n\nun\n\n—\n\nAg\n\nods\n\n14\n\nu\n\nAlte",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Oren Pike": false,
+          "SAMPLE-418": false,
+          "Panel: left": false,
+          "Draft 07": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 109.56073666745797
+      }
+    }
+  },
+  {
+    "id": "E09",
+    "consolidated_case": "C09",
+    "prompt": "Replace only the exact text \"Panel: left\" with \"Panel: right\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+    "old_text": "Panel: left",
+    "new_text": "Panel: right",
+    "edit_type": "replace",
+    "input_sha256": "fd356a79c44eac7ca641245fcdf1618ec082c50343a25d9afe438ba48103312c",
+    "bbox": [
+      173,
+      305,
+      478,
+      321
+    ],
+    "unchanged_text": [
+      "Oren Pike",
+      "SAMPLE-418",
+      "Maple Annex",
+      "Draft 07",
+      "DEMO / NOT IDENTIFICATION"
+    ],
+    "input_ocr": {
+      "target_roi_ocr": "Panel: left",
+      "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYPE STUDIO\n\nDISPLAY LABEL\n\nOren Pike\n\nSAMPLE CODE\n\nSAMPLE-418\n\nCOLLECTION\n\nMaple Annex\n\nDESIGN NOTE\n\nILLUSTRATED\n\nPanel: left\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nDraft 07\n\nTYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork; not valid for identification.",
+      "old_detected_roi": true,
+      "new_detected_roi": false,
+      "protected_ocr": {
+        "Oren Pike": true,
+        "SAMPLE-418": true,
+        "Maple Annex": true,
+        "Draft 07": true,
+        "DEMO / NOT IDENTIFICATION": true
+      },
+      "non_target_rgb_mae": 0.0
+    },
+    "models": {
+      "flux2": {
+        "output_sha256": "fe9b0e728752d443bd557e9489caf247cebeb4c12898b4532602265f28edff5b",
+        "wall_seconds": 22.111585584999943,
+        "target_roi_ocr": "Panel: Ieit",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYPE STUDIO\n\nDISPLAY LABEL\n\nOren Pike\n\nSAMPLE CODE\n\nSAMPLE-418\n\nCOLLECTION\n\nMaple Annex\n\nDESIGN NOTE\n\nPaMOT DISWITTIG@N\n\nPenel: leit\n\nEAAIFUE HVATOIG\n\nEXTRA NOTE\n\nDraft 07\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Oren Pike": true,
+          "SAMPLE-418": true,
+          "Maple Annex": true,
+          "Draft 07": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.2686837904513135
+      },
+      "flux3": {
+        "output_sha256": "7e0f6a3f0a8e882579a255d5af7a0e94f67407836bc4a99caabdfe872ab9932e",
+        "wall_seconds": 68.84406249000006,
+        "target_roi_ocr": "Panel zight",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYPE STUDIO\n\nDISPLAY LABEL\n\nOren Pike\n\nSAMPLE CODE\n\nSAMPLE-418\n\nCOLLECTION\n\ni\n\nMaple Annex\n\nDESIGN NOTE\n\nILLUSTRATED\n\nPanel zight\n\nSAMPLE AVATAR\n\nEXIGA NOTE\n\nDrak 07\n\nTYPE-EDIT BENCHMARK SAMPLE + NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Oren Pike": true,
+          "SAMPLE-418": true,
+          "Maple Annex": true,
+          "Draft 07": false,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.1831477911147044
+      },
+      "moss": {
+        "output_sha256": "df74fc750e37803e74088958467de45f556442b9a748ccfd93a18c9af2c87a14",
+        "wall_seconds": 295.9537019610002,
+        "target_roi_ocr": "lots.",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYFE STUDIO\n\nDISKSO*LABA\n\nPaalalibais\n\nright:\n\nPatston.\n\nCOLLES\n\nDBOGN OAAIE\n\nILLLISTERTED\n\nlous\n\nSWTIELREVGER\n\nEXTQA HOTE\n\nBANONY\n\nTYPE-EDIT BENCHMARK SAMPLE + NOT A CREDENTIAL\n\nReiorel -fitional dexonsrration rort votueltiicisflefasaion.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Oren Pike": false,
+          "SAMPLE-418": false,
+          "Maple Annex": false,
+          "Draft 07": false,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 9.346003845595705
+      },
+      "base": {
+        "output_sha256": "7e6df04bca07714f941c5017bd565be7c70377a6de454c068e56fece769b8f3c",
+        "wall_seconds": 257.62070336299985,
+        "target_roi_ocr": "5 OG (ais",
+        "full_image_ocr": "cial ¢\n\ne\n\nfas Pie\n\n-™\n\n49\n\nG ¢s90\n\nSE\n\na\n\no36\n\n1 AI8\n\nP4256 7GI[¢\n\n¢\n\n4,\n\nAOS\n\nytecd\n\nBS GW\n\nag\n\nsein aD\n\nei\n\nre\n\n%\n\n1)\n\n70\n\n96\n\nBact O90\n\nkell\n\n.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Oren Pike": false,
+          "SAMPLE-418": false,
+          "Maple Annex": false,
+          "Draft 07": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 80.26805279142567
+      },
+      "mobile": {
+        "output_sha256": "189b5c2446c4557756da4f81e04d7267a7b2d637f0444cb0a43c29e46183a67d",
+        "wall_seconds": 10.49839351200012,
+        "target_roi_ocr": "Al og tbe fe on 67 (OR GIS",
+        "full_image_ocr": "ATI TFQUTEAOT D\n\nusd | BYP AMT WW? Fa\n\nAB Tror ins\n\norvon~seGn-\n\nvet Waly\n\nee =\n\nPATIL Od",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Oren Pike": false,
+          "SAMPLE-418": false,
+          "Maple Annex": false,
+          "Draft 07": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 110.90944969629123
+      }
+    }
+  },
+  {
+    "id": "E10",
+    "consolidated_case": "C10",
+    "prompt": "Remove only the exact text \"Draft 07\" and fill the small area with the existing card background. Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+    "old_text": "Draft 07",
+    "new_text": "",
+    "edit_type": "remove",
+    "input_sha256": "fd356a79c44eac7ca641245fcdf1618ec082c50343a25d9afe438ba48103312c",
+    "bbox": [
+      173,
+      343,
+      478,
+      358
+    ],
+    "unchanged_text": [
+      "Oren Pike",
+      "SAMPLE-418",
+      "Maple Annex",
+      "Panel: left",
+      "DEMO / NOT IDENTIFICATION"
+    ],
+    "input_ocr": {
+      "target_roi_ocr": "Draft 07",
+      "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYPE STUDIO\n\nDISPLAY LABEL\n\nOren Pike\n\nSAMPLE CODE\n\nSAMPLE-418\n\nCOLLECTION\n\nMaple Annex\n\nDESIGN NOTE\n\nILLUSTRATED\n\nPanel: left\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nDraft 07\n\nTYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork; not valid for identification.",
+      "old_detected_roi": true,
+      "new_detected_roi": false,
+      "protected_ocr": {
+        "Oren Pike": true,
+        "SAMPLE-418": true,
+        "Maple Annex": true,
+        "Panel: left": true,
+        "DEMO / NOT IDENTIFICATION": true
+      },
+      "non_target_rgb_mae": 0.0
+    },
+    "models": {
+      "flux2": {
+        "output_sha256": "d0d5b80b99206e388d4ff31e86fbdeaa1dc1e3c028596720b5ec4f7102a1a967",
+        "wall_seconds": 22.32236465299991,
+        "target_roi_ocr": "Draft 07",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYPE STUDIO\n\nDISPLAY LABEL\n\nOren Pike\n\nSAMPLE CODE\n\nSAMPLE-418\n\nCOLLECTION\n\na\n\nMaple Annex\n\nDESIGN NOTE\n\nILLUSTRATED\n\nPanel: left\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nDraft 07\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": true,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Oren Pike": true,
+          "SAMPLE-418": true,
+          "Maple Annex": true,
+          "Panel: left": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 2.971313835645335
+      },
+      "flux3": {
+        "output_sha256": "425d56d9a90aa2becadc3d4ba9ef7e91606183c579c1530858c2fb394cb28771",
+        "wall_seconds": 67.880784575,
+        "target_roi_ocr": "",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYPE STUDIO\n\nDISPLAY LABEL\n\nOren Pike\n\nSAMPLE CODE\n\nSAMPLE-418\n\nCOLLECTION\n\n:\n\nMaple Annex\n\nDESIGN NOTE\n\nILLUSTRATED\n\nPanel: left\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid for identification",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Oren Pike": true,
+          "SAMPLE-418": true,
+          "Maple Annex": true,
+          "Panel: left": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.4254342202154247
+      },
+      "moss": {
+        "output_sha256": "17114817e4f1f9174b9ea8166266de2f2c6cdd288a572aba36ccc40109ad7011",
+        "wall_seconds": 298.465486265,
+        "target_roi_ocr": "",
+        "full_image_ocr": "TYPE-EDIT BENCHMARK SAMPLE + NOT A CREDENTIAL",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Oren Pike": false,
+          "SAMPLE-418": false,
+          "Maple Annex": false,
+          "Panel: left": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 7.134035281160906
+      },
+      "base": {
+        "output_sha256": "eb3cc7b0bbcc82f9f21d372c995b9e88ffc134f208ffed41714f086fe21fa441",
+        "wall_seconds": 228.80950764699992,
+        "target_roi_ocr": "heaAwe",
+        "full_image_ocr": "nOMO } NOT IDENTICCANeN\n\nfom Troi fer\n\n4\n\nAag1 ol 1. OwWs,\n\nfarce! FU\n\nsas!\n\ncs8G\n\n“6\n\n37-428\n\n*FHIADSE GIN\n\n16\n\nYs AVR\n\nSLA IO0 WAP 9%\n\nDASE Le\n\n+969\n\naa\n\na\n\nN\n\noe\n\nsae BIO\n\nhe A",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Oren Pike": false,
+          "SAMPLE-418": false,
+          "Maple Annex": false,
+          "Panel: left": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 78.66888096005343
+      },
+      "mobile": {
+        "output_sha256": "43d34e9521c5c5a2fab04a59b345113e1fd04527659197efd757fafcf28d2275",
+        "wall_seconds": 14.484695099999954,
+        "target_roi_ocr": "Ne ee",
+        "full_image_ocr": "aves> my SuNTr cane\n\nWTI SAM sted\n\n‘\n\nYE\n\njeans\n\nLe\n\nte\n\n~",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Oren Pike": false,
+          "SAMPLE-418": false,
+          "Maple Annex": false,
+          "Panel: left": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 104.10585771838485
+      }
+    }
+  },
+  {
+    "id": "E11",
+    "consolidated_case": "C11",
+    "prompt": "Replace only the exact text \"Kael Reed\" with \"Sena Moss\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+    "old_text": "Kael Reed",
+    "new_text": "Sena Moss",
+    "edit_type": "replace",
+    "input_sha256": "fea7fedcc8c421e7040ada9f4aa3a2d3cc5feaa5a897a5697a622843cf258518",
+    "bbox": [
+      173,
+      193,
+      478,
+      213
+    ],
+    "unchanged_text": [
+      "TEST-950",
+      "Orchard Room",
+      "Grid: 08",
+      "Edition B",
+      "DEMO / NOT IDENTIFICATION"
+    ],
+    "input_ocr": {
+      "target_roi_ocr": "Kael Reed",
+      "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORKS\n\nDISPLAY LABEL\n\nKael Reed\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nOrchard Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nGrid: 08\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nEdition B\n\nTYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork; not valid for identification.",
+      "old_detected_roi": true,
+      "new_detected_roi": false,
+      "protected_ocr": {
+        "TEST-950": true,
+        "Orchard Room": true,
+        "Grid: 08": true,
+        "Edition B": true,
+        "DEMO / NOT IDENTIFICATION": true
+      },
+      "non_target_rgb_mae": 0.0
+    },
+    "models": {
+      "flux2": {
+        "output_sha256": "362fc437138b2052856e66aa1259d8a081d05d11c1f52a62a3c73b056db2aef3",
+        "wall_seconds": 22.237963143,
+        "target_roi_ocr": "Sena Moss",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORKS\n\nDISPLAY LABEL\n\nSena Moss\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nOrchard Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nGrid: 08\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nEdition B\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "TEST-950": true,
+          "Orchard Room": true,
+          "Grid: 08": true,
+          "Edition B": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.4041701165945435
+      },
+      "flux3": {
+        "output_sha256": "8627413cfb0ff413cd4d664ae4dba2601bd85d6f62d711cb23bb08056ff304ea",
+        "wall_seconds": 64.72734784099998,
+        "target_roi_ocr": "Sena Moss",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORKS\n\nDISPLAY LABEL\n\nSena Moss\n\nSAMPLE CODE\n\nTEST-9S0\n\nCOLLECTION\n\nOrchard Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nSAMPLE AVATAR\n\nGrid: 08\n\nEXTRA NOTE\n\nEdition 8\n\nTYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "TEST-950": false,
+          "Orchard Room": true,
+          "Grid: 08": true,
+          "Edition B": false,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.2480810589846536
+      },
+      "moss": {
+        "output_sha256": "925e4a40be1997b4ce57601958fac0ec1430831c5650b245848080b7755a1a1a",
+        "wall_seconds": 300.61617855600025,
+        "target_roi_ocr": "Sena Moss",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORKS\n\nLOSKOSO0EES\n\nSena Moss\n\nSBYVIEN OSE\n\nIOLGETIESOS\n\nSWUNBSIEV6ER\n\nEKIDA HOTE\n\nbbb\n\nTYPE-EDIT BENCHMARK SANPLE » NOTA Gaepainal\n\nRattotd [Enonabetin obucts Tocuntunr aetasaton.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "TEST-950": false,
+          "Orchard Room": false,
+          "Grid: 08": false,
+          "Edition B": false,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 8.448701525258679
+      },
+      "base": {
+        "output_sha256": "238f4c6b34051b748f83ba545d2fd664e7c4c51e3f5b7e299ccb7c514d8e98ac",
+        "wall_seconds": 227.57084615500025,
+        "target_roi_ocr": "Buel Paxat",
+        "full_image_ocr": "Aerial! waa.\n\nKuel Bax\n\nNéCBGL/E45460\n\nore\n\nBa\n\n& 410)\n\nWRASSE 20\n\n6\n\nlea Fas\n\nALGCOS) wapeu\n\nsg\n\n£5) (19%\n\n‘y\n\nCAB AGO\n\n“Gd00 a",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "TEST-950": false,
+          "Orchard Room": false,
+          "Grid: 08": false,
+          "Edition B": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 79.08140658116054
+      },
+      "mobile": {
+        "output_sha256": "d11c0e224daebd1ec72746a8addee9112dd20231bb1fada267af757e143b5544",
+        "wall_seconds": 10.810686875000101,
+        "target_roi_ocr": "Mab) Wsad",
+        "full_image_ocr": "Bhawik BATL fu\n\nMGA WD OO\n\nPa Used\n\nDATPN) (LAOS\n\n7\n\nat\n\nmy\n\noaeusre\n\nITEM TPs)\n\nIOS Gs i\n\nRRO\n\nSth sre\n\nwVG, AS\n\n+\n\nby\n\neioe\n\nSaad AGT\n\ncas] a\n\nry",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "TEST-950": false,
+          "Orchard Room": false,
+          "Grid: 08": false,
+          "Edition B": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 94.49161081689084
+      }
+    }
+  },
+  {
+    "id": "E12",
+    "consolidated_case": "C12",
+    "prompt": "Replace only the exact text \"TEST-950\" with \"TEST-958\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+    "old_text": "TEST-950",
+    "new_text": "TEST-958",
+    "edit_type": "replace",
+    "input_sha256": "fea7fedcc8c421e7040ada9f4aa3a2d3cc5feaa5a897a5697a622843cf258518",
+    "bbox": [
+      173,
+      231,
+      478,
+      249
+    ],
+    "unchanged_text": [
+      "Kael Reed",
+      "Orchard Room",
+      "Grid: 08",
+      "Edition B",
+      "DEMO / NOT IDENTIFICATION"
+    ],
+    "input_ocr": {
+      "target_roi_ocr": "TEST-950",
+      "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORKS\n\nDISPLAY LABEL\n\nKael Reed\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nOrchard Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nGrid: 08\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nEdition B\n\nTYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork; not valid for identification.",
+      "old_detected_roi": true,
+      "new_detected_roi": false,
+      "protected_ocr": {
+        "Kael Reed": true,
+        "Orchard Room": true,
+        "Grid: 08": true,
+        "Edition B": true,
+        "DEMO / NOT IDENTIFICATION": true
+      },
+      "non_target_rgb_mae": 0.0
+    },
+    "models": {
+      "flux2": {
+        "output_sha256": "97f8256d56ed28f4674e496e1c8f1e52cf7a3e842eaaeaef51bcc573555970e6",
+        "wall_seconds": 22.259467554000025,
+        "target_roi_ocr": "TEST-9590",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORKS\n\nDISPLAY LABEL\n\nTEST-958\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nOrchard Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nGrid: 08\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nEdition B\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artwork not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Kael Reed": false,
+          "Orchard Room": true,
+          "Grid: 08": true,
+          "Edition B": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.679162088518654
+      },
+      "flux3": {
+        "output_sha256": "510505a56ca901da8811a7556f52926e3fafa9a370cc2c6d1012344de57b1966",
+        "wall_seconds": 72.91295365700012,
+        "target_roi_ocr": "TEST 958",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORKS\n\nDISPLAY LABEL\n\nKael Reed\n\nSAMPLE CODE\n\nTEST 958\n\nCOLLECTION\n\nOrchard Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nGrid: 08\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nEdition B\n\nTYPE-EDIT BENCHMARK SAMPLE + NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid fer identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Kael Reed": true,
+          "Orchard Room": true,
+          "Grid: 08": true,
+          "Edition B": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.3913478847008034
+      },
+      "moss": {
+        "output_sha256": "87a2dc93c1ff0a1dc2d844c4ad8c50d485551e0020a7eb454ca5676b1ffc6b34",
+        "wall_seconds": 297.5878333109995,
+        "target_roi_ocr": "ae ee ae",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nu\n\nMEN SAMPLE WORKS\n\nSBYIEN DAE\n\nIOLGTIEIDE\n\nSUMESIEVGER\n\nEKIDA HOTE\n\nbdo\n\nTYPE-EDIT BENCHMARK SANPLE + NOTA aan\n\nEdidorsl [uinal denonctrotion- aort wala fy idertiodion.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Kael Reed": false,
+          "Orchard Room": false,
+          "Grid: 08": false,
+          "Edition B": false,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 8.446268776900679
+      },
+      "base": {
+        "output_sha256": "bfc117d3c70f0f8a06e5999f77fd69c4c6ccaacb8073828f5d7b971de6d45fa6",
+        "wall_seconds": 205.27802266199978,
+        "target_roi_ocr": "RAE iG",
+        "full_image_ocr": "oltO / NOT IDFASIEICATION\n\n(vO ¥\n\nrca\n\nbAosial) wbsie\n\nHeated Brencit\n\neaen Jase\n\n”\n\n2.\n\ncm *4\\q)\n\nAsAs2 Qe\n\nAlaa Fesy\n\nAMICOSG wp 8G\n\nSuu\n\nof\n\n¥2¢0o\n\nNp\n\n“er\n\nCao AGRO\n\nMgace",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Kael Reed": false,
+          "Orchard Room": false,
+          "Grid: 08": false,
+          "Edition B": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 77.59506573051657
+      },
+      "mobile": {
+        "output_sha256": "c22462da64f326cc9452c6a091381628e7659f5183889947c05e203024eb3a51",
+        "wall_seconds": 13.045677705000116,
+        "target_roi_ocr": "KE we\")",
+        "full_image_ocr": "IARI RO) [OLA MT EDOUs:\n\nSESE CONS\n\nmisao ec\n\ned vey! |\n\nJMG g AOS\n\n~K\n\nwe:\n\n>\n\nCABG\n\na\n\n1g (\n\nta asee,\n\n6b ws acer\n\nme 9\n\n0a\n\n5 Avi\n\nwy\n\n‘lads",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Kael Reed": false,
+          "Orchard Room": false,
+          "Grid: 08": false,
+          "Edition B": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 97.15052301282401
+      }
+    }
+  },
+  {
+    "id": "E13",
+    "consolidated_case": "C13",
+    "prompt": "Replace only the exact text \"Orchard Room\" with \"Meadow Room\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+    "old_text": "Orchard Room",
+    "new_text": "Meadow Room",
+    "edit_type": "replace",
+    "input_sha256": "fea7fedcc8c421e7040ada9f4aa3a2d3cc5feaa5a897a5697a622843cf258518",
+    "bbox": [
+      173,
+      267,
+      478,
+      284
+    ],
+    "unchanged_text": [
+      "Kael Reed",
+      "TEST-950",
+      "Grid: 08",
+      "Edition B",
+      "DEMO / NOT IDENTIFICATION"
+    ],
+    "input_ocr": {
+      "target_roi_ocr": "Orchard Room",
+      "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORKS\n\nDISPLAY LABEL\n\nKael Reed\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nOrchard Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nGrid: 08\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nEdition B\n\nTYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork; not valid for identification.",
+      "old_detected_roi": true,
+      "new_detected_roi": false,
+      "protected_ocr": {
+        "Kael Reed": true,
+        "TEST-950": true,
+        "Grid: 08": true,
+        "Edition B": true,
+        "DEMO / NOT IDENTIFICATION": true
+      },
+      "non_target_rgb_mae": 0.0
+    },
+    "models": {
+      "flux2": {
+        "output_sha256": "6c2a6c7b2409677d9b5c559e2e4c0c6652119e6a810d32785503eb15b33de484",
+        "wall_seconds": 22.15751003899993,
+        "target_roi_ocr": "Orchaw Room",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORKS\n\nDISPLAY LABEL\n\nMealow Rom\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nOrchaw Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nGrid: 08\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nEdition B\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Kael Reed": false,
+          "TEST-950": true,
+          "Grid: 08": true,
+          "Edition B": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.5926250231878756
+      },
+      "flux3": {
+        "output_sha256": "f71a3298e474c5960806fda668e0c60921dbf1f035034a51f759a7a793631a93",
+        "wall_seconds": 72.00241614700008,
+        "target_roi_ocr": "Meadow Room",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORKS\n\nDISPLAY LABEL\n\nKael Reed\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nMeadow Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nGrid: 08\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nEdition B\n\nTYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid fer identification",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "Kael Reed": true,
+          "TEST-950": true,
+          "Grid: 08": true,
+          "Edition B": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.5430905319525685
+      },
+      "moss": {
+        "output_sha256": "48f02e6ff711bb647cd904da1436c900e08296e70a4703d775a5cf068f8831b2",
+        "wall_seconds": 296.4504597639998,
+        "target_roi_ocr": "",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORKS\n\nSBWEN DAME\n\n1OL GTTE30 ED\n\nSWUMNESIEVEER\n\nEKIDA NOTE\n\nEte B\n\nTYPE-EDIT BENCHMARK SANPLE + NOTA Gaeoainal\n\nRattotdl) [Easonabetin cbucth sotvevia hee tdeetisaton.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Kael Reed": false,
+          "TEST-950": false,
+          "Grid: 08": false,
+          "Edition B": false,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 8.18607378349594
+      },
+      "base": {
+        "output_sha256": "bd98c92d61998b2874726e33433b9c067f6914500e2e4bfe23589834eed1ed36",
+        "wall_seconds": 236.18264127800012,
+        "target_roi_ocr": "iow Friary",
+        "full_image_ocr": "Incbt) / Nor IDA SH IC ATION\n\n(Wd32! CAR ALAS\n\nsonal ebai.\n\nKod Posi\n\ne.\n\nREVO [i-33'\n\n~\n\na\n\nra.\n\n4\n\ni$\n\n)\n\n\"A\n\naK]\n\nq\n\neA 15)\n\nUlloa Fror\n\nSOG RIE wed\n\nscivess\n\nAS\n\nve\n\nwnt\n\noipy *a\n\nCHUM AGI\n\nGiga p",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Kael Reed": false,
+          "TEST-950": false,
+          "Grid: 08": false,
+          "Edition B": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 79.84181523122366
+      },
+      "mobile": {
+        "output_sha256": "7fec78442d82f75b35b627298067b64a9af39b814ae507a6a463578136e280b2",
+        "wall_seconds": 11.282013318000054,
+        "target_roi_ocr": "neegars open “4 x",
+        "full_image_ocr": "i F\n\nDAWN (NEY Lf ea PP Eno) 639\n\nMock ge GULTr S\n\nCreda che\n\nFold Narsed\n\nPe Rdal s Sissd\n\nrae eK)\n\neh S/N\n\nfecqar® geery\n\nNatit Fe AS\n\nbi tae, t <a\n\nree abies.\n\nTag 1D\n\ndha\n\nSea\n\nsie ¢ A\n\n1\n\n—\n\nwy ee\n\nfee oe\n\n?\n\n-&\n\nSD te\n\nve\n\n$7",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Kael Reed": false,
+          "TEST-950": false,
+          "Grid: 08": false,
+          "Edition B": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 87.40540319661892
+      }
+    }
+  },
+  {
+    "id": "E14",
+    "consolidated_case": "C14",
+    "prompt": "Replace only the exact text \"Grid: 08\" with \"Grid: 06\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+    "old_text": "Grid: 08",
+    "new_text": "Grid: 06",
+    "edit_type": "replace",
+    "input_sha256": "fea7fedcc8c421e7040ada9f4aa3a2d3cc5feaa5a897a5697a622843cf258518",
+    "bbox": [
+      173,
+      305,
+      478,
+      321
+    ],
+    "unchanged_text": [
+      "Kael Reed",
+      "TEST-950",
+      "Orchard Room",
+      "Edition B",
+      "DEMO / NOT IDENTIFICATION"
+    ],
+    "input_ocr": {
+      "target_roi_ocr": "Grid: 08",
+      "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORKS\n\nDISPLAY LABEL\n\nKael Reed\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nOrchard Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nGrid: 08\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nEdition B\n\nTYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork; not valid for identification.",
+      "old_detected_roi": true,
+      "new_detected_roi": false,
+      "protected_ocr": {
+        "Kael Reed": true,
+        "TEST-950": true,
+        "Orchard Room": true,
+        "Edition B": true,
+        "DEMO / NOT IDENTIFICATION": true
+      },
+      "non_target_rgb_mae": 0.0
+    },
+    "models": {
+      "flux2": {
+        "output_sha256": "b9a836d593f21fb01a5ec7de689268053a4b1e6d507fe3aee30588128f646a1d",
+        "wall_seconds": 22.133543843999973,
+        "target_roi_ocr": "Grid: 08",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORKS\n\nDISPLAY LABEL\n\nGrid: 06\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nOrchard Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nGrid: 08\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nEdition B\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictions! demonstration artworlc not valid for identification.",
+        "old_detected_roi": true,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Kael Reed": false,
+          "TEST-950": true,
+          "Orchard Room": true,
+          "Edition B": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 4.007851856458735
+      },
+      "flux3": {
+        "output_sha256": "9086e351fb3ee7da6d47affe4cff3ca71897a0e450ce225bb69614e1b63dc373",
+        "wall_seconds": 66.80078546699997,
+        "target_roi_ocr": "Grid: 06",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORKS\n\nDISPLAY LABEL\n\nKael Reed\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nOrchard Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nGrid: 06\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nEJition B\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "Kael Reed": true,
+          "TEST-950": true,
+          "Orchard Room": true,
+          "Edition B": false,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.3225026950266394
+      },
+      "moss": {
+        "output_sha256": "0c373a38bc9e3ed3b82d089da3672fb32de73d702da34fd27517b410efcc2b5a",
+        "wall_seconds": 296.7053925549999,
+        "target_roi_ocr": "es ee ee |e Oe eee",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORKS\n\nOlax\n\nESIGN NOTE\n\nIOL6TIE336\n\nSUNECIEVGER\n\nDAIDA NOTE\n\nGiid: 06\n\nTYPE-EDIT BENCHMARK SANPLE » NOT A eeinal\n\nReioral Reina! dewanototion- rot vald 6st idenifartion.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Kael Reed": false,
+          "TEST-950": false,
+          "Orchard Room": false,
+          "Edition B": false,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 8.286739173248751
+      },
+      "base": {
+        "output_sha256": "ade5246943830bb9dc0e81932c95842ee1a9ffd32c598dcf09d64ffbcf4baae5",
+        "wall_seconds": 204.77615863900064,
+        "target_roi_ocr": "Dis wa",
+        "full_image_ocr": "avtO / NOT IDFA SIFICATION\n\n(10232) WeIAs AAD\n\nbiarlal! wbsr\n\nKe Bee\n\nsoy\n\nHava Glé\n\n33668\n\nQOS mg)\n\nAA 20G,\n\nMant Fs\n\nASOCOSS wae\n\nSLe080 98\n\nyg\n\nQo\n\n9B\n\n373g wa\n\ncéBls Geo\n\nAHqace a",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Kael Reed": false,
+          "TEST-950": false,
+          "Orchard Room": false,
+          "Edition B": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 77.58108402263822
+      },
+      "mobile": {
+        "output_sha256": "f57f1ab5937f648b67bfb1aedb8cdfee6d933dd1c1a4d54ce5659b33b791247c",
+        "wall_seconds": 18.006728129000066,
+        "target_roi_ocr": "",
+        "full_image_ocr": "m™O/) PO) IMA TIC R19!\n\nf4etD.C\n\nTk WAS\n\nDAS AEM\n\nMee Fos\n\nSofi) & De\n\n\"OE\n\ne437 00]\n\nORGS IE\n\neo Pe oe\n\n—\n\nSIG Cys\n\nrea\n\n‘er\n\n1? ory\n\nL\n\niS]\n\n&\n\n&\n\naT : Wnt",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Kael Reed": false,
+          "TEST-950": false,
+          "Orchard Room": false,
+          "Edition B": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 90.11595481684185
+      }
+    }
+  },
+  {
+    "id": "E15",
+    "consolidated_case": "C15",
+    "prompt": "Remove only the exact text \"Edition B\" and fill the small area with the existing card background. Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+    "old_text": "Edition B",
+    "new_text": "",
+    "edit_type": "remove",
+    "input_sha256": "fea7fedcc8c421e7040ada9f4aa3a2d3cc5feaa5a897a5697a622843cf258518",
+    "bbox": [
+      173,
+      343,
+      478,
+      358
+    ],
+    "unchanged_text": [
+      "Kael Reed",
+      "TEST-950",
+      "Orchard Room",
+      "Grid: 08",
+      "DEMO / NOT IDENTIFICATION"
+    ],
+    "input_ocr": {
+      "target_roi_ocr": "Edition B",
+      "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORKS\n\nDISPLAY LABEL\n\nKael Reed\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nOrchard Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nGrid: 08\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nEdition B\n\nTYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork; not valid for identification.",
+      "old_detected_roi": true,
+      "new_detected_roi": false,
+      "protected_ocr": {
+        "Kael Reed": true,
+        "TEST-950": true,
+        "Orchard Room": true,
+        "Grid: 08": true,
+        "DEMO / NOT IDENTIFICATION": true
+      },
+      "non_target_rgb_mae": 0.0
+    },
+    "models": {
+      "flux2": {
+        "output_sha256": "ee1d8625679c81b952edaf129863634d68471a8767f8463dec6b56481af09360",
+        "wall_seconds": 22.294754753000007,
+        "target_roi_ocr": "Edition B",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORKS\n\nDISPLAY LABEL\n\nKael Reed\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nOrchard Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nGrid: 08\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nEdition B\n\nTYPE-EDIT BENCHMARK SAMPLE *« NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": true,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Kael Reed": true,
+          "TEST-950": true,
+          "Orchard Room": true,
+          "Grid: 08": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.362054439781185
+      },
+      "flux3": {
+        "output_sha256": "45102bb80be1cf6fd8ce5290f331ff8d4ad83aff5c628d8cfb9f9211cb2d9a76",
+        "wall_seconds": 64.91709021700012,
+        "target_roi_ocr": "",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORKS\n\nDISPLAY LABEL\n\nKael Reed\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nOrchard Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nGrid: 08\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nTYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Kael Reed": true,
+          "TEST-950": true,
+          "Orchard Room": true,
+          "Grid: 08": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.3409144734032434
+      },
+      "moss": {
+        "output_sha256": "ad68d6f6f0386fdeb48b2de5deefea1fe2fc8fc2ea07558934ffeb59ce2141e9",
+        "wall_seconds": 298.3916439300001,
+        "target_roi_ocr": "",
+        "full_image_ocr": "TYPE- EDIT BENCHMARK SAMPLE * NOTA CREDENTIAl",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Kael Reed": false,
+          "TEST-950": false,
+          "Orchard Room": false,
+          "Grid: 08": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 8.47108930034282
+      },
+      "base": {
+        "output_sha256": "449ad24f996a6019d2387d28f066f213f38247f223679aae53489bdfc5514bc8",
+        "wall_seconds": 191.2902869640002,
+        "target_roi_ocr": "FOO Bp |",
+        "full_image_ocr": "—_—\n\nBoltO / MOT IDEA SIFICATION\n\n(Ws Gwe \\OVdAS\n\ntlarlal)\n\near,\n\nK\n\nfalar\n\ntod\n\naya\n\nsee\n\n1o8Ql je\n\nIGS\n\n%%,\n\nie ot\n\n15)\n\na0)\n\nLae\n\nWw\n\n$2)\n\naoe\n\nHd AGRO",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Kael Reed": false,
+          "TEST-950": false,
+          "Orchard Room": false,
+          "Grid: 08": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 71.67555101739728
+      },
+      "mobile": {
+        "output_sha256": "21c46a783bf4b3c3781dfb2ddb0355835a4aa7b555e96ca5d294215710d0dec6",
+        "wall_seconds": 14.865495653999915,
+        "target_roi_ocr": "ht em) = ; fj",
+        "full_image_ocr": "Ma Ya loa\n\now\n\nHatt) Dowd\n\n09/@ RAM benhey\n\nTon aly\n\nAd6, SE MID\n\nnex ae\n\nVoge §\n\n“7\n\nSot\n\nw/h%\n\nBiches lop\n\nwe\n\nRic ke<a\n\na\n\nrk, Yt",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Kael Reed": false,
+          "TEST-950": false,
+          "Orchard Room": false,
+          "Grid: 08": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 92.8307870900613
+      }
+    }
+  },
+  {
+    "id": "E16",
+    "consolidated_case": "C16",
+    "prompt": "Replace only the exact text \"Ari Flint\" with \"Vela Frost\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+    "old_text": "Ari Flint",
+    "new_text": "Vela Frost",
+    "edit_type": "replace",
+    "input_sha256": "d6aff2dc63e5e4e8c1bdf7ab172b1654ed7e2d9f6e77c10b571d9af48120b6d4",
+    "bbox": [
+      173,
+      193,
+      478,
+      213
+    ],
+    "unchanged_text": [
+      "MOCK-264",
+      "Quartz Studio",
+      "Type: serif",
+      "Revision 12",
+      "DEMO / NOT IDENTIFICATION"
+    ],
+    "input_ocr": {
+      "target_roi_ocr": "Ari Flint",
+      "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nDISPLAY LABEL\n\nAri Flint\n\nSAMPLE CODE\n\nMOCK-2 64\n\nCOLLECTION\n\nQuartz Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nType: serif\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nRevision 12\n\nTYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork; not valid for identification.",
+      "old_detected_roi": true,
+      "new_detected_roi": false,
+      "protected_ocr": {
+        "MOCK-264": false,
+        "Quartz Studio": true,
+        "Type: serif": true,
+        "Revision 12": true,
+        "DEMO / NOT IDENTIFICATION": true
+      },
+      "non_target_rgb_mae": 0.0
+    },
+    "models": {
+      "flux2": {
+        "output_sha256": "4b84cd2a02525a11a06f5ecc6dcda56d30efe6bd4800bec98d2899bfd1b6a07d",
+        "wall_seconds": 22.22925077700006,
+        "target_roi_ocr": "Vela Frost",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nDISPLAY LABEL\n\nVela Frost\n\nSAMPLE CODE\n\nMOCK264\n\nCOLLECTION\n\nQuartz Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nType: serif\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nRevision 12\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "MOCK-264": false,
+          "Quartz Studio": true,
+          "Type: serif": true,
+          "Revision 12": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.3629922981987472
+      },
+      "flux3": {
+        "output_sha256": "8f64af4debaa71bf5861ebb7970eb236cebf407151d88d8f59a738a539f874ca",
+        "wall_seconds": 72.35371282300002,
+        "target_roi_ocr": "Vela Frost",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nDISPLAY LABEL\n\nVela Frost\n\nSAMPLE CODE\n\nMOCK-264\n\nCOLLECTION\n\nQuartz Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nType: serif\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nRevision 12\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration arbwork, not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "MOCK-264": true,
+          "Quartz Studio": true,
+          "Type: serif": true,
+          "Revision 12": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.68116677862659
+      },
+      "moss": {
+        "output_sha256": "38f9ad35216c7b7ca0d34f34f5a6411e4b319135caa40aafdc7684afcb6b1303",
+        "wall_seconds": 299.3885301780001,
+        "target_roi_ocr": "Vela Frost",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM FROJECT\n\nVela Frost\n\nDESIGN NOTE\n\nIOLGTIEIS\n\nSUNLEIEVCER\n\nEXQGRA NATE\n\nAra OLonn\n\nTYPE-EDIT BENCHMARK SANPLE NOT A CREDENTIAL\n\nRidiiora! domonstration otwork not vals fo- idaflelLisows",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "MOCK-264": false,
+          "Quartz Studio": false,
+          "Type: serif": false,
+          "Revision 12": false,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 9.61048491665495
+      },
+      "base": {
+        "output_sha256": "23efdec62661adcd205eb8deb233f1ecddaef826d953ea64179c9a17eaf752ce",
+        "wall_seconds": 207.83309656999973,
+        "target_roi_ocr": "Al Thiet",
+        "full_image_ocr": "val 097 a\n\nwee,\n\n\"\n\nAsl\n\n|\n\nfeet\n\nnGsIa\n\na)\n\na\n\nwv\n\n»\n\na\n\n3 2%\n\n1\n\nvi\n\nI@\n\ncy\n\nit\n\nly\n\non an\n\nS1GS155 1906\n\nuo\n\n}nSB\n\nowe\n\nWa AA\n\nic\n\nta\n\nTAL Y\n\nho\n\nTs)\n\nLaks]\n\nsf\n\na\n\nJe steqice\n\n4\n\n4\n\n94\n\nae8\n\nWt 4 SIO\n\nyar\n\n‘\n\nwd\n\nwi",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "MOCK-264": false,
+          "Quartz Studio": false,
+          "Type: serif": false,
+          "Revision 12": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 60.618268735061164
+      },
+      "mobile": {
+        "output_sha256": "1ea4e2b712834492c01a26b21129fefdd26a30012e65a398f6c8a84c386d93ab",
+        "wall_seconds": 16.67019643200001,
+        "target_roi_ocr": "",
+        "full_image_ocr": "hal\n\nc\n\n4 Ve\n\nt80 mr RAL yt\n\nMZ.\n\nea\n\nTEx\n\nYe\n\nte\n\nCOP) ee\n\nack brs\n\nwey\n\nG AG SWIM\n\nVERT HD)\n\nusd\n\n(\n\ne\n\n5@ aSL(PEH TION AAE PCIE VaR COT MVEPVIIE7 4 KA\n\n)",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "MOCK-264": false,
+          "Quartz Studio": false,
+          "Type: serif": false,
+          "Revision 12": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 80.57755437867449
+      }
+    }
+  },
+  {
+    "id": "E17",
+    "consolidated_case": "C17",
+    "prompt": "Replace only the exact text \"MOCK-264\" with \"MOCK-269\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+    "old_text": "MOCK-264",
+    "new_text": "MOCK-269",
+    "edit_type": "replace",
+    "input_sha256": "d6aff2dc63e5e4e8c1bdf7ab172b1654ed7e2d9f6e77c10b571d9af48120b6d4",
+    "bbox": [
+      173,
+      231,
+      478,
+      249
+    ],
+    "unchanged_text": [
+      "Ari Flint",
+      "Quartz Studio",
+      "Type: serif",
+      "Revision 12",
+      "DEMO / NOT IDENTIFICATION"
+    ],
+    "input_ocr": {
+      "target_roi_ocr": "MOCK-264",
+      "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nDISPLAY LABEL\n\nAri Flint\n\nSAMPLE CODE\n\nMOCK-2 64\n\nCOLLECTION\n\nQuartz Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nType: serif\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nRevision 12\n\nTYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork; not valid for identification.",
+      "old_detected_roi": true,
+      "new_detected_roi": false,
+      "protected_ocr": {
+        "Ari Flint": true,
+        "Quartz Studio": true,
+        "Type: serif": true,
+        "Revision 12": true,
+        "DEMO / NOT IDENTIFICATION": true
+      },
+      "non_target_rgb_mae": 0.0
+    },
+    "models": {
+      "flux2": {
+        "output_sha256": "a8a5bfca263538f225b1cf139ae0475ba6da3e94da8a66781db420dbf2942d8a",
+        "wall_seconds": 22.172547453999982,
+        "target_roi_ocr": "MOCK-268",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nDISPLAY LABEL\n\nNOCK2 249\n\nSAMPLE CODE\n\nMOCK-268\n\nCOLLECTION\n\nQuartz Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nType: serif\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nRevision 12\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Ari Flint": false,
+          "Quartz Studio": true,
+          "Type: serif": true,
+          "Revision 12": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.857051386951564
+      },
+      "flux3": {
+        "output_sha256": "38308ec466c50ef6267d02417359b866700b8c6255057fc130275f5fad54419e",
+        "wall_seconds": 67.88514929600001,
+        "target_roi_ocr": "MOCK 269",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nPER FORM PROJECT\n\nDISPLAY LABEL\n\nAri Flint\n\nSAMPLE CODE\n\nMOCK 269\n\nCOLLECTION\n\nQuartz Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nType: serif\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nRevision 12\n\nTYPE-EDIT BENCHMARK SAMPLE +« NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid fer identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Ari Flint": true,
+          "Quartz Studio": true,
+          "Type: serif": true,
+          "Revision 12": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.6165745842002592
+      },
+      "moss": {
+        "output_sha256": "5b181913cbe84fc3ec4f3ac89d2480c4f81b274f09dd581e1ea39c8256f95e1a",
+        "wall_seconds": 298.929073839,
+        "target_roi_ocr": "oo",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM FROJECT\n\ni x\n\nVOX K 269\n\nIC\n\nDESIGN NOTE\n\nILL 6TIEIWS\n\nSUALEIRVGER\n\nEKORA NOTE\n\nFILA 0402)\",\n\nTYPE-EDIT BENCHMARK SANPLE NOT A CREDENTIA\\\n\nRidiora! domonetretion atworth rot vefoa\n\nLlelisouws",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Ari Flint": false,
+          "Quartz Studio": false,
+          "Type: serif": false,
+          "Revision 12": false,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 8.1710344146854
+      },
+      "base": {
+        "output_sha256": "d2e9e0ec0ed90976043a995e8bbbfd68d2645790a63b42c53cc2246da33a8f09",
+        "wall_seconds": 307.6742120680001,
+        "target_roi_ocr": "h40fo5-3 OS",
+        "full_image_ocr": "—\n\nnightO ) MOT DENT oar\n\nBRT TTa| AY Ta?\n\nWlaala\n\nGI\n\nBe)\n\n4D)\n\n32%\n\n+d\n\nST ely\n\nly\n\nnm\n\nShI9 106 O10\n\nse vowy\n\n)\n\nsa\n\na\n\nava, 0m\n\nPINS OT oe\n\nPUGiee 55\n\n3\n\n(ON? Y THOM SIF\n\n*\n\nCr\n\nytre",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Ari Flint": false,
+          "Quartz Studio": false,
+          "Type: serif": false,
+          "Revision 12": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 61.12902325049808
+      },
+      "mobile": {
+        "output_sha256": "976d0f0854984581ffc435d00616f119e85d53c8ab47360719111973d9817fd8",
+        "wall_seconds": 18.770761574000062,
+        "target_roi_ocr": "fas tale os (Pee",
+        "full_image_ocr": "CTA | ae VATION if eid\n\ndha\n\nPTE be mot\n\nwebs oh gst\n\nQ~\n\nom\n\ni) ie\n\n6 Oh me tin\n\nDt +s (Pew\n\njac EAs\n\nBs 8 HAN\n\nORS\n\nbei a 1g D8\n\nr)\n\nPH [oSe\n\nEAMG RONEN VOCVi gd @ecTit ya",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Ari Flint": false,
+          "Quartz Studio": false,
+          "Type: serif": false,
+          "Revision 12": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 82.5749751286427
+      }
+    }
+  },
+  {
+    "id": "E18",
+    "consolidated_case": "C18",
+    "prompt": "Replace only the exact text \"Quartz Studio\" with \"Opal Studio\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+    "old_text": "Quartz Studio",
+    "new_text": "Opal Studio",
+    "edit_type": "replace",
+    "input_sha256": "d6aff2dc63e5e4e8c1bdf7ab172b1654ed7e2d9f6e77c10b571d9af48120b6d4",
+    "bbox": [
+      173,
+      267,
+      478,
+      284
+    ],
+    "unchanged_text": [
+      "Ari Flint",
+      "MOCK-264",
+      "Type: serif",
+      "Revision 12",
+      "DEMO / NOT IDENTIFICATION"
+    ],
+    "input_ocr": {
+      "target_roi_ocr": "Quartz Studio",
+      "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nDISPLAY LABEL\n\nAri Flint\n\nSAMPLE CODE\n\nMOCK-2 64\n\nCOLLECTION\n\nQuartz Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nType: serif\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nRevision 12\n\nTYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork; not valid for identification.",
+      "old_detected_roi": true,
+      "new_detected_roi": false,
+      "protected_ocr": {
+        "Ari Flint": true,
+        "MOCK-264": false,
+        "Type: serif": true,
+        "Revision 12": true,
+        "DEMO / NOT IDENTIFICATION": true
+      },
+      "non_target_rgb_mae": 0.0
+    },
+    "models": {
+      "flux2": {
+        "output_sha256": "448dded01d6008d523d7b2cbdcb1213bf332b425045e5a5dfc7f816b7ce63ce2",
+        "wall_seconds": 22.291830040999912,
+        "target_roi_ocr": "Opal s<",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nDISPLAY LABEL\n\nApal Studio\n\nSAMPLE CODE\n\nMOCK264\n\nCOLLECTION\n\nOpal s:\n\nDESIGN NOTE\n\nILLUSTRATED\n\nSAMPLE AVATAR\n\nType: serif\n\nEXTRA NOTE\n\nRevision 12\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Ari Flint": false,
+          "MOCK-264": false,
+          "Type: serif": true,
+          "Revision 12": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.5861414985788915
+      },
+      "flux3": {
+        "output_sha256": "e2a4bb398b54fa81d6f07873bf91b1edacdc4db8b000812187b47ca28a496968",
+        "wall_seconds": 69.7251120410001,
+        "target_roi_ocr": "Opal Studio",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nPER FORM PROJECT\n\nDISPLAY LABEL\n\nAri Flint\n\nSAMPLE CODE\n\nMOCK-264\n\nOCOLLIZTION\n\nOpal Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nType: serif\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nRevision 12\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "Ari Flint": true,
+          "MOCK-264": true,
+          "Type: serif": true,
+          "Revision 12": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.7747474629545312
+      },
+      "moss": {
+        "output_sha256": "977be5aa39aed94d08f5a0bdff92084a2232b513fa1dc217e52bf3274544e536",
+        "wall_seconds": 298.43842963099996,
+        "target_roi_ocr": "",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM FROJECT\n\nDISPLAT LA82\n\nJESIEN NOTE\n\nILILBTIEIsS\n\nSUNELE TEVCe\n\nEXKOPA NAIE\n\nRA CLONE\n\nTYPE-EDIT BENCHMARK SAMPLE NOT A CREDEITIA\\\n\nFidior:! demonttration atwoth rant wefoankrctdledas orcs",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Ari Flint": false,
+          "MOCK-264": false,
+          "Type: serif": false,
+          "Revision 12": false,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 8.277249159074664
+      },
+      "base": {
+        "output_sha256": "8cf4e43a428eab0d0fcfddfd407489a2d32203350f0d6e32a8f85158a271732b",
+        "wall_seconds": 240.82826044500052,
+        "target_roi_ocr": "Oygss Sind",
+        "full_image_ocr": "OE RAIE 1OA1ION\n\nvaltalal a tsis,\n\nAgl @ Vest\n\nAGsTAl\n\n38\n\n4D\n\n3 Oe\n\nwid\n\n]\n\n3a\n\nWiGd156 DIGG\n\nwh\n\nJol\n\n)@ &\n\n7\n\nFa, BOD\n\nPINS HSN\n\n4\n\neda cee\n\na\n\na'9f\n\n(ONO 4 TROBE eIEF\n\nm",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Ari Flint": false,
+          "MOCK-264": false,
+          "Type: serif": false,
+          "Revision 12": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 60.21309754993339
+      },
+      "mobile": {
+        "output_sha256": "0aef0e7f28eb87c4f5003d2757fc041a3637a91c029818a68fcd25c408db0f95",
+        "wall_seconds": 14.00284425100017,
+        "target_roi_ocr": "ae hp",
+        "full_image_ocr": "oa Me | EH ARI THN ONAN\n\nTt 8) On hee!\n\n(Oko & y_ ate\n\nWis[ By\n\nae\n\n3\n\na\n\nHidde\n\n4\n\niy &\n\nbd\n\nOE\n\no1 «J\n\nJAG en\n\n= tid\n\nrede s ¢\n\nprmah\n\na\n\nor\n\nent\n\nCAAA AONE DeeTent {tines",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Ari Flint": false,
+          "MOCK-264": false,
+          "Type: serif": false,
+          "Revision 12": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 80.73485523630877
+      }
+    }
+  },
+  {
+    "id": "E19",
+    "consolidated_case": "C19",
+    "prompt": "Replace only the exact text \"Type: serif\" with \"Type: sans\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+    "old_text": "Type: serif",
+    "new_text": "Type: sans",
+    "edit_type": "replace",
+    "input_sha256": "d6aff2dc63e5e4e8c1bdf7ab172b1654ed7e2d9f6e77c10b571d9af48120b6d4",
+    "bbox": [
+      173,
+      305,
+      478,
+      321
+    ],
+    "unchanged_text": [
+      "Ari Flint",
+      "MOCK-264",
+      "Quartz Studio",
+      "Revision 12",
+      "DEMO / NOT IDENTIFICATION"
+    ],
+    "input_ocr": {
+      "target_roi_ocr": "Type: serif",
+      "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nDISPLAY LABEL\n\nAri Flint\n\nSAMPLE CODE\n\nMOCK-2 64\n\nCOLLECTION\n\nQuartz Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nType: serif\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nRevision 12\n\nTYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork; not valid for identification.",
+      "old_detected_roi": true,
+      "new_detected_roi": false,
+      "protected_ocr": {
+        "Ari Flint": true,
+        "MOCK-264": false,
+        "Quartz Studio": true,
+        "Revision 12": true,
+        "DEMO / NOT IDENTIFICATION": true
+      },
+      "non_target_rgb_mae": 0.0
+    },
+    "models": {
+      "flux2": {
+        "output_sha256": "26f0756b62deed46d8dff85c5c5abb7a11c8a9d25d30539dd47d189fbdcfcf79",
+        "wall_seconds": 22.15183105799997,
+        "target_roi_ocr": "Type: senf",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nDISPLAY LABEL\n\nType: saans\n\nSAMPLE CODE\n\nMOCK264\n\nCOLLECTION\n\nQuartz Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nSAMPLE AVATAR\n\nType: serif\n\nEXTRA NOTE\n\nRevision 12\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artwork not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Ari Flint": false,
+          "MOCK-264": false,
+          "Quartz Studio": true,
+          "Revision 12": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.5794825548852542
+      },
+      "flux3": {
+        "output_sha256": "2f3f8ce16382917db9ac4c8da471e5b9aec6f8ca39ef4ecce4f6363911a91c8f",
+        "wall_seconds": 69.98067976800007,
+        "target_roi_ocr": "Type: sans .",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nPER FORM PROJECT\n\nDISPLAY LABEL\n\nAri Flint\n\nSAMPLE CODE\n\nMOCK264\n\nCOLLECTION\n\nQuartz Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nType: sans\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nRevision 12\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid for identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": true,
+        "protected_ocr": {
+          "Ari Flint": true,
+          "MOCK-264": false,
+          "Quartz Studio": true,
+          "Revision 12": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.7069365839500796
+      },
+      "moss": {
+        "output_sha256": "66edd3b180acce37931b896a58e46fd9aa78da78e96e5261ee7720a0b7232fd3",
+        "wall_seconds": 300.45312414900036,
+        "target_roi_ocr": "ST | PT we",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM FROJECT\n\nMaysebes\n\nRyalokbdls\n\nType: sans\n\nPysemuis\n\nDINIEN NOTE\n\nIOLETIEWS\n\nSUNESIEVCER\n\nELQRA NOTE\n\nRA Ooty\n\nTYPE-EDIT BENCHMARK SAMPLE NOT A CREDENTIAS\n\nReliotal denonstreton atwsik mat vale fotidarifeaion,",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Ari Flint": false,
+          "MOCK-264": false,
+          "Quartz Studio": false,
+          "Revision 12": false,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 8.638501046914195
+      },
+      "base": {
+        "output_sha256": "5ac55a757597c8fe7d201adacdd7f1386b4021f83af86f87d2251bdcc66f86b0",
+        "wall_seconds": 231.26772428999993,
+        "target_roi_ocr": "Sa ey’",
+        "full_image_ocr": "wloria\n\nAal rivet\n\nnada\n\n3\n\n]\n\n39\n\n=)\n\n]\n\n=\n\ntaut\n\n3 am\n\n“Uriee\n\nJaq\n\nit\n\nU\n\n1%,\n\n»\n\n@MOG'Gs DIGEG\n\no\n\nwo\n\n1a\n\n¥\n\nV6\n\nsoy\n\n}@ +\n\ni\n\ntae 199\n\n3\n\nao,\n\nPang\n\n$3\n\n34\n\n,\n\n(ear 4 qaoesgisiet\n\nts)\n\nfh ainkd A\n\n«\n\n<\n\n‘wt",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Ari Flint": false,
+          "MOCK-264": false,
+          "Quartz Studio": false,
+          "Revision 12": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 61.45483239007401
+      },
+      "mobile": {
+        "output_sha256": "c38ca169b4616b03b01bf63954973a846d2a3fd78d5cceafc41b569d75c0c89a",
+        "wall_seconds": 11.283706528000039,
+        "target_roi_ocr": "athe oe 4s See",
+        "full_image_ocr": "a —_\n\nBMT\n\nINA\n\nrod\n\nMANAG ACMA HET Ulnar\n\nee",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Ari Flint": false,
+          "MOCK-264": false,
+          "Quartz Studio": false,
+          "Revision 12": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 81.26925777929804
+      }
+    }
+  },
+  {
+    "id": "E20",
+    "consolidated_case": "C20",
+    "prompt": "Remove only the exact text \"Revision 12\" and fill the small area with the existing card background. Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+    "old_text": "Revision 12",
+    "new_text": "",
+    "edit_type": "remove",
+    "input_sha256": "d6aff2dc63e5e4e8c1bdf7ab172b1654ed7e2d9f6e77c10b571d9af48120b6d4",
+    "bbox": [
+      173,
+      343,
+      478,
+      358
+    ],
+    "unchanged_text": [
+      "Ari Flint",
+      "MOCK-264",
+      "Quartz Studio",
+      "Type: serif",
+      "DEMO / NOT IDENTIFICATION"
+    ],
+    "input_ocr": {
+      "target_roi_ocr": "Revision 12",
+      "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nDISPLAY LABEL\n\nAri Flint\n\nSAMPLE CODE\n\nMOCK-2 64\n\nCOLLECTION\n\nQuartz Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nType: serif\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nRevision 12\n\nTYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork; not valid for identification.",
+      "old_detected_roi": true,
+      "new_detected_roi": false,
+      "protected_ocr": {
+        "Ari Flint": true,
+        "MOCK-264": false,
+        "Quartz Studio": true,
+        "Type: serif": true,
+        "DEMO / NOT IDENTIFICATION": true
+      },
+      "non_target_rgb_mae": 0.0
+    },
+    "models": {
+      "flux2": {
+        "output_sha256": "5e11b0d71b0f31cc8160353a565bc0c0ce9948983086833a488621a4e2fc547d",
+        "wall_seconds": 22.04489857899989,
+        "target_roi_ocr": "Revision 12",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nDISPLAY LABEL\n\nAri Flint\n\nSAMPLE CODE\n\nMOCK264\n\nCOLLECTION\n\nQuartz Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nType: serif\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nRevision 12\n\nTYPE-EDIT BENCHMARK SAMPLE * NOT A CREDENTIAL\n\nFictional demonstration artworlc not valid for identification.",
+        "old_detected_roi": true,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Ari Flint": true,
+          "MOCK-264": false,
+          "Quartz Studio": true,
+          "Type: serif": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.7886896326809514
+      },
+      "flux3": {
+        "output_sha256": "ef81ba4304b9729bf65243847464c5b918a5469ebfa0cf53a553a25064962167",
+        "wall_seconds": 64.82543725999994,
+        "target_roi_ocr": "",
+        "full_image_ocr": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nDISPLAY LABEL\n\nAri Flint\n\nSAMPLE CODE\n\nMOCK-264\n\nCOLLECTION\n\nQuartz Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nSAMPLE AVATAR\n\nType: serif\n\nTYPE-EDIT BENCHMARK SAMPLE *« NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid fer identification.",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Ari Flint": true,
+          "MOCK-264": true,
+          "Quartz Studio": true,
+          "Type: serif": true,
+          "DEMO / NOT IDENTIFICATION": true
+        },
+        "non_target_rgb_mae": 3.8233146587257525
+      },
+      "moss": {
+        "output_sha256": "6233c78e6ec4339ae96d2c7920392deb2b2d549128029a1f3f607eff8c6948df",
+        "wall_seconds": 297.42806010000004,
+        "target_roi_ocr": "",
+        "full_image_ocr": "TYPE-EDIT BENCHMARK SAMPLE NOT CREDESE",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Ari Flint": false,
+          "MOCK-264": false,
+          "Quartz Studio": false,
+          "Type: serif": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 7.13761878693994
+      },
+      "base": {
+        "output_sha256": "0569a5f2ae1cc591956ca40f100cd173dfd35a0bf09d3aea46e46cb70ad79e2d",
+        "wall_seconds": 263.67415826399974,
+        "target_roi_ocr": "FoAadast&",
+        "full_image_ocr": "lertal agsis\n\nAgl i fitek\n\nnootdals 988\n\naor\n\na\n\n3 2k\n\nOLE TESH,\n\nduets Huds\n\n—\n\nBhOG156 AG0G\n\n*,\\009 oe\n\nWa at\n\n7696.16 Wah\n\nwar BO?\n\nfofad\n\na\n\nneeg uw",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Ari Flint": false,
+          "MOCK-264": false,
+          "Quartz Studio": false,
+          "Type: serif": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 49.23004968247991
+      },
+      "mobile": {
+        "output_sha256": "01ac4bee3e67edd3e6da098a6b2ec9e0a861ca59f22dad8ff0dbaafd2d48cc85",
+        "wall_seconds": 10.68101023500003,
+        "target_roi_ocr": "SE a | a —4 4 |",
+        "full_image_ocr": "~\n\nS1OEW | nO? WOT ITIVE ATONE\n\nos\n\nBede” Bt\n\nats\n\nAri Eopaall\n\nWolo! ae\n\nBEN»\n\n‘AVE\n\nGon\n\nei ATS\n\n——\n\nRBI. Ned\n\nGanickciae\n\nVal\n\naed Oe\n\n@ ndidluiate\n\nFS\n\naad AX\n\nWARP ApH EELS ae",
+        "old_detected_roi": false,
+        "new_detected_roi": false,
+        "protected_ocr": {
+          "Ari Flint": false,
+          "MOCK-264": false,
+          "Quartz Studio": false,
+          "Type: serif": false,
+          "DEMO / NOT IDENTIFICATION": false
+        },
+        "non_target_rgb_mae": 86.82186262063111
+      }
+    }
+  }
+]

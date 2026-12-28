@@ -1,0 +1,40 @@
+{
+  "id": "T30",
+  "task": "text_to_image",
+  "prompt": "A watercolor illustration of a peaceful Japanese garden with a red bridge, koi pond and cherry blossoms",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "extension": "new_text_only_case",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "model_revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-4B",
+    "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+    "precision_path": "unquantized torch.float16 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": 1.0,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 25.994169005000003,
+  "wall_seconds_including_reference_prep_and_save": 26.558829864000018,
+  "output": "outputs/T30.png",
+  "output_sha256": "4da1f13bd88b73e29e42c40c390eca6ebcc7aca2e23d5f0a7dd981813979697b",
+  "output_bytes": 2028078,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8383382016,
+  "peak_cuda_reserved_bytes": 9076473856,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 63.80912276460173,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

@@ -1,0 +1,70 @@
+{
+  "id": "E06",
+  "prompt": "Replace only the exact text \"Oren Pike\" with \"Tavi West\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/E06.png",
+  "old_text": "Oren Pike",
+  "new_text": "Tavi West",
+  "unchanged_text": [
+    "SAMPLE-418",
+    "Maple Annex",
+    "Panel: left",
+    "Draft 07",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    193,
+    478,
+    213
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "fd356a79c44eac7ca641245fcdf1618ec082c50343a25d9afe438ba48103312c",
+  "expected": "expected/E06.png",
+  "expected_sha256": "4907ac384bd7e42eb58eb2c2b75f25b22b51641e43545340f2b754f8b41f46e0",
+  "text_size_px": 15,
+  "edit_type": "replace",
+  "variant": "base",
+  "repo": "carlofkl/DreamLite-base",
+  "revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+  "seed": 42,
+  "steps": 28,
+  "guidance_scale": 3.5,
+  "image_guidance_scale": 1.5,
+  "sampler": "FlowMatchEulerDiscreteScheduler",
+  "dtype": "BF16 official unquantized CPU weights",
+  "hardware": "Dot CPU, no GPU",
+  "threads": 8,
+  "torch_version": "2.8.0+cpu",
+  "transformers_version": "4.57.3",
+  "diffusers_version": "0.39.0",
+  "model_load_seconds": 4.335542492000059,
+  "status": "generated",
+  "inference_seconds": 228.12490333899996,
+  "output_sha256": "90f46a4f4aedb3593bc65d7fed75f8b20e1c96c720a22664a7b0c5e742856d4b",
+  "output_mode": "RGB",
+  "per_case_wall_seconds_excluding_shared_model_load": 228.16862416999993,
+  "process_peak_rss_kib": 6333360,
+  "ocr": {
+    "input": {
+      "target_roi_raw": "Oren Pike",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nc\n\nMOSAIC TYPE\n\nUDIO\n\nDISPLAY LABEL\n\nOren Pike\n\nSAMPLE CODE\n\nSAMPLE-418\n\nCOLLECTION\n\nMaple Annex\n\nDESIGN NOTE\n\nILLUSTRATED.\n\nPanel: left\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nDraft 07\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+    },
+    "output": {
+      "target_roi_raw": "faréel PS",
+      "full_raw": "ioloa’ al oats\n\ng\n\n=~\n\nArce Fig\n\nast,\n\n¢s3q\n\nre\n\nBe\n\n136\n\nrapsevanre\n\nUnyiy Biotest\n\n‘SbeKsan ap ot\n\nJe vasa\n\ntt\n\nws\n\net ase\n\nRe\n\n‘"
+    },
+    "status": "complete",
+    "method": "OCR diagnostic only",
+    "target_old_detected": false,
+    "target_new_detected": false,
+    "target_removal_diagnostic": null,
+    "unchanged_text_detected": {
+      "SAMPLE-418": false,
+      "Maple Annex": false,
+      "Panel: left": false,
+      "Draft 07": false,
+      "DEMO / NOT IDENTIFICATION": false
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "T38",
+  "task": "text_to_image",
+  "prompt": "A stylish sneaker in navy blue and white on a neutral gray studio backdrop",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "extension": "new_text_only_case",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "model_revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-4B",
+    "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+    "precision_path": "unquantized torch.float16 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": 1.0,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 25.724979686000097,
+  "wall_seconds_including_reference_prep_and_save": 26.338608275000297,
+  "output": "outputs/T38.png",
+  "output_sha256": "9e9bec29b9d2bc2213450d010c9ba25ff4d224bf276fb4e901888b4169204327",
+  "output_bytes": 1033330,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8383382016,
+  "peak_cuda_reserved_bytes": 9076473856,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 50.610989478612986,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

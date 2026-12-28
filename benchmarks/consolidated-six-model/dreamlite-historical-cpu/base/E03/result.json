@@ -1,0 +1,70 @@
+{
+  "id": "E03",
+  "prompt": "Replace only the exact text \"Cedar Gallery\" with \"Dune Gallery\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/E03.png",
+  "old_text": "Cedar Gallery",
+  "new_text": "Dune Gallery",
+  "unchanged_text": [
+    "Nilan Cove",
+    "DEMO-072",
+    "Ink: blue",
+    "Version 3.1",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    267,
+    478,
+    284
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "022988bbfa0d536b8fc16f03228c72430d828b7c00cd4b62b2332a7fd4d79d01",
+  "expected": "expected/E03.png",
+  "expected_sha256": "aeac537127c7b92961bf8e3717b82bda43bd6da1979aac09dbcbd1bc5b6805fc",
+  "text_size_px": 12,
+  "edit_type": "replace",
+  "variant": "base",
+  "repo": "carlofkl/DreamLite-base",
+  "revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+  "seed": 42,
+  "steps": 28,
+  "guidance_scale": 3.5,
+  "image_guidance_scale": 1.5,
+  "sampler": "FlowMatchEulerDiscreteScheduler",
+  "dtype": "BF16 official unquantized CPU weights",
+  "hardware": "Dot CPU, no GPU",
+  "threads": 8,
+  "torch_version": "2.8.0+cpu",
+  "transformers_version": "4.57.3",
+  "diffusers_version": "0.39.0",
+  "model_load_seconds": 4.335542492000059,
+  "status": "generated",
+  "inference_seconds": 238.75877007099984,
+  "output_sha256": "fe66380fa5b4fc568d88992b5ef44809fe63c7e9bafabdba13caffcb1e2ebc71",
+  "output_mode": "RGB",
+  "per_case_wall_seconds_excluding_shared_model_load": 238.807464709,
+  "process_peak_rss_kib": 6166360,
+  "ocr": {
+    "input": {
+      "target_roi_raw": "Cedar Gallery",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB.\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\nCedar Gallery\n\nDESIGN NOTE\n\nILLUSTRATED.\n\nInk: blue\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nVersion 2.1\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+    },
+    "output": {
+      "target_roi_raw": "Lye Fate",
+      "full_raw": "NOT IOEATIFICANON\n\nmaa\n\nsu\n\nwas O\n\nTia\n\nlies @ pa =\n\nAon (aL\n\nTate"
+    },
+    "status": "complete",
+    "method": "OCR diagnostic only",
+    "target_old_detected": false,
+    "target_new_detected": false,
+    "target_removal_diagnostic": null,
+    "unchanged_text_detected": {
+      "Nilan Cove": false,
+      "DEMO-072": false,
+      "Ink: blue": false,
+      "Version 3.1": false,
+      "DEMO / NOT IDENTIFICATION": false
+    }
+  }
+}

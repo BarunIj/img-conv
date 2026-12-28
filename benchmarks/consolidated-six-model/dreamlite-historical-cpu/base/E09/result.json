@@ -1,0 +1,70 @@
+{
+  "id": "E09",
+  "prompt": "Replace only the exact text \"Panel: left\" with \"Panel: right\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/E09.png",
+  "old_text": "Panel: left",
+  "new_text": "Panel: right",
+  "unchanged_text": [
+    "Oren Pike",
+    "SAMPLE-418",
+    "Maple Annex",
+    "Draft 07",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    305,
+    478,
+    321
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "fd356a79c44eac7ca641245fcdf1618ec082c50343a25d9afe438ba48103312c",
+  "expected": "expected/E09.png",
+  "expected_sha256": "b8fa422fab016d7e18b27fb7382d2a3c24e44ed38502f6eba5dc02ec419faa36",
+  "text_size_px": 11,
+  "edit_type": "replace",
+  "variant": "base",
+  "repo": "carlofkl/DreamLite-base",
+  "revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+  "seed": 42,
+  "steps": 28,
+  "guidance_scale": 3.5,
+  "image_guidance_scale": 1.5,
+  "sampler": "FlowMatchEulerDiscreteScheduler",
+  "dtype": "BF16 official unquantized CPU weights",
+  "hardware": "Dot CPU, no GPU",
+  "threads": 8,
+  "torch_version": "2.8.0+cpu",
+  "transformers_version": "4.57.3",
+  "diffusers_version": "0.39.0",
+  "model_load_seconds": 4.335542492000059,
+  "status": "generated",
+  "inference_seconds": 257.5781520139999,
+  "output_sha256": "7e6df04bca07714f941c5017bd565be7c70377a6de454c068e56fece769b8f3c",
+  "output_mode": "RGB",
+  "per_case_wall_seconds_excluding_shared_model_load": 257.62070336299985,
+  "process_peak_rss_kib": 6333360,
+  "ocr": {
+    "input": {
+      "target_roi_raw": "Panel: left",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nc\n\nMOSAIC TYPE\n\nUDIO\n\nDISPLAY LABEL\n\nOren Pike\n\nSAMPLE CODE\n\nSAMPLE-418\n\nCOLLECTION\n\nMaple Annex\n\nDESIGN NOTE\n\nILLUSTRATED.\n\nPanel: left\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nDraft 07\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+    },
+    "output": {
+      "target_roi_raw": "5 OG (ais",
+      "full_raw": "jolog a? uta\n\n,\n\nAaresi Fine\n\nnasil\n\nes3a\n\nBAIS\n\nrhe\n\nerase\n\ns/f\n\noth\n\na0 wipe\n\niS How\n\nan\n\n9\n\nSs\n\nach a\n\ntee"
+    },
+    "status": "complete",
+    "method": "OCR diagnostic only",
+    "target_old_detected": false,
+    "target_new_detected": false,
+    "target_removal_diagnostic": null,
+    "unchanged_text_detected": {
+      "Oren Pike": false,
+      "SAMPLE-418": false,
+      "Maple Annex": false,
+      "Draft 07": false,
+      "DEMO / NOT IDENTIFICATION": false
+    }
+  }
+}

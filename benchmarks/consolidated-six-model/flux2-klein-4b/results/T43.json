@@ -1,0 +1,40 @@
+{
+  "id": "T43",
+  "task": "text_to_image",
+  "prompt": "A night photograph of a busy city crossing with wet pavement and neon reflections",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "extension": "new_text_only_case",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "model_revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-4B",
+    "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+    "precision_path": "unquantized torch.float16 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": 1.0,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 25.758590757000093,
+  "wall_seconds_including_reference_prep_and_save": 26.31228826200004,
+  "output": "outputs/T43.png",
+  "output_sha256": "e5d6758b0824d44b1fedb3c10ac154783b8f47b88888ebb7e63aef9944370fd0",
+  "output_bytes": 2149868,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8383382016,
+  "peak_cuda_reserved_bytes": 9076473856,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 70.07581141137601,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

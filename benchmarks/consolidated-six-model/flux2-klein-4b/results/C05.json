@@ -1,0 +1,63 @@
+{
+  "id": "C05",
+  "prompt": "Remove only the exact text \"Version 3.1\" and fill the small area with the existing card background. Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/tiny/E05.png",
+  "old_text": "Version 3.1",
+  "new_text": "",
+  "unchanged_text": [
+    "Nilan Cove",
+    "DEMO-072",
+    "Cedar Gallery",
+    "Ink: blue",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    343,
+    478,
+    358
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "022988bbfa0d536b8fc16f03228c72430d828b7c00cd4b62b2332a7fd4d79d01",
+  "expected": "expected/E05.png",
+  "expected_sha256": "89c0f68ec0ab2412ebae8a2297aa4e036dea9604d9c037f366795e9acc7cd8a6",
+  "text_size_px": 10,
+  "edit_type": "remove",
+  "canonical_case_id": "E05",
+  "task": "image_edit",
+  "seed": 42,
+  "canonical_input": "inputs/E05.png",
+  "suite": "tiny_text_card",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "model_revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-4B",
+    "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+    "precision_path": "unquantized torch.float16 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": 1.0,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 21.94517045300006,
+  "wall_seconds_including_reference_prep_and_save": 22.225921435999908,
+  "output": "outputs/C05.png",
+  "output_sha256": "66bd8819de73d75807208c3ce97a563dd804a76c465bfa205dc575bd3cc1d92f",
+  "output_bytes": 134339,
+  "output_dimensions": [
+    512,
+    512
+  ],
+  "peak_cuda_allocated_bytes": 8700305408,
+  "peak_cuda_reserved_bytes": 8826912768,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 61.05900691761623,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

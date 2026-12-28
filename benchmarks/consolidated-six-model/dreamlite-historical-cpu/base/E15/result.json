@@ -1,0 +1,70 @@
+{
+  "id": "E15",
+  "prompt": "Remove only the exact text \"Edition B\" and fill the small area with the existing card background. Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/E15.png",
+  "old_text": "Edition B",
+  "new_text": "",
+  "unchanged_text": [
+    "Kael Reed",
+    "TEST-950",
+    "Orchard Room",
+    "Grid: 08",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    343,
+    478,
+    358
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "fea7fedcc8c421e7040ada9f4aa3a2d3cc5feaa5a897a5697a622843cf258518",
+  "expected": "expected/E15.png",
+  "expected_sha256": "fcb296488f4ba9272331a7612b94d5b3c41a59d2d0a76a52f2642d2474aa79e8",
+  "text_size_px": 10,
+  "edit_type": "remove",
+  "variant": "base",
+  "repo": "carlofkl/DreamLite-base",
+  "revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+  "seed": 42,
+  "steps": 28,
+  "guidance_scale": 3.5,
+  "image_guidance_scale": 1.5,
+  "sampler": "FlowMatchEulerDiscreteScheduler",
+  "dtype": "BF16 official unquantized CPU weights",
+  "hardware": "Dot CPU, no GPU",
+  "threads": 8,
+  "torch_version": "2.8.0+cpu",
+  "transformers_version": "4.57.3",
+  "diffusers_version": "0.39.0",
+  "model_load_seconds": 4.335542492000059,
+  "status": "generated",
+  "inference_seconds": 191.23982942100065,
+  "output_sha256": "449ad24f996a6019d2387d28f066f213f38247f223679aae53489bdfc5514bc8",
+  "output_mode": "RGB",
+  "per_case_wall_seconds_excluding_shared_model_load": 191.2902869640002,
+  "process_peak_rss_kib": 6333360,
+  "ocr": {
+    "input": {
+      "target_roi_raw": "Edition B",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORK\n\nDISPLAY LABEL\n\nKael Reed\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nOrchard Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nGrid: 08\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nEdition 8\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+    },
+    "output": {
+      "target_roi_raw": "FOO Bp |",
+      "full_raw": "nO /\n\nDPA TIFICATION\n\na\n\nwars\n\nwah\n\nion,\n\nKeaied\n\nsvA@Lie\n\ner\n\n8\n\nuae\n\nan"
+    },
+    "status": "complete",
+    "method": "OCR diagnostic only",
+    "target_old_detected": false,
+    "target_new_detected": null,
+    "target_removal_diagnostic": true,
+    "unchanged_text_detected": {
+      "Kael Reed": false,
+      "TEST-950": false,
+      "Orchard Room": false,
+      "Grid: 08": false,
+      "DEMO / NOT IDENTIFICATION": false
+    }
+  }
+}

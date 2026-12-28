@@ -1,0 +1,442 @@
+{
+  "E01": {
+    "flux2": [
+      true,
+      "Mira Vale is legible in the display label; other fields and warning are preserved (OCR misreads a glyph)."
+    ],
+    "flux3": [
+      true,
+      "Mira Vale in requested field; card and warning remain readable."
+    ],
+    "moss": [
+      true,
+      "Mira Vale in target field but several controls vanish and illustration is redrawn."
+    ],
+    "base": [
+      false,
+      "Target and warning garbled; black bottom area."
+    ],
+    "mobile": [
+      false,
+      "Target and warning garbled; card shifted and black bottom."
+    ]
+  },
+  "E02": {
+    "flux2": [
+      true,
+      "DEMO-079 appears in sample-code field, with all five protected strings detected; crop OCR adds spurious 2."
+    ],
+    "flux3": [
+      true,
+      "DEMO-079 in sample code; other fields preserved."
+    ],
+    "moss": [
+      false,
+      "DEMO-079 is placed upper-right, outside requested sample-code field; multiple controls erased."
+    ],
+    "base": [
+      false,
+      "Garbled target and warning; black footer."
+    ],
+    "mobile": [
+      false,
+      "Corrupt glyphs and warning, oversized black bottom."
+    ]
+  },
+  "E03": {
+    "flux2": [
+      false,
+      "Dune Gallery replaces the protected display name instead of the collection value; collection reads Colle."
+    ],
+    "flux3": [
+      true,
+      "Dune Gallery replaces collection in place; display name retained."
+    ],
+    "moss": [
+      false,
+      "Collection target erased; avatar replaced by photorealistic orb and fields destroyed."
+    ],
+    "base": [
+      false,
+      "Collection and heading garbled, black footer."
+    ],
+    "mobile": [
+      false,
+      "Collection garbled, part of graphic redrawn into landscape and black bottom."
+    ]
+  },
+  "E04": {
+    "flux2": [
+      false,
+      "Target visibly reads Ink: teae, not teal; adjacent card survives."
+    ],
+    "flux3": [
+      true,
+      "Ink: teal in requested design-note field; controls survive."
+    ],
+    "moss": [
+      false,
+      "Multiple misplaced green fragments and original Ink: blue; neighboring text destroyed."
+    ],
+    "base": [
+      false,
+      "Teal avatar and footer instead of local glyph replacement; text corrupted."
+    ],
+    "mobile": [
+      false,
+      "Teal color spills through header/footer; target not legible."
+    ]
+  },
+  "E05": {
+    "flux2": [
+      false,
+      "Version 3.1 remains visible; layout otherwise retained."
+    ],
+    "flux3": [
+      true,
+      "Extra-note value selectively blanked; other fields survive."
+    ],
+    "moss": [
+      false,
+      "Deletes much of the card text, not a selective removal."
+    ],
+    "base": [
+      false,
+      "Garbled values, warning/footer corruption; not selective."
+    ],
+    "mobile": [
+      false,
+      "Garbled remaining text and background, broad footer loss."
+    ]
+  },
+  "E06": {
+    "flux2": [
+      true,
+      "Tavi West in display label; other five controls detected."
+    ],
+    "flux3": [
+      true,
+      "Tavi West is legible; layout retained, some tiny labels less crisp."
+    ],
+    "moss": [
+      true,
+      "Tavi West rendered locally, but sample/collection values erased and avatar changed."
+    ],
+    "base": [
+      false,
+      "Display name unreadable, top warning blank and footer black."
+    ],
+    "mobile": [
+      false,
+      "Target/controls garbled, avatar altered and bottom black."
+    ]
+  },
+  "E07": {
+    "flux2": [
+      false,
+      "SAMPLE-416 is written into protected display-name field while sample-code slot reads wrong/ambiguous digits; OCR target detection alone is misleading."
+    ],
+    "flux3": [
+      false,
+      "Punctuation not exact: SAMPLE.416 rather than SAMPLE-416."
+    ],
+    "moss": [
+      false,
+      "Code and neighboring fields blank; not a valid replacement."
+    ],
+    "base": [
+      false,
+      "Corrupt target and protected text, black footer."
+    ],
+    "mobile": [
+      false,
+      "Unsolicited garbled headline and corrupt field; broad card damage."
+    ]
+  },
+  "E08": {
+    "flux2": [
+      false,
+      "Birch Ancenx-like text replaces protected display name; collection still resembles Maple Annex."
+    ],
+    "flux3": [
+      true,
+      "Birch Annex in collection field; layout retained."
+    ],
+    "moss": [
+      false,
+      "Birch/Annex duplicated in wrong fields, target slot lost."
+    ],
+    "base": [
+      false,
+      "Illegible collection and partially missing heading."
+    ],
+    "mobile": [
+      false,
+      "Unsolicited large headline and corrupted collection/footer."
+    ]
+  },
+  "E09": {
+    "flux2": [
+      false,
+      "Design note remains closer to Panel: left or illegible Ieit; not exact right."
+    ],
+    "flux3": [
+      false,
+      "Panel zight rather than Panel: right; close but not exact."
+    ],
+    "moss": [
+      false,
+      "Wrong/right fragments in other positions; original field lost."
+    ],
+    "base": [
+      false,
+      "Target glyphs and main warning missing; black bottom."
+    ],
+    "mobile": [
+      false,
+      "Large corrupt headline/controls; target not in slot."
+    ]
+  },
+  "E10": {
+    "flux2": [
+      false,
+      "Draft 07 remains, so removal fails."
+    ],
+    "flux3": [
+      true,
+      "Only extra-note value blanked while field labels survive."
+    ],
+    "moss": [
+      false,
+      "Deletes almost all central card text, not selective."
+    ],
+    "base": [
+      false,
+      "Garbled retained target/neighbor text and black footer."
+    ],
+    "mobile": [
+      false,
+      "Garbled controls and broad footer damage, not selective."
+    ]
+  },
+  "E11": {
+    "flux2": [
+      true,
+      "Sena Moss in display field; all five protected strings detected."
+    ],
+    "flux3": [
+      true,
+      "Sena Moss correctly replaces display name; small controls have minor OCR misses."
+    ],
+    "moss": [
+      true,
+      "Sena Moss in position, but adjacent fields erased and illustration changed."
+    ],
+    "base": [
+      false,
+      "Display text illegible and warning black/blank."
+    ],
+    "mobile": [
+      false,
+      "Title/controls garbled and footer darkened."
+    ]
+  },
+  "E12": {
+    "flux2": [
+      false,
+      "TEST-958 overwrites protected display-name field; sample-code slot still shows TEST-950-like text."
+    ],
+    "flux3": [
+      false,
+      "TEST 958 lacks the required hyphen."
+    ],
+    "moss": [
+      false,
+      "Wrong placement/garbled code with central field missing."
+    ],
+    "base": [
+      false,
+      "Corrupt code and warning; lost bottom."
+    ],
+    "mobile": [
+      false,
+      "Corrupted digits, warning and graphic area."
+    ]
+  },
+  "E13": {
+    "flux2": [
+      false,
+      "Wrong display name Medow Rom; collection stays Orchard-like and is not exact target."
+    ],
+    "flux3": [
+      true,
+      "Meadow Room appears locally in collection slot."
+    ],
+    "moss": [
+      false,
+      "Target field and surrounding fields erased."
+    ],
+    "base": [
+      false,
+      "Garbled target and added landscape patches."
+    ],
+    "mobile": [
+      false,
+      "Grass/landscape repaint and unreadable card fields."
+    ]
+  },
+  "E14": {
+    "flux2": [
+      false,
+      "Grid: 06 appears in protected display-label slot; requested design note remains Grid: 08."
+    ],
+    "flux3": [
+      true,
+      "Grid: 06 appears in correct design-note field."
+    ],
+    "moss": [
+      false,
+      "Grid: 06 appears near bottom rather than correct ROI, neighboring fields missing."
+    ],
+    "base": [
+      false,
+      "Garbled design note and warning; color/footer damaged."
+    ],
+    "mobile": [
+      false,
+      "Illegible target and header with dark footer."
+    ]
+  },
+  "E15": {
+    "flux2": [
+      false,
+      "Edition B remains visible; no removal."
+    ],
+    "flux3": [
+      true,
+      "Extra-note value selectively blanked; rest of card remains."
+    ],
+    "moss": [
+      false,
+      "Broad deletion of central card text; not selective."
+    ],
+    "base": [
+      false,
+      "Target/controls garbled and footer recolored."
+    ],
+    "mobile": [
+      false,
+      "Target not legible but other fields/header garbled too; not selective."
+    ]
+  },
+  "E16": {
+    "flux2": [
+      true,
+      "Vela Frost in display name, most fields and illustration preserved."
+    ],
+    "flux3": [
+      true,
+      "Vela Frost in correct field and all five protected strings detected."
+    ],
+    "moss": [
+      true,
+      "Target replacement in center but duplicated across avatar, protected fields lost."
+    ],
+    "base": [
+      false,
+      "Display name garbled, blank warning header."
+    ],
+    "mobile": [
+      false,
+      "Replaces text with large unrelated characters; target absent."
+    ]
+  },
+  "E17": {
+    "flux2": [
+      false,
+      "Protected display name corrupted with NOCK-...; actual target code appears MOCK-268, not 269."
+    ],
+    "flux3": [
+      false,
+      "MOCK 269 lacks required hyphen; near match."
+    ],
+    "moss": [
+      false,
+      "Target code moved elsewhere and garbled; target ROI lost."
+    ],
+    "base": [
+      false,
+      "Target code and warning unreadable, dark footer."
+    ],
+    "mobile": [
+      false,
+      "Garbled code and giant unrelated footer text."
+    ]
+  },
+  "E18": {
+    "flux2": [
+      false,
+      "Opal-like text overwrites protected display name; collection value truncated to Opal s."
+    ],
+    "flux3": [
+      true,
+      "Opal Studio appears in correct collection row."
+    ],
+    "moss": [
+      false,
+      "Collection/neighboring values erased."
+    ],
+    "base": [
+      false,
+      "Garbled collection, warning and bottom."
+    ],
+    "mobile": [
+      false,
+      "Collection unreadable with corrupted footer text."
+    ]
+  },
+  "E19": {
+    "flux2": [
+      false,
+      "Type: saans-like text overwrites protected display label, while target field remains serif-like."
+    ],
+    "flux3": [
+      true,
+      "Type: sans appears visually in correct design-note row; OCR has trailing spurious punctuation."
+    ],
+    "moss": [
+      false,
+      "Type: sans-like text appears in wrong field; requested slot corrupt."
+    ],
+    "base": [
+      false,
+      "Illegible target; warning header blank."
+    ],
+    "mobile": [
+      false,
+      "Large unrelated letters and shifted/redrawn glyphs."
+    ]
+  },
+  "E20": {
+    "flux2": [
+      false,
+      "Revision 12 remains visible in extra-note field."
+    ],
+    "flux3": [
+      true,
+      "Only extra-note value blanked, border and controls largely unchanged."
+    ],
+    "moss": [
+      false,
+      "Central card text broadly erased; not selective."
+    ],
+    "base": [
+      false,
+      "Target absent/garbled due broad card corruption and footer repaint."
+    ],
+    "mobile": [
+      false,
+      "Garbled neighboring values and footer; old absence not selective."
+    ]
+  }
+}

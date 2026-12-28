@@ -1,0 +1,63 @@
+{
+  "id": "C09",
+  "prompt": "Replace only the exact text \"Panel: left\" with \"Panel: right\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/tiny/E09.png",
+  "old_text": "Panel: left",
+  "new_text": "Panel: right",
+  "unchanged_text": [
+    "Oren Pike",
+    "SAMPLE-418",
+    "Maple Annex",
+    "Draft 07",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    305,
+    478,
+    321
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "fd356a79c44eac7ca641245fcdf1618ec082c50343a25d9afe438ba48103312c",
+  "expected": "expected/E09.png",
+  "expected_sha256": "b8fa422fab016d7e18b27fb7382d2a3c24e44ed38502f6eba5dc02ec419faa36",
+  "text_size_px": 11,
+  "edit_type": "replace",
+  "canonical_case_id": "E09",
+  "task": "image_edit",
+  "seed": 42,
+  "canonical_input": "inputs/E09.png",
+  "suite": "tiny_text_card",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "model_revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-4B",
+    "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+    "precision_path": "unquantized torch.float16 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": 1.0,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 21.834624424000026,
+  "wall_seconds_including_reference_prep_and_save": 22.111585584999943,
+  "output": "outputs/C09.png",
+  "output_sha256": "fe9b0e728752d443bd557e9489caf247cebeb4c12898b4532602265f28edff5b",
+  "output_bytes": 131777,
+  "output_dimensions": [
+    512,
+    512
+  ],
+  "peak_cuda_allocated_bytes": 8700305408,
+  "peak_cuda_reserved_bytes": 8826912768,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 57.76125165522354,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

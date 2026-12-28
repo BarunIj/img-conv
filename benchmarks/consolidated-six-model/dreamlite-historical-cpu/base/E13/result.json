@@ -1,0 +1,70 @@
+{
+  "id": "E13",
+  "prompt": "Replace only the exact text \"Orchard Room\" with \"Meadow Room\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/E13.png",
+  "old_text": "Orchard Room",
+  "new_text": "Meadow Room",
+  "unchanged_text": [
+    "Kael Reed",
+    "TEST-950",
+    "Grid: 08",
+    "Edition B",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    267,
+    478,
+    284
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "fea7fedcc8c421e7040ada9f4aa3a2d3cc5feaa5a897a5697a622843cf258518",
+  "expected": "expected/E13.png",
+  "expected_sha256": "6be55146460c33dc387fc15dc68c914faeb0f73a55567312bdeb013b72b4195a",
+  "text_size_px": 12,
+  "edit_type": "replace",
+  "variant": "base",
+  "repo": "carlofkl/DreamLite-base",
+  "revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+  "seed": 42,
+  "steps": 28,
+  "guidance_scale": 3.5,
+  "image_guidance_scale": 1.5,
+  "sampler": "FlowMatchEulerDiscreteScheduler",
+  "dtype": "BF16 official unquantized CPU weights",
+  "hardware": "Dot CPU, no GPU",
+  "threads": 8,
+  "torch_version": "2.8.0+cpu",
+  "transformers_version": "4.57.3",
+  "diffusers_version": "0.39.0",
+  "model_load_seconds": 4.335542492000059,
+  "status": "generated",
+  "inference_seconds": 236.08826144900013,
+  "output_sha256": "bd98c92d61998b2874726e33433b9c067f6914500e2e4bfe23589834eed1ed36",
+  "output_mode": "RGB",
+  "per_case_wall_seconds_excluding_shared_model_load": 236.18264127800012,
+  "process_peak_rss_kib": 6333360,
+  "ocr": {
+    "input": {
+      "target_roi_raw": "Orchard Room",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORK\n\nDISPLAY LABEL\n\nKael Reed\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nOrchard Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nGrid: 08\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nEdition 8\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+    },
+    "output": {
+      "target_roi_raw": "iow Friary",
+      "full_raw": "Teh) / NOT IDEM CANON\n\nv32! CyB MAD\n\npioriati otal,\n\nRavel By\n\nev\n\net\n\nace\n\n‘30\n\nase\n\n06\n\ndaueean\n\nere\n\nosd\n\nAmo\n\noace &"
+    },
+    "status": "complete",
+    "method": "OCR diagnostic only",
+    "target_old_detected": false,
+    "target_new_detected": false,
+    "target_removal_diagnostic": null,
+    "unchanged_text_detected": {
+      "Kael Reed": false,
+      "TEST-950": false,
+      "Grid: 08": false,
+      "Edition B": false,
+      "DEMO / NOT IDENTIFICATION": false
+    }
+  }
+}

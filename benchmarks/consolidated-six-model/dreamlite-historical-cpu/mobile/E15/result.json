@@ -1,0 +1,70 @@
+{
+  "id": "E15",
+  "prompt": "Remove only the exact text \"Edition B\" and fill the small area with the existing card background. Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/E15.png",
+  "old_text": "Edition B",
+  "new_text": "",
+  "unchanged_text": [
+    "Kael Reed",
+    "TEST-950",
+    "Orchard Room",
+    "Grid: 08",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    343,
+    478,
+    358
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "fea7fedcc8c421e7040ada9f4aa3a2d3cc5feaa5a897a5697a622843cf258518",
+  "expected": "expected/E15.png",
+  "expected_sha256": "fcb296488f4ba9272331a7612b94d5b3c41a59d2d0a76a52f2642d2474aa79e8",
+  "text_size_px": 10,
+  "edit_type": "remove",
+  "variant": "mobile",
+  "repo": "carlofkl/DreamLite-mobile",
+  "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "seed": 42,
+  "steps": 4,
+  "guidance_scale": null,
+  "image_guidance_scale": null,
+  "sampler": "FlowMatchEulerDiscreteScheduler",
+  "dtype": "BF16 official unquantized CPU weights",
+  "hardware": "Dot CPU, no GPU",
+  "threads": 8,
+  "torch_version": "2.8.0+cpu",
+  "transformers_version": "4.57.3",
+  "diffusers_version": "0.39.0",
+  "model_load_seconds": 2.640594220999901,
+  "status": "generated",
+  "inference_seconds": 14.79294992799987,
+  "output_sha256": "21c46a783bf4b3c3781dfb2ddb0355835a4aa7b555e96ca5d294215710d0dec6",
+  "output_mode": "RGB",
+  "per_case_wall_seconds_excluding_shared_model_load": 14.865495653999915,
+  "process_peak_rss_kib": 5819316,
+  "ocr": {
+    "input": {
+      "target_roi_raw": "Edition B",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORK\n\nDISPLAY LABEL\n\nKael Reed\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nOrchard Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nGrid: 08\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nEdition 8\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+    },
+    "output": {
+      "target_roi_raw": "ht em) = ; fj",
+      "full_raw": "Paya let\n\noGe\n\nfz\n\n1) Yond\n\nvam\n\nse\n\nvar a)\n\nM6 LEAD\n\na\n\n*t\n\n!\n\nis\n\npphe\n\nae\n\ngs, Ev\n\nea"
+    },
+    "status": "complete",
+    "method": "OCR diagnostic only",
+    "target_old_detected": false,
+    "target_new_detected": null,
+    "target_removal_diagnostic": true,
+    "unchanged_text_detected": {
+      "Kael Reed": false,
+      "TEST-950": false,
+      "Orchard Room": false,
+      "Grid: 08": false,
+      "DEMO / NOT IDENTIFICATION": false
+    }
+  }
+}

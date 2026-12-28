@@ -1,0 +1,8 @@
+{
+  "original_archive_sha256": "11ba4198b6c2a4a3b78e44245fd904f8fa0bdff4bd494e89e28c3d510b99f65b",
+  "original_notebook_sha256": "44d6d7a67f2e0727ed72db64ae160025b0df1e71f82fb1bd4cb59bf43c9f87a7",
+  "published_notebook_sha256": "ac55621151981b15301565aa43a656aa507f63cc57b0b441b5cd394a965ec6ef",
+  "exact_input_archive_sha256": "70942b5699b894af318623f7a1f9ea6a244935d7f9aa6a3b487897874e579175",
+  "80_actual_results": true,
+  "old20_output_bytes_exactly_reproduced": true
+}

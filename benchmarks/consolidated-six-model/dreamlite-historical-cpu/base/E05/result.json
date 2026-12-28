@@ -1,0 +1,70 @@
+{
+  "id": "E05",
+  "prompt": "Remove only the exact text \"Version 3.1\" and fill the small area with the existing card background. Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/E05.png",
+  "old_text": "Version 3.1",
+  "new_text": "",
+  "unchanged_text": [
+    "Nilan Cove",
+    "DEMO-072",
+    "Cedar Gallery",
+    "Ink: blue",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    343,
+    478,
+    358
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "022988bbfa0d536b8fc16f03228c72430d828b7c00cd4b62b2332a7fd4d79d01",
+  "expected": "expected/E05.png",
+  "expected_sha256": "89c0f68ec0ab2412ebae8a2297aa4e036dea9604d9c037f366795e9acc7cd8a6",
+  "text_size_px": 10,
+  "edit_type": "remove",
+  "variant": "base",
+  "repo": "carlofkl/DreamLite-base",
+  "revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+  "seed": 42,
+  "steps": 28,
+  "guidance_scale": 3.5,
+  "image_guidance_scale": 1.5,
+  "sampler": "FlowMatchEulerDiscreteScheduler",
+  "dtype": "BF16 official unquantized CPU weights",
+  "hardware": "Dot CPU, no GPU",
+  "threads": 8,
+  "torch_version": "2.8.0+cpu",
+  "transformers_version": "4.57.3",
+  "diffusers_version": "0.39.0",
+  "model_load_seconds": 4.335542492000059,
+  "status": "generated",
+  "inference_seconds": 251.94495786700008,
+  "output_sha256": "379f0247be37efa0ba2c6c49a4e782052824e310af5526c4837670965ed55de7",
+  "output_mode": "RGB",
+  "per_case_wall_seconds_excluding_shared_model_load": 251.99865330000011,
+  "process_peak_rss_kib": 6333360,
+  "ocr": {
+    "input": {
+      "target_roi_raw": "Version 3.1",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB.\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\nCedar Gallery\n\nDESIGN NOTE\n\nILLUSTRATED.\n\nInk: blue\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nVersion 2.1\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+    },
+    "output": {
+      "target_roi_raw": "(nexiGas 4 |",
+      "full_raw": "Oo>t0 / NOT IOEATIF\n\nnow\n\nNis\n\nestat!\n\nii\n\nne\n\nOX\n\n2\n\nabdtsal atone\n\nacd BAN"
+    },
+    "status": "complete",
+    "method": "OCR diagnostic only",
+    "target_old_detected": false,
+    "target_new_detected": null,
+    "target_removal_diagnostic": true,
+    "unchanged_text_detected": {
+      "Nilan Cove": false,
+      "DEMO-072": false,
+      "Cedar Gallery": false,
+      "Ink: blue": false,
+      "DEMO / NOT IDENTIFICATION": false
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "E17",
+  "prompt": "Replace only the exact text \"MOCK-264\" with \"MOCK-269\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/E17.png",
+  "old_text": "MOCK-264",
+  "new_text": "MOCK-269",
+  "unchanged_text": [
+    "Ari Flint",
+    "Quartz Studio",
+    "Type: serif",
+    "Revision 12",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    231,
+    478,
+    249
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "d6aff2dc63e5e4e8c1bdf7ab172b1654ed7e2d9f6e77c10b571d9af48120b6d4",
+  "expected": "expected/E17.png",
+  "expected_sha256": "ce263df06ef5692b3e07310644e3778dd9ea9a0636f15bd6fa76889fe5a3e009",
+  "text_size_px": 13,
+  "edit_type": "replace",
+  "variant": "mobile",
+  "repo": "carlofkl/DreamLite-mobile",
+  "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "seed": 42,
+  "steps": 4,
+  "guidance_scale": null,
+  "image_guidance_scale": null,
+  "sampler": "FlowMatchEulerDiscreteScheduler",
+  "dtype": "BF16 official unquantized CPU weights",
+  "hardware": "Dot CPU, no GPU",
+  "threads": 8,
+  "torch_version": "2.8.0+cpu",
+  "transformers_version": "4.57.3",
+  "diffusers_version": "0.39.0",
+  "model_load_seconds": 2.640594220999901,
+  "status": "generated",
+  "inference_seconds": 18.7050877260001,
+  "output_sha256": "976d0f0854984581ffc435d00616f119e85d53c8ab47360719111973d9817fd8",
+  "output_mode": "RGB",
+  "per_case_wall_seconds_excluding_shared_model_load": 18.770761574000062,
+  "process_peak_rss_kib": 5819316,
+  "ocr": {
+    "input": {
+      "target_roi_raw": "MOCK-264",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nDISPLAY LABEL\n\nAri Flint\n\nSAMPLE CODE\n\nMOCK264\n\nCOLLECTION\n\nQuartz Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nType: serif\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nRevision 12\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+    },
+    "output": {
+      "target_roi_raw": "fas tale os (Pee",
+      "full_raw": "A} ane WIEN it Cue\n\n2 bromo:\n\nAbb tr gia\n\nore\n\nwy Vos\n\nOC\n\nyperees\n\nDenies\n\neh EAA she\n\nao\n\nen hen\n\nperc)\n\nrele ew\n\nBNMERGHROLRTAMAEFL OS OaleN"
+    },
+    "status": "complete",
+    "method": "OCR diagnostic only",
+    "target_old_detected": false,
+    "target_new_detected": false,
+    "target_removal_diagnostic": null,
+    "unchanged_text_detected": {
+      "Ari Flint": false,
+      "Quartz Studio": false,
+      "Type: serif": false,
+      "Revision 12": false,
+      "DEMO / NOT IDENTIFICATION": false
+    }
+  }
+}

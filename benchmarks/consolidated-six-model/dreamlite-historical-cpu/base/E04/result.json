@@ -1,0 +1,70 @@
+{
+  "id": "E04",
+  "prompt": "Replace only the exact text \"Ink: blue\" with \"Ink: teal\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/E04.png",
+  "old_text": "Ink: blue",
+  "new_text": "Ink: teal",
+  "unchanged_text": [
+    "Nilan Cove",
+    "DEMO-072",
+    "Cedar Gallery",
+    "Version 3.1",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    305,
+    478,
+    321
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "022988bbfa0d536b8fc16f03228c72430d828b7c00cd4b62b2332a7fd4d79d01",
+  "expected": "expected/E04.png",
+  "expected_sha256": "48dc8354d3d1b3436d7f65d0d4d85dfd3d770761cea332de863aae2236cc5662",
+  "text_size_px": 11,
+  "edit_type": "replace",
+  "variant": "base",
+  "repo": "carlofkl/DreamLite-base",
+  "revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+  "seed": 42,
+  "steps": 28,
+  "guidance_scale": 3.5,
+  "image_guidance_scale": 1.5,
+  "sampler": "FlowMatchEulerDiscreteScheduler",
+  "dtype": "BF16 official unquantized CPU weights",
+  "hardware": "Dot CPU, no GPU",
+  "threads": 8,
+  "torch_version": "2.8.0+cpu",
+  "transformers_version": "4.57.3",
+  "diffusers_version": "0.39.0",
+  "model_load_seconds": 4.335542492000059,
+  "status": "generated",
+  "inference_seconds": 226.4864709110002,
+  "output_sha256": "bf8e09d5e7878956c04a7a1734fbdb94d491c34b25dc0c32cfd678c1707aa923",
+  "output_mode": "RGB",
+  "per_case_wall_seconds_excluding_shared_model_load": 226.540664353,
+  "process_peak_rss_kib": 6269332,
+  "ocr": {
+    "input": {
+      "target_roi_raw": "Ink: blue",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB.\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\nCedar Gallery\n\nDESIGN NOTE\n\nILLUSTRATED.\n\nInk: blue\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nVersion 2.1\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+    },
+    "output": {
+      "target_roi_raw": "",
+      "full_raw": "TLOEFATIFY\n\nTt\n\nrom\n\nor\n\nwhit\n\nRilant\n\nwe\n\na sis\n\nTRL\n\nastess 1%\n\nak\n\nTF\n\n0\n\n3\n\nahd B30\n\nte\n\nhy"
+    },
+    "status": "complete",
+    "method": "OCR diagnostic only",
+    "target_old_detected": false,
+    "target_new_detected": false,
+    "target_removal_diagnostic": null,
+    "unchanged_text_detected": {
+      "Nilan Cove": false,
+      "DEMO-072": false,
+      "Cedar Gallery": false,
+      "Version 3.1": false,
+      "DEMO / NOT IDENTIFICATION": false
+    }
+  }
+}

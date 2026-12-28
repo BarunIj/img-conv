@@ -1,0 +1,70 @@
+{
+  "id": "E07",
+  "prompt": "Replace only the exact text \"SAMPLE-418\" with \"SAMPLE-416\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/E07.png",
+  "old_text": "SAMPLE-418",
+  "new_text": "SAMPLE-416",
+  "unchanged_text": [
+    "Oren Pike",
+    "Maple Annex",
+    "Panel: left",
+    "Draft 07",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    231,
+    478,
+    249
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "fd356a79c44eac7ca641245fcdf1618ec082c50343a25d9afe438ba48103312c",
+  "expected": "expected/E07.png",
+  "expected_sha256": "d4c8ef14b993ef62da1227feee13eec495e3d1160aa5300ba348de4662ef0389",
+  "text_size_px": 13,
+  "edit_type": "replace",
+  "variant": "mobile",
+  "repo": "carlofkl/DreamLite-mobile",
+  "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "seed": 42,
+  "steps": 4,
+  "guidance_scale": null,
+  "image_guidance_scale": null,
+  "sampler": "FlowMatchEulerDiscreteScheduler",
+  "dtype": "BF16 official unquantized CPU weights",
+  "hardware": "Dot CPU, no GPU",
+  "threads": 8,
+  "torch_version": "2.8.0+cpu",
+  "transformers_version": "4.57.3",
+  "diffusers_version": "0.39.0",
+  "model_load_seconds": 2.640594220999901,
+  "status": "generated",
+  "inference_seconds": 21.49451702300007,
+  "output_sha256": "5ff7cfd241673838a6c115df50b50e3387fc7d4095cb5120ddbbf02f8ad436bf",
+  "output_mode": "RGB",
+  "per_case_wall_seconds_excluding_shared_model_load": 21.564456175000032,
+  "process_peak_rss_kib": 5814828,
+  "ocr": {
+    "input": {
+      "target_roi_raw": "SAMPLE-418",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nc\n\nMOSAIC TYPE\n\nUDIO\n\nDISPLAY LABEL\n\nOren Pike\n\nSAMPLE CODE\n\nSAMPLE-418\n\nCOLLECTION\n\nMaple Annex\n\nDESIGN NOTE\n\nILLUSTRATED.\n\nPanel: left\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nDraft 07\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+    },
+    "output": {
+      "target_roi_raw": "ory ss.",
+      "full_raw": "SIINI TEFRUTEAOY D\n\n(Dae >\n\neT BY? (dy\n\n*\n\n=] PANT CARvCUd\n\n—\n\naid\n\nTe\n\nwis}"
+    },
+    "status": "complete",
+    "method": "OCR diagnostic only",
+    "target_old_detected": false,
+    "target_new_detected": false,
+    "target_removal_diagnostic": null,
+    "unchanged_text_detected": {
+      "Oren Pike": false,
+      "Maple Annex": false,
+      "Panel: left": false,
+      "Draft 07": false,
+      "DEMO / NOT IDENTIFICATION": false
+    }
+  }
+}

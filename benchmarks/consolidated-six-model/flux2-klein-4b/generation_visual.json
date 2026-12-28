@@ -1,0 +1,202 @@
+{
+  "T01": [
+    "Strong",
+    "An identifiable male lion resting in grass with convincing mane detail, face and paws."
+  ],
+  "T02": [
+    "Strong",
+    "Clearly a tiger, front-facing, with coherent visible paws and striped coat."
+  ],
+  "T03": [
+    "Strong",
+    "One lion and one tiger are both clearly present, posed together, readable independent bodies."
+  ],
+  "T04": [
+    "Partial",
+    "Lion and tiger physically grapple; their close, relatively calm faces convey a tussle more than an unmistakably aggressive fight."
+  ],
+  "T05": [
+    "Strong",
+    "Recognizable lion seated in a train-station platform with train, tracks, overhead signs and commuters."
+  ],
+  "T06": [
+    "Strong",
+    "Dramatic mountain ridge, rock texture, green foreground and clouds; meets underspecified mountain subject."
+  ],
+  "T07": [
+    "Strong",
+    "Actual cafe interior, counter, seated customers and cups, rather than only an advertising graphic."
+  ],
+  "T08": [
+    "Strong",
+    "Clearly urban street with buildings, cars, sidewalks and strong vanishing point."
+  ],
+  "T09": [
+    "Strong",
+    "Coherent complete humanoid robot isolated against neutral gray with readable metal surfaces."
+  ],
+  "T10": [
+    "Strong",
+    "Realistic red sports car on a sunlit road, coherent proportions and reflections."
+  ],
+  "T11": [
+    "Strong",
+    "Exactly two elephants side by side, both independently visible and anatomically plausible."
+  ],
+  "T12": [
+    "Strong",
+    "Clearly fantasy dragon with long neck, horns, tail, scale texture and two spread wings."
+  ],
+  "T13": [
+    "Strong",
+    "Portrait of a curly-haired woman in a green jacket, soft side-window illumination and natural framing."
+  ],
+  "T14": [
+    "Partial",
+    "Antique map and wood desk are clear; the brass object is a drafting divider/compass lying across the map, not the familiar navigation compass beside it. Spatial interpretation is imperfect."
+  ],
+  "T15": [
+    "Strong",
+    "Empty contemporary library with broad staircase, shelves and natural skylight/window lighting."
+  ],
+  "T16": [
+    "Strong",
+    "Exactly two astronaut figures traverse a rocky moon landscape under a large pale celestial body."
+  ],
+  "T17": [
+    "Partial",
+    "White teapot and blue linen are clear, but only one white cup is visible; requested two."
+  ],
+  "T18": [
+    "Strong",
+    "Watercolor-style rainy alley with colorful umbrellas, reflections and wet cobblestones."
+  ],
+  "T19": [
+    "Partial",
+    "The large title NIGHT GARDEN is correct; subtitle shows visibly split/malformed spelling OPEN SATURD NAY rather than exact OPEN SATURDAY."
+  ],
+  "T20": [
+    "Strong",
+    "Vivid market context includes stalls/people, pineapples, mangoes and baskets of oranges."
+  ],
+  "T21": [
+    "Strong",
+    "Blue/orange kingfisher on mossy branch with water beneath, natural bokeh and wildlife detail."
+  ],
+  "T22": [
+    "Strong",
+    "Dew drops are visible on a spiderweb between lavender flowers with shallow-focus dawn background."
+  ],
+  "T23": [
+    "Strong",
+    "Full snow leopard on snowy rocks with mountains behind; visible snowfall subtle, subject and ridge are faithful."
+  ],
+  "T24": [
+    "Strong",
+    "Exactly three yellow rubber ducks floating in one horizontal row on clear reflective water."
+  ],
+  "T25": [
+    "Strong",
+    "Red apple on the left, green pear on the right, white table and blue wall; relative layout and colors correct."
+  ],
+  "T26": [
+    "Partial",
+    "Five stacked block-like shapes appear but the requested bottom-to-top colors are wrong: orange-green-yellow-yellow-red instead of red-blue-yellow-green-orange."
+  ],
+  "T27": [
+    "Strong",
+    "Child-sized blue bicycle leans against brick wall with yellow flower basket on handlebars; extra rear basket also present (not prohibited)."
+  ],
+  "T28": [
+    "Strong",
+    "Transparent glass of roughly half-full water and orange slice rest on dark slate; clear materials and refraction."
+  ],
+  "T29": [
+    "Strong",
+    "Bread loaf, strawberry-filled ceramic bowls and folded linen napkin on wood. An extra bowl appears but requested objects are present."
+  ],
+  "T30": [
+    "Strong",
+    "Watercolor-style Japanese garden with red arched bridge, koi pond and pink cherry blossoms."
+  ],
+  "T31": [
+    "Strong",
+    "Wide desert dunes and a glass greenhouse with steel-like framing; futuristic architectural scene plausible."
+  ],
+  "T32": [
+    "Partial",
+    "Blue train, benches and clock tower in a coherent isometric station. Rendering is more 3D miniature/voxel-like than explicit low-resolution pixel art."
+  ],
+  "T33": [
+    "Strong",
+    "Claymation-style kitchen miniature, steaming kettle, multiple cups and shelves; tactile clay surfaces."
+  ],
+  "T34": [
+    "Strong",
+    "Monochrome pencil sketch of Victorian lamp and park bench with visible hand-drawn strokes."
+  ],
+  "T35": [
+    "Strong",
+    "Lighthouse on rock with stormy ocean and visibly breaking waves, oil-painted texture and dark sky."
+  ],
+  "T36": [
+    "Partial",
+    "Green robot and red balloon on cream background are clear, but the balloon appears attached above the head rather than visibly held in its hand."
+  ],
+  "T37": [
+    "Strong",
+    "Close-up wristwatch with a simple legible analog clock face on dark leather strap and textured surface."
+  ],
+  "T38": [
+    "Strong",
+    "Navy and white sneakers on a neutral gray studio backdrop. Shows pair rather than single shoe; style and colors meet request."
+  ],
+  "T39": [
+    "Strong",
+    "Steaming ramen bowl, egg, greens and chopsticks on warm tabletop; plausible food photo."
+  ],
+  "T40": [
+    "Strong",
+    "Cozy reading nook with red armchair, lit floor lamp, books stacked by rainy window; scene faithful."
+  ],
+  "T41": [
+    "Strong",
+    "Several camels form a caravan silhouette against orange sunset and distant dune outlines."
+  ],
+  "T42": [
+    "Strong",
+    "Underwater coral reef with prominent sea turtle, colorful fish and shafts of light from water surface."
+  ],
+  "T43": [
+    "Strong",
+    "Busy nighttime city crossing, pedestrians, cars and wet pavement with colorful reflected signs."
+  ],
+  "T44": [
+    "Partial",
+    "Two friendly robots play chess at wood table in vibrant comic style; large unsolicited garbled lettering distracts from the scene."
+  ],
+  "T45": [
+    "Partial",
+    "SUMMER STUDIO and DRAW EVERY DAY are readable, but the smaller subtitle is duplicated; exact one-line layout imperfect."
+  ],
+  "T46": [
+    "Strong",
+    "Black words OPEN TODAY exactly displayed on white hanging sign in coffee-shop window."
+  ],
+  "T47": [
+    "Strong",
+    "TEA, COFFEE, JUICE appear correctly in one vertical column on a chalkboard menu."
+  ],
+  "T48": [
+    "Strong",
+    "GREEN HOUSE correctly above a single illustrated green fern on a clean white poster."
+  ],
+  "T49": [
+    "Partial",
+    "Three horizontal colored bars are in the right arrangement; final label reads THRE, omitting E from THREE."
+  ],
+  "T50": [
+    "Strong",
+    "Pair of hands visibly arranging several colorful folded paper cranes on a wood craft table."
+  ]
+}

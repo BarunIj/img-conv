@@ -1,0 +1,40 @@
+{
+  "id": "T17",
+  "task": "text_to_image",
+  "prompt": "A white porcelain teapot and two cups on a blue linen cloth",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "prior_moss_case_id": "T17",
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "model_revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-4B",
+    "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+    "precision_path": "unquantized torch.float16 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": 1.0,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 25.97881422200021,
+  "wall_seconds_including_reference_prep_and_save": 26.70012268099981,
+  "output": "outputs/T17.png",
+  "output_sha256": "a3ec5e2626e31540e314dde6bd5a753239720c34fa2d6e486b01279dbfcafd0f",
+  "output_bytes": 1366044,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8383382016,
+  "peak_cuda_reserved_bytes": 9076473856,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 53.32091374412346,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}
