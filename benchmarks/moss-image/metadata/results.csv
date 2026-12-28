@@ -1,0 +1,125 @@
+variant,id,task,prompt,width,height,seed,steps,cfg,sampler,gpu,checkpoint_sha,status,png,returncode,output_mode,sha256,wall_seconds_including_model_load,input,strength,input_sha256,old_text,new_text
+sft,T01,txt2img,lion,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_T01.png,0,RGB,603859098e41ccbe52816cb335352e93a5147f8d095bb4247ab1aac6fb287622,129.58365134200002,,,,,
+sft,T02,txt2img,tiger,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_T02.png,0,RGB,ef779968640e3ca5af204274055253877d0e6dacee101165411b529d86c0f049,130.92408157900002,,,,,
+sft,T03,txt2img,lion and tiger,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_T03.png,0,RGB,697aa52d70c9192a0d99cf444cf3460e116de65a680397756bd6129271ac9cc8,131.09744524400003,,,,,
+sft,T04,txt2img,lion fighting tiger,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_T04.png,0,RGB,73eef1b37a34e1683869fa74e18db4153f21d283d799ffa6b78900faf641ebb4,130.84017768900003,,,,,
+sft,T05,txt2img,lion at train station,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_T05.png,0,RGB,beb1ddae69f1064f0a7bbc6146a80ed9ff93352733f2657fc73341d7798266f8,131.33263103000002,,,,,
+sft,T06,txt2img,mountain,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_T06.png,0,RGB,a85a05c55a50944df39741602a148030f32597d38e27abfa64cb97dc525349c4,129.07594466799998,,,,,
+sft,T07,txt2img,coffee shop,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_T07.png,0,RGB,cec5b651960fe6a6a32b5a44e7043a3306fb408b06d61adff384252afad9e215,130.29106318500004,,,,,
+sft,T08,txt2img,city street,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_T08.png,0,RGB,2543f68ce6d4faf6bdd05643aaa6acf29d884ab9ec46f6ca055f61ca4a3a211f,129.71068162399996,,,,,
+sft,T09,txt2img,robot,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_T09.png,0,RGB,2897173f2341299ca117222c29504d95929e3ac3517943b09254dda24f96b778,129.80978885899992,,,,,
+sft,T10,txt2img,red sports car,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_T10.png,0,RGB,ffb5ef203e9bd81b1f3aeb85a56c2a70613e40e0df233000f0b73625d44bb0ee,129.758833847,,,,,
+sft,T11,txt2img,two elephants,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_T11.png,0,RGB,20d516d28b81ce88930d00cdb78b0fb362a75c51d3fc060080d4bf260227dccd,131.252767447,,,,,
+sft,T12,txt2img,dragon,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_T12.png,0,RGB,445c569131bdf9a2a68514316b434f27c215c564364175107086144d8131612a,131.40763548699988,,,,,
+sft,T13,txt2img,Portrait photograph of a woman with curly hair wearing a green jacket in soft window light,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_T13.png,0,RGB,a9eb3eec2df015238a6aef66468fd52951524792e62a173cfdc8c4e4abfad78f,131.87062051199996,,,,,
+sft,T14,txt2img,A brass compass beside an antique map on a walnut desk,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_T14.png,0,RGB,0c0b1e192a3b8df281510b40a32681d735e3ad3787f17f4fda085fbaae640c5a,130.65068232299996,,,,,
+sft,T15,txt2img,An empty modern library with sweeping wooden staircases and natural light,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_T15.png,0,RGB,85d7ffcae3e86827963b9ec8eaf3f80d9940319245b53465012518f8bfa7b68f,130.67657726800007,,,,,
+sft,T16,txt2img,A cinematic shot of two astronauts walking on a rocky moon beneath a pale planet,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_T16.png,0,RGB,ba49b163ce32a3583e6d6ca6138115545cea4e6f6eb4f69a78fa2816038eeaa0,130.74762889199997,,,,,
+sft,T17,txt2img,A white porcelain teapot and two cups on a blue linen cloth,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_T17.png,0,RGB,83151b39c6de4587bdec6e111e480cb3db1670e48570896a19609b8e5a54664d,131.37126575999991,,,,,
+sft,T18,txt2img,A watercolor painting of a rainy old city alley with umbrellas,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_T18.png,0,RGB,aebfd6e9df1a8646b685f3c76a6c2e9d2d293527f42792646b14b9545ed42816,130.70663005999995,,,,,
+sft,T19,txt2img,"A poster with the exact title ""NIGHT GARDEN"" and subtitle ""OPEN SATURDAY""",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_T19.png,0,RGB,ca1fa9c25ef59fea654fb6a670fef2507794f9b6c6c551f6500ec15ef5e164fd,131.73132998000006,,,,,
+sft,T20,txt2img,"A colorful tropical fruit market with pineapples, mangoes and baskets of oranges",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_T20.png,0,RGB,ba15174105448913b788a231b556a90b5225a418be659e7ed264e5442ef44f1e,131.05398530899993,,,,,
+sft,I01,img2img,"A realistic blue ceramic mug on a wooden table, preserve the mug and table positions",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_I01.png,0,RGB,b49036b463ff6339e0793a1488f533b352ea21948b1a9ef5089da9ad00809824,95.41967951400011,mug.png,0.55,af3edcd077d95ed5bd7b0c5097263bdf1b3166320d5bd141be39c99fdb7284a9,,
+sft,I02,img2img,"A red ceramic mug in a watercolor illustration, preserve the original composition",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_I02.png,0,RGB,5a6cac7e88258e6c41d68c380b21ab8960a4d35de3c2a80ceda03d71fd3fd111,96.31479818099979,mug.png,0.55,af3edcd077d95ed5bd7b0c5097263bdf1b3166320d5bd141be39c99fdb7284a9,,
+sft,I03,img2img,"A matte white mug beside a small plant, bright morning window light",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_I03.png,0,RGB,5cff13aa3dd8c161f8dc0a0bf72655bd80b8d36550e362cfc3a2e4ba69f7c0ca,95.81836096400002,mug.png,0.55,af3edcd077d95ed5bd7b0c5097263bdf1b3166320d5bd141be39c99fdb7284a9,,
+sft,I04,img2img,"A sleek bright yellow sports car on a grey road, preserve side profile and road layout",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_I04.png,0,RGB,3697d2f3a71c10366c9749b942a6738ef10cfbc0db6f01e931374afc5489253b,96.00779313200019,car.png,0.55,b66cfe3bcd557892b2e97aab30f45514eef34b7e5866f8b3c8601e16dbf5c0ad,,
+sft,I05,img2img,"A vintage dark green sports car on the same road, preserve composition",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_I05.png,0,RGB,9330065bbd6674b28b72bfc5c57729fda167ec23c32941249296078d24af4014,96.89322613299964,car.png,0.55,b66cfe3bcd557892b2e97aab30f45514eef34b7e5866f8b3c8601e16dbf5c0ad,,
+sft,I06,img2img,A detailed pencil sketch of a red sports car on the same road,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_I06.png,0,RGB,f58071fec95dd897a1a06f81e130531d75a199fca41461b0b75f7aef1af5e01c,96.2895148309999,car.png,0.55,b66cfe3bcd557892b2e97aab30f45514eef34b7e5866f8b3c8601e16dbf5c0ad,,
+sft,I07,img2img,"A snow-covered mountain landscape at sunset, preserve mountain silhouette and trees",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_I07.png,0,RGB,1a641ed56978c24f9eac2effd53328365345812d86ed928e7b263ffffe6d24de,97.24613390900004,mountain.png,0.55,aadb9f068a835032f27f40b2a2d64258d6345a94beef60f7a69da8bbc6bda93e,,
+sft,I08,img2img,"A misty green mountain landscape in spring, preserve the scene geometry",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_I08.png,0,RGB,971ed95458d25da068b93e4ab8bab97fc274d57853f0163ddd6f115a961547bc,97.66281012199988,mountain.png,0.55,aadb9f068a835032f27f40b2a2d64258d6345a94beef60f7a69da8bbc6bda93e,,
+sft,I09,img2img,A vivid watercolor rendering of the mountain and forest scene,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_I09.png,0,RGB,e6488be34714b6ef45d0dfea57b26e9c9c2cf22a17b625bcdba5d5e89403079e,97.10098782100022,mountain.png,0.55,aadb9f068a835032f27f40b2a2d64258d6345a94beef60f7a69da8bbc6bda93e,,
+sft,I10,img2img,"A photorealistic white cottage with a red roof, preserve building geometry and path",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_I10.png,0,RGB,df9bc52dd22317ab092a3fd07e5380607d4f3a91ff510a538276666b3fdf0288,97.69327227700023,house.png,0.55,a829cc2f2f51a66274177e8d159615ed7d6d7c6017548383c81ca7b58cb4239b,,
+sft,I11,img2img,A cozy cottage at nighttime with warm lit windows and a starry sky,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_I11.png,0,RGB,59d9b96212433e6d9f156e0b1f56caa52a9d19b0b66f96f641158546c93ef604,96.93730082599996,house.png,0.55,a829cc2f2f51a66274177e8d159615ed7d6d7c6017548383c81ca7b58cb4239b,,
+sft,I12,img2img,"An architectural watercolor cottage, same roof, door, windows and path",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_I12.png,0,RGB,e69109216f8989a282add13a85f377cb20d912e4dfe40cfd88c047c00a4cbcc5,95.82369417499967,house.png,0.55,a829cc2f2f51a66274177e8d159615ed7d6d7c6017548383c81ca7b58cb4239b,,
+sft,I13,img2img,"A blue sphere beside a golden cube on a wooden desk, preserve object placement",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_I13.png,0,RGB,c9aad86b760d7ca6c1d27e8253105c5b2f52e8b586fcbb919b395400edafab7f,96.74088686200002,shapes.png,0.55,61b69d1937a0aedc89fb72c6ef42a99fd64727ad53c063685b9e2c4f02ba17ab,,
+sft,I14,img2img,"A silver metallic sphere and a red cube in studio lighting, same composition",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_I14.png,0,RGB,ffcce430f913ca48640ae2047a84324646cf1fba4a70236d0c9de428531229c6,96.1765713079999,shapes.png,0.55,61b69d1937a0aedc89fb72c6ef42a99fd64727ad53c063685b9e2c4f02ba17ab,,
+sft,I15,img2img,A claymation sphere and cube on the same table with soft shadows,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_I15.png,0,RGB,7dd11650db25ef03022355eddb67160c16766c58b57b6604dab968ca720a59a4,96.83134520800013,shapes.png,0.55,61b69d1937a0aedc89fb72c6ef42a99fd64727ad53c063685b9e2c4f02ba17ab,,
+sft,E01,hq_text_edit,"Replace only the exact centered text ""REJOAN"" with ""MOJAM"". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_E01.png,0,RGB,67407d8bbeb95f2656cdf3c4478c64bddd6bcfd6239af215ac2b66b3c75f298f,307.3214455289999,E01_reference.png,,bfc08f41cf2a304e292ca9109a6d5a91c0ae74a1c9a4a292bd953a3094ae7efb,REJOAN,MOJAM
+sft,E02,hq_text_edit,"Replace only the exact centered text ""A7X-25"" with ""A7X-29"". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_E02.png,0,RGB,7bd3e104f1529fcebd82a9b8eda5acf2bc59c8f4227dc338c5b23d3b8486fb40,305.4331429060003,E02_reference.png,,056212f6ac5db02de8dcd025a16ffdb7ae0e956f629d08cbff0f2a95f45c483c,A7X-25,A7X-29
+sft,E03,hq_text_edit,"Replace only the exact centered text ""126 ms"" with ""128 ms"". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_E03.png,0,RGB,697fb29a92ebac8b2399ea5f71d434f44dbf3a1b78bdf1ce63a224270ca0b314,305.7282972050007,E03_reference.png,,a0c5fa7a785049c45c024aecadce94808a4b095d962604cf656aa748e294226d,126 ms,128 ms
+sft,E04,hq_text_edit,"Replace only the exact centered text ""19:30"" with ""19:45"". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_E04.png,0,RGB,c2722115f2468ef80e9fb70377de8b0a2bdca056256e3a4538fafb00f9533dee,306.15792952800075,E04_reference.png,,ed7aa1ffea5d55d7999130e06dd7f47af50e5668e2b6cfdc915eecdc90e9765a,19:30,19:45
+sft,E05,hq_text_edit,"Replace only the exact centered text ""$4.50"" with ""$5.50"". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_E05.png,0,RGB,6714d92ff9509161fd6a8779b13f8ad6803301f433225d6d7c78217e7b4fea40,305.2345419860003,E05_reference.png,,0c9de78f64854fe4400229bd665f075074274281782c6a45600027d2dd74e4bc,$4.50,$5.50
+sft,E06,hq_text_edit,"Replace only the exact centered text ""MIRA SEN"" with ""MIRA DAS"". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_E06.png,0,RGB,c79223e6d95fd4a3ed7fd8b5874d790b3d60dfa978ffc7557564b109dd39c856,305.9256535450004,E06_reference.png,,0f2c4902d24cc82e940214f6d0a84c490751ab51d909de8226ba9ff178da5240,MIRA SEN,MIRA DAS
+sft,E07,hq_text_edit,"Replace only the exact centered text ""Quiet zone"" with ""Rest zone"". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_E07.png,0,RGB,354d9f9cdfdbc11682a71ce61e0848a2bace47a89034b711f9475b4740b4abab,307.0566352189999,E07_reference.png,,00f36374b317b8df04b583151b78cb116b9cf272d2f5ca2ab57d955cb258a62f,Quiet zone,Rest zone
+sft,E08,hq_text_edit,"Replace only the exact centered text ""15 min"" with ""10 min"". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_E08.png,0,RGB,926653eeb0c692f9fb27a28fb37202ac781e6713b8f808d120992b9a1642b9fc,306.65110034899953,E08_reference.png,,8646dc170ffc3b965322ee2005f84915311b362ddd5d6b1448db05dc3cd34681,15 min,10 min
+sft,E09,hq_text_edit,"Replace only the exact centered text ""sparrows"" with ""swallows"". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_E09.png,0,RGB,ef0458e5fdf62a8f64e8ae698c97cfdc245709b632e5385f9c2edf1daa7a46b6,305.86980631999995,E09_reference.png,,0a25ce0f2c2c2aec4685b2072c3edbc9b40edfda0df91ae4184137131e2f2b2f,sparrows,swallows
+sft,E10,hq_text_edit,"Replace only the exact centered text ""Volume One"" with ""Volume Two"". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_E10.png,0,RGB,e3ef54056d8f5ffd94c853ce33998b2cc6cfca90e74c61130771a9dccd81bcb6,306.2729497700002,E10_reference.png,,6e28ef7990237ed124020033741203cc5cd67ff6038f6337f1fd265e9e1be1cb,Volume One,Volume Two
+sft,E11,hq_text_edit,"Replace only the exact centered text ""ZX-731"" with ""ZX-738"". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_E11.png,0,RGB,b1bcd32d379c69054d7cc41b7b4dacc5b36f052e8138176b05a85120407161b4,306.64008771299996,E11_reference.png,,61a830f4670ab0a91ca5a57574b060527c1b74057ef7caa79f7ef1b6b0f86c6e,ZX-731,ZX-738
+sft,E12,hq_text_edit,"Replace only the exact centered text ""OPEN"" with ""CLOSED"". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_E12.png,0,RGB,ddf537ade1914525fd0e4f18c2085cde62e1cbf8bb67e4160342c4e4a8d8f3e9,306.3765460599998,E12_reference.png,,08d47e8428a1da75551652fb9014ca723346cd56cec727e771b8d4e9a5ac8c0a,OPEN,CLOSED
+sft,E13,hq_text_edit,"Replace only the exact centered text ""Nova"" with ""Orion"". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_E13.png,0,RGB,651853f58924017e6fa101ff39844efd38c47682b9a7c787d94cc621cac71e50,305.8230391270008,E13_reference.png,,ae65a830280d9c7787890d89f9480488d25779ed43c17295808d50986030f14a,Nova,Orion
+sft,E14,hq_text_edit,"Replace only the exact centered text ""8:30"" with ""9:45"". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_E14.png,0,RGB,6cb3269d2b942aa901de9b1ac26c9b159adc50b8d09dd20460ee52c38dd8ab51,305.60751478900056,E14_reference.png,,f954da97157acd0ca95a91eec28fdc30922378df5101350bef3ee4bc1372af8c,8:30,9:45
+sft,E15,hq_text_edit,"Replace only the exact centered text ""BLUE"" with ""RED"". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f,complete,sft_E15.png,0,RGB,f8c553482e33ff9dc7ca6ee9de63ff6383a8f9ee25bd1d6a763b05a765bb9a1b,306.3562306169988,E15_reference.png,,a695eb439dfeaf54fa41208e618b6656c02faa2348ef68c68cc5a836b0c086e9,BLUE,RED
+base,T01,txt2img,lion,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",0274efa9945413c456c9c3ec2ed9989e13c57a3241c513889e1a03f591004354,complete,base_T01.png,0,RGB,42cbc14f2ec8cf8c95f9795471818de68ab71f356f2562645b9ca4e43c28666a,131.27263448400117,,,,,
+base,T02,txt2img,tiger,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",0274efa9945413c456c9c3ec2ed9989e13c57a3241c513889e1a03f591004354,complete,base_T02.png,0,RGB,3501c27106599eb44dc6ee6e6d9c60c3f84bbb757645dbf05bc04bfa40aeff74,129.6814417730002,,,,,
+base,T03,txt2img,lion and tiger,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",0274efa9945413c456c9c3ec2ed9989e13c57a3241c513889e1a03f591004354,complete,base_T03.png,0,RGB,fb0e4d8c00509db6b640d435e00e0841e9304628742ce404041ecd21c17c078b,129.88169088500035,,,,,
+base,T04,txt2img,lion fighting tiger,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",0274efa9945413c456c9c3ec2ed9989e13c57a3241c513889e1a03f591004354,complete,base_T04.png,0,RGB,e59b3d5b741046457586d9a09296414b8f27b6af0f735e30054be3a6e7c0c34c,131.16192334600055,,,,,
+base,T05,txt2img,lion at train station,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",0274efa9945413c456c9c3ec2ed9989e13c57a3241c513889e1a03f591004354,complete,base_T05.png,0,RGB,8cf9bd87c318b1d1f93793c1900044340493d91265d1c94e68ac269c8e5773f7,131.32378278000033,,,,,
+base,T06,txt2img,mountain,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",0274efa9945413c456c9c3ec2ed9989e13c57a3241c513889e1a03f591004354,complete,base_T06.png,0,RGB,f438d59cb1e761812b3b1d9a358b410fcdd6cff1aeb64f0421d70ca34aa629a1,130.38852321300146,,,,,
+base,T07,txt2img,coffee shop,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",0274efa9945413c456c9c3ec2ed9989e13c57a3241c513889e1a03f591004354,complete,base_T07.png,0,RGB,c9165355772d39474f1bdaeffc974038b7affdd55f3e683ca552c009fd0b63bb,131.19563145900065,,,,,
+base,T08,txt2img,city street,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",0274efa9945413c456c9c3ec2ed9989e13c57a3241c513889e1a03f591004354,complete,base_T08.png,0,RGB,111566de43a74f6330635cbe38f6289b07456907fdd7e7ba90db262a310c837c,129.8315142600004,,,,,
+base,T09,txt2img,robot,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",0274efa9945413c456c9c3ec2ed9989e13c57a3241c513889e1a03f591004354,complete,base_T09.png,0,RGB,0a910b95160d0f91b6d513e2544ab7414505453aafbb57ced676810b2144e83f,129.71868650600118,,,,,
+base,T10,txt2img,red sports car,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",0274efa9945413c456c9c3ec2ed9989e13c57a3241c513889e1a03f591004354,complete,base_T10.png,0,RGB,c3e11a2da290c33ce6e45da825c5286498af1edaf90ab8170e6f6becb12eecfd,130.57686612399993,,,,,
+base,T11,txt2img,two elephants,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",0274efa9945413c456c9c3ec2ed9989e13c57a3241c513889e1a03f591004354,complete,base_T11.png,0,RGB,939c771195fde0a466c178ab695f1d2c742910a243119875d1d99df4d75f8e79,131.28496278800048,,,,,
+base,T12,txt2img,dragon,512,512,42,50,3.0,euler,"Tesla T4, 15360 MiB, 7.5
+Tesla T4, 15360 MiB, 7.5",0274efa9945413c456c9c3ec2ed9989e13c57a3241c513889e1a03f591004354,complete,base_T12.png,0,RGB,e947ac1ad6bce9ce947e88aaeb6102db158a22e0a49e549ebfd514b544036f0b,130.24801764400036,,,,,

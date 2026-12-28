@@ -1,0 +1,339 @@
+[V] version: stable-diffusion.cpp version unknown, commit 400a530 --- main.cpp:620
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 14911 MiB):
+  Device 0: Tesla T4, compute capability 7.5, VMM: yes, VRAM: 14911 MiB
+load_backend: loaded CUDA backend from /kaggle/temp/moss_benchmark/release_400a530_cuda12/libggml-cuda.so
+load_backend: loaded CPU backend from /kaggle/temp/moss_benchmark/release_400a530_cuda12/libggml-cpu-skylakex.so
+[V] System Info: 
+   SSE3 = 1 |    SSSE3 = 1 |    AVX = 1 |    AVX2 = 1 |    F16C = 1 |    FMA = 1 |    BMI2 = 1 |    AVX512 = 1 |    OPENMP = 1 |    REPACK = 1 |  --- main.cpp:621
+[V] parse '/kaggle/temp/moss_benchmark/weights/sft/MOSS-Image-SFT-UD-Q4_K_XL.gguf' using gguf format, prefix = '' --- model_loader.cpp:234
+[V] GGUF v3, tensor_count=463, metadata_kv_count=4 --- gguf_reader_ext.h:224
+[I] Detected model family: MOSS-Image (MOSS-Image-SFT-UD-Q4_K_XL.gguf) --- generation.cpp:141
+[V] parse '/kaggle/temp/moss_benchmark/loras/armV5-moss-edit-lora.safetensors' using safetensors format, prefix = '' --- model_loader.cpp:240
+[V] parse '/kaggle/temp/moss_benchmark/weights/sft/MOSS-Image-SFT-UD-Q4_K_XL.gguf' using gguf format, prefix = '' --- model_loader.cpp:234
+[V] GGUF v3, tensor_count=463, metadata_kv_count=4 --- gguf_reader_ext.h:224
+[V] Initializing backend: CUDA0 --- ggml_extend_backend.cpp:562
+[V] Initializing backend: CPU --- ggml_extend_backend.cpp:562
+[V] moss_image: dim = 3072, ffn_dim = 8192, depth = 42, head_dim = 128 --- moss_image.hpp:51
+[I] flash attention auto: CUDA0 -> on (CUDA MMA) --- flash_attn.cpp:78
+[I] conv2d direct auto: CUDA0 -> on (implicit GEMM) --- conv_direct.cpp:92
+[I] conv3d direct auto: CUDA0 -> on (implicit GEMM) --- conv_direct.cpp:92
+[I] Diffusion model weights: 3208.45 MiB --- model_runtime.cpp:513
+[V] parse '/kaggle/temp/moss_benchmark/weights/llm/Qwen3.5-9B-Q4_K_M.gguf' using gguf format, prefix = '' --- model_loader.cpp:234
+[V] GGUF v3, tensor_count=427, metadata_kv_count=46 --- gguf_reader_ext.h:224
+[V] parse '/kaggle/temp/moss_benchmark/weights/vision/mmproj-BF16.gguf' using gguf format, prefix = '' --- model_loader.cpp:234
+[V] GGUF v3, tensor_count=334, metadata_kv_count=32 --- gguf_reader_ext.h:224
+[V] llm: num_layers = 32, vocab_size = 248320, hidden_size = 4096, intermediate_size = 12288 --- llm.hpp:460
+[V] enable llm vision --- llm.hpp:2475
+[I] using external tokenizer (main): /kaggle/temp/moss_benchmark/weights/tokenizer/tokenizer/tokenizer.json --- tokenizer_config.cpp:65
+[I] Conditioner model weights: 5486.82 MiB --- model_runtime.cpp:513
+[V] parse '/kaggle/temp/moss_benchmark/weights/vae/vae/flux2-vae_small.safetensors' using safetensors format, prefix = '' --- model_loader.cpp:240
+[I] using VAE for encoding / decoding --- component_builders.cpp:187
+[V] vae decoder: ch = 96 --- auto_encoder_kl.hpp:529
+[I] VAE weights: 122.20 MiB --- model_runtime.cpp:513
+[V] auto-fit plan: 3 models, 5 phases, 29211.19 MiB RAM for weights --- run_plan.cpp:83
+[V]   CUDA0: available weight/compute budget 14292.81 MiB --- run_plan.cpp:83
+[V]   load_dit: 3208.45 MiB params, compute CUDA0, params CPU --- run_plan.cpp:83
+[V]     not measured, 2048.00 MiB reserved --- run_plan.cpp:83
+[V]   load_text_encoder: 5486.82 MiB params, compute CUDA0, params CPU --- run_plan.cpp:83
+[V]     not measured, 2048.00 MiB reserved --- run_plan.cpp:83
+[V]   load_vae: 122.20 MiB params, compute CUDA0, params CPU --- run_plan.cpp:83
+[V]     not measured, 1024.00 MiB reserved --- run_plan.cpp:83
+[V]   phase vae_to_dit_latents: load_vae --- run_plan.cpp:114
+[V]   phase encode_prompt: load_text_encoder --- run_plan.cpp:114
+[V]   phase encode_prompt: load_text_encoder --- run_plan.cpp:114
+[V]   phase sample: load_dit --- run_plan.cpp:114
+[V]   phase vae_decode: load_vae --- run_plan.cpp:114
+[V] moss_image: dim = 3072, ffn_dim = 8192, depth = 42, head_dim = 128 --- moss_image.hpp:51
+[I] Diffusion model weights: 3208.45 MiB --- model_runtime.cpp:513
+[V] parse '/kaggle/temp/moss_benchmark/weights/edit/armV5-moss-edit-lora.safetensors' using safetensors format, prefix = '' --- model_loader.cpp:240
+[I] LoRA apply mode: forward --- lora.cpp:151
+[V] vae build cached graph cut plan done (taking 0 ms) --- ggml_graph_cut.cpp:716
+[I] loading 108/251 tensors from /kaggle/temp/moss_benchmark/weights/vae/vae/flux2-vae_small.safetensors --- model_loader.cpp:1329
+  |#                                                 |   2/108 -   0.49MB/s[K  |##################################################| 108/108 - 653.35MB/s[K
+[I] loading tensors completed, taking 0.20s (read: 0.01s, memcpy: 0.00s, convert: 0.07s, copy_to_backend: 0.00s) --- model_loader.cpp:1602
+[V] weight residency prepared params backend buffers ( 67.72 MB, 108 tensors, 1 blocks, RAM) on CPU --- residency.cpp:397
+[V] model prefetch: queued 5486.82 MiB in 11 batches for phase 2 (14558.60 MiB budget) --- prefetcher.cpp:219
+[V] weight residency staged compute params ( 67.72 MB, 108 tensors, 1 blocks) to CUDA0, taking 0.02s --- residency.cpp:823
+[V] vae compute buffer size: 387.00 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] vae compute buffer size: 3.00 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] free compute buffer: 387.00 MB(VRAM) on CUDA0 --- compute_workspace.cpp:420
+[V] free compute buffer: 3.00 MB(RAM) on CPU --- compute_workspace.cpp:420
+[I] vae_encode completed in 586.57 ms --- executor.cpp:22
+[V] split prompt "<|image_pad|>" to 1 tokens ["<|image_pad|>", ] --- hf_tokenizer.cpp:739
+[V] split prompt "<|vision_start|>" to 1 tokens ["<|vision_start|>", ] --- hf_tokenizer.cpp:739
+[V] split prompt "<|vision_end|>" to 1 tokens ["<|vision_end|>", ] --- hf_tokenizer.cpp:739
+[V] split prompt "<|im_start|>user\n" to 3 tokens ["<|im_start|>", "user", "Ċ", ] --- hf_tokenizer.cpp:739
+[V] split prompt "Picture 1: " to 5 tokens ["Picture", "Ġ", "1", ":", "Ġ", ] --- hf_tokenizer.cpp:739
+[V] qwen3.5 build cached graph cut plan done (taking 1 ms) --- ggml_graph_cut.cpp:716
+[V] model prefetch: phase 2 summary: queued 5486.82 MiB, completed 512.00 MiB, incomplete 4974.82 MiB --- prefetcher.cpp:244
+[I] loading 334/334 tensors from /kaggle/temp/moss_benchmark/weights/vision/mmproj-BF16.gguf --- model_loader.cpp:1329
+  |#                                                 |   2/334 -   4.39MB/s[K  |##################################                | 222/334 -   2.56GB/s[K  |##################################################| 334/334 -   2.14GB/s[K
+[I] loading tensors completed, taking 0.40s (read: 0.32s, memcpy: 0.00s, convert: 0.00s, copy_to_backend: 0.00s) --- model_loader.cpp:1602
+[V] weight residency prepared params backend buffers (875.61 MB, 334 tensors, 2 blocks, RAM) on CPU --- residency.cpp:397
+[V] weight residency staged compute params (875.61 MB, 334 tensors, 1 blocks) to CUDA0, taking 0.14s --- residency.cpp:823
+[V] qwen3.5 compute buffer size: 20.16 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] qwen3.5 compute buffer size: 2.02 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] split prompt "Replace only the exact centered text "Volume One" with "Volume Two". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged." to 39 tokens ["Replace", "Ġonly", "Ġthe", "Ġexact", "Ġcentered", "Ġtext", "Ġ"", "Volume", "ĠOne", """, "Ġwith", "Ġ"", "Volume", "ĠTwo", "".", "ĠPreserve", "Ġthe", "Ġfont", ",", "Ġsize", ",", "Ġcolor", ",", "Ġposition", "Ġand", "Ġbackground", ".", "ĠLeave", "Ġevery", "Ġother", "Ġword", ",", "Ġborder", ",", "Ġgraphic", "Ġand", "Ġheading", "Ġunchanged", ".", ] --- hf_tokenizer.cpp:739
+[V] split prompt "<|im_end|>\n<|im_start|>assistant\n<think>\n" to 7 tokens ["<|im_end|>", "Ċ", "<|im_start|>", "assistant", "Ċ", "<think>", "Ċ", ] --- hf_tokenizer.cpp:739
+[V] qwen3.5 build cached graph cut plan done (taking 2 ms) --- ggml_graph_cut.cpp:716
+[V] free compute buffer: 20.16 MB(VRAM) on CUDA0 --- compute_workspace.cpp:420
+[V] free compute buffer: 2.02 MB(RAM) on CPU --- compute_workspace.cpp:420
+[I] loading 249/427 tensors from /kaggle/temp/moss_benchmark/weights/llm/Qwen3.5-9B-Q4_K_M.gguf --- model_loader.cpp:1329
+  |#                                                 |   1/249 -   0.00MB/s[K  |#######                                           |  30/249 -   2.81GB/s[K  |############                                      |  57/249 -   2.73GB/s[K  |####################                              |  96/249 -   2.77GB/s[K  |##############################                    | 149/249 -   2.85GB/s[K  |#########################################         | 203/249 -   2.86GB/s[K  |##################################################| 249/249 -   2.89GB/s[K
+[I] loading tensors completed, taking 1.20s (read: 1.19s, memcpy: 0.00s, convert: 0.00s, copy_to_backend: 0.00s) --- model_loader.cpp:1602
+[V] weight residency prepared params backend buffers (3553.58 MB, 249 tensors, 8 blocks, RAM) on CPU --- residency.cpp:397
+[V] weight residency staged compute params (4611.21 MB, 426 tensors, 5 blocks) to CUDA0, taking 0.70s --- residency.cpp:823
+[V] qwen3.5 compute buffer size: 44.17 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] qwen3.5 compute buffer size: 2.41 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] conditioning cache stored (1/4) --- conditioning_cache.h:133
+[V] free compute buffer: 44.17 MB(VRAM) on CUDA0 --- compute_workspace.cpp:420
+[V] free compute buffer: 2.41 MB(RAM) on CPU --- compute_workspace.cpp:420
+[I] encode_prompt completed in 3.09 s --- executor.cpp:22
+[V] split prompt "<|image_pad|>" to 1 tokens ["<|image_pad|>", ] --- hf_tokenizer.cpp:739
+[V] split prompt "<|vision_start|>" to 1 tokens ["<|vision_start|>", ] --- hf_tokenizer.cpp:739
+[V] split prompt "<|vision_end|>" to 1 tokens ["<|vision_end|>", ] --- hf_tokenizer.cpp:739
+[V] split prompt "<|im_start|>user\n" to 3 tokens ["<|im_start|>", "user", "Ċ", ] --- hf_tokenizer.cpp:739
+[V] split prompt "Picture 1: " to 5 tokens ["Picture", "Ġ", "1", ":", "Ġ", ] --- hf_tokenizer.cpp:739
+[V] qwen3.5 build cached graph cut plan done (taking 1 ms) --- ggml_graph_cut.cpp:716
+[V] weight residency staged compute params (875.61 MB, 334 tensors, 1 blocks) to CUDA0, taking 0.18s --- residency.cpp:823
+[V] qwen3.5 compute buffer size: 20.16 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] qwen3.5 compute buffer size: 2.02 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] split prompt "<|im_end|>\n<|im_start|>assistant\n<think>\n" to 7 tokens ["<|im_end|>", "Ċ", "<|im_start|>", "assistant", "Ċ", "<think>", "Ċ", ] --- hf_tokenizer.cpp:739
+[V] qwen3.5 build cached graph cut plan done (taking 2 ms) --- ggml_graph_cut.cpp:716
+[V] free compute buffer: 20.16 MB(VRAM) on CUDA0 --- compute_workspace.cpp:420
+[V] free compute buffer: 2.02 MB(RAM) on CPU --- compute_workspace.cpp:420
+[V] weight residency staged compute params (4611.21 MB, 426 tensors, 5 blocks) to CUDA0, taking 0.41s --- residency.cpp:823
+[V] qwen3.5 compute buffer size: 35.59 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] qwen3.5 compute buffer size: 2.35 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] conditioning cache stored (2/4) --- conditioning_cache.h:133
+[V] free compute buffer: 35.59 MB(VRAM) on CUDA0 --- compute_workspace.cpp:420
+[V] free compute buffer: 2.35 MB(RAM) on CPU --- compute_workspace.cpp:420
+[I] encode_prompt completed in 1.09 s --- executor.cpp:22
+[I] running in FLOW mode --- denoising_parameterization.cpp:67
+[I] get_sigmas with discrete scheduler --- denoiser.hpp:1138
+[I] sampling started: method=euler, steps=50 --- sampling.cpp:59
+[V] MOSS-Image build cached graph cut plan done (taking 5 ms) --- ggml_graph_cut.cpp:716
+[I] loading 462/463 tensors from /kaggle/temp/moss_benchmark/weights/sft/MOSS-Image-SFT-UD-Q4_K_XL.gguf --- model_loader.cpp:1329
+  |###                                               |  21/462 - 581.22MB/s[K  |###                                               |  21/462 - 291.34MB/s[K  |###                                               |  21/462 - 194.39MB/s[K  |###                                               |  21/462 - 145.85MB/s[K  |###                                               |  21/462 - 116.71MB/s[K  |###                                               |  21/462 -  97.27MB/s[K  |###                                               |  21/462 -  83.39MB/s[K  |###                                               |  21/462 -  72.92MB/s[K  |###                                               |  21/462 -  64.83MB/s[K  |###                                               |  21/462 -  58.35MB/s[K  |######                                            |  50/462 - 141.35MB/s[K  |######                                            |  51/462 - 131.68MB/s[K  |######                                            |  51/462 - 121.56MB/s[K  |######                                            |  51/462 - 112.89MB/s[K  |######                                            |  51/462 - 105.36MB/s[K  |######                                            |  51/462 -  98.75MB/s[K  |######                                            |  51/462 -  92.95MB/s[K  |######                                            |  51/462 -  87.79MB/s[K  |######                                            |  51/462 -  83.17MB/s[K  |######                                            |  51/462 -  79.02MB/s[K  |######                                            |  51/462 -  75.26MB/s[K  |#######                                           |  61/462 -  87.09MB/s[K  |#######                                           |  61/462 -  83.31MB/s[K  |#######                                           |  61/462 -  79.82MB/s[K  |#######                                           |  61/462 -  76.63MB/s[K  |#######                                           |  61/462 -  73.68MB/s[K  |#######                                           |  61/462 -  70.96MB/s[K  |#######                                           |  61/462 -  68.43MB/s[K  |#######                                           |  61/462 -  66.07MB/s[K  |#######                                           |  61/462 -  63.87MB/s[K  |#######                                           |  61/462 -  61.80MB/s[K  |########                                          |  68/462 -  67.16MB/s[K  |########                                          |  71/462 -  68.12MB/s[K  |########                                          |  71/462 -  66.12MB/s[K  |########                                          |  71/462 -  64.23MB/s[K  |########                                          |  71/462 -  62.45MB/s[K  |########                                          |  71/462 -  60.76MB/s[K  |########                                          |  71/462 -  59.16MB/s[K  |########                                          |  71/462 -  57.65MB/s[K  |########                                          |  71/462 -  56.21MB/s[K  |########                                          |  71/462 -  54.84MB/s[K  |########                                          |  71/462 -  53.53MB/s[K  |##########                                        |  91/462 -  68.63MB/s[K  |##########                                        |  91/462 -  67.08MB/s[K  |##########                                        |  91/462 -  65.59MB/s[K  |##########                                        |  91/462 -  64.16MB/s[K  |##########                                        |  91/462 -  62.80MB/s[K  |##########                                        |  91/462 -  61.49MB/s[K  |##########                                        |  91/462 -  60.24MB/s[K  |##########                                        |  91/462 -  59.03MB/s[K  |##########                                        |  91/462 -  57.87MB/s[K  |##########                                        |  91/462 -  56.76MB/s[K  |##########                                        |  91/462 -  55.69MB/s[K  |#############                                     | 111/462 -  67.07MB/s[K  |#############                                     | 111/462 -  65.85MB/s[K  |#############                                     | 111/462 -  64.67MB/s[K  |#############                                     | 111/462 -  63.54MB/s[K  |#############                                     | 111/462 -  62.44MB/s[K  |#############                                     | 111/462 -  61.38MB/s[K  |#############                                     | 111/462 -  60.36MB/s[K  |#############                                     | 111/462 -  59.37MB/s[K  |#############                                     | 111/462 -  58.42MB/s[K  |#############                                     | 111/462 -  57.49MB/s[K  |#############                                     | 111/462 -  56.59MB/s[K  |##############                                    | 128/462 -  64.70MB/s[K  |##############                                    | 128/462 -  63.71MB/s[K  |###############                                   | 131/462 -  64.06MB/s[K  |###############                                   | 131/462 -  63.12MB/s[K  |###############                                   | 131/462 -  62.21MB/s[K  |###############                                   | 131/462 -  61.32MB/s[K  |###############                                   | 131/462 -  60.46MB/s[K  |###############                                   | 131/462 -  59.62MB/s[K  |###############                                   | 131/462 -  58.80MB/s[K  |###############                                   | 131/462 -  58.00MB/s[K  |#################                                 | 151/462 -  66.33MB/s[K  |#################                                 | 151/462 -  65.45MB/s[K  |#################                                 | 151/462 -  64.60MB/s[K  |##################                                | 161/462 -  68.04MB/s[K  |##################                                | 161/462 -  67.17MB/s[K  |##################                                | 161/462 -  66.34MB/s[K  |##################                                | 161/462 -  65.52MB/s[K  |##################                                | 161/462 -  64.71MB/s[K  |##################                                | 161/462 -  63.94MB/s[K  |##################                                | 161/462 -  63.17MB/s[K  |##################                                | 161/462 -  62.43MB/s[K  |####################                              | 177/462 -  67.69MB/s[K  |####################                              | 181/462 -  69.94MB/s[K  |####################                              | 181/462 -  69.15MB/s[K  |#####################                             | 191/462 -  72.67MB/s[K  |#####################                             | 191/462 -  71.86MB/s[K  |#####################                             | 191/462 -  71.07MB/s[K  |#####################                             | 191/462 -  70.30MB/s[K  |#####################                             | 191/462 -  69.55MB/s[K  |#####################                             | 191/462 -  68.81MB/s[K  |#####################                             | 191/462 -  68.08MB/s[K  |#####################                             | 191/462 -  67.38MB/s[K  |######################                            | 201/462 -  70.63MB/s[K  |######################                            | 201/462 -  69.91MB/s[K  |######################                            | 201/462 -  69.20MB/s[K  |#######################                           | 211/462 -  71.98MB/s[K  |#######################                           | 211/462 -  71.27MB/s[K  |#######################                           | 211/462 -  70.57MB/s[K  |#######################                           | 211/462 -  69.89MB/s[K  |#######################                           | 211/462 -  69.21MB/s[K  |#######################                           | 211/462 -  68.55MB/s[K  |#######################                           | 211/462 -  67.91MB/s[K  |#######################                           | 211/462 -  67.27MB/s[K  |########################                          | 221/462 -  69.86MB/s[K  |########################                          | 221/462 -  69.22MB/s[K  |########################                          | 221/462 -  68.59MB/s[K  |##########################                        | 231/462 -  71.37MB/s[K  |##########################                        | 231/462 -  70.73MB/s[K  |##########################                        | 231/462 -  70.11MB/s[K  |##########################                        | 231/462 -  69.49MB/s[K  |##########################                        | 231/462 -  68.89MB/s[K  |##########################                        | 231/462 -  68.30MB/s[K  |##########################                        | 231/462 -  67.71MB/s[K  |##########################                        | 231/462 -  67.14MB/s[K  |###########################                       | 241/462 -  69.27MB/s[K  |###########################                       | 241/462 -  68.69MB/s[K  |###########################                       | 246/462 -  68.43MB/s[K  |############################                      | 251/462 -  70.66MB/s[K  |############################                      | 251/462 -  70.08MB/s[K  |############################                      | 251/462 -  69.52MB/s[K  |############################                      | 251/462 -  68.96MB/s[K  |############################                      | 251/462 -  68.42MB/s[K  |############################                      | 251/462 -  67.88MB/s[K  |############################                      | 251/462 -  67.35MB/s[K  |#############################                     | 261/462 -  69.75MB/s[K  |#############################                     | 261/462 -  69.21MB/s[K  |#############################                     | 261/462 -  68.68MB/s[K  |#############################                     | 261/462 -  68.16MB/s[K  |##############################                    | 271/462 -  70.49MB/s[K  |##############################                    | 271/462 -  69.96MB/s[K  |##############################                    | 271/462 -  69.44MB/s[K  |##############################                    | 271/462 -  68.93MB/s[K  |##############################                    | 271/462 -  68.43MB/s[K  |##############################                    | 271/462 -  67.93MB/s[K  |##############################                    | 271/462 -  67.44MB/s[K  |##############################                    | 277/462 -  67.81MB/s[K  |###############################                   | 281/462 -  69.16MB/s[K  |###############################                   | 281/462 -  68.67MB/s[K  |################################                  | 288/462 -  70.18MB/s[K  |################################                  | 291/462 -  70.34MB/s[K  |################################                  | 291/462 -  69.85MB/s[K  |################################                  | 291/462 -  69.37MB/s[K  |################################                  | 291/462 -  68.90MB/s[K  |################################                  | 291/462 -  68.44MB/s[K  |################################                  | 291/462 -  67.98MB/s[K  |################################                  | 291/462 -  67.53MB/s[K  |#################################                 | 301/462 -  69.61MB/s[K  |#################################                 | 301/462 -  69.16MB/s[K  |#################################                 | 301/462 -  68.70MB/s[K  |##################################                | 311/462 -  70.75MB/s[K  |##################################                | 311/462 -  70.29MB/s[K  |##################################                | 311/462 -  69.84MB/s[K  |##################################                | 311/462 -  69.39MB/s[K  |##################################                | 311/462 -  68.96MB/s[K  |##################################                | 311/462 -  68.52MB/s[K  |##################################                | 311/462 -  68.09MB/s[K  |##################################                | 311/462 -  67.67MB/s[K  |###################################               | 321/462 -  69.62MB/s[K  |###################################               | 321/462 -  69.19MB/s[K  |###################################               | 321/462 -  68.77MB/s[K  |####################################              | 331/462 -  70.67MB/s[K  |####################################              | 331/462 -  70.25MB/s[K  |####################################              | 331/462 -  69.83MB/s[K  |####################################              | 331/462 -  69.41MB/s[K  |####################################              | 331/462 -  69.00MB/s[K  |####################################              | 331/462 -  68.59MB/s[K  |####################################              | 331/462 -  68.19MB/s[K  |####################################              | 331/462 -  67.80MB/s[K  |#####################################             | 341/462 -  69.62MB/s[K  |#####################################             | 341/462 -  69.22MB/s[K  |#####################################             | 341/462 -  68.82MB/s[K  |######################################            | 348/462 -  69.79MB/s[K  |######################################            | 348/462 -  69.40MB/s[K  |######################################            | 348/462 -  69.01MB/s[K  |######################################            | 348/462 -  68.62MB/s[K  |######################################            | 348/462 -  68.24MB/s[K  |######################################            | 348/462 -  67.87MB/s[K  |######################################            | 348/462 -  67.49MB/s[K  |######################################            | 348/462 -  67.12MB/s[K  |########################################          | 361/462 -  69.38MB/s[K  |########################################          | 361/462 -  69.00MB/s[K  |########################################          | 361/462 -  68.63MB/s[K  |#########################################         | 371/462 -  70.11MB/s[K  |#########################################         | 371/462 -  69.74MB/s[K  |#########################################         | 371/462 -  69.37MB/s[K  |#########################################         | 371/462 -  69.00MB/s[K  |#########################################         | 371/462 -  68.64MB/s[K  |#########################################         | 371/462 -  68.28MB/s[K  |#########################################         | 371/462 -  67.93MB/s[K  |#########################################         | 371/462 -  67.58MB/s[K  |#########################################         | 378/462 -  68.46MB/s[K  |#########################################         | 378/462 -  68.11MB/s[K  |#########################################         | 378/462 -  67.77MB/s[K  |###########################################       | 391/462 -  69.54MB/s[K  |###########################################       | 391/462 -  69.20MB/s[K  |###########################################       | 391/462 -  68.85MB/s[K  |###########################################       | 391/462 -  68.51MB/s[K  |###########################################       | 391/462 -  68.17MB/s[K  |###########################################       | 391/462 -  67.83MB/s[K  |###########################################       | 391/462 -  67.50MB/s[K  |###########################################       | 391/462 -  67.17MB/s[K  |############################################      | 401/462 -  68.35MB/s[K  |############################################      | 401/462 -  68.02MB/s[K  |#############################################     | 407/462 -  68.19MB/s[K  |#############################################     | 411/462 -  68.95MB/s[K  |#############################################     | 411/462 -  68.62MB/s[K  |#############################################     | 411/462 -  68.30MB/s[K  |#############################################     | 411/462 -  67.98MB/s[K  |#############################################     | 411/462 -  67.66MB/s[K  |#############################################     | 411/462 -  67.34MB/s[K  |#############################################     | 411/462 -  67.03MB/s[K  |#############################################     | 411/462 -  66.72MB/s[K  |##############################################    | 421/462 -  67.94MB/s[K  |##############################################    | 421/462 -  67.63MB/s[K  |##############################################    | 424/462 -  67.49MB/s[K  |##################################################| 462/462 -  71.83MB/s[K
+[I] loading tensors completed, taking 45.41s (read: 0.93s, memcpy: 0.00s, convert: 43.75s, copy_to_backend: 0.00s) --- model_loader.cpp:1602
+[V] weight residency prepared params backend buffers (3680.95 MB, 882 tensors, 8 blocks, RAM) on CPU --- residency.cpp:397
+[V] model prefetch: queued 54.48 MiB in 1 batch for phase 5 (12566.80 MiB budget) --- prefetcher.cpp:219
+[V] weight residency staged compute params (3208.45 MB, 378 tensors, 4 blocks) to CUDA0, taking 0.55s --- residency.cpp:823
+[V] weight residency staged compute params (472.50 MB, 504 tensors, 1 blocks) to CUDA0, taking 0.08s --- residency.cpp:823
+[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image build cached graph cut plan done (taking 5 ms) --- ggml_graph_cut.cpp:716
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |=>                                                |  1/50 -  51.16s/it - ETA 41:46[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |==>                                               |  2/50 -   4.95s/it - ETA 22:26[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |===>                                              |  3/50 -   5.01s/it - ETA 15:57[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |====>                                             |  4/50 -   5.05s/it - ETA 12:40[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |=====>                                            |  5/50 -   5.09s/it - ETA 10:41[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |======>                                           |  6/50 -   5.11s/it - ETA 09:19[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |=======>                                          |  7/50 -   5.10s/it - ETA 08:20[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |========>                                         |  8/50 -   5.13s/it - ETA 07:34[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |=========>                                        |  9/50 -   5.11s/it - ETA 06:57[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |==========>                                       | 10/50 -   5.07s/it - ETA 06:27[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |===========>                                      | 11/50 -   5.06s/it - ETA 06:00[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |============>                                     | 12/50 -   5.04s/it - ETA 05:38[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |=============>                                    | 13/50 -   5.01s/it - ETA 05:18[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |==============>                                   | 14/50 -   4.98s/it - ETA 05:00[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |===============>                                  | 15/50 -   4.98s/it - ETA 04:44[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |================>                                 | 16/50 -   5.00s/it - ETA 04:29[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |=================>                                | 17/50 -   5.00s/it - ETA 04:15[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |==================>                               | 18/50 -   5.01s/it - ETA 04:03[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |===================>                              | 19/50 -   5.04s/it - ETA 03:51[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |====================>                             | 20/50 -   5.07s/it - ETA 03:40[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |=====================>                            | 21/50 -   5.07s/it - ETA 03:29[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |======================>                           | 22/50 -   5.07s/it - ETA 03:19[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |=======================>                          | 23/50 -   5.05s/it - ETA 03:10[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |========================>                         | 24/50 -   5.05s/it - ETA 03:01[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |=========================>                        | 25/50 -   5.05s/it - ETA 02:52[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |==========================>                       | 26/50 -   5.04s/it - ETA 02:43[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |===========================>                      | 27/50 -   5.05s/it - ETA 02:35[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |============================>                     | 28/50 -   5.04s/it - ETA 02:27[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |=============================>                    | 29/50 -   5.02s/it - ETA 02:19[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |==============================>                   | 30/50 -   5.03s/it - ETA 02:11[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |===============================>                  | 31/50 -   5.04s/it - ETA 02:04[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |================================>                 | 32/50 -   5.02s/it - ETA 01:56[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |=================================>                | 33/50 -   5.03s/it - ETA 01:49[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |==================================>               | 34/50 -   5.05s/it - ETA 01:42[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |===================================>              | 35/50 -   5.03s/it - ETA 01:35[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |====================================>             | 36/50 -   5.07s/it - ETA 01:28[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |=====================================>            | 37/50 -   5.04s/it - ETA 01:21[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |======================================>           | 38/50 -   5.05s/it - ETA 01:15[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |=======================================>          | 39/50 -   5.07s/it - ETA 01:08[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |========================================>         | 40/50 -   5.07s/it - ETA 01:01[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |=========================================>        | 41/50 -   5.05s/it - ETA 00:55[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |==========================================>       | 42/50 -   5.05s/it - ETA 00:49[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |===========================================>      | 43/50 -   5.04s/it - ETA 00:42[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |============================================>     | 44/50 -   5.07s/it - ETA 00:36[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |=============================================>    | 45/50 -   5.05s/it - ETA 00:30[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |==============================================>   | 46/50 -   5.05s/it - ETA 00:24[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |===============================================>  | 47/50 -   5.04s/it - ETA 00:18[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |================================================> | 48/50 -   5.06s/it - ETA 00:12[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |=================================================>| 49/50 -   5.05s/it - ETA 00:05[K[V] MOSS-Image compute buffer size: 681.32 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 681.09 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] MOSS-Image compute buffer size: 6.33 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+  |==================================================| 50/50 -   5.07s/it[K
+[V] free compute buffer: 681.09 MB(VRAM) on CUDA0 --- compute_workspace.cpp:420
+[V] free compute buffer: 6.33 MB(RAM) on CPU --- compute_workspace.cpp:420
+[I] diffusion: (756 / 756) LoRA tensors have been applied, lora_file_path = /kaggle/temp/moss_benchmark/weights/edit/armV5-moss-edit-lora.safetensors --- lora.hpp:1167
+[I] sample completed in 298.41 s --- executor.cpp:22
+[V] vae build cached graph cut plan done (taking 0 ms) --- ggml_graph_cut.cpp:716
+[V] model prefetch: phase 5 summary: queued 54.48 MiB, completed 54.48 MiB, incomplete 0.00 MiB --- prefetcher.cpp:244
+[V] weight residency staged compute params ( 54.48 MB, 140 tensors, 1 blocks) to CUDA0, taking 0.01s --- residency.cpp:823
+[V] vae compute buffer size: 480.00 MB(VRAM) on CUDA0 (peak across 1 segment) --- execution_engine.cpp:1303
+[V] vae compute buffer size: 0.50 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:1303
+[V] free compute buffer: 480.00 MB(VRAM) on CUDA0 --- compute_workspace.cpp:420
+[V] free compute buffer: 0.50 MB(RAM) on CPU --- compute_workspace.cpp:420
+[I] vae_decode completed in 320.60 ms --- executor.cpp:22
+[I] DGL execution completed in 305.78 s --- executor.cpp:22
+[I] save result image 0 to '/kaggle/working/moss_50_outputs/sft_E10.png' (success) --- main.cpp:494
+[I] 1/1 images saved --- main.cpp:570

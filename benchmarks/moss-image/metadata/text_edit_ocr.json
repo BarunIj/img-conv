@@ -1,0 +1,122 @@
+[
+  {
+    "id": "E01",
+    "old_text": "REJOAN",
+    "new_text": "MOJAM",
+    "ocr_text": "MOJAM\nCONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": true,
+    "exact_original_found": false
+  },
+  {
+    "id": "E02",
+    "old_text": "A7X-25",
+    "new_text": "A7X-29",
+    "ocr_text": "ATX-29\nCONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": false,
+    "exact_original_found": false
+  },
+  {
+    "id": "E03",
+    "old_text": "126 ms",
+    "new_text": "128 ms",
+    "ocr_text": "PLEROB LATEKST\nCONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": false,
+    "exact_original_found": false
+  },
+  {
+    "id": "E04",
+    "old_text": "19:30",
+    "new_text": "19:45",
+    "ocr_text": "CONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": false,
+    "exact_original_found": false
+  },
+  {
+    "id": "E05",
+    "old_text": "$4.50",
+    "new_text": "$5.50",
+    "ocr_text": "CONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": false,
+    "exact_original_found": false
+  },
+  {
+    "id": "E06",
+    "old_text": "MIRA SEN",
+    "new_text": "MIRA DAS",
+    "ocr_text": "MIRA DAS\nCONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": true,
+    "exact_original_found": false
+  },
+  {
+    "id": "E07",
+    "old_text": "Quiet zone",
+    "new_text": "Rest zone",
+    "ocr_text": "Rest zone\nCONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": true,
+    "exact_original_found": false
+  },
+  {
+    "id": "E08",
+    "old_text": "15 min",
+    "new_text": "10 min",
+    "ocr_text": "10 min\nCONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": true,
+    "exact_original_found": false
+  },
+  {
+    "id": "E09",
+    "old_text": "sparrows",
+    "new_text": "swallows",
+    "ocr_text": "epachnows\nswallows\n\nCONTROL: KEEP\n\nREFERENCE CARD",
+    "exact_target_found": true,
+    "exact_original_found": false
+  },
+  {
+    "id": "E10",
+    "old_text": "Volume One",
+    "new_text": "Volume Two",
+    "ocr_text": "Volume Two\nCONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": true,
+    "exact_original_found": false
+  },
+  {
+    "id": "E11",
+    "old_text": "ZX-731",
+    "new_text": "ZX-738",
+    "ocr_text": "ZX-738\nCONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": true,
+    "exact_original_found": false
+  },
+  {
+    "id": "E12",
+    "old_text": "OPEN",
+    "new_text": "CLOSED",
+    "ocr_text": "CLOSED\nCONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": true,
+    "exact_original_found": false
+  },
+  {
+    "id": "E13",
+    "old_text": "Nova",
+    "new_text": "Orion",
+    "ocr_text": "Orion\nCONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": true,
+    "exact_original_found": false
+  },
+  {
+    "id": "E14",
+    "old_text": "8:30",
+    "new_text": "9:45",
+    "ocr_text": "CONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": false,
+    "exact_original_found": false
+  },
+  {
+    "id": "E15",
+    "old_text": "BLUE",
+    "new_text": "RED",
+    "ocr_text": "CONTROL: KEEP\nREFERENCE CARD",
+    "exact_target_found": false,
+    "exact_original_found": false
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "status": "not_run",
+  "reason": "Combined native MOSS adapter requires dedicated color/depth map encoder; sd.cpp generic control-image is not verified compatible. No fake control output.",
+  "adapter": {
+    "repo": "Comfy-Org/MOSS-Image",
+    "file": "loras/moss_image_color_depth_control.safetensors",
+    "revision": "2929efe3cdd506c0a430bcfca70a9a8d805cc095",
+    "size": 313063368,
+    "sha256": "e5c0c3efd05e4269207a39de6005798f14c90c6687c89c54eaffe4b76c43a763"
+  },
+  "color_map": "control_color_map.png",
+  "depth_map": "control_depth_map.png",
+  "prompt": "A blue sphere and a yellow cube on a studio table"
+}

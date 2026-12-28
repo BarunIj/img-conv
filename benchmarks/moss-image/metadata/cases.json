@@ -1,0 +1,327 @@
+[
+  {
+    "id": "T01",
+    "task": "txt2img",
+    "prompt": "lion"
+  },
+  {
+    "id": "T02",
+    "task": "txt2img",
+    "prompt": "tiger"
+  },
+  {
+    "id": "T03",
+    "task": "txt2img",
+    "prompt": "lion and tiger"
+  },
+  {
+    "id": "T04",
+    "task": "txt2img",
+    "prompt": "lion fighting tiger"
+  },
+  {
+    "id": "T05",
+    "task": "txt2img",
+    "prompt": "lion at train station"
+  },
+  {
+    "id": "T06",
+    "task": "txt2img",
+    "prompt": "mountain"
+  },
+  {
+    "id": "T07",
+    "task": "txt2img",
+    "prompt": "coffee shop"
+  },
+  {
+    "id": "T08",
+    "task": "txt2img",
+    "prompt": "city street"
+  },
+  {
+    "id": "T09",
+    "task": "txt2img",
+    "prompt": "robot"
+  },
+  {
+    "id": "T10",
+    "task": "txt2img",
+    "prompt": "red sports car"
+  },
+  {
+    "id": "T11",
+    "task": "txt2img",
+    "prompt": "two elephants"
+  },
+  {
+    "id": "T12",
+    "task": "txt2img",
+    "prompt": "dragon"
+  },
+  {
+    "id": "T13",
+    "task": "txt2img",
+    "prompt": "Portrait photograph of a woman with curly hair wearing a green jacket in soft window light"
+  },
+  {
+    "id": "T14",
+    "task": "txt2img",
+    "prompt": "A brass compass beside an antique map on a walnut desk"
+  },
+  {
+    "id": "T15",
+    "task": "txt2img",
+    "prompt": "An empty modern library with sweeping wooden staircases and natural light"
+  },
+  {
+    "id": "T16",
+    "task": "txt2img",
+    "prompt": "A cinematic shot of two astronauts walking on a rocky moon beneath a pale planet"
+  },
+  {
+    "id": "T17",
+    "task": "txt2img",
+    "prompt": "A white porcelain teapot and two cups on a blue linen cloth"
+  },
+  {
+    "id": "T18",
+    "task": "txt2img",
+    "prompt": "A watercolor painting of a rainy old city alley with umbrellas"
+  },
+  {
+    "id": "T19",
+    "task": "txt2img",
+    "prompt": "A poster with the exact title \"NIGHT GARDEN\" and subtitle \"OPEN SATURDAY\""
+  },
+  {
+    "id": "T20",
+    "task": "txt2img",
+    "prompt": "A colorful tropical fruit market with pineapples, mangoes and baskets of oranges"
+  },
+  {
+    "id": "I01",
+    "task": "img2img",
+    "prompt": "A realistic blue ceramic mug on a wooden table, preserve the mug and table positions",
+    "input": "mug.png",
+    "strength": 0.55
+  },
+  {
+    "id": "I02",
+    "task": "img2img",
+    "prompt": "A red ceramic mug in a watercolor illustration, preserve the original composition",
+    "input": "mug.png",
+    "strength": 0.55
+  },
+  {
+    "id": "I03",
+    "task": "img2img",
+    "prompt": "A matte white mug beside a small plant, bright morning window light",
+    "input": "mug.png",
+    "strength": 0.55
+  },
+  {
+    "id": "I04",
+    "task": "img2img",
+    "prompt": "A sleek bright yellow sports car on a grey road, preserve side profile and road layout",
+    "input": "car.png",
+    "strength": 0.55
+  },
+  {
+    "id": "I05",
+    "task": "img2img",
+    "prompt": "A vintage dark green sports car on the same road, preserve composition",
+    "input": "car.png",
+    "strength": 0.55
+  },
+  {
+    "id": "I06",
+    "task": "img2img",
+    "prompt": "A detailed pencil sketch of a red sports car on the same road",
+    "input": "car.png",
+    "strength": 0.55
+  },
+  {
+    "id": "I07",
+    "task": "img2img",
+    "prompt": "A snow-covered mountain landscape at sunset, preserve mountain silhouette and trees",
+    "input": "mountain.png",
+    "strength": 0.55
+  },
+  {
+    "id": "I08",
+    "task": "img2img",
+    "prompt": "A misty green mountain landscape in spring, preserve the scene geometry",
+    "input": "mountain.png",
+    "strength": 0.55
+  },
+  {
+    "id": "I09",
+    "task": "img2img",
+    "prompt": "A vivid watercolor rendering of the mountain and forest scene",
+    "input": "mountain.png",
+    "strength": 0.55
+  },
+  {
+    "id": "I10",
+    "task": "img2img",
+    "prompt": "A photorealistic white cottage with a red roof, preserve building geometry and path",
+    "input": "house.png",
+    "strength": 0.55
+  },
+  {
+    "id": "I11",
+    "task": "img2img",
+    "prompt": "A cozy cottage at nighttime with warm lit windows and a starry sky",
+    "input": "house.png",
+    "strength": 0.55
+  },
+  {
+    "id": "I12",
+    "task": "img2img",
+    "prompt": "An architectural watercolor cottage, same roof, door, windows and path",
+    "input": "house.png",
+    "strength": 0.55
+  },
+  {
+    "id": "I13",
+    "task": "img2img",
+    "prompt": "A blue sphere beside a golden cube on a wooden desk, preserve object placement",
+    "input": "shapes.png",
+    "strength": 0.55
+  },
+  {
+    "id": "I14",
+    "task": "img2img",
+    "prompt": "A silver metallic sphere and a red cube in studio lighting, same composition",
+    "input": "shapes.png",
+    "strength": 0.55
+  },
+  {
+    "id": "I15",
+    "task": "img2img",
+    "prompt": "A claymation sphere and cube on the same table with soft shadows",
+    "input": "shapes.png",
+    "strength": 0.55
+  },
+  {
+    "id": "E01",
+    "task": "hq_text_edit",
+    "prompt": "Replace only the exact centered text \"REJOAN\" with \"MOJAM\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+    "input": "E01_reference.png",
+    "old_text": "REJOAN",
+    "new_text": "MOJAM"
+  },
+  {
+    "id": "E02",
+    "task": "hq_text_edit",
+    "prompt": "Replace only the exact centered text \"A7X-25\" with \"A7X-29\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+    "input": "E02_reference.png",
+    "old_text": "A7X-25",
+    "new_text": "A7X-29"
+  },
+  {
+    "id": "E03",
+    "task": "hq_text_edit",
+    "prompt": "Replace only the exact centered text \"126 ms\" with \"128 ms\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+    "input": "E03_reference.png",
+    "old_text": "126 ms",
+    "new_text": "128 ms"
+  },
+  {
+    "id": "E04",
+    "task": "hq_text_edit",
+    "prompt": "Replace only the exact centered text \"19:30\" with \"19:45\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+    "input": "E04_reference.png",
+    "old_text": "19:30",
+    "new_text": "19:45"
+  },
+  {
+    "id": "E05",
+    "task": "hq_text_edit",
+    "prompt": "Replace only the exact centered text \"$4.50\" with \"$5.50\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+    "input": "E05_reference.png",
+    "old_text": "$4.50",
+    "new_text": "$5.50"
+  },
+  {
+    "id": "E06",
+    "task": "hq_text_edit",
+    "prompt": "Replace only the exact centered text \"MIRA SEN\" with \"MIRA DAS\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+    "input": "E06_reference.png",
+    "old_text": "MIRA SEN",
+    "new_text": "MIRA DAS"
+  },
+  {
+    "id": "E07",
+    "task": "hq_text_edit",
+    "prompt": "Replace only the exact centered text \"Quiet zone\" with \"Rest zone\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+    "input": "E07_reference.png",
+    "old_text": "Quiet zone",
+    "new_text": "Rest zone"
+  },
+  {
+    "id": "E08",
+    "task": "hq_text_edit",
+    "prompt": "Replace only the exact centered text \"15 min\" with \"10 min\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+    "input": "E08_reference.png",
+    "old_text": "15 min",
+    "new_text": "10 min"
+  },
+  {
+    "id": "E09",
+    "task": "hq_text_edit",
+    "prompt": "Replace only the exact centered text \"sparrows\" with \"swallows\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+    "input": "E09_reference.png",
+    "old_text": "sparrows",
+    "new_text": "swallows"
+  },
+  {
+    "id": "E10",
+    "task": "hq_text_edit",
+    "prompt": "Replace only the exact centered text \"Volume One\" with \"Volume Two\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+    "input": "E10_reference.png",
+    "old_text": "Volume One",
+    "new_text": "Volume Two"
+  },
+  {
+    "id": "E11",
+    "task": "hq_text_edit",
+    "prompt": "Replace only the exact centered text \"ZX-731\" with \"ZX-738\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+    "input": "E11_reference.png",
+    "old_text": "ZX-731",
+    "new_text": "ZX-738"
+  },
+  {
+    "id": "E12",
+    "task": "hq_text_edit",
+    "prompt": "Replace only the exact centered text \"OPEN\" with \"CLOSED\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+    "input": "E12_reference.png",
+    "old_text": "OPEN",
+    "new_text": "CLOSED"
+  },
+  {
+    "id": "E13",
+    "task": "hq_text_edit",
+    "prompt": "Replace only the exact centered text \"Nova\" with \"Orion\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+    "input": "E13_reference.png",
+    "old_text": "Nova",
+    "new_text": "Orion"
+  },
+  {
+    "id": "E14",
+    "task": "hq_text_edit",
+    "prompt": "Replace only the exact centered text \"8:30\" with \"9:45\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+    "input": "E14_reference.png",
+    "old_text": "8:30",
+    "new_text": "9:45"
+  },
+  {
+    "id": "E15",
+    "task": "hq_text_edit",
+    "prompt": "Replace only the exact centered text \"BLUE\" with \"RED\". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged.",
+    "input": "E15_reference.png",
+    "old_text": "BLUE",
+    "new_text": "RED"
+  }
+]
