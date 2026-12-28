@@ -106,5 +106,11 @@
     "preservation_score": 2,
     "verdict": "Partial \u2014 teal shorts transferred but original trousers remain underneath",
     "reason": "Teal color, short fitted silhouette, waist seam and slight front seam transfer. The requested knee-length shorts become a much shorter garment worn over the original tan trousers, rather than replacing the previous bottoms; pockets, button and hems are indistinct. Face, hairstyle, hat, white tee, original tattoo, hands, boots, seated pose and background are preserved very well. Layering and length undermine garment fidelity despite excellent non-target preservation."
+  },
+  "V19": {
+    "garment_score": 0,
+    "preservation_score": 1,
+    "verdict": "Fail \u2014 utility coverall rendered as short bodysuit over original trousers",
+    "reason": "Teal short sleeves and two subtle chest-pocket outlines match broad reference cues, but the requested full-leg utility coverall becomes an extremely fitted short bodysuit layered over the unchanged tan trouser legs. Darkened hue, missing zipper, missing full-length legs and altered waist construction are major garment errors. Facial features, hat, seated pose, boots and tattoo remain recognizable, while exposed arm shape/skin shading and hand edges are visibly resynthesized. Full-body garment fidelity fails."
   }
 }
