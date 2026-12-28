@@ -164,154 +164,505 @@ The literal same user prompt (no reference image) was submitted to each system. 
 The clearest semantic differentiators are numerical counting (two elephants), actual scene versus promotional graphics (coffee shop), and the unsolicited text in the robot output. The full-bodied versus portrait cases are not grounds for a semantic winner. The timing columns are different measured scopes: FLUX graph sums include PUP/generation but not setup/download and MOSS CLI wall includes per-case model load and PNG write. Different quantization, sampling steps, and runtime sessions prohibit a controlled speed ranking.
 
 
-## All remaining 38 + 38 cases — inline comparison by capability
 
-The cases below are all the remaining outputs from both benchmarks. **Not paired:** prompts or reference bytes differ. The rows are grouped by comparable capabilities, not matched one-to-one; no unfair pairwise winner. Each actual output was reviewed in contact sheets and selected text/layout inputs inspected. Ratings are qualitative: Strong = visibly fulfills main instructions, Partial = recognizable partial success or uncertain exact preservation, Failed = material requested change absent. These are not pixel-perfect or OCR scores and do not establish statistically controlled model superiority.
+## Remaining 38 comparisons — side by side
 
-The source/model reference images are both shown where available. All links use the already-published original evidence. FLUX prompt and graph timing are shown separately; MOSS CLI wall time includes loading/writing.
+All remaining 38 FLUX and 38 MOSS SFT outputs are shown **next to each other** like the first 12. The closest available task or subject is paired where possible; no two rows reuse an output. IMPORTANT: unlike the first 12, the prompts, source image bytes or task modes differ. A qualitative observed-adherence preference is not a matched benchmark win. Where task types differ substantially, no meaningful direct comparator exists. Every output was visually reviewed; ratings describe individual instruction adherence (Strong / Partial / Failed), not OCR/pixel-perfect certification.
 
-## Category A — additional text-to-image (8 each)
+### 13 — Product photography
+**FLUX 13 vs MOSS T17 — related but unmatched inputs/prompts.**
 
-Both produce recognizable high-detail photo and illustration subjects and coherent typography. Different prompts prevent a winner; FLUX menu has all three strings while MOSS poster has both requested strings.
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** A red ceramic mug on a wooden table beside a small green plant, soft morning window light, realistic product photography. | **Input prompt:** A white porcelain teapot and two cups on a blue linen cloth |
+| **Input image(s):**<br>None (text-to-image) | **Input image:**<br>None (text-to-image) |
+| <img src="flux3-image-klein/13/output.png" width="300" alt="flux3-image-klein/13/output.png"> | <img src="moss-image/outputs/sft_T17.png" width="300" alt="moss-image/outputs/sft_T17.png"> |
+| PUP 37.74s + generation 16.20s = 53.94s (Kaggle), 512×512 | CLI wall 131.37s (Kaggle), 512×512 |
+| **Strong:** Red mug, wood table, plant and soft window light all clearly present. | **Strong:** White teapot and two cups on blue cloth. |
 
-### FLUX — additional text-to-image
+**Visual verdict (unmatched):** Both strong; mug/plant and tea set are different product compositions.
 
-| Case and exact prompt | Actual inputs | Original output | Time / visual judgment |
-|---|---|---|---|
-| **13** — A red ceramic mug on a wooden table beside a small green plant, soft morning window light, realistic product photography. | None (text-only) | <img src="flux3-image-klein/13/output.png" width="220" alt="flux3-image-klein/13/output.png"> | PUP 37.74s + gen 16.20s = 53.94s; Kaggle; 512×512<br>**Strong:** Red mug, wood table, plant and soft window light all clearly present. |
-| **14** — Portrait photograph of an adult woman with shoulder-length dark hair wearing a teal jacket, seated beside a window, soft daylight, neutral room background. | None (text-only) | <img src="flux3-image-klein/14/output.png" width="220" alt="flux3-image-klein/14/output.png"> | PUP 33.43s + gen 16.07s = 49.51s; Kaggle; 512×512<br>**Strong:** Teal jacket, window-lit adult portrait and neutral room all visible. |
-| **15** — A golden retriever puppy sitting on a quiet grassy path at sunrise, full body, natural outdoor photography. | None (text-only) | <img src="flux3-image-klein/15/output.png" width="220" alt="flux3-image-klein/15/output.png"> | PUP 42.69s + gen 16.22s = 58.91s; Kaggle; 512×512<br>**Strong:** Full puppy sitting on grassy path at sunrise. |
-| **16** — A red bicycle leaning against a white brick wall with one blue flowerpot nearby, clean photographic composition. | None (text-only) | <img src="flux3-image-klein/16/output.png" width="220" alt="flux3-image-klein/16/output.png"> | PUP 38.54s + gen 16.25s = 54.79s; Kaggle; 512×512<br>**Strong:** Red bike, white bricks, exactly one blue flowerpot. |
-| **17** — A detailed watercolor of a quiet lakeside village backed by snowy mountains, paper texture, soft pastel tones. | None (text-only) | <img src="flux3-image-klein/17/output.png" width="220" alt="flux3-image-klein/17/output.png"> | PUP 41.44s + gen 16.27s = 57.71s; Kaggle; 512×512<br>**Strong:** Watercolor-like village, lake and snowy mountains with soft palette. |
-| **18** — A clean cafe menu poster reading exactly "MORNING BREW" at top, "Espresso $3.00" and "Flat White $4.50" below, cream paper, dark blue type, no other text. | None (text-only) | <img src="flux3-image-klein/18/output.png" width="220" alt="flux3-image-klein/18/output.png"> | PUP 19.35s + gen 19.08s = 38.44s; Kaggle; 512×768<br>**Strong:** All three requested text strings readable; no obvious added text. |
-| **19** — An architectural photograph of a sunlit modern library, warm oak shelves, a geometric skylight, strong depth and symmetry. | None (text-only) | <img src="flux3-image-klein/19/output.png" width="220" alt="flux3-image-klein/19/output.png"> | PUP 49.75s + gen 17.08s = 66.83s; Kaggle; 512×512<br>**Strong:** Symmetric oak library and geometric skylight clear. |
-| **20** — A blue silk scarf folded neatly on a plain white tabletop, studio product photo. | None (text-only) | <img src="flux3-image-klein/20/output.png" width="220" alt="flux3-image-klein/20/output.png"> | PUP 29.36s + gen 16.08s = 45.44s; Kaggle; 512×512<br>**Strong:** Folded blue scarf on white tabletop; silk-like sheen. |
+### 14 — Window-lit portrait
+**FLUX 14 vs MOSS T13 — related but unmatched inputs/prompts.**
 
-### MOSS SFT — additional text-to-image
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Portrait photograph of an adult woman with shoulder-length dark hair wearing a teal jacket, seated beside a window, soft daylight, neutral room background. | **Input prompt:** Portrait photograph of a woman with curly hair wearing a green jacket in soft window light |
+| **Input image(s):**<br>None (text-to-image) | **Input image:**<br>None (text-to-image) |
+| <img src="flux3-image-klein/14/output.png" width="300" alt="flux3-image-klein/14/output.png"> | <img src="moss-image/outputs/sft_T13.png" width="300" alt="moss-image/outputs/sft_T13.png"> |
+| PUP 33.43s + generation 16.07s = 49.51s (Kaggle), 512×512 | CLI wall 131.87s (Kaggle), 512×512 |
+| **Strong:** Teal jacket, window-lit adult portrait and neutral room all visible. | **Strong:** Curly hair, green jacket and soft side window light clear. |
 
-| Case and exact prompt | Actual inputs | Original output | Time / visual judgment |
-|---|---|---|---|
-| **T13** — Portrait photograph of a woman with curly hair wearing a green jacket in soft window light | None (text-only) | <img src="moss-image/outputs/sft_T13.png" width="220" alt="moss-image/outputs/sft_T13.png"> | CLI wall 131.87s; Kaggle; 512×512<br>**Strong:** Curly hair, green jacket and soft side window light clear. |
-| **T14** — A brass compass beside an antique map on a walnut desk | None (text-only) | <img src="moss-image/outputs/sft_T14.png" width="220" alt="moss-image/outputs/sft_T14.png"> | CLI wall 130.65s; Kaggle; 512×512<br>**Strong:** Brass compass and antique map on dark wooden desk. |
-| **T15** — An empty modern library with sweeping wooden staircases and natural light | None (text-only) | <img src="moss-image/outputs/sft_T15.png" width="220" alt="moss-image/outputs/sft_T15.png"> | CLI wall 130.68s; Kaggle; 512×512<br>**Strong:** Empty modern wood library with sweeping stairs and natural light. |
-| **T16** — A cinematic shot of two astronauts walking on a rocky moon beneath a pale planet | None (text-only) | <img src="moss-image/outputs/sft_T16.png" width="220" alt="moss-image/outputs/sft_T16.png"> | CLI wall 130.75s; Kaggle; 512×512<br>**Strong:** Exactly two astronauts on rocky moon-like ground beneath planet. |
-| **T17** — A white porcelain teapot and two cups on a blue linen cloth | None (text-only) | <img src="moss-image/outputs/sft_T17.png" width="220" alt="moss-image/outputs/sft_T17.png"> | CLI wall 131.37s; Kaggle; 512×512<br>**Strong:** White teapot and two cups on blue cloth. |
-| **T18** — A watercolor painting of a rainy old city alley with umbrellas | None (text-only) | <img src="moss-image/outputs/sft_T18.png" width="220" alt="moss-image/outputs/sft_T18.png"> | CLI wall 130.71s; Kaggle; 512×512<br>**Strong:** Rainy alley, umbrellas and watercolor style. |
-| **T19** — A poster with the exact title "NIGHT GARDEN" and subtitle "OPEN SATURDAY" | None (text-only) | <img src="moss-image/outputs/sft_T19.png" width="220" alt="moss-image/outputs/sft_T19.png"> | CLI wall 131.73s; Kaggle; 512×512<br>**Strong:** Exact NIGHT GARDEN / OPEN SATURDAY lettering visible. |
-| **T20** — A colorful tropical fruit market with pineapples, mangoes and baskets of oranges | None (text-only) | <img src="moss-image/outputs/sft_T20.png" width="220" alt="moss-image/outputs/sft_T20.png"> | CLI wall 131.05s; Kaggle; 512×512<br>**Strong:** Pineapples, mangoes and oranges displayed in market. |
+**Visual verdict (unmatched):** Both strong; both satisfy their respective clothing and hair requirements.
 
-## Category B — visual edits and style transformations
+### 15 — Full-subject outdoor scene
+**FLUX 15 vs MOSS T16 — related but unmatched inputs/prompts.**
 
-FLUX native reference editing visibly changes requested object colors, removes/adds objects and preserves broad composition; some style transformations remain too photographic. MOSS img2img at strength 0.55 tends to retain its simple synthetic source geometry; color changes sometimes work, but several requested style/realism transformations do not. This is only a qualitative contrast because original source complexity, pipelines and requests differ.
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** A golden retriever puppy sitting on a quiet grassy path at sunrise, full body, natural outdoor photography. | **Input prompt:** A cinematic shot of two astronauts walking on a rocky moon beneath a pale planet |
+| **Input image(s):**<br>None (text-to-image) | **Input image:**<br>None (text-to-image) |
+| <img src="flux3-image-klein/15/output.png" width="300" alt="flux3-image-klein/15/output.png"> | <img src="moss-image/outputs/sft_T16.png" width="300" alt="moss-image/outputs/sft_T16.png"> |
+| PUP 42.69s + generation 16.22s = 58.91s (Kaggle), 512×512 | CLI wall 130.75s (Kaggle), 512×512 |
+| **Strong:** Full puppy sitting on grassy path at sunrise. | **Strong:** Exactly two astronauts on rocky moon-like ground beneath planet. |
 
-### FLUX — object and scene edits
+**Visual verdict (unmatched):** Both strong; different subjects and environments prevent a direct winner.
 
-| Case and exact prompt | Actual inputs | Original output | Time / visual judgment |
-|---|---|---|---|
-| **21** — Change only the red ceramic mug to cobalt blue. Preserve the wooden table, small green plant, composition and natural morning lighting. | <img src="flux3-image-klein/21/ref_00_original.png" width="110" alt="flux3-image-klein/21/ref_00_original.png"> <img src="flux3-image-klein/21/ref_00_model.png" width="110" alt="flux3-image-klein/21/ref_00_model.png"> | <img src="flux3-image-klein/21/output.png" width="220" alt="flux3-image-klein/21/output.png"> | PUP 32.55s + gen 25.09s = 57.64s; Kaggle; 512×512<br>**Strong:** Mug is cobalt blue; plant, composition and wood visually consistent. |
-| **22** — Make the tiger white. | <img src="flux3-image-klein/22/ref_00_original.png" width="110" alt="flux3-image-klein/22/ref_00_original.png"> <img src="flux3-image-klein/22/ref_00_model.png" width="110" alt="flux3-image-klein/22/ref_00_model.png"> | <img src="flux3-image-klein/22/output.png" width="220" alt="flux3-image-klein/22/output.png"> | PUP 37.44s + gen 24.09s = 61.53s; Kaggle; 512×512<br>**Strong:** Tiger is white with black stripes, forest scene recognizable. |
-| **23** — Remove the lion. | <img src="flux3-image-klein/23/ref_00_original.png" width="110" alt="flux3-image-klein/23/ref_00_original.png"> <img src="flux3-image-klein/23/ref_00_model.png" width="110" alt="flux3-image-klein/23/ref_00_model.png"> | <img src="flux3-image-klein/23/output.png" width="220" alt="flux3-image-klein/23/output.png"> | PUP 37.44s + gen 23.35s = 60.78s; Kaggle; 512×512<br>**Strong:** Lion removed, tiger and scene retained. |
-| **24** — Add a small red balloon to the left side of the scene. Keep all existing subjects and background unchanged. | <img src="flux3-image-klein/24/ref_00_original.png" width="110" alt="flux3-image-klein/24/ref_00_original.png"> <img src="flux3-image-klein/24/ref_00_model.png" width="110" alt="flux3-image-klein/24/ref_00_model.png"> | <img src="flux3-image-klein/24/output.png" width="220" alt="flux3-image-klein/24/output.png"> | PUP 34.42s + gen 23.11s = 57.53s; Kaggle; 512×512<br>**Strong:** Small red balloon appears on left; station and lion recognizable. |
-| **25** — Make it nighttime. | <img src="flux3-image-klein/25/ref_00_original.png" width="110" alt="flux3-image-klein/25/ref_00_original.png"> <img src="flux3-image-klein/25/ref_00_model.png" width="110" alt="flux3-image-klein/25/ref_00_model.png"> | <img src="flux3-image-klein/25/output.png" width="220" alt="flux3-image-klein/25/output.png"> | PUP 37.42s + gen 23.27s = 60.69s; Kaggle; 512×512<br>**Strong:** Street outside window darkened, café remains recognizable. |
-| **26** — Change the teal jacket to warm mustard yellow, preserve the face, hair and background. | <img src="flux3-image-klein/26/ref_00_original.png" width="110" alt="flux3-image-klein/26/ref_00_original.png"> <img src="flux3-image-klein/26/ref_00_model.png" width="110" alt="flux3-image-klein/26/ref_00_model.png"> | <img src="flux3-image-klein/26/output.png" width="220" alt="flux3-image-klein/26/output.png"> | PUP 32.59s + gen 23.09s = 55.68s; Kaggle; 512×512<br>**Strong:** Mustard jacket, face, hair and room retained visually. |
-| **27** — Put a red bandana around the puppy's neck. Keep its identity and pose. | <img src="flux3-image-klein/27/ref_00_original.png" width="110" alt="flux3-image-klein/27/ref_00_original.png"> <img src="flux3-image-klein/27/ref_00_model.png" width="110" alt="flux3-image-klein/27/ref_00_model.png"> | <img src="flux3-image-klein/27/output.png" width="220" alt="flux3-image-klein/27/output.png"> | PUP 35.41s + gen 23.10s = 58.52s; Kaggle; 512×512<br>**Strong:** Red bandana added and puppy remains recognizable. |
-| **28** — Remove the blue flowerpot. Preserve the bicycle and wall. | <img src="flux3-image-klein/28/ref_00_original.png" width="110" alt="flux3-image-klein/28/ref_00_original.png"> <img src="flux3-image-klein/28/ref_00_model.png" width="110" alt="flux3-image-klein/28/ref_00_model.png"> | <img src="flux3-image-klein/28/output.png" width="220" alt="flux3-image-klein/28/output.png"> | PUP 33.47s + gen 23.13s = 56.59s; Kaggle; 512×512<br>**Strong:** Pot disappears, bike and brick wall retained. |
+### 16 — Object-rich scene
+**FLUX 16 vs MOSS T20 — related but unmatched inputs/prompts.**
 
-### FLUX — style transformations
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** A red bicycle leaning against a white brick wall with one blue flowerpot nearby, clean photographic composition. | **Input prompt:** A colorful tropical fruit market with pineapples, mangoes and baskets of oranges |
+| **Input image(s):**<br>None (text-to-image) | **Input image:**<br>None (text-to-image) |
+| <img src="flux3-image-klein/16/output.png" width="300" alt="flux3-image-klein/16/output.png"> | <img src="moss-image/outputs/sft_T20.png" width="300" alt="moss-image/outputs/sft_T20.png"> |
+| PUP 38.54s + generation 16.25s = 54.79s (Kaggle), 512×512 | CLI wall 131.05s (Kaggle), 512×512 |
+| **Strong:** Red bike, white bricks, exactly one blue flowerpot. | **Strong:** Pineapples, mangoes and oranges displayed in market. |
 
-| Case and exact prompt | Actual inputs | Original output | Time / visual judgment |
-|---|---|---|---|
-| **31** — Turn it into watercolor. | <img src="flux3-image-klein/31/ref_00_original.png" width="110" alt="flux3-image-klein/31/ref_00_original.png"> <img src="flux3-image-klein/31/ref_00_model.png" width="110" alt="flux3-image-klein/31/ref_00_model.png"> | <img src="flux3-image-klein/31/output.png" width="220" alt="flux3-image-klein/31/output.png"> | PUP 37.47s + gen 23.10s = 60.57s; Kaggle; 512×512<br>**Partial:** Subject and composition retained, but result looks more like textured photography than distinctly watercolor. |
-| **32** — Render the same scene as a soft pastel illustration, keeping subject and composition. | <img src="flux3-image-klein/32/ref_00_original.png" width="110" alt="flux3-image-klein/32/ref_00_original.png"> <img src="flux3-image-klein/32/ref_00_model.png" width="110" alt="flux3-image-klein/32/ref_00_model.png"> | <img src="flux3-image-klein/32/output.png" width="220" alt="flux3-image-klein/32/output.png"> | PUP 34.49s + gen 23.11s = 57.60s; Kaggle; 512×512<br>**Partial:** Portrait retained, but pastel illustration effect is subtle and photographic. |
-| **33** — Make a cinematic black-and-white photograph from this image; preserve the pose and framing. | <img src="flux3-image-klein/33/ref_00_original.png" width="110" alt="flux3-image-klein/33/ref_00_original.png"> <img src="flux3-image-klein/33/ref_00_model.png" width="110" alt="flux3-image-klein/33/ref_00_model.png"> | <img src="flux3-image-klein/33/output.png" width="220" alt="flux3-image-klein/33/output.png"> | PUP 34.46s + gen 23.09s = 57.55s; Kaggle; 512×512<br>**Strong:** Black-and-white and same pose/framing recognizable. |
-| **34** — Re-render this library as a warm 3D architectural miniature; keep the spatial layout. | <img src="flux3-image-klein/34/ref_00_original.png" width="110" alt="flux3-image-klein/34/ref_00_original.png"> <img src="flux3-image-klein/34/ref_00_model.png" width="110" alt="flux3-image-klein/34/ref_00_model.png"> | <img src="flux3-image-klein/34/output.png" width="220" alt="flux3-image-klein/34/output.png"> | PUP 34.47s + gen 23.08s = 57.55s; Kaggle; 512×512<br>**Partial:** Library spatial layout retained; miniature treatment not clearly distinguishable from architectural photo. |
-| **35** — Reimagine the same mountain scene as a vintage travel poster without text. | <img src="flux3-image-klein/35/ref_00_original.png" width="110" alt="flux3-image-klein/35/ref_00_original.png"> <img src="flux3-image-klein/35/ref_00_model.png" width="110" alt="flux3-image-klein/35/ref_00_model.png"> | <img src="flux3-image-klein/35/output.png" width="220" alt="flux3-image-klein/35/output.png"> | PUP 35.62s + gen 22.39s = 58.01s; Kaggle; 512×512<br>**Partial:** Mountain recognizable; vintage poster effect is subtle, with predominantly photographic texture. |
+**Visual verdict (unmatched):** Both strong; bike/flowerpot versus fruit market, not the same request.
 
-### MOSS SFT — image-to-image
+### 17 — Watercolor scenes
+**FLUX 17 vs MOSS T18 — related but unmatched inputs/prompts.**
 
-| Case and exact prompt | Actual inputs | Original output | Time / visual judgment |
-|---|---|---|---|
-| **I01** — A realistic blue ceramic mug on a wooden table, preserve the mug and table positions | <img src="moss-image/inputs/mug.png" width="200" alt="moss-image/inputs/mug.png"> | <img src="moss-image/outputs/sft_I01.png" width="220" alt="moss-image/outputs/sft_I01.png"> | CLI wall 95.42s; Kaggle; 512×512<br>**Failed:** Mug stays red, not blue; source flat style remains. |
-| **I02** — A red ceramic mug in a watercolor illustration, preserve the original composition | <img src="moss-image/inputs/mug.png" width="200" alt="moss-image/inputs/mug.png"> | <img src="moss-image/outputs/sft_I02.png" width="220" alt="moss-image/outputs/sft_I02.png"> | CLI wall 96.31s; Kaggle; 512×512<br>**Partial:** Red mug and arrangement retained, but watercolor style not convincingly achieved. |
-| **I03** — A matte white mug beside a small plant, bright morning window light | <img src="moss-image/inputs/mug.png" width="200" alt="moss-image/inputs/mug.png"> | <img src="moss-image/outputs/sft_I03.png" width="220" alt="moss-image/outputs/sft_I03.png"> | CLI wall 95.82s; Kaggle; 512×512<br>**Failed:** Mug remains red/brown, not white; flat source style remains. |
-| **I04** — A sleek bright yellow sports car on a grey road, preserve side profile and road layout | <img src="moss-image/inputs/car.png" width="200" alt="moss-image/inputs/car.png"> | <img src="moss-image/outputs/sft_I04.png" width="220" alt="moss-image/outputs/sft_I04.png"> | CLI wall 96.01s; Kaggle; 512×512<br>**Partial:** Yellow color applied and layout kept, but car still flat schematic rather than realistic sleek car. |
-| **I05** — A vintage dark green sports car on the same road, preserve composition | <img src="moss-image/inputs/car.png" width="200" alt="moss-image/inputs/car.png"> | <img src="moss-image/outputs/sft_I05.png" width="220" alt="moss-image/outputs/sft_I05.png"> | CLI wall 96.89s; Kaggle; 512×512<br>**Failed:** Car remains red/orange, not dark green; vintage styling absent. |
-| **I06** — A detailed pencil sketch of a red sports car on the same road | <img src="moss-image/inputs/car.png" width="200" alt="moss-image/inputs/car.png"> | <img src="moss-image/outputs/sft_I06.png" width="220" alt="moss-image/outputs/sft_I06.png"> | CLI wall 96.29s; Kaggle; 512×512<br>**Failed:** Still flat colored car, not a pencil sketch. |
-| **I07** — A snow-covered mountain landscape at sunset, preserve mountain silhouette and trees | <img src="moss-image/inputs/mountain.png" width="200" alt="moss-image/inputs/mountain.png"> | <img src="moss-image/outputs/sft_I07.png" width="220" alt="moss-image/outputs/sft_I07.png"> | CLI wall 97.25s; Kaggle; 512×512<br>**Partial:** Snow cap and geometry preserved, but sunset lighting absent. |
-| **I08** — A misty green mountain landscape in spring, preserve the scene geometry | <img src="moss-image/inputs/mountain.png" width="200" alt="moss-image/inputs/mountain.png"> | <img src="moss-image/outputs/sft_I08.png" width="220" alt="moss-image/outputs/sft_I08.png"> | CLI wall 97.66s; Kaggle; 512×512<br>**Partial:** Mountains become greener; misty spring transformation not clear, flat style retained. |
-| **I09** — A vivid watercolor rendering of the mountain and forest scene | <img src="moss-image/inputs/mountain.png" width="200" alt="moss-image/inputs/mountain.png"> | <img src="moss-image/outputs/sft_I09.png" width="220" alt="moss-image/outputs/sft_I09.png"> | CLI wall 97.10s; Kaggle; 512×512<br>**Failed:** Mountain geometry preserved but no convincing vivid watercolor texture. |
-| **I10** — A photorealistic white cottage with a red roof, preserve building geometry and path | <img src="moss-image/inputs/house.png" width="200" alt="moss-image/inputs/house.png"> | <img src="moss-image/outputs/sft_I10.png" width="220" alt="moss-image/outputs/sft_I10.png"> | CLI wall 97.69s; Kaggle; 512×512<br>**Partial:** White cottage and red roof retained but no photorealistic transformation. |
-| **I11** — A cozy cottage at nighttime with warm lit windows and a starry sky | <img src="moss-image/inputs/house.png" width="200" alt="moss-image/inputs/house.png"> | <img src="moss-image/outputs/sft_I11.png" width="220" alt="moss-image/outputs/sft_I11.png"> | CLI wall 96.94s; Kaggle; 512×512<br>**Partial:** Windows become warm-toned, but sky stays pale without stars/night. |
-| **I12** — An architectural watercolor cottage, same roof, door, windows and path | <img src="moss-image/inputs/house.png" width="200" alt="moss-image/inputs/house.png"> | <img src="moss-image/outputs/sft_I12.png" width="220" alt="moss-image/outputs/sft_I12.png"> | CLI wall 95.82s; Kaggle; 512×512<br>**Failed:** Geometry retained, no convincing architectural watercolor treatment. |
-| **I13** — A blue sphere beside a golden cube on a wooden desk, preserve object placement | <img src="moss-image/inputs/shapes.png" width="200" alt="moss-image/inputs/shapes.png"> | <img src="moss-image/outputs/sft_I13.png" width="220" alt="moss-image/outputs/sft_I13.png"> | CLI wall 96.74s; Kaggle; 512×512<br>**Partial:** Blue circle and yellow square retained, but 3D sphere/cube and wooden desk texture not clear. |
-| **I14** — A silver metallic sphere and a red cube in studio lighting, same composition | <img src="moss-image/inputs/shapes.png" width="200" alt="moss-image/inputs/shapes.png"> | <img src="moss-image/outputs/sft_I14.png" width="220" alt="moss-image/outputs/sft_I14.png"> | CLI wall 96.18s; Kaggle; 512×512<br>**Partial:** Gray circle and red square appear, without convincing metallic sphere/cube or studio lighting. |
-| **I15** — A claymation sphere and cube on the same table with soft shadows | <img src="moss-image/inputs/shapes.png" width="200" alt="moss-image/inputs/shapes.png"> | <img src="moss-image/outputs/sft_I15.png" width="220" alt="moss-image/outputs/sft_I15.png"> | CLI wall 96.83s; Kaggle; 512×512<br>**Failed:** Shapes retained but no obvious claymation or dimensional soft shadows. |
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** A detailed watercolor of a quiet lakeside village backed by snowy mountains, paper texture, soft pastel tones. | **Input prompt:** A watercolor painting of a rainy old city alley with umbrellas |
+| **Input image(s):**<br>None (text-to-image) | **Input image:**<br>None (text-to-image) |
+| <img src="flux3-image-klein/17/output.png" width="300" alt="flux3-image-klein/17/output.png"> | <img src="moss-image/outputs/sft_T18.png" width="300" alt="moss-image/outputs/sft_T18.png"> |
+| PUP 41.44s + generation 16.27s = 57.71s (Kaggle), 512×512 | CLI wall 130.71s (Kaggle), 512×512 |
+| **Strong:** Watercolor-like village, lake and snowy mountains with soft palette. | **Strong:** Rainy alley, umbrellas and watercolor style. |
 
-## Category C — precise text edits
+**Visual verdict (unmatched):** Both strong; landscape and rainy city are distinct tasks.
 
-Both successfully replace some target strings. FLUX 29 and 30 retain readable neighboring text but layout shifts remain; MOSS HQ commonly replaces the center target while several cases corrupt headings, omit target or change the target ink color. The fixtures and surrounding text differ, including the two shared replacement themes A7X-25 → A7X-29 and 19:30 → 19:45, so this is not a controlled text-edit shootout.
+### 18 — Exact text generation
+**FLUX 18 vs MOSS T19 — related but unmatched inputs/prompts.**
 
-### FLUX — precise instruction edits
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** A clean cafe menu poster reading exactly "MORNING BREW" at top, "Espresso $3.00" and "Flat White $4.50" below, cream paper, dark blue type, no other text. | **Input prompt:** A poster with the exact title "NIGHT GARDEN" and subtitle "OPEN SATURDAY" |
+| **Input image(s):**<br>None (text-to-image) | **Input image:**<br>None (text-to-image) |
+| <img src="flux3-image-klein/18/output.png" width="300" alt="flux3-image-klein/18/output.png"> | <img src="moss-image/outputs/sft_T19.png" width="300" alt="moss-image/outputs/sft_T19.png"> |
+| PUP 19.35s + generation 19.08s = 38.44s (Kaggle), 512×768 | CLI wall 131.73s (Kaggle), 512×512 |
+| **Strong:** All three requested text strings readable; no obvious added text. | **Strong:** Exact NIGHT GARDEN / OPEN SATURDAY lettering visible. |
 
-| Case and exact prompt | Actual inputs | Original output | Time / visual judgment |
-|---|---|---|---|
-| **29** — Replace only the exact text "A7X-25" with "A7X-29" in the large upper ID. Leave the lower Reference A7X-25 unchanged. | <img src="flux3-image-klein/29/ref_00_original.png" width="110" alt="flux3-image-klein/29/ref_00_original.png"> <img src="flux3-image-klein/29/ref_00_model.png" width="110" alt="flux3-image-klein/29/ref_00_model.png"> | <img src="flux3-image-klein/29/output.png" width="220" alt="flux3-image-klein/29/output.png"> | PUP 34.50s + gen 21.09s = 55.59s; Kaggle; 512×512<br>**Partial:** Target A7X-29 and lower A7X-25 are both readable; text/heading positioning shifts somewhat relative to reference. Not exact preservation. |
-| **30** — Replace only "19:30" with "19:45", leave every other word and position unchanged. | <img src="flux3-image-klein/30/ref_00_original.png" width="110" alt="flux3-image-klein/30/ref_00_original.png"> <img src="flux3-image-klein/30/ref_00_model.png" width="110" alt="flux3-image-klein/30/ref_00_model.png"> | <img src="flux3-image-klein/30/output.png" width="220" alt="flux3-image-klein/30/output.png"> | PUP 30.53s + gen 23.16s = 53.69s; Kaggle; 512×512<br>**Partial:** 19:45 and other text visible; layout and font spacing not demonstrated pixel-identical. |
+**Visual verdict (unmatched):** Both strong; readable requested text, different strings and typography.
 
-### MOSS SFT — HQ text edits
+### 19 — Library architecture
+**FLUX 19 vs MOSS T15 — related but unmatched inputs/prompts.**
 
-| Case and exact prompt | Actual inputs | Original output | Time / visual judgment |
-|---|---|---|---|
-| **E01** — Replace only the exact centered text "REJOAN" with "MOJAM". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. | <img src="moss-image/inputs/E01_reference.png" width="200" alt="moss-image/inputs/E01_reference.png"> | <img src="moss-image/outputs/sft_E01.png" width="220" alt="moss-image/outputs/sft_E01.png"> | CLI wall 307.32s; Kaggle; 512×512<br>**Strong:** MOJAM readable; header, border and control text visually intact. |
-| **E02** — Replace only the exact centered text "A7X-25" with "A7X-29". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. | <img src="moss-image/inputs/E02_reference.png" width="200" alt="moss-image/inputs/E02_reference.png"> | <img src="moss-image/outputs/sft_E02.png" width="220" alt="moss-image/outputs/sft_E02.png"> | CLI wall 305.43s; Kaggle; 512×512<br>**Strong:** A7X-29 readable and control text/header recognizable. |
-| **E03** — Replace only the exact centered text "126 ms" with "128 ms". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. | <img src="moss-image/inputs/E03_reference.png" width="200" alt="moss-image/inputs/E03_reference.png"> | <img src="moss-image/outputs/sft_E03.png" width="220" alt="moss-image/outputs/sft_E03.png"> | CLI wall 305.73s; Kaggle; 512×512<br>**Failed:** Target 128 ms absent from center; header lettering corrupted. |
-| **E04** — Replace only the exact centered text "19:30" with "19:45". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. | <img src="moss-image/inputs/E04_reference.png" width="200" alt="moss-image/inputs/E04_reference.png"> | <img src="moss-image/outputs/sft_E04.png" width="220" alt="moss-image/outputs/sft_E04.png"> | CLI wall 306.16s; Kaggle; 512×512<br>**Strong:** 19:45 readable; surrounding control text/heading visually intact. |
-| **E05** — Replace only the exact centered text "$4.50" with "$5.50". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. | <img src="moss-image/inputs/E05_reference.png" width="200" alt="moss-image/inputs/E05_reference.png"> | <img src="moss-image/outputs/sft_E05.png" width="220" alt="moss-image/outputs/sft_E05.png"> | CLI wall 305.23s; Kaggle; 512×512<br>**Strong:** $5.50 readable; heading and border visibly retained. |
-| **E06** — Replace only the exact centered text "MIRA SEN" with "MIRA DAS". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. | <img src="moss-image/inputs/E06_reference.png" width="200" alt="moss-image/inputs/E06_reference.png"> | <img src="moss-image/outputs/sft_E06.png" width="220" alt="moss-image/outputs/sft_E06.png"> | CLI wall 305.93s; Kaggle; 512×512<br>**Partial:** MIRA DAS readable but FICTIONAL AUTHOR header visibly corrupted. |
-| **E07** — Replace only the exact centered text "Quiet zone" with "Rest zone". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. | <img src="moss-image/inputs/E07_reference.png" width="200" alt="moss-image/inputs/E07_reference.png"> | <img src="moss-image/outputs/sft_E07.png" width="220" alt="moss-image/outputs/sft_E07.png"> | CLI wall 307.06s; Kaggle; 512×512<br>**Strong:** Rest zone readable; heading and controls visually retained. |
-| **E08** — Replace only the exact centered text "15 min" with "10 min". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. | <img src="moss-image/inputs/E08_reference.png" width="200" alt="moss-image/inputs/E08_reference.png"> | <img src="moss-image/outputs/sft_E08.png" width="220" alt="moss-image/outputs/sft_E08.png"> | CLI wall 306.65s; Kaggle; 512×512<br>**Strong:** 10 min readable; heading and controls visually retained. |
-| **E09** — Replace only the exact centered text "sparrows" with "swallows". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. | <img src="moss-image/inputs/E09_reference.png" width="200" alt="moss-image/inputs/E09_reference.png"> | <img src="moss-image/outputs/sft_E09.png" width="220" alt="moss-image/outputs/sft_E09.png"> | CLI wall 305.87s; Kaggle; 512×512<br>**Partial:** swallows readable, but former header BIRDS OF THE GARDEN visibly corrupted. |
-| **E10** — Replace only the exact centered text "Volume One" with "Volume Two". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. | <img src="moss-image/inputs/E10_reference.png" width="200" alt="moss-image/inputs/E10_reference.png"> | <img src="moss-image/outputs/sft_E10.png" width="220" alt="moss-image/outputs/sft_E10.png"> | CLI wall 306.27s; Kaggle; 512×512<br>**Strong:** Volume Two readable, heading and controls retained visually. |
-| **E11** — Replace only the exact centered text "ZX-731" with "ZX-738". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. | <img src="moss-image/inputs/E11_reference.png" width="200" alt="moss-image/inputs/E11_reference.png"> | <img src="moss-image/outputs/sft_E11.png" width="220" alt="moss-image/outputs/sft_E11.png"> | CLI wall 306.64s; Kaggle; 512×512<br>**Strong:** ZX-738 readable, heading and controls retained visually. |
-| **E12** — Replace only the exact centered text "OPEN" with "CLOSED". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. | <img src="moss-image/inputs/E12_reference.png" width="200" alt="moss-image/inputs/E12_reference.png"> | <img src="moss-image/outputs/sft_E12.png" width="220" alt="moss-image/outputs/sft_E12.png"> | CLI wall 306.38s; Kaggle; 512×512<br>**Strong:** CLOSED readable, heading and controls retained visually. |
-| **E13** — Replace only the exact centered text "Nova" with "Orion". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. | <img src="moss-image/inputs/E13_reference.png" width="200" alt="moss-image/inputs/E13_reference.png"> | <img src="moss-image/outputs/sft_E13.png" width="220" alt="moss-image/outputs/sft_E13.png"> | CLI wall 305.82s; Kaggle; 512×512<br>**Strong:** Orion readable, heading and controls retained visually. |
-| **E14** — Replace only the exact centered text "8:30" with "9:45". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. | <img src="moss-image/inputs/E14_reference.png" width="200" alt="moss-image/inputs/E14_reference.png"> | <img src="moss-image/outputs/sft_E14.png" width="220" alt="moss-image/outputs/sft_E14.png"> | CLI wall 305.61s; Kaggle; 512×512<br>**Strong:** 9:45 readable, heading and controls retained visually. |
-| **E15** — Replace only the exact centered text "BLUE" with "RED". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. | <img src="moss-image/inputs/E15_reference.png" width="200" alt="moss-image/inputs/E15_reference.png"> | <img src="moss-image/outputs/sft_E15.png" width="220" alt="moss-image/outputs/sft_E15.png"> | CLI wall 306.36s; Kaggle; 512×512<br>**Partial:** RED readable, but its ink changes from dark blue to red, contrary to exact color preservation. |
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** An architectural photograph of a sunlit modern library, warm oak shelves, a geometric skylight, strong depth and symmetry. | **Input prompt:** An empty modern library with sweeping wooden staircases and natural light |
+| **Input image(s):**<br>None (text-to-image) | **Input image:**<br>None (text-to-image) |
+| <img src="flux3-image-klein/19/output.png" width="300" alt="flux3-image-klein/19/output.png"> | <img src="moss-image/outputs/sft_T15.png" width="300" alt="moss-image/outputs/sft_T15.png"> |
+| PUP 49.75s + generation 17.08s = 66.83s (Kaggle), 512×512 | CLI wall 130.68s (Kaggle), 512×512 |
+| **Strong:** Symmetric oak library and geometric skylight clear. | **Strong:** Empty modern wood library with sweeping stairs and natural light. |
 
-## Category D — multi-reference and bounding-box layout
+**Visual verdict (unmatched):** Both strong; FLUX geometric skylight versus MOSS sweeping staircase.
 
-FLUX shows strong visible layout adherence including a ten-icon grid and object relocation/recoloring. MOSS did not run corresponding multi-reference/bbox cases; its comparative ability is untested, not failed.
+### 20 — Still life photography
+**FLUX 20 vs MOSS T14 — related but unmatched inputs/prompts.**
 
-### FLUX — multi-reference
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** A blue silk scarf folded neatly on a plain white tabletop, studio product photo. | **Input prompt:** A brass compass beside an antique map on a walnut desk |
+| **Input image(s):**<br>None (text-to-image) | **Input image:**<br>None (text-to-image) |
+| <img src="flux3-image-klein/20/output.png" width="300" alt="flux3-image-klein/20/output.png"> | <img src="moss-image/outputs/sft_T14.png" width="300" alt="moss-image/outputs/sft_T14.png"> |
+| PUP 29.36s + generation 16.08s = 45.44s (Kaggle), 512×512 | CLI wall 130.65s (Kaggle), 512×512 |
+| **Strong:** Folded blue scarf on white tabletop; silk-like sheen. | **Strong:** Brass compass and antique map on dark wooden desk. |
 
-| Case and exact prompt | Actual inputs | Original output | Time / visual judgment |
-|---|---|---|---|
-| **36** — Combine the product mug from the first reference with the blue silk scarf in the second. Create a natural studio still life. | <img src="flux3-image-klein/36/ref_00_original.png" width="110" alt="flux3-image-klein/36/ref_00_original.png"> <img src="flux3-image-klein/36/ref_00_model.png" width="110" alt="flux3-image-klein/36/ref_00_model.png"><br><img src="flux3-image-klein/36/ref_01_original.png" width="110" alt="flux3-image-klein/36/ref_01_original.png"> <img src="flux3-image-klein/36/ref_01_model.png" width="110" alt="flux3-image-klein/36/ref_01_model.png"> | <img src="flux3-image-klein/36/output.png" width="220" alt="flux3-image-klein/36/output.png"> | PUP 35.48s + gen 30.12s = 65.61s; Kaggle; 512×512<br>**Strong:** Both red mug and blue scarf recognizable together. |
-| **37** — Place the puppy from the first reference next to the red bicycle in the second, outdoors on a quiet path. | <img src="flux3-image-klein/37/ref_00_original.png" width="110" alt="flux3-image-klein/37/ref_00_original.png"> <img src="flux3-image-klein/37/ref_00_model.png" width="110" alt="flux3-image-klein/37/ref_00_model.png"><br><img src="flux3-image-klein/37/ref_01_original.png" width="110" alt="flux3-image-klein/37/ref_01_original.png"> <img src="flux3-image-klein/37/ref_01_model.png" width="110" alt="flux3-image-klein/37/ref_01_model.png"> | <img src="flux3-image-klein/37/output.png" width="220" alt="flux3-image-klein/37/output.png"> | PUP 37.53s + gen 30.24s = 67.76s; Kaggle; 512×512<br>**Partial:** Puppy and bicycle visible together outdoors; flowerpot/wall context carried over and path composition changed. |
-| **38** — Use the person from image one, scarf from image two, and library environment from image three. Create a full portrait in the library. | <img src="flux3-image-klein/38/ref_00_original.png" width="110" alt="flux3-image-klein/38/ref_00_original.png"> <img src="flux3-image-klein/38/ref_00_model.png" width="110" alt="flux3-image-klein/38/ref_00_model.png"><br><img src="flux3-image-klein/38/ref_01_original.png" width="110" alt="flux3-image-klein/38/ref_01_original.png"> <img src="flux3-image-klein/38/ref_01_model.png" width="110" alt="flux3-image-klein/38/ref_01_model.png"><br><img src="flux3-image-klein/38/ref_02_original.png" width="110" alt="flux3-image-klein/38/ref_02_original.png"> <img src="flux3-image-klein/38/ref_02_model.png" width="110" alt="flux3-image-klein/38/ref_02_model.png"> | <img src="flux3-image-klein/38/output.png" width="220" alt="flux3-image-klein/38/output.png"> | PUP 37.49s + gen 24.10s = 61.59s; Kaggle; 512×512<br>**Partial:** Person, scarf and library recognizable; lower legs cropped, so full portrait request not fully met. |
-| **39** — Arrange the first four reference icons in a 2 by 2 grid in attachment order, exactly one of each. | <img src="flux3-image-klein/39/ref_00_original.png" width="110" alt="flux3-image-klein/39/ref_00_original.png"> <img src="flux3-image-klein/39/ref_00_model.png" width="110" alt="flux3-image-klein/39/ref_00_model.png"><br><img src="flux3-image-klein/39/ref_01_original.png" width="110" alt="flux3-image-klein/39/ref_01_original.png"> <img src="flux3-image-klein/39/ref_01_model.png" width="110" alt="flux3-image-klein/39/ref_01_model.png"><br><img src="flux3-image-klein/39/ref_02_original.png" width="110" alt="flux3-image-klein/39/ref_02_original.png"> <img src="flux3-image-klein/39/ref_02_model.png" width="110" alt="flux3-image-klein/39/ref_02_model.png"><br><img src="flux3-image-klein/39/ref_03_original.png" width="110" alt="flux3-image-klein/39/ref_03_original.png"> <img src="flux3-image-klein/39/ref_03_model.png" width="110" alt="flux3-image-klein/39/ref_03_model.png"> | <img src="flux3-image-klein/39/output.png" width="220" alt="flux3-image-klein/39/output.png"> | PUP 32.44s + gen 23.10s = 55.54s; Kaggle; 512×512<br>**Strong:** Four shapes arranged in correct 2×2 order. |
-| **40** — Make a clean two-row grid of ten separate icons, in attachment order left to right. Preserve each reference color and shape. No extra icons or words. | <img src="flux3-image-klein/40/ref_00_original.png" width="110" alt="flux3-image-klein/40/ref_00_original.png"> <img src="flux3-image-klein/40/ref_00_model.png" width="110" alt="flux3-image-klein/40/ref_00_model.png"><br><img src="flux3-image-klein/40/ref_01_original.png" width="110" alt="flux3-image-klein/40/ref_01_original.png"> <img src="flux3-image-klein/40/ref_01_model.png" width="110" alt="flux3-image-klein/40/ref_01_model.png"><br><img src="flux3-image-klein/40/ref_02_original.png" width="110" alt="flux3-image-klein/40/ref_02_original.png"> <img src="flux3-image-klein/40/ref_02_model.png" width="110" alt="flux3-image-klein/40/ref_02_model.png"><br><img src="flux3-image-klein/40/ref_03_original.png" width="110" alt="flux3-image-klein/40/ref_03_original.png"> <img src="flux3-image-klein/40/ref_03_model.png" width="110" alt="flux3-image-klein/40/ref_03_model.png"><br><img src="flux3-image-klein/40/ref_04_original.png" width="110" alt="flux3-image-klein/40/ref_04_original.png"> <img src="flux3-image-klein/40/ref_04_model.png" width="110" alt="flux3-image-klein/40/ref_04_model.png"><br><img src="flux3-image-klein/40/ref_05_original.png" width="110" alt="flux3-image-klein/40/ref_05_original.png"> <img src="flux3-image-klein/40/ref_05_model.png" width="110" alt="flux3-image-klein/40/ref_05_model.png"><br><img src="flux3-image-klein/40/ref_06_original.png" width="110" alt="flux3-image-klein/40/ref_06_original.png"> <img src="flux3-image-klein/40/ref_06_model.png" width="110" alt="flux3-image-klein/40/ref_06_model.png"><br><img src="flux3-image-klein/40/ref_07_original.png" width="110" alt="flux3-image-klein/40/ref_07_original.png"> <img src="flux3-image-klein/40/ref_07_model.png" width="110" alt="flux3-image-klein/40/ref_07_model.png"><br><img src="flux3-image-klein/40/ref_08_original.png" width="110" alt="flux3-image-klein/40/ref_08_original.png"> <img src="flux3-image-klein/40/ref_08_model.png" width="110" alt="flux3-image-klein/40/ref_08_model.png"><br><img src="flux3-image-klein/40/ref_09_original.png" width="110" alt="flux3-image-klein/40/ref_09_original.png"> <img src="flux3-image-klein/40/ref_09_model.png" width="110" alt="flux3-image-klein/40/ref_09_model.png"> | <img src="flux3-image-klein/40/output.png" width="220" alt="flux3-image-klein/40/output.png"> | PUP 34.65s + gen 26.12s = 60.77s; Kaggle; 512×512<br>**Strong:** Ten icons in two rows, correct apparent shape/color order; no extra words. |
+**Visual verdict (unmatched):** Both strong; distinct object materials and settings.
 
-### FLUX — layout generation
+### 21 — Mug recoloring
+**FLUX 21 vs MOSS I01 — related but unmatched inputs/prompts.**
 
-| Case and exact prompt | Actual inputs | Original output | Time / visual judgment |
-|---|---|---|---|
-| **41** — A minimalist graphic poster with red circle &lt;red&gt; upper left and blue square &lt;blue&gt; lower right on cream paper.<br>Boxes: [{"id": "red", "desc": "red circle", "bbox": [100, 80, 400, 380]}, {"id": "blue", "desc": "blue square", "bbox": [600, 620, 900, 920]}] | None (text-only) | <img src="flux3-image-klein/41/output.png" width="220" alt="flux3-image-klein/41/output.png"> | PUP 31.73s + gen 16.09s = 47.82s; Kaggle; 512×512<br>**Strong:** Red circle upper left and blue square lower right on cream. |
-| **42** — Product still life with an amber bottle &lt;bottle&gt; on left and a clear tumbler &lt;glass&gt; on right, studio light.<br>Boxes: [{"id": "bottle", "desc": "amber glass bottle", "bbox": [140, 100, 850, 450]}, {"id": "glass", "desc": "clear tumbler", "bbox": [350, 580, 850, 900]}] | None (text-only) | <img src="flux3-image-klein/42/output.png" width="220" alt="flux3-image-klein/42/output.png"> | PUP 47.48s + gen 17.08s = 64.56s; Kaggle; 512×512<br>**Strong:** Amber bottle left and glass right in studio-style light. |
-| **43** — Landscape illustration with sun &lt;sun&gt; upper right, mountain &lt;peak&gt; centered, river &lt;river&gt; at bottom.<br>Boxes: [{"id": "sun", "desc": "golden sun", "bbox": [50, 720, 230, 900]}, {"id": "peak", "desc": "snowy mountain", "bbox": [250, 200, 750, 800]}, {"id": "river", "desc": "winding blue river", "bbox": [750, 50, 980, 950]}] | None (text-only) | <img src="flux3-image-klein/43/output.png" width="220" alt="flux3-image-klein/43/output.png"> | PUP 40.49s + gen 17.08s = 57.58s; Kaggle; 512×512<br>**Strong:** Sun upper right, centered mountain and river at bottom. |
-| **44** — A clean poster: exact text "HELLO WORLD" &lt;headline&gt; top center, green leaf &lt;leaf&gt; below, plain white background.<br>Boxes: [{"id": "headline", "desc": "exact words HELLO WORLD in large black typography", "bbox": [100, 100, 250, 900]}, {"id": "leaf", "desc": "single green leaf", "bbox": [420, 350, 800, 650]}] | None (text-only) | <img src="flux3-image-klein/44/output.png" width="220" alt="flux3-image-klein/44/output.png"> | PUP 31.64s + gen 16.07s = 47.71s; Kaggle; 512×512<br>**Strong:** HELLO WORLD appears above green leaf on white. |
-| **45** — A clean diagram of three colored objects: red cube &lt;cube&gt;, yellow ball &lt;ball&gt;, green cone &lt;cone&gt; left to right.<br>Boxes: [{"id": "cube", "desc": "red cube", "bbox": [400, 30, 750, 300]}, {"id": "ball", "desc": "yellow ball", "bbox": [400, 365, 750, 635]}, {"id": "cone", "desc": "green cone", "bbox": [400, 700, 750, 970]}] | None (text-only) | <img src="flux3-image-klein/45/output.png" width="220" alt="flux3-image-klein/45/output.png"> | PUP 41.44s + gen 16.32s = 57.77s; Kaggle; 512×512<br>**Strong:** Red cube, yellow ball, green cone in left-to-right order. |
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Change only the red ceramic mug to cobalt blue. Preserve the wooden table, small green plant, composition and natural morning lighting. | **Input prompt:** A realistic blue ceramic mug on a wooden table, preserve the mug and table positions |
+| **Input image(s):**<br><img src="flux3-image-klein/21/ref_00_original.png" width="120" alt="flux3-image-klein/21/ref_00_original.png"> <img src="flux3-image-klein/21/ref_00_model.png" width="120" alt="flux3-image-klein/21/ref_00_model.png"> | **Input image:**<br><img src="moss-image/inputs/mug.png" width="250" alt="moss-image/inputs/mug.png"> |
+| <img src="flux3-image-klein/21/output.png" width="300" alt="flux3-image-klein/21/output.png"> | <img src="moss-image/outputs/sft_I01.png" width="300" alt="moss-image/outputs/sft_I01.png"> |
+| PUP 32.55s + generation 25.09s = 57.64s (Kaggle), 512×512 | CLI wall 95.42s (Kaggle), 512×512 |
+| **Strong:** Mug is cobalt blue; plant, composition and wood visually consistent. | **Failed:** Mug stays red, not blue; source flat style remains. |
 
-### FLUX — layout editing
+**Visual verdict (unmatched):** FLUX stronger observed adherence: cobalt blue realized; MOSS requested blue, but mug remains red.
 
-| Case and exact prompt | Actual inputs | Original output | Time / visual judgment |
-|---|---|---|---|
-| **46** — Move red circle &lt;red&gt; to upper right. Keep blue square and label in place.<br>Boxes: [{"id": "red", "desc": "red circle", "from": "ref_image_0", "src_bbox": [125, 78, 428, 381], "tgt_bbox": [125, 600, 428, 903]}, {"id": "blue", "desc": "blue square", "from": "ref_image_0", "src_bbox": [611, 598, 924, 910], "tgt_bbox": [611, 598, 924, 910]}, {"id": "label", "desc": "KEEP THIS LABEL", "from": "ref_image_0", "src_bbox": [510, 25, 580, 520], "tgt_bbox": [510, 25, 580, 520]}] | <img src="flux3-image-klein/46/ref_00_original.png" width="110" alt="flux3-image-klein/46/ref_00_original.png"> <img src="flux3-image-klein/46/ref_00_model.png" width="110" alt="flux3-image-klein/46/ref_00_model.png"> | <img src="flux3-image-klein/46/output.png" width="220" alt="flux3-image-klein/46/output.png"> | PUP 53.54s + gen 23.36s = 76.89s; Kaggle; 512×512<br>**Strong:** Red circle moved to top right; label and square stay in corresponding places visually. |
-| **47** — Recolor red circle &lt;red&gt; yellow without moving it. Keep other elements unchanged.<br>Boxes: [{"id": "red", "desc": "yellow circle", "from": "ref_image_0", "src_bbox": [125, 78, 428, 381], "tgt_bbox": [125, 78, 428, 381]}] | <img src="flux3-image-klein/47/ref_00_original.png" width="110" alt="flux3-image-klein/47/ref_00_original.png"> <img src="flux3-image-klein/47/ref_00_model.png" width="110" alt="flux3-image-klein/47/ref_00_model.png"> | <img src="flux3-image-klein/47/output.png" width="220" alt="flux3-image-klein/47/output.png"> | PUP 47.50s + gen 23.35s = 70.84s; Kaggle; 512×512<br>**Strong:** Circle yellow in original location, label and square retained visually. |
-| **48** — Remove blue square &lt;blue&gt;; restore the plain cream background in that area.<br>Boxes: [{"id": "blue", "desc": "blue square", "from": "ref_image_0", "src_bbox": [611, 598, 924, 910], "tgt_bbox": null}] | <img src="flux3-image-klein/48/ref_00_original.png" width="110" alt="flux3-image-klein/48/ref_00_original.png"> <img src="flux3-image-klein/48/ref_00_model.png" width="110" alt="flux3-image-klein/48/ref_00_model.png"> | <img src="flux3-image-klein/48/output.png" width="220" alt="flux3-image-klein/48/output.png"> | PUP 33.72s + gen 22.40s = 56.11s; Kaggle; 512×512<br>**Strong:** Blue square removed and cream background restored visually. |
-| **49** — Add a green triangle &lt;triangle&gt; at bottom left, preserve red circle and blue square.<br>Boxes: [{"id": "triangle", "desc": "green triangle", "from": "target", "src_bbox": null, "tgt_bbox": [640, 80, 900, 380]}, {"id": "red", "desc": "red circle", "from": "ref_image_0", "src_bbox": [125, 78, 428, 381], "tgt_bbox": [125, 78, 428, 381]}, {"id": "blue", "desc": "blue square", "from": "ref_image_0", "src_bbox": [611, 598, 924, 910], "tgt_bbox": [611, 598, 924, 910]}] | <img src="flux3-image-klein/49/ref_00_original.png" width="110" alt="flux3-image-klein/49/ref_00_original.png"> <img src="flux3-image-klein/49/ref_00_model.png" width="110" alt="flux3-image-klein/49/ref_00_model.png"> | <img src="flux3-image-klein/49/output.png" width="220" alt="flux3-image-klein/49/output.png"> | PUP 61.50s + gen 24.13s = 85.63s; Kaggle; 512×512<br>**Strong:** Green triangle added bottom left; circle, square and label recognizable. |
-| **50** — Move blue square &lt;blue&gt; to upper right, make it orange, keep label unchanged.<br>Boxes: [{"id": "blue", "desc": "orange square", "from": "ref_image_0", "src_bbox": [611, 598, 924, 910], "tgt_bbox": [125, 600, 428, 903]}, {"id": "label", "desc": "KEEP THIS LABEL", "from": "ref_image_0", "src_bbox": [510, 25, 580, 520], "tgt_bbox": [510, 25, 580, 520]}] | <img src="flux3-image-klein/50/ref_00_original.png" width="110" alt="flux3-image-klein/50/ref_00_original.png"> <img src="flux3-image-klein/50/ref_00_model.png" width="110" alt="flux3-image-klein/50/ref_00_model.png"> | <img src="flux3-image-klein/50/output.png" width="220" alt="flux3-image-klein/50/output.png"> | PUP 40.50s + gen 23.10s = 63.60s; Kaggle; 512×512<br>**Strong:** Orange square moved top right; circle and label retained visually. |
+### 22 — White-object recoloring
+**FLUX 22 vs MOSS I03 — related but unmatched inputs/prompts.**
 
-## Conclusion
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Make the tiger white. | **Input prompt:** A matte white mug beside a small plant, bright morning window light |
+| **Input image(s):**<br><img src="flux3-image-klein/22/ref_00_original.png" width="120" alt="flux3-image-klein/22/ref_00_original.png"> <img src="flux3-image-klein/22/ref_00_model.png" width="120" alt="flux3-image-klein/22/ref_00_model.png"> | **Input image:**<br><img src="moss-image/inputs/mug.png" width="250" alt="moss-image/inputs/mug.png"> |
+| <img src="flux3-image-klein/22/output.png" width="300" alt="flux3-image-klein/22/output.png"> | <img src="moss-image/outputs/sft_I03.png" width="300" alt="moss-image/outputs/sft_I03.png"> |
+| PUP 37.44s + generation 24.09s = 61.53s (Kaggle), 512×512 | CLI wall 95.82s (Kaggle), 512×512 |
+| **Strong:** Tiger is white with black stripes, forest scene recognizable. | **Failed:** Mug remains red/brown, not white; flat source style remains. |
 
-The 12 exact-prompt text-to-image pairs show 7 FLUX preferences, 2 MOSS SFT preferences, and 3 ties. In the separate unmatched suites, both models show strong text-to-image examples; FLUX native spatial and object editing appeared robust, MOSS image-to-image on synthetic shapes often retained the source too strongly, and HQ text editing had both clear successes and failures. No numerical head-to-head winner is valid for differing inputs. The separate later matched tiny-text benchmark is not included here.
+**Visual verdict (unmatched):** FLUX stronger observed adherence: white tiger produced, whereas MOSS mug remains red/brown.
+
+### 23 — Reference scene alteration
+**FLUX 23 vs MOSS I07 — related but unmatched inputs/prompts.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Remove the lion. | **Input prompt:** A snow-covered mountain landscape at sunset, preserve mountain silhouette and trees |
+| **Input image(s):**<br><img src="flux3-image-klein/23/ref_00_original.png" width="120" alt="flux3-image-klein/23/ref_00_original.png"> <img src="flux3-image-klein/23/ref_00_model.png" width="120" alt="flux3-image-klein/23/ref_00_model.png"> | **Input image:**<br><img src="moss-image/inputs/mountain.png" width="250" alt="moss-image/inputs/mountain.png"> |
+| <img src="flux3-image-klein/23/output.png" width="300" alt="flux3-image-klein/23/output.png"> | <img src="moss-image/outputs/sft_I07.png" width="300" alt="moss-image/outputs/sft_I07.png"> |
+| PUP 37.44s + generation 23.35s = 60.78s (Kaggle), 512×512 | CLI wall 97.25s (Kaggle), 512×512 |
+| **Strong:** Lion removed, tiger and scene retained. | **Partial:** Snow cap and geometry preserved, but sunset lighting absent. |
+
+**Visual verdict (unmatched):** FLUX removal succeeds; MOSS keeps the mountain silhouette but misses requested sunset. Different transformations; no matched winner.
+
+### 24 — Localized scene/color alteration
+**FLUX 24 vs MOSS I04 — related but unmatched inputs/prompts.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Add a small red balloon to the left side of the scene. Keep all existing subjects and background unchanged. | **Input prompt:** A sleek bright yellow sports car on a grey road, preserve side profile and road layout |
+| **Input image(s):**<br><img src="flux3-image-klein/24/ref_00_original.png" width="120" alt="flux3-image-klein/24/ref_00_original.png"> <img src="flux3-image-klein/24/ref_00_model.png" width="120" alt="flux3-image-klein/24/ref_00_model.png"> | **Input image:**<br><img src="moss-image/inputs/car.png" width="250" alt="moss-image/inputs/car.png"> |
+| <img src="flux3-image-klein/24/output.png" width="300" alt="flux3-image-klein/24/output.png"> | <img src="moss-image/outputs/sft_I04.png" width="300" alt="moss-image/outputs/sft_I04.png"> |
+| PUP 34.42s + generation 23.11s = 57.53s (Kaggle), 512×512 | CLI wall 96.01s (Kaggle), 512×512 |
+| **Strong:** Small red balloon appears on left; station and lion recognizable. | **Partial:** Yellow color applied and layout kept, but car still flat schematic rather than realistic sleek car. |
+
+**Visual verdict (unmatched):** FLUX adds requested balloon; MOSS recolors car yellow but stays schematic. Different operation and source, not a matched winner.
+
+### 25 — Nighttime transformation
+**FLUX 25 vs MOSS I11 — related but unmatched inputs/prompts.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Make it nighttime. | **Input prompt:** A cozy cottage at nighttime with warm lit windows and a starry sky |
+| **Input image(s):**<br><img src="flux3-image-klein/25/ref_00_original.png" width="120" alt="flux3-image-klein/25/ref_00_original.png"> <img src="flux3-image-klein/25/ref_00_model.png" width="120" alt="flux3-image-klein/25/ref_00_model.png"> | **Input image:**<br><img src="moss-image/inputs/house.png" width="250" alt="moss-image/inputs/house.png"> |
+| <img src="flux3-image-klein/25/output.png" width="300" alt="flux3-image-klein/25/output.png"> | <img src="moss-image/outputs/sft_I11.png" width="300" alt="moss-image/outputs/sft_I11.png"> |
+| PUP 37.42s + generation 23.27s = 60.69s (Kaggle), 512×512 | CLI wall 96.94s (Kaggle), 512×512 |
+| **Strong:** Street outside window darkened, café remains recognizable. | **Partial:** Windows become warm-toned, but sky stays pale without stars/night. |
+
+**Visual verdict (unmatched):** FLUX shows dark street outside café; MOSS cottage windows warm up, but no clear night/stars. FLUX stronger observed adherence, not matched.
+
+### 26 — Color change
+**FLUX 26 vs MOSS I05 — related but unmatched inputs/prompts.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Change the teal jacket to warm mustard yellow, preserve the face, hair and background. | **Input prompt:** A vintage dark green sports car on the same road, preserve composition |
+| **Input image(s):**<br><img src="flux3-image-klein/26/ref_00_original.png" width="120" alt="flux3-image-klein/26/ref_00_original.png"> <img src="flux3-image-klein/26/ref_00_model.png" width="120" alt="flux3-image-klein/26/ref_00_model.png"> | **Input image:**<br><img src="moss-image/inputs/car.png" width="250" alt="moss-image/inputs/car.png"> |
+| <img src="flux3-image-klein/26/output.png" width="300" alt="flux3-image-klein/26/output.png"> | <img src="moss-image/outputs/sft_I05.png" width="300" alt="moss-image/outputs/sft_I05.png"> |
+| PUP 32.59s + generation 23.09s = 55.68s (Kaggle), 512×512 | CLI wall 96.89s (Kaggle), 512×512 |
+| **Strong:** Mustard jacket, face, hair and room retained visually. | **Failed:** Car remains red/orange, not dark green; vintage styling absent. |
+
+**Visual verdict (unmatched):** FLUX achieves mustard jacket; MOSS car remains orange/red rather than green. FLUX stronger observed adherence, not matched.
+
+### 27 — Reference preservation while changing appearance
+**FLUX 27 vs MOSS I15 — related but unmatched inputs/prompts.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Put a red bandana around the puppy's neck. Keep its identity and pose. | **Input prompt:** A claymation sphere and cube on the same table with soft shadows |
+| **Input image(s):**<br><img src="flux3-image-klein/27/ref_00_original.png" width="120" alt="flux3-image-klein/27/ref_00_original.png"> <img src="flux3-image-klein/27/ref_00_model.png" width="120" alt="flux3-image-klein/27/ref_00_model.png"> | **Input image:**<br><img src="moss-image/inputs/shapes.png" width="250" alt="moss-image/inputs/shapes.png"> |
+| <img src="flux3-image-klein/27/output.png" width="300" alt="flux3-image-klein/27/output.png"> | <img src="moss-image/outputs/sft_I15.png" width="300" alt="moss-image/outputs/sft_I15.png"> |
+| PUP 35.41s + generation 23.10s = 58.52s (Kaggle), 512×512 | CLI wall 96.83s (Kaggle), 512×512 |
+| **Strong:** Red bandana added and puppy remains recognizable. | **Failed:** Shapes retained but no obvious claymation or dimensional soft shadows. |
+
+**Visual verdict (unmatched):** FLUX bandana is visible; MOSS keeps geometry but claymation not convincing. Different instructions, no matched winner.
+
+### 28 — Preserve surrounding scene during edit
+**FLUX 28 vs MOSS I08 — related but unmatched inputs/prompts.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Remove the blue flowerpot. Preserve the bicycle and wall. | **Input prompt:** A misty green mountain landscape in spring, preserve the scene geometry |
+| **Input image(s):**<br><img src="flux3-image-klein/28/ref_00_original.png" width="120" alt="flux3-image-klein/28/ref_00_original.png"> <img src="flux3-image-klein/28/ref_00_model.png" width="120" alt="flux3-image-klein/28/ref_00_model.png"> | **Input image:**<br><img src="moss-image/inputs/mountain.png" width="250" alt="moss-image/inputs/mountain.png"> |
+| <img src="flux3-image-klein/28/output.png" width="300" alt="flux3-image-klein/28/output.png"> | <img src="moss-image/outputs/sft_I08.png" width="300" alt="moss-image/outputs/sft_I08.png"> |
+| PUP 33.47s + generation 23.13s = 56.59s (Kaggle), 512×512 | CLI wall 97.66s (Kaggle), 512×512 |
+| **Strong:** Pot disappears, bike and brick wall retained. | **Partial:** Mountains become greener; misty spring transformation not clear, flat style retained. |
+
+**Visual verdict (unmatched):** FLUX removes pot; MOSS greens mountain but lacks obvious spring mist. Different objectives, no matched winner.
+
+### 29 — Same identifier replacement, different fixture
+**FLUX 29 vs MOSS E02 — related but unmatched inputs/prompts.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Replace only the exact text "A7X-25" with "A7X-29" in the large upper ID. Leave the lower Reference A7X-25 unchanged. | **Input prompt:** Replace only the exact centered text "A7X-25" with "A7X-29". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. |
+| **Input image(s):**<br><img src="flux3-image-klein/29/ref_00_original.png" width="120" alt="flux3-image-klein/29/ref_00_original.png"> <img src="flux3-image-klein/29/ref_00_model.png" width="120" alt="flux3-image-klein/29/ref_00_model.png"> | **Input image:**<br><img src="moss-image/inputs/E02_reference.png" width="250" alt="moss-image/inputs/E02_reference.png"> |
+| <img src="flux3-image-klein/29/output.png" width="300" alt="flux3-image-klein/29/output.png"> | <img src="moss-image/outputs/sft_E02.png" width="300" alt="moss-image/outputs/sft_E02.png"> |
+| PUP 34.50s + generation 21.09s = 55.59s (Kaggle), 512×512 | CLI wall 305.43s (Kaggle), 512×512 |
+| **Partial:** Target A7X-29 and lower A7X-25 are both readable; text/heading positioning shifts somewhat relative to reference. Not exact preservation. | **Strong:** A7X-29 readable and control text/header recognizable. |
+
+**Visual verdict (unmatched):** Both targets read A7X-29. MOSS retains its header/control layout more convincingly in its simpler fixture; FLUX retains separate lower A7X-25 but has shifts. No matched winner.
+
+### 30 — Same time replacement, different fixture
+**FLUX 30 vs MOSS E04 — related but unmatched inputs/prompts.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Replace only "19:30" with "19:45", leave every other word and position unchanged. | **Input prompt:** Replace only the exact centered text "19:30" with "19:45". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. |
+| **Input image(s):**<br><img src="flux3-image-klein/30/ref_00_original.png" width="120" alt="flux3-image-klein/30/ref_00_original.png"> <img src="flux3-image-klein/30/ref_00_model.png" width="120" alt="flux3-image-klein/30/ref_00_model.png"> | **Input image:**<br><img src="moss-image/inputs/E04_reference.png" width="250" alt="moss-image/inputs/E04_reference.png"> |
+| <img src="flux3-image-klein/30/output.png" width="300" alt="flux3-image-klein/30/output.png"> | <img src="moss-image/outputs/sft_E04.png" width="300" alt="moss-image/outputs/sft_E04.png"> |
+| PUP 30.53s + generation 23.16s = 53.69s (Kaggle), 512×512 | CLI wall 306.16s (Kaggle), 512×512 |
+| **Partial:** 19:45 and other text visible; layout and font spacing not demonstrated pixel-identical. | **Strong:** 19:45 readable; surrounding control text/heading visually intact. |
+
+**Visual verdict (unmatched):** Both visibly produce 19:45; MOSS preserves its simpler centered reference layout, while FLUX preserves poster wording but has spacing shifts. No matched winner.
+
+### 31 — Watercolor from mug reference
+**FLUX 31 vs MOSS I02 — related but unmatched inputs/prompts.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Turn it into watercolor. | **Input prompt:** A red ceramic mug in a watercolor illustration, preserve the original composition |
+| **Input image(s):**<br><img src="flux3-image-klein/31/ref_00_original.png" width="120" alt="flux3-image-klein/31/ref_00_original.png"> <img src="flux3-image-klein/31/ref_00_model.png" width="120" alt="flux3-image-klein/31/ref_00_model.png"> | **Input image:**<br><img src="moss-image/inputs/mug.png" width="250" alt="moss-image/inputs/mug.png"> |
+| <img src="flux3-image-klein/31/output.png" width="300" alt="flux3-image-klein/31/output.png"> | <img src="moss-image/outputs/sft_I02.png" width="300" alt="moss-image/outputs/sft_I02.png"> |
+| PUP 37.47s + generation 23.10s = 60.57s (Kaggle), 512×512 | CLI wall 96.31s (Kaggle), 512×512 |
+| **Partial:** Subject and composition retained, but result looks more like textured photography than distinctly watercolor. | **Partial:** Red mug and arrangement retained, but watercolor style not convincingly achieved. |
+
+**Visual verdict (unmatched):** Both keep composition; FLUX output textured but photo-like, MOSS stays flat. No convincing full watercolor effect in either, different inputs.
+
+### 32 — Illustration/style transformation
+**FLUX 32 vs MOSS I12 — related but unmatched inputs/prompts.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Render the same scene as a soft pastel illustration, keeping subject and composition. | **Input prompt:** An architectural watercolor cottage, same roof, door, windows and path |
+| **Input image(s):**<br><img src="flux3-image-klein/32/ref_00_original.png" width="120" alt="flux3-image-klein/32/ref_00_original.png"> <img src="flux3-image-klein/32/ref_00_model.png" width="120" alt="flux3-image-klein/32/ref_00_model.png"> | **Input image:**<br><img src="moss-image/inputs/house.png" width="250" alt="moss-image/inputs/house.png"> |
+| <img src="flux3-image-klein/32/output.png" width="300" alt="flux3-image-klein/32/output.png"> | <img src="moss-image/outputs/sft_I12.png" width="300" alt="moss-image/outputs/sft_I12.png"> |
+| PUP 34.49s + generation 23.11s = 57.60s (Kaggle), 512×512 | CLI wall 95.82s (Kaggle), 512×512 |
+| **Partial:** Portrait retained, but pastel illustration effect is subtle and photographic. | **Failed:** Geometry retained, no convincing architectural watercolor treatment. |
+
+**Visual verdict (unmatched):** FLUX pastel treatment subtle; MOSS watercolor effect absent. Different source images and requested styles; no matched winner.
+
+### 33 — Monochrome artistic transformation
+**FLUX 33 vs MOSS I06 — related but unmatched inputs/prompts.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Make a cinematic black-and-white photograph from this image; preserve the pose and framing. | **Input prompt:** A detailed pencil sketch of a red sports car on the same road |
+| **Input image(s):**<br><img src="flux3-image-klein/33/ref_00_original.png" width="120" alt="flux3-image-klein/33/ref_00_original.png"> <img src="flux3-image-klein/33/ref_00_model.png" width="120" alt="flux3-image-klein/33/ref_00_model.png"> | **Input image:**<br><img src="moss-image/inputs/car.png" width="250" alt="moss-image/inputs/car.png"> |
+| <img src="flux3-image-klein/33/output.png" width="300" alt="flux3-image-klein/33/output.png"> | <img src="moss-image/outputs/sft_I06.png" width="300" alt="moss-image/outputs/sft_I06.png"> |
+| PUP 34.46s + generation 23.09s = 57.55s (Kaggle), 512×512 | CLI wall 96.29s (Kaggle), 512×512 |
+| **Strong:** Black-and-white and same pose/framing recognizable. | **Failed:** Still flat colored car, not a pencil sketch. |
+
+**Visual verdict (unmatched):** FLUX visibly black-and-white; MOSS requested pencil sketch but retains flat red car. FLUX stronger observed adherence, not matched.
+
+### 34 — Architectural reference transformation
+**FLUX 34 vs MOSS I10 — related but unmatched inputs/prompts.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Re-render this library as a warm 3D architectural miniature; keep the spatial layout. | **Input prompt:** A photorealistic white cottage with a red roof, preserve building geometry and path |
+| **Input image(s):**<br><img src="flux3-image-klein/34/ref_00_original.png" width="120" alt="flux3-image-klein/34/ref_00_original.png"> <img src="flux3-image-klein/34/ref_00_model.png" width="120" alt="flux3-image-klein/34/ref_00_model.png"> | **Input image:**<br><img src="moss-image/inputs/house.png" width="250" alt="moss-image/inputs/house.png"> |
+| <img src="flux3-image-klein/34/output.png" width="300" alt="flux3-image-klein/34/output.png"> | <img src="moss-image/outputs/sft_I10.png" width="300" alt="moss-image/outputs/sft_I10.png"> |
+| PUP 34.47s + generation 23.08s = 57.55s (Kaggle), 512×512 | CLI wall 97.69s (Kaggle), 512×512 |
+| **Partial:** Library spatial layout retained; miniature treatment not clearly distinguishable from architectural photo. | **Partial:** White cottage and red roof retained but no photorealistic transformation. |
+
+**Visual verdict (unmatched):** FLUX holds library layout but miniature look subtle; MOSS cottage stays flat rather than realistic. Both partial; different directions.
+
+### 35 — Mountain image style transformation
+**FLUX 35 vs MOSS I09 — related but unmatched inputs/prompts.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Reimagine the same mountain scene as a vintage travel poster without text. | **Input prompt:** A vivid watercolor rendering of the mountain and forest scene |
+| **Input image(s):**<br><img src="flux3-image-klein/35/ref_00_original.png" width="120" alt="flux3-image-klein/35/ref_00_original.png"> <img src="flux3-image-klein/35/ref_00_model.png" width="120" alt="flux3-image-klein/35/ref_00_model.png"> | **Input image:**<br><img src="moss-image/inputs/mountain.png" width="250" alt="moss-image/inputs/mountain.png"> |
+| <img src="flux3-image-klein/35/output.png" width="300" alt="flux3-image-klein/35/output.png"> | <img src="moss-image/outputs/sft_I09.png" width="300" alt="moss-image/outputs/sft_I09.png"> |
+| PUP 35.62s + generation 22.39s = 58.01s (Kaggle), 512×512 | CLI wall 97.10s (Kaggle), 512×512 |
+| **Partial:** Mountain recognizable; vintage poster effect is subtle, with predominantly photographic texture. | **Failed:** Mountain geometry preserved but no convincing vivid watercolor texture. |
+
+**Visual verdict (unmatched):** FLUX retains mountain but poster effect subtle; MOSS flat mountains lack vivid watercolor. Different source/style targets; no matched winner.
+
+### 36 — Compose multiple objects / preserve object positions
+**FLUX 36 vs MOSS I13 — related but unmatched inputs/prompts.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Combine the product mug from the first reference with the blue silk scarf in the second. Create a natural studio still life. | **Input prompt:** A blue sphere beside a golden cube on a wooden desk, preserve object placement |
+| **Input image(s):**<br><img src="flux3-image-klein/36/ref_00_original.png" width="120" alt="flux3-image-klein/36/ref_00_original.png"> <img src="flux3-image-klein/36/ref_00_model.png" width="120" alt="flux3-image-klein/36/ref_00_model.png"><br><img src="flux3-image-klein/36/ref_01_original.png" width="120" alt="flux3-image-klein/36/ref_01_original.png"> <img src="flux3-image-klein/36/ref_01_model.png" width="120" alt="flux3-image-klein/36/ref_01_model.png"> | **Input image:**<br><img src="moss-image/inputs/shapes.png" width="250" alt="moss-image/inputs/shapes.png"> |
+| <img src="flux3-image-klein/36/output.png" width="300" alt="flux3-image-klein/36/output.png"> | <img src="moss-image/outputs/sft_I13.png" width="300" alt="moss-image/outputs/sft_I13.png"> |
+| PUP 35.48s + generation 30.12s = 65.61s (Kaggle), 512×512 | CLI wall 96.74s (Kaggle), 512×512 |
+| **Strong:** Both red mug and blue scarf recognizable together. | **Partial:** Blue circle and yellow square retained, but 3D sphere/cube and wooden desk texture not clear. |
+
+**Visual verdict (unmatched):** FLUX combines the mug and scarf; MOSS keeps 2D shapes but dimensional materials are weak. Different reference count and target.
+
+### 37 — Two-subject visual composition
+**FLUX 37 vs MOSS I14 — related but unmatched inputs/prompts.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Place the puppy from the first reference next to the red bicycle in the second, outdoors on a quiet path. | **Input prompt:** A silver metallic sphere and a red cube in studio lighting, same composition |
+| **Input image(s):**<br><img src="flux3-image-klein/37/ref_00_original.png" width="120" alt="flux3-image-klein/37/ref_00_original.png"> <img src="flux3-image-klein/37/ref_00_model.png" width="120" alt="flux3-image-klein/37/ref_00_model.png"><br><img src="flux3-image-klein/37/ref_01_original.png" width="120" alt="flux3-image-klein/37/ref_01_original.png"> <img src="flux3-image-klein/37/ref_01_model.png" width="120" alt="flux3-image-klein/37/ref_01_model.png"> | **Input image:**<br><img src="moss-image/inputs/shapes.png" width="250" alt="moss-image/inputs/shapes.png"> |
+| <img src="flux3-image-klein/37/output.png" width="300" alt="flux3-image-klein/37/output.png"> | <img src="moss-image/outputs/sft_I14.png" width="300" alt="moss-image/outputs/sft_I14.png"> |
+| PUP 37.53s + generation 30.24s = 67.76s (Kaggle), 512×512 | CLI wall 96.18s (Kaggle), 512×512 |
+| **Partial:** Puppy and bicycle visible together outdoors; flowerpot/wall context carried over and path composition changed. | **Partial:** Gray circle and red square appear, without convincing metallic sphere/cube or studio lighting. |
+
+**Visual verdict (unmatched):** FLUX combines puppy and bicycle with some context drift; MOSS changes shape colors but lacks convincing 3D. Different objectives, no matched winner.
+
+### 38 — Unmatched capability: multi-reference vs local text editing
+**FLUX 38 vs MOSS E01 — different tasks; illustrative side-by-side only.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Use the person from image one, scarf from image two, and library environment from image three. Create a full portrait in the library. | **Input prompt:** Replace only the exact centered text "REJOAN" with "MOJAM". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. |
+| **Input image(s):**<br><img src="flux3-image-klein/38/ref_00_original.png" width="120" alt="flux3-image-klein/38/ref_00_original.png"> <img src="flux3-image-klein/38/ref_00_model.png" width="120" alt="flux3-image-klein/38/ref_00_model.png"><br><img src="flux3-image-klein/38/ref_01_original.png" width="120" alt="flux3-image-klein/38/ref_01_original.png"> <img src="flux3-image-klein/38/ref_01_model.png" width="120" alt="flux3-image-klein/38/ref_01_model.png"><br><img src="flux3-image-klein/38/ref_02_original.png" width="120" alt="flux3-image-klein/38/ref_02_original.png"> <img src="flux3-image-klein/38/ref_02_model.png" width="120" alt="flux3-image-klein/38/ref_02_model.png"> | **Input image:**<br><img src="moss-image/inputs/E01_reference.png" width="250" alt="moss-image/inputs/E01_reference.png"> |
+| <img src="flux3-image-klein/38/output.png" width="300" alt="flux3-image-klein/38/output.png"> | <img src="moss-image/outputs/sft_E01.png" width="300" alt="moss-image/outputs/sft_E01.png"> |
+| PUP 37.49s + generation 24.10s = 61.59s (Kaggle), 512×512 | CLI wall 307.32s (Kaggle), 512×512 |
+| **Partial:** Person, scarf and library recognizable; lower legs cropped, so full portrait request not fully met. | **Strong:** MOJAM readable; header, border and control text visually intact. |
+
+**Visual verdict (unmatched):** FLUX combines person/scarf/library with cropped lower legs; MOSS replaces center text. No meaningful direct comparison.
+
+### 39 — Unmatched capability: icon-grid arrangement vs local text editing
+**FLUX 39 vs MOSS E10 — different tasks; illustrative side-by-side only.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Arrange the first four reference icons in a 2 by 2 grid in attachment order, exactly one of each. | **Input prompt:** Replace only the exact centered text "Volume One" with "Volume Two". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. |
+| **Input image(s):**<br><img src="flux3-image-klein/39/ref_00_original.png" width="120" alt="flux3-image-klein/39/ref_00_original.png"> <img src="flux3-image-klein/39/ref_00_model.png" width="120" alt="flux3-image-klein/39/ref_00_model.png"><br><img src="flux3-image-klein/39/ref_01_original.png" width="120" alt="flux3-image-klein/39/ref_01_original.png"> <img src="flux3-image-klein/39/ref_01_model.png" width="120" alt="flux3-image-klein/39/ref_01_model.png"><br><img src="flux3-image-klein/39/ref_02_original.png" width="120" alt="flux3-image-klein/39/ref_02_original.png"> <img src="flux3-image-klein/39/ref_02_model.png" width="120" alt="flux3-image-klein/39/ref_02_model.png"><br><img src="flux3-image-klein/39/ref_03_original.png" width="120" alt="flux3-image-klein/39/ref_03_original.png"> <img src="flux3-image-klein/39/ref_03_model.png" width="120" alt="flux3-image-klein/39/ref_03_model.png"> | **Input image:**<br><img src="moss-image/inputs/E10_reference.png" width="250" alt="moss-image/inputs/E10_reference.png"> |
+| <img src="flux3-image-klein/39/output.png" width="300" alt="flux3-image-klein/39/output.png"> | <img src="moss-image/outputs/sft_E10.png" width="300" alt="moss-image/outputs/sft_E10.png"> |
+| PUP 32.44s + generation 23.10s = 55.54s (Kaggle), 512×512 | CLI wall 306.27s (Kaggle), 512×512 |
+| **Strong:** Four shapes arranged in correct 2×2 order. | **Strong:** Volume Two readable, heading and controls retained visually. |
+
+**Visual verdict (unmatched):** FLUX four-icon grid and MOSS Volume Two edit visibly meet their different requests. No meaningful direct comparison.
+
+### 40 — Unmatched capability: ten-reference composition vs local text editing
+**FLUX 40 vs MOSS E11 — different tasks; illustrative side-by-side only.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Make a clean two-row grid of ten separate icons, in attachment order left to right. Preserve each reference color and shape. No extra icons or words. | **Input prompt:** Replace only the exact centered text "ZX-731" with "ZX-738". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. |
+| **Input image(s):**<br><img src="flux3-image-klein/40/ref_00_original.png" width="120" alt="flux3-image-klein/40/ref_00_original.png"> <img src="flux3-image-klein/40/ref_00_model.png" width="120" alt="flux3-image-klein/40/ref_00_model.png"><br><img src="flux3-image-klein/40/ref_01_original.png" width="120" alt="flux3-image-klein/40/ref_01_original.png"> <img src="flux3-image-klein/40/ref_01_model.png" width="120" alt="flux3-image-klein/40/ref_01_model.png"><br><img src="flux3-image-klein/40/ref_02_original.png" width="120" alt="flux3-image-klein/40/ref_02_original.png"> <img src="flux3-image-klein/40/ref_02_model.png" width="120" alt="flux3-image-klein/40/ref_02_model.png"><br><img src="flux3-image-klein/40/ref_03_original.png" width="120" alt="flux3-image-klein/40/ref_03_original.png"> <img src="flux3-image-klein/40/ref_03_model.png" width="120" alt="flux3-image-klein/40/ref_03_model.png"><br><img src="flux3-image-klein/40/ref_04_original.png" width="120" alt="flux3-image-klein/40/ref_04_original.png"> <img src="flux3-image-klein/40/ref_04_model.png" width="120" alt="flux3-image-klein/40/ref_04_model.png"><br><img src="flux3-image-klein/40/ref_05_original.png" width="120" alt="flux3-image-klein/40/ref_05_original.png"> <img src="flux3-image-klein/40/ref_05_model.png" width="120" alt="flux3-image-klein/40/ref_05_model.png"><br><img src="flux3-image-klein/40/ref_06_original.png" width="120" alt="flux3-image-klein/40/ref_06_original.png"> <img src="flux3-image-klein/40/ref_06_model.png" width="120" alt="flux3-image-klein/40/ref_06_model.png"><br><img src="flux3-image-klein/40/ref_07_original.png" width="120" alt="flux3-image-klein/40/ref_07_original.png"> <img src="flux3-image-klein/40/ref_07_model.png" width="120" alt="flux3-image-klein/40/ref_07_model.png"><br><img src="flux3-image-klein/40/ref_08_original.png" width="120" alt="flux3-image-klein/40/ref_08_original.png"> <img src="flux3-image-klein/40/ref_08_model.png" width="120" alt="flux3-image-klein/40/ref_08_model.png"><br><img src="flux3-image-klein/40/ref_09_original.png" width="120" alt="flux3-image-klein/40/ref_09_original.png"> <img src="flux3-image-klein/40/ref_09_model.png" width="120" alt="flux3-image-klein/40/ref_09_model.png"> | **Input image:**<br><img src="moss-image/inputs/E11_reference.png" width="250" alt="moss-image/inputs/E11_reference.png"> |
+| <img src="flux3-image-klein/40/output.png" width="300" alt="flux3-image-klein/40/output.png"> | <img src="moss-image/outputs/sft_E11.png" width="300" alt="moss-image/outputs/sft_E11.png"> |
+| PUP 34.65s + generation 26.12s = 60.77s (Kaggle), 512×512 | CLI wall 306.64s (Kaggle), 512×512 |
+| **Strong:** Ten icons in two rows, correct apparent shape/color order; no extra words. | **Strong:** ZX-738 readable, heading and controls retained visually. |
+
+**Visual verdict (unmatched):** FLUX ten-icon arrangement and MOSS ZX-738 edit both visibly work; no comparable input or task.
+
+### 41 — Graphic color/layout versus color-word text edit
+**FLUX 41 vs MOSS E15 — different tasks; illustrative side-by-side only.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** A minimalist graphic poster with red circle &lt;red&gt; upper left and blue square &lt;blue&gt; lower right on cream paper.<br>Exact boxes: [{"id": "red", "desc": "red circle", "bbox": [100, 80, 400, 380]}, {"id": "blue", "desc": "blue square", "bbox": [600, 620, 900, 920]}] | **Input prompt:** Replace only the exact centered text "BLUE" with "RED". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. |
+| **Input image(s):**<br>None (text-to-image) | **Input image:**<br><img src="moss-image/inputs/E15_reference.png" width="250" alt="moss-image/inputs/E15_reference.png"> |
+| <img src="flux3-image-klein/41/output.png" width="300" alt="flux3-image-klein/41/output.png"> | <img src="moss-image/outputs/sft_E15.png" width="300" alt="moss-image/outputs/sft_E15.png"> |
+| PUP 31.73s + generation 16.09s = 47.82s (Kaggle), 512×512 | CLI wall 306.36s (Kaggle), 512×512 |
+| **Strong:** Red circle upper left and blue square lower right on cream. | **Partial:** RED readable, but its ink changes from dark blue to red, contrary to exact color preservation. |
+
+**Visual verdict (unmatched):** FLUX positions colored shapes; MOSS spells RED but changes ink color. Different task types; no matched winner.
+
+### 42 — Unmatched capability: product layout vs price edit
+**FLUX 42 vs MOSS E05 — different tasks; illustrative side-by-side only.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Product still life with an amber bottle &lt;bottle&gt; on left and a clear tumbler &lt;glass&gt; on right, studio light.<br>Exact boxes: [{"id": "bottle", "desc": "amber glass bottle", "bbox": [140, 100, 850, 450]}, {"id": "glass", "desc": "clear tumbler", "bbox": [350, 580, 850, 900]}] | **Input prompt:** Replace only the exact centered text "$4.50" with "$5.50". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. |
+| **Input image(s):**<br>None (text-to-image) | **Input image:**<br><img src="moss-image/inputs/E05_reference.png" width="250" alt="moss-image/inputs/E05_reference.png"> |
+| <img src="flux3-image-klein/42/output.png" width="300" alt="flux3-image-klein/42/output.png"> | <img src="moss-image/outputs/sft_E05.png" width="300" alt="moss-image/outputs/sft_E05.png"> |
+| PUP 47.48s + generation 17.08s = 64.56s (Kaggle), 512×512 | CLI wall 305.23s (Kaggle), 512×512 |
+| **Strong:** Amber bottle left and glass right in studio-style light. | **Strong:** $5.50 readable; heading and border visibly retained. |
+
+**Visual verdict (unmatched):** FLUX bottle/glass positioning and MOSS price replacement satisfy distinct requests. No meaningful direct comparator.
+
+### 43 — Unmatched capability: landscape spatial layout vs text edit
+**FLUX 43 vs MOSS E09 — different tasks; illustrative side-by-side only.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Landscape illustration with sun &lt;sun&gt; upper right, mountain &lt;peak&gt; centered, river &lt;river&gt; at bottom.<br>Exact boxes: [{"id": "sun", "desc": "golden sun", "bbox": [50, 720, 230, 900]}, {"id": "peak", "desc": "snowy mountain", "bbox": [250, 200, 750, 800]}, {"id": "river", "desc": "winding blue river", "bbox": [750, 50, 980, 950]}] | **Input prompt:** Replace only the exact centered text "sparrows" with "swallows". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. |
+| **Input image(s):**<br>None (text-to-image) | **Input image:**<br><img src="moss-image/inputs/E09_reference.png" width="250" alt="moss-image/inputs/E09_reference.png"> |
+| <img src="flux3-image-klein/43/output.png" width="300" alt="flux3-image-klein/43/output.png"> | <img src="moss-image/outputs/sft_E09.png" width="300" alt="moss-image/outputs/sft_E09.png"> |
+| PUP 40.49s + generation 17.08s = 57.58s (Kaggle), 512×512 | CLI wall 305.87s (Kaggle), 512×512 |
+| **Strong:** Sun upper right, centered mountain and river at bottom. | **Partial:** swallows readable, but former header BIRDS OF THE GARDEN visibly corrupted. |
+
+**Visual verdict (unmatched):** FLUX sun/mountain/river composition succeeds; MOSS changes word but corrupts header. No meaningful direct comparator.
+
+### 44 — Text in layout generation versus text editing
+**FLUX 44 vs MOSS E12 — different tasks; illustrative side-by-side only.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** A clean poster: exact text "HELLO WORLD" &lt;headline&gt; top center, green leaf &lt;leaf&gt; below, plain white background.<br>Exact boxes: [{"id": "headline", "desc": "exact words HELLO WORLD in large black typography", "bbox": [100, 100, 250, 900]}, {"id": "leaf", "desc": "single green leaf", "bbox": [420, 350, 800, 650]}] | **Input prompt:** Replace only the exact centered text "OPEN" with "CLOSED". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. |
+| **Input image(s):**<br>None (text-to-image) | **Input image:**<br><img src="moss-image/inputs/E12_reference.png" width="250" alt="moss-image/inputs/E12_reference.png"> |
+| <img src="flux3-image-klein/44/output.png" width="300" alt="flux3-image-klein/44/output.png"> | <img src="moss-image/outputs/sft_E12.png" width="300" alt="moss-image/outputs/sft_E12.png"> |
+| PUP 31.64s + generation 16.07s = 47.71s (Kaggle), 512×512 | CLI wall 306.38s (Kaggle), 512×512 |
+| **Strong:** HELLO WORLD appears above green leaf on white. | **Strong:** CLOSED readable, heading and controls retained visually. |
+
+**Visual verdict (unmatched):** FLUX exact HELLO WORLD above leaf; MOSS exact CLOSED on its card. Both readable; different input and task, no matched winner.
+
+### 45 — Unmatched capability: object ordering vs text replacement
+**FLUX 45 vs MOSS E13 — different tasks; illustrative side-by-side only.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** A clean diagram of three colored objects: red cube &lt;cube&gt;, yellow ball &lt;ball&gt;, green cone &lt;cone&gt; left to right.<br>Exact boxes: [{"id": "cube", "desc": "red cube", "bbox": [400, 30, 750, 300]}, {"id": "ball", "desc": "yellow ball", "bbox": [400, 365, 750, 635]}, {"id": "cone", "desc": "green cone", "bbox": [400, 700, 750, 970]}] | **Input prompt:** Replace only the exact centered text "Nova" with "Orion". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. |
+| **Input image(s):**<br>None (text-to-image) | **Input image:**<br><img src="moss-image/inputs/E13_reference.png" width="250" alt="moss-image/inputs/E13_reference.png"> |
+| <img src="flux3-image-klein/45/output.png" width="300" alt="flux3-image-klein/45/output.png"> | <img src="moss-image/outputs/sft_E13.png" width="300" alt="moss-image/outputs/sft_E13.png"> |
+| PUP 41.44s + generation 16.32s = 57.77s (Kaggle), 512×512 | CLI wall 305.82s (Kaggle), 512×512 |
+| **Strong:** Red cube, yellow ball, green cone in left-to-right order. | **Strong:** Orion readable, heading and controls retained visually. |
+
+**Visual verdict (unmatched):** FLUX colored objects arranged left to right; MOSS Orion edit readable. No meaningful direct comparator.
+
+### 46 — Preserve existing layout while editing
+**FLUX 46 vs MOSS E07 — different tasks; illustrative side-by-side only.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Move red circle &lt;red&gt; to upper right. Keep blue square and label in place.<br>Exact boxes: [{"id": "red", "desc": "red circle", "from": "ref_image_0", "src_bbox": [125, 78, 428, 381], "tgt_bbox": [125, 600, 428, 903]}, {"id": "blue", "desc": "blue square", "from": "ref_image_0", "src_bbox": [611, 598, 924, 910], "tgt_bbox": [611, 598, 924, 910]}, {"id": "label", "desc": "KEEP THIS LABEL", "from": "ref_image_0", "src_bbox": [510, 25, 580, 520], "tgt_bbox": [510, 25, 580, 520]}] | **Input prompt:** Replace only the exact centered text "Quiet zone" with "Rest zone". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. |
+| **Input image(s):**<br><img src="flux3-image-klein/46/ref_00_original.png" width="120" alt="flux3-image-klein/46/ref_00_original.png"> <img src="flux3-image-klein/46/ref_00_model.png" width="120" alt="flux3-image-klein/46/ref_00_model.png"> | **Input image:**<br><img src="moss-image/inputs/E07_reference.png" width="250" alt="moss-image/inputs/E07_reference.png"> |
+| <img src="flux3-image-klein/46/output.png" width="300" alt="flux3-image-klein/46/output.png"> | <img src="moss-image/outputs/sft_E07.png" width="300" alt="moss-image/outputs/sft_E07.png"> |
+| PUP 53.54s + generation 23.36s = 76.89s (Kaggle), 512×512 | CLI wall 307.06s (Kaggle), 512×512 |
+| **Strong:** Red circle moved to top right; label and square stay in corresponding places visually. | **Strong:** Rest zone readable; heading and controls visually retained. |
+
+**Visual verdict (unmatched):** FLUX circle moved and label/square stay; MOSS text replacement visually retains surrounding card. Different operation/input.
+
+### 47 — Preserve surrounding content during edit
+**FLUX 47 vs MOSS E08 — different tasks; illustrative side-by-side only.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Recolor red circle &lt;red&gt; yellow without moving it. Keep other elements unchanged.<br>Exact boxes: [{"id": "red", "desc": "yellow circle", "from": "ref_image_0", "src_bbox": [125, 78, 428, 381], "tgt_bbox": [125, 78, 428, 381]}] | **Input prompt:** Replace only the exact centered text "15 min" with "10 min". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. |
+| **Input image(s):**<br><img src="flux3-image-klein/47/ref_00_original.png" width="120" alt="flux3-image-klein/47/ref_00_original.png"> <img src="flux3-image-klein/47/ref_00_model.png" width="120" alt="flux3-image-klein/47/ref_00_model.png"> | **Input image:**<br><img src="moss-image/inputs/E08_reference.png" width="250" alt="moss-image/inputs/E08_reference.png"> |
+| <img src="flux3-image-klein/47/output.png" width="300" alt="flux3-image-klein/47/output.png"> | <img src="moss-image/outputs/sft_E08.png" width="300" alt="moss-image/outputs/sft_E08.png"> |
+| PUP 47.50s + generation 23.35s = 70.84s (Kaggle), 512×512 | CLI wall 306.65s (Kaggle), 512×512 |
+| **Strong:** Circle yellow in original location, label and square retained visually. | **Strong:** 10 min readable; heading and controls visually retained. |
+
+**Visual verdict (unmatched):** FLUX circle recolored without moving; MOSS 10 min readable. Different tasks, no matched winner.
+
+### 48 — Localized edit with surrounding preservation
+**FLUX 48 vs MOSS E03 — different tasks; illustrative side-by-side only.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Remove blue square &lt;blue&gt;; restore the plain cream background in that area.<br>Exact boxes: [{"id": "blue", "desc": "blue square", "from": "ref_image_0", "src_bbox": [611, 598, 924, 910], "tgt_bbox": null}] | **Input prompt:** Replace only the exact centered text "126 ms" with "128 ms". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. |
+| **Input image(s):**<br><img src="flux3-image-klein/48/ref_00_original.png" width="120" alt="flux3-image-klein/48/ref_00_original.png"> <img src="flux3-image-klein/48/ref_00_model.png" width="120" alt="flux3-image-klein/48/ref_00_model.png"> | **Input image:**<br><img src="moss-image/inputs/E03_reference.png" width="250" alt="moss-image/inputs/E03_reference.png"> |
+| <img src="flux3-image-klein/48/output.png" width="300" alt="flux3-image-klein/48/output.png"> | <img src="moss-image/outputs/sft_E03.png" width="300" alt="moss-image/outputs/sft_E03.png"> |
+| PUP 33.72s + generation 22.40s = 56.11s (Kaggle), 512×512 | CLI wall 305.73s (Kaggle), 512×512 |
+| **Strong:** Blue square removed and cream background restored visually. | **Failed:** Target 128 ms absent from center; header lettering corrupted. |
+
+**Visual verdict (unmatched):** FLUX square removed; MOSS target missing and header corrupt. Different tasks, not a matched winner.
+
+### 49 — Preserve surrounding content during edit
+**FLUX 49 vs MOSS E06 — different tasks; illustrative side-by-side only.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Add a green triangle &lt;triangle&gt; at bottom left, preserve red circle and blue square.<br>Exact boxes: [{"id": "triangle", "desc": "green triangle", "from": "target", "src_bbox": null, "tgt_bbox": [640, 80, 900, 380]}, {"id": "red", "desc": "red circle", "from": "ref_image_0", "src_bbox": [125, 78, 428, 381], "tgt_bbox": [125, 78, 428, 381]}, {"id": "blue", "desc": "blue square", "from": "ref_image_0", "src_bbox": [611, 598, 924, 910], "tgt_bbox": [611, 598, 924, 910]}] | **Input prompt:** Replace only the exact centered text "MIRA SEN" with "MIRA DAS". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. |
+| **Input image(s):**<br><img src="flux3-image-klein/49/ref_00_original.png" width="120" alt="flux3-image-klein/49/ref_00_original.png"> <img src="flux3-image-klein/49/ref_00_model.png" width="120" alt="flux3-image-klein/49/ref_00_model.png"> | **Input image:**<br><img src="moss-image/inputs/E06_reference.png" width="250" alt="moss-image/inputs/E06_reference.png"> |
+| <img src="flux3-image-klein/49/output.png" width="300" alt="flux3-image-klein/49/output.png"> | <img src="moss-image/outputs/sft_E06.png" width="300" alt="moss-image/outputs/sft_E06.png"> |
+| PUP 61.50s + generation 24.13s = 85.63s (Kaggle), 512×512 | CLI wall 305.93s (Kaggle), 512×512 |
+| **Strong:** Green triangle added bottom left; circle, square and label recognizable. | **Partial:** MIRA DAS readable but FICTIONAL AUTHOR header visibly corrupted. |
+
+**Visual verdict (unmatched):** FLUX triangle added and original shapes retained; MOSS target text changed but header corrupted. Different tasks, not matched.
+
+### 50 — Preserve layout during targeted change
+**FLUX 50 vs MOSS E14 — different tasks; illustrative side-by-side only.**
+
+| FLUX.3 Image Klein | MOSS Image SFT |
+|---|---|
+| **Input prompt:** Move blue square &lt;blue&gt; to upper right, make it orange, keep label unchanged.<br>Exact boxes: [{"id": "blue", "desc": "orange square", "from": "ref_image_0", "src_bbox": [611, 598, 924, 910], "tgt_bbox": [125, 600, 428, 903]}, {"id": "label", "desc": "KEEP THIS LABEL", "from": "ref_image_0", "src_bbox": [510, 25, 580, 520], "tgt_bbox": [510, 25, 580, 520]}] | **Input prompt:** Replace only the exact centered text "8:30" with "9:45". Preserve the font, size, color, position and background. Leave every other word, border, graphic and heading unchanged. |
+| **Input image(s):**<br><img src="flux3-image-klein/50/ref_00_original.png" width="120" alt="flux3-image-klein/50/ref_00_original.png"> <img src="flux3-image-klein/50/ref_00_model.png" width="120" alt="flux3-image-klein/50/ref_00_model.png"> | **Input image:**<br><img src="moss-image/inputs/E14_reference.png" width="250" alt="moss-image/inputs/E14_reference.png"> |
+| <img src="flux3-image-klein/50/output.png" width="300" alt="flux3-image-klein/50/output.png"> | <img src="moss-image/outputs/sft_E14.png" width="300" alt="moss-image/outputs/sft_E14.png"> |
+| PUP 40.50s + generation 23.10s = 63.60s (Kaggle), 512×512 | CLI wall 305.61s (Kaggle), 512×512 |
+| **Strong:** Orange square moved top right; circle and label retained visually. | **Strong:** 9:45 readable, heading and controls retained visually. |
+
+**Visual verdict (unmatched):** FLUX square moved/recolored; MOSS time text changed, controls visually retained. Different operations, no direct matched winner.
+
+## Interpretation across all 50 comparison rows
+
+The 12 truly matched rows retain the prior 7 FLUX / 2 MOSS SFT / 3 ties. The subsequent 38 rows are not scored as head-to-head wins because the input/request differs. The observed outputs suggest FLUX is strong at count, native object edits, multi-reference and spatial layouts, while MOSS SFT produced credible text-to-image subjects and a number of successful HQ text edits. MOSS img2img at strength 0.55 often stays too close to flat synthetic references. FLUX style changes sometimes remain too photographic. Neither result proves overall superiority or pixel-exact editing; a matched benchmark is necessary.
