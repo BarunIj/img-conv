@@ -1,0 +1,141 @@
+{
+  "model": "FASHN VTON v1.5",
+  "source_commit": "194a30deb69ebf9acc445a13a8695a0d85aa16ea",
+  "parser_source_commit": "f2771f2fb8655349e87e2869bbde7ace0bd06f2c",
+  "model_revision": "b56146615d758bcdfa0af3083b567c459ac8cde5",
+  "dwpose_revision": "548b5df25b84d9f4aac0611dfa1c2a7a12f15571",
+  "parser_revision": "1f80c34dbab321c5730dda5c3fea279fd3e97498",
+  "actual_gen_dtype": "torch.float32",
+  "native_bf16": false,
+  "hardware": "Tesla T4",
+  "compute_capability": [
+    7,
+    5
+  ],
+  "gpu_count_available": 2,
+  "gpu_count_used": 1,
+  "torch": "2.11.0+cu130",
+  "cuda_runtime": "13.0",
+  "native_resolution": [
+    576,
+    864
+  ],
+  "sampling": "official fast Euler 20 steps",
+  "preprocessing_device": "CPU (FP32 pose/parser, exact same pinned components as local CPU run)",
+  "inference_device": "cuda:0",
+  "license": "VTON Apache-2.0, DWPose Apache-2.0; parser inherits NVIDIA SegFormer terms; benchmark research use",
+  "canonical_cases_sha256": "5e02b840c87ecfe088fa6f2fb01426c0ece1c8bf22d398761343627cea0c3fcf",
+  "selected_ids": [
+    "V08",
+    "V09",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20"
+  ],
+  "benchmark_note": "7 prior cases are actual CPU BF16; these 13 are separate GPU hardware/precision group, do not pool timing or claim equal stochastic tensor values.",
+  "dependency_setup_seconds": 1.6148163450000084,
+  "transformers": "4.57.6",
+  "onnxruntime": "1.23.2",
+  "einops": "0.8.1",
+  "safetensors": "0.8.0",
+  "weight_hashes": {
+    "model.safetensors": "d6cd38286885bc29fa487ea9383f80ffeb95862e7747c630d42c5d3c05bdd35a",
+    "dwpose/dw-ll_ucoco_384.onnx": "724f4ff2439ed61afb86fb8a1951ec39c6220682803b4a8bd4f598cd913b1843",
+    "dwpose/yolox_l.onnx": "7860ae79de6c89a3c1eb72ae9a2756c0ccfbe04b7791bb5880afabd97855a411",
+    "parser/model.safetensors": "e43c8c8a9b04f28798f0a4630cf18caa2cdb27a0d454fae43a5716e6f7078244"
+  },
+  "parser_config_hashes": {
+    "config.json": "87bd5b66419dbfa7c02cfbeb94e292454863b1606c5df29526b19a6c1de70d9f",
+    "preprocessor_config.json": "54007eb4cedae02565c4f035750aeebe3ddc53d36ab575e8534615623e6b6225"
+  },
+  "source_setup_and_weight_download_seconds": 20.644895157999997,
+  "model_load_seconds": 3.123120929000038,
+  "tryon_parameter_count": 971813808,
+  "parser_parameter_count": 64006866,
+  "actual_model_dtype": "torch.float32",
+  "gpu_allocated_after_load_mib": 3767.177734375,
+  "gpu_peak_allocated_load_mib": 3767.177734375,
+  "opencv": "4.14.0",
+  "numpy": "2.1.3",
+  "id": "V17",
+  "person": "P01.png",
+  "person_sha256": "d32bde1c4db5412a1d4202b548c437a29e380e444474bd4fade4f4fabafd218b",
+  "garment": "G11.png",
+  "garment_sha256": "fbc13be40aa413003e9b08e731fc54d25391038c798874431e8c3a550c1aec2d",
+  "category": "bottoms",
+  "garment_photo_type": "flat-lay",
+  "task": "Transfer Tan lightweight pinstriped trousers from garment input onto the target person; preserve face, hair, pose, visible accessories, background and non-target clothing.",
+  "text_conditioning": false,
+  "fixture_kind": "deterministic synthetic flat-lay product illustration paired with official upstream example person",
+  "historical_prior_run": false,
+  "seed": 42,
+  "steps": 20,
+  "guidance_scale": 1.5,
+  "skip_cfg_last_n_steps": 1,
+  "segmentation_free": true,
+  "status": "generated",
+  "run_type": "GPU fallback original; separately timed from seven CPU cases",
+  "person_size": [
+    832,
+    1248
+  ],
+  "garment_size": [
+    640,
+    640
+  ],
+  "inference_seconds_including_pose_and_parsing": 187.82052241200017,
+  "output_sha256": "5a80bc48a0a470619b89d86970ebbefbcd11f35a870771f75823c646339a65bf",
+  "output_size": [
+    576,
+    864
+  ],
+  "peak_gpu_memory_allocated_mib": 5425.5810546875,
+  "peak_gpu_memory_reserved_mib": 6552.0,
+  "peak_CPU_RSS_KiB": 3985420,
+  "preservation_diagnostic": {
+    "face": {
+      "normalized_xyxy": [
+        0.51,
+        0.116,
+        0.66,
+        0.222
+      ],
+      "RGB_MAE_0_255": 0.4314344525337219
+    },
+    "hat": {
+      "normalized_xyxy": [
+        0.43,
+        0.045,
+        0.72,
+        0.147
+      ],
+      "RGB_MAE_0_255": 0.41149163246154785
+    },
+    "background_topleft": {
+      "normalized_xyxy": [
+        0.025,
+        0.025,
+        0.29,
+        0.22
+      ],
+      "RGB_MAE_0_255": 0.2599167227745056
+    },
+    "background_topright": {
+      "normalized_xyxy": [
+        0.78,
+        0.025,
+        0.975,
+        0.2
+      ],
+      "RGB_MAE_0_255": 0.2570955455303192
+    }
+  }
+}
