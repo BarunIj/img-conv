@@ -1,6 +1,6 @@
 # Moebius CPU mask-based removal benchmark (20 cases)
 
-**Verified outputs: 9/20; 8 newly generated and one historical source/output checkpoint.**
+**Verified outputs: 11/20; 10 newly generated and one historical source/output checkpoint.**
 
 M01 is the prior verified rocket-label test. M02–M20 are generated, procedural synthetic scenes, with occluders deliberately inserted into known clean reference images. Clean references are used for evaluation only. No text prompt is supplied to Moebius (mask-conditioned, not text-conditioned); the task names describe the intended removal.
 
@@ -8,7 +8,7 @@ Official pinned [Moebius source](https://github.com/hustvl/Moebius/tree/aa143807
 
 Mask is white for missing/inpainted pixels, black otherwise. MAE is RGB mean absolute error on a 0–255 scale. Inside mask we compare to clean reference, outside mask directly against input. Zero changed pixels beyond positive blurred mask means hard preservation for the composited image (not for the raw output). Lower inside-mask MAE implies closeness to clean pixels, not perceptual or semantic correctness. Timing includes model pipeline preprocessing and decode, excludes one-time load and compositing, separately recorded.
 
-Fresh inference average: 157.83s/case (8 cases).
+Fresh inference average: 160.50s/case (10 cases).
 
 | ID and task | Source | Mask | Raw model output | Composite | Clean eval | Inference and assessment |
 |---|---|---|---|---|---|---|
@@ -21,7 +21,9 @@ Fresh inference average: 157.83s/case (8 cases).
 | M07: Dining tabletop — Remove red elliptical obstruction | <a href="cases/M07/source.png"><img src="cases/M07/source.png" width="150"></a> | <a href="cases/M07/mask.png"><img src="cases/M07/mask.png" width="150"></a> | <a href="cases/M07/raw.png"><img src="cases/M07/raw.png" width="150"></a> | <a href="cases/M07/composite.png"><img src="cases/M07/composite.png" width="150"></a> | <a href="cases/M07/clean_eval.png"><img src="cases/M07/clean_eval.png" width="150"></a> | 152.18s; raw / comp MAE 6.07 / 5.75; original 59.70; Closer to clean pixels; comp outside blur changed px 0. |
 | M08: Dining tabletop — Remove rectangular occluder | <a href="cases/M08/source.png"><img src="cases/M08/source.png" width="150"></a> | <a href="cases/M08/mask.png"><img src="cases/M08/mask.png" width="150"></a> | <a href="cases/M08/raw.png"><img src="cases/M08/raw.png" width="150"></a> | <a href="cases/M08/composite.png"><img src="cases/M08/composite.png" width="150"></a> | <a href="cases/M08/clean_eval.png"><img src="cases/M08/clean_eval.png" width="150"></a> | 168.76s; raw / comp MAE 5.49 / 5.17; original 59.74; Closer to clean pixels; comp outside blur changed px 0. |
 | M09: Wood panel — Remove synthetic scratch | <a href="cases/M09/source.png"><img src="cases/M09/source.png" width="150"></a> | <a href="cases/M09/mask.png"><img src="cases/M09/mask.png" width="150"></a> | <a href="cases/M09/raw.png"><img src="cases/M09/raw.png" width="150"></a> | <a href="cases/M09/composite.png"><img src="cases/M09/composite.png" width="150"></a> | <a href="cases/M09/clean_eval.png"><img src="cases/M09/clean_eval.png" width="150"></a> | 158.70s; raw / comp MAE 5.66 / 5.01; original 70.40; Closer to clean pixels; comp outside blur changed px 0. |
+| M10: Wood panel — Remove yellow triangle obstruction | <a href="cases/M10/source.png"><img src="cases/M10/source.png" width="150"></a> | <a href="cases/M10/mask.png"><img src="cases/M10/mask.png" width="150"></a> | <a href="cases/M10/raw.png"><img src="cases/M10/raw.png" width="150"></a> | <a href="cases/M10/composite.png"><img src="cases/M10/composite.png" width="150"></a> | <a href="cases/M10/clean_eval.png"><img src="cases/M10/clean_eval.png" width="150"></a> | 176.11s; raw / comp MAE 5.17 / 4.84; original 50.97; Closer to clean pixels; comp outside blur changed px 0. |
+| M11: Modern library — Remove synthetic test label | <a href="cases/M11/source.png"><img src="cases/M11/source.png" width="150"></a> | <a href="cases/M11/mask.png"><img src="cases/M11/mask.png" width="150"></a> | <a href="cases/M11/raw.png"><img src="cases/M11/raw.png" width="150"></a> | <a href="cases/M11/composite.png"><img src="cases/M11/composite.png" width="150"></a> | <a href="cases/M11/clean_eval.png"><img src="cases/M11/clean_eval.png" width="150"></a> | 166.24s; raw / comp MAE 27.89 / 27.20; original 77.84; Closer to clean pixels; comp outside blur changed px 0. |
 
 [Full exact metadata/hashes/timing](results.json) · [Case plan](cases.json) · [Fixture generator](make_fixtures.py) · [CPU inference code](run_case.py) · [Batch runner](run_all.sh) · [Setup script](setup.sh). No weights or credentials in this archive.
 
-**Pending (not generated in this checkpoint):** M10, M11, M12, M13, M14, M15, M16, M17, M18, M19, M20. See case plan; report will be updated with actual results.
+**Pending (not generated in this checkpoint):** M12, M13, M14, M15, M16, M17, M18, M19, M20. See case plan; report will be updated with actual results.
