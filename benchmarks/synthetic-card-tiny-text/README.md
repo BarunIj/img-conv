@@ -19,6 +19,36 @@ Both models ran the same 20 source PNG paths (some repeated source bytes), promp
 
 OCR is an imperfect diagnostic, particularly for 13–15px type and punctuation. Recorded control counts use each run’s OCR and may include OCR false negatives on the input. Both use cropped target OCR; implementations differ. Outside-target MAE was independently recomputed identically from original RGB output versus source using the canonical ROI. A lower MAE does not by itself prove correct text.
 
+## Benchmark-specific 100-point scorecard
+
+Each of the 20 cases is worth 5 points, with **2.5 points** for an exact replacement in the target region (new text detected and old text absent), or a visually selective removal in the target field (not broad erasure); and **0.5 points per unchanged control string detected**, maximum 2.5. Removal target credit alone does not mean the entire edit is clean: collateral text errors are penalized under controls. The score is a task-specific diagnostic, not a universal model rating, and OCR can misread tiny punctuation.
+
+| Case | FLUX.3 /5 | MOSS SFT /5 |
+|---|---:|---:|
+| E01 | 4.5 | 2.5 |
+| E02 | 5 | 0 |
+| E03 | 5 | 0.5 |
+| E04 | 5 | 0 |
+| E05 | 4.5 | 0.5 |
+| E06 | 4 | 3 |
+| E07 | 2 | 0.5 |
+| E08 | 4 | 0.5 |
+| E09 | 2 | 0.5 |
+| E10 | 4.5 | 0.5 |
+| E11 | 4 | 3 |
+| E12 | 2 | 0.5 |
+| E13 | 4.5 | 0.5 |
+| E14 | 4.5 | 0.5 |
+| E15 | 4.5 | 0.5 |
+| E16 | 4 | 2.5 |
+| E17 | 2.5 | 0.5 |
+| E18 | 4.5 | 0.5 |
+| E19 | 4 | 0.5 |
+| E20 | 4.5 | 0 |
+| **Total /100** | **79.5** | **17.5** |
+
+FLUX scored exactly 2/5 on E07 (`SAMPLE.416` instead of `SAMPLE-416`), E09 (`Panel zight` instead of `Panel: right`), and E12 (`TEST 958` instead of `TEST-958`); E17 scored 2.5/5 (`MOCK 269` instead of `MOCK-269`). No FLUX case fell below 2/5. The remaining 16 achieved 4–5/5.
+
 ## Settings and timing
 
 FLUX uses pinned official INT8 DiT and encoder, W4A8 required prompt upsampler, 16 Euler, CFG1, Kaggle T4. Mean PUP 39.473s, generation 29.378s, per-case wall 72.958s. MOSS uses Q4_K_XL SFT, HQ edit LoRA 1.0, 50 Euler, CFG3, Kaggle T4; CLI wall includes model load and output write. Both have T4×2 configured, not a claim of dual-GPU inference. Initial setup/download excluded. Timing scopes, quantization and denoising steps differ, so no controlled speedup claim.
