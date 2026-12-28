@@ -1,0 +1,31 @@
+{
+  "id": "23",
+  "kind": "instruction_edit",
+  "prompt": "Remove the lion.",
+  "refs": [
+    "03"
+  ],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "225\n107",
+  "pup_seconds": 37.43771385399987,
+  "generation_seconds": 23.34686834399986,
+  "total_graph_seconds": 60.784582197999725,
+  "output_sha256": "c9af1d87fd07b1685382df647041bd9868727189942d8fbade7eec99156504d4",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "56f485c5a5b27c06c461a44520ad505097f6811f603141207b923dcfff8f5b65"
+    }
+  ],
+  "gpu_memory_after_mib": "3271\n107"
+}

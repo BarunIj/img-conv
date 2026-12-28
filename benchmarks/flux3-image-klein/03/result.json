@@ -1,0 +1,23 @@
+{
+  "id": "03",
+  "kind": "txt2img",
+  "prompt": "lion and tiger",
+  "refs": [],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "pup_seconds": 64.75,
+  "generation_seconds": 49.25,
+  "total_graph_seconds": 114.0,
+  "timing_precision": "rounded to 0.01s from signed-in saved notebook output",
+  "output_sha256": "57b37b0a113c892bd8d34e1fa582bb4dc5365e7133a6795c74fa1610fcd78bac",
+  "output_size": [
+    512,
+    512
+  ],
+  "source": "saved notebook output; exact PNG & embedded generation graph SHA verified"
+}

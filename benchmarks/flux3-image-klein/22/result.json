@@ -1,0 +1,31 @@
+{
+  "id": "22",
+  "kind": "instruction_edit",
+  "prompt": "Make the tiger white.",
+  "refs": [
+    "02"
+  ],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "225\n107",
+  "pup_seconds": 37.43701787100008,
+  "generation_seconds": 24.08977675999995,
+  "total_graph_seconds": 61.52679463100003,
+  "output_sha256": "fb6bbbaae98b681540af6ad2bc93fd7e7187c937b2658055d982ef07628a0484",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "391697962fb011680fe6f0262ed2a725bcd500d474b6f53a0558cda411cf9500"
+    }
+  ],
+  "gpu_memory_after_mib": "225\n107"
+}

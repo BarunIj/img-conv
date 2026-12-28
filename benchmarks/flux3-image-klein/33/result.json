@@ -1,0 +1,31 @@
+{
+  "id": "33",
+  "kind": "img2img",
+  "prompt": "Make a cinematic black-and-white photograph from this image; preserve the pose and framing.",
+  "refs": [
+    "15"
+  ],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "195\n109",
+  "pup_seconds": 34.458139293000386,
+  "generation_seconds": 23.093571636999968,
+  "total_graph_seconds": 57.551710930000354,
+  "output_sha256": "3231a8fbff01c95b2df1828e01895931ea1227e4daf27cc1e44bfb9f527e53ac",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "0b58f1cd68e74a10d465eec66c2cf05134d4c4cff5d4a251316aecd9bacb00ac"
+    }
+  ],
+  "gpu_memory_after_mib": "195\n109"
+}

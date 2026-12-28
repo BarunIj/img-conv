@@ -1,0 +1,24 @@
+{
+  "id": "04",
+  "kind": "txt2img",
+  "prompt": "lion fighting tiger",
+  "refs": [],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "105\n105",
+  "pup_seconds": 47.39524813099996,
+  "generation_seconds": 40.38628160199994,
+  "total_graph_seconds": 87.7815297329999,
+  "output_sha256": "5108ead1a759042cdf64f0371a0dc165262d166cee9938e3a46a1eeb6e8eb08d",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [],
+  "gpu_memory_after_mib": "3527\n107"
+}

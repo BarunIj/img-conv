@@ -1,0 +1,31 @@
+{
+  "id": "34",
+  "kind": "img2img",
+  "prompt": "Re-render this library as a warm 3D architectural miniature; keep the spatial layout.",
+  "refs": [
+    "19"
+  ],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "195\n109",
+  "pup_seconds": 34.470704295999894,
+  "generation_seconds": 23.08044020499983,
+  "total_graph_seconds": 57.551144500999726,
+  "output_sha256": "dee5c35669aa167db943c333a8b818efcf927832f40b5902400d37477c542b8a",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "513d8e4e96202c0b8f866d7a074164b1f717e2ff0c335aa0d77015c8224ae923"
+    }
+  ],
+  "gpu_memory_after_mib": "195\n109"
+}

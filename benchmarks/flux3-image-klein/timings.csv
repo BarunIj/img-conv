@@ -1,0 +1,145 @@
+id,kind,prompt,refs,boxes,width,height,seed,steps,cfg,status,pup_seconds,generation_seconds,total_graph_seconds,timing_precision,output_sha256,output_size,source,gpu_memory_before_mib,model_refs,gpu_memory_after_mib,locked_boxes_reconciled,all_locked_ids_cited
+01,txt2img,lion,[],[],512,512,42,16,1,generated,70.53,51.59,122.12,rounded to 0.01s from signed-in saved notebook output,1a3601ed7f6dcf0e03a97555c5bbfef7caae310834a71c317f5b7776b839a083,"[512, 512]",saved notebook output; exact PNG & embedded generation graph SHA verified,,,,,
+02,txt2img,tiger,[],[],512,512,42,16,1,generated,63.76,49.26,113.02,rounded to 0.01s from signed-in saved notebook output,26f2f1ab7ee008dbe2db92046130255544f393bac1b9a5eb5730a8d67a00b2a8,"[512, 512]",saved notebook output; exact PNG & embedded generation graph SHA verified,,,,,
+03,txt2img,lion and tiger,[],[],512,512,42,16,1,generated,64.75,49.25,114.0,rounded to 0.01s from signed-in saved notebook output,57b37b0a113c892bd8d34e1fa582bb4dc5365e7133a6795c74fa1610fcd78bac,"[512, 512]",saved notebook output; exact PNG & embedded generation graph SHA verified,,,,,
+04,txt2img,lion fighting tiger,[],[],512,512,42,16,1,generated,47.39524813099996,40.38628160199994,87.7815297329999,,5108ead1a759042cdf64f0371a0dc165262d166cee9938e3a46a1eeb6e8eb08d,"[512, 512]",,"105
+105",[],"3527
+107",,
+05,txt2img,lion at train station,[],[],512,512,42,16,1,generated,52.48365726999998,29.25055807900003,81.73421534900001,,392b2ce7f2c29565499388aa35a35e08ea6619f085afa1eeb3d527394283c943,"[512, 512]",,"193
+107",[],"3175
+107",,
+06,txt2img,mountain,[],[],512,512,42,16,1,generated,38.79988093499992,21.314773158000094,60.11465409300001,,8b18ae08ef8d2b60677f34e5817c0f76de7596e41c32a33e7f1eede68d508a3e,"[512, 512]",,"193
+107",[],"2983
+107",,
+07,txt2img,coffee shop,[],[],512,512,42,16,1,generated,56.49946227400005,20.083329860999925,76.58279213499998,,1e621f1c55a51f49b61aac2509b41fdf4a3d97cdbced49365f56d5ddfbdb6bb5,"[512, 512]",,"193
+107",[],"193
+107",,
+08,txt2img,city street,[],[],512,512,42,16,1,generated,48.57561856500001,17.193935904,65.76955446900001,,9addf31eb3df2ec32c60e24a0439a6f5d21f092dd850a4bf7d80e04a9a8f9237,"[512, 512]",,"193
+107",[],"3271
+107",,
+09,txt2img,robot,[],[],512,512,42,16,1,generated,46.41198564700005,18.08066614900008,64.49265179600013,,2375fbf6abef4ab982c0ae646a99b0f20dd55a54e8cffe8a13fe9ae7fa018492,"[512, 512]",,"193
+107",[],"193
+107",,
+10,txt2img,red sports car,[],[],512,512,42,16,1,generated,39.715882523999994,17.075351005000016,56.79123352900001,,948a979d8c4adca58e90976b09fedd214cb7d9da50abd77123f3fd041c9ddd34,"[512, 512]",,"193
+107",[],"193
+107",,
+11,txt2img,two elephants,[],[],512,512,42,16,1,generated,37.16887799099993,16.266657945999896,53.43553593699983,,1bb7c5f79788c433a21bce5f46ba948bbc3907bc274817aa4813ef037dfdc609,"[512, 512]",,"193
+107",[],"3463
+107",,
+12,txt2img,dragon,[],[],512,512,42,16,1,generated,46.660597098999915,17.075457345999894,63.73605444499981,,4abdd4c67d3b14c699c49ae6aa6975816d1533af551f7159d649d2083eca7259,"[512, 512]",,"193
+107",[],"193
+107",,
+13,txt2img,"A red ceramic mug on a wooden table beside a small green plant, soft morning window light, realistic product photography.",[],[],512,512,42,16,1,generated,37.73906807499998,16.203050114000007,53.942118188999984,,6132f4bca8c657e0a475dcd8d4ebd274843550f1cf88f5fc23c874f18b7094ff,"[512, 512]",,"193
+107",[],"3463
+107",,
+14,txt2img,"Portrait photograph of an adult woman with shoulder-length dark hair wearing a teal jacket, seated beside a window, soft daylight, neutral room background.",[],[],512,512,42,16,1,generated,33.43369671300002,16.074796142999958,49.508492855999975,,709d0d887ef894dc4471b9e2e384c13efbe9f4217addd97ef9afcfb940d6187d,"[512, 512]",,"193
+107",[],"193
+107",,
+15,txt2img,"A golden retriever puppy sitting on a quiet grassy path at sunrise, full body, natural outdoor photography.",[],[],512,512,42,16,1,generated,42.688180442999965,16.22178605499994,58.9099664979999,,b87e2134d6ca8bce8cbe6f5299a74b7e8a2c488d097501b11c5d06904ed36091,"[512, 512]",,"193
+107",[],"3399
+107",,
+16,txt2img,"A red bicycle leaning against a white brick wall with one blue flowerpot nearby, clean photographic composition.",[],[],512,512,42,16,1,generated,38.539987333,16.246916499000008,54.78690383200001,,5de1166aa2820e75ae17dfcd499cbfb0b20fe4a8513023d129d87ca4e27876ed,"[512, 512]",,"193
+107",[],"3335
+107",,
+17,txt2img,"A detailed watercolor of a quiet lakeside village backed by snowy mountains, paper texture, soft pastel tones.",[],[],512,512,42,16,1,generated,41.43739930400011,16.274282519000053,57.71168182300016,,0af52a5db3820aa212ebd6591ab57ec2b7c01ba9c8829ce378de7f85cce5b295,"[512, 512]",,"193
+107",[],"3271
+107",,
+18,txt2img,"A clean cafe menu poster reading exactly ""MORNING BREW"" at top, ""Espresso $3.00"" and ""Flat White $4.50"" below, cream paper, dark blue type, no other text.",[],[],512,768,42,16,1,generated,19.353186817999813,19.084802225999965,38.43798904399978,,80c457d729fb39ac803d9f5055d2e2951afe9a27b0e946c6b0ee845b62a2549e,"[512, 768]",,"193
+107",[],"193
+107",,
+19,txt2img,"An architectural photograph of a sunlit modern library, warm oak shelves, a geometric skylight, strong depth and symmetry.",[],[],512,512,42,16,1,generated,49.748243925,17.079209622000008,66.827453547,,275bc58e46acf13f63638cb1a985cc3083231c7ab0b7db83fa097ba459d55ccf,"[512, 512]",,"193
+107",[],"193
+107",,
+20,txt2img,"A blue silk scarf folded neatly on a plain white tabletop, studio product photo.",[],[],512,512,42,16,1,generated,29.36373410300007,16.075250603000086,45.438984706000156,,2bfab8b8a4a895b9e221d98f46a454fd5f41a53bd3c524d35b9fdb94b1de8483,"[512, 512]",,"193
+107",[],"193
+107",,
+21,instruction_edit,"Change only the red ceramic mug to cobalt blue. Preserve the wooden table, small green plant, composition and natural morning lighting.",['13'],[],512,512,42,16,1,generated,32.551052360000085,25.093718858000102,57.64477121800019,,44ed9d24265fc61c47f2d09f1c189fec7b280083747f2a44dd3b8003098543f4,"[512, 512]",,"193
+107","[{'file': 'ref_00_model.png', 'sha256': '480f51f4b85d0a515a7d3ffc5453980dfe470936540590d4a57472b847d3a134'}]","225
+107",,
+22,instruction_edit,Make the tiger white.,['02'],[],512,512,42,16,1,generated,37.43701787100008,24.08977675999995,61.52679463100003,,fb6bbbaae98b681540af6ad2bc93fd7e7187c937b2658055d982ef07628a0484,"[512, 512]",,"225
+107","[{'file': 'ref_00_model.png', 'sha256': '391697962fb011680fe6f0262ed2a725bcd500d474b6f53a0558cda411cf9500'}]","225
+107",,
+23,instruction_edit,Remove the lion.,['03'],[],512,512,42,16,1,generated,37.43771385399987,23.34686834399986,60.784582197999725,,c9af1d87fd07b1685382df647041bd9868727189942d8fbade7eec99156504d4,"[512, 512]",,"225
+107","[{'file': 'ref_00_model.png', 'sha256': '56f485c5a5b27c06c461a44520ad505097f6811f603141207b923dcfff8f5b65'}]","3271
+107",,
+24,instruction_edit,Add a small red balloon to the left side of the scene. Keep all existing subjects and background unchanged.,['05'],[],512,512,42,16,1,generated,34.42071212099995,23.10905712800013,57.52976924900008,,6d3855a24714c94455578d562d8137b563d4231c59d7dbe0568526fc30850d3d,"[512, 512]",,"225
+107","[{'file': 'ref_00_model.png', 'sha256': '8917fe0e9d2388e14e7d4dc124876d3ba9d9fae2a669390f827bdc844c231ea9'}]","225
+107",,
+25,instruction_edit,Make it nighttime.,['07'],[],512,512,42,16,1,generated,37.42136425900003,23.27318295000009,60.69454720900012,,33c738d24652c5253c2c781a24816053cc170cc1b56428e7634f474166a6fee3,"[512, 512]",,"225
+107","[{'file': 'ref_00_model.png', 'sha256': 'f3f979a059480860083b4505980eba169f0a342a85b44a4235113f26a080fd87'}]","3495
+107",,
+26,instruction_edit,"Change the teal jacket to warm mustard yellow, preserve the face, hair and background.",['14'],[],512,512,42,16,1,generated,32.58511757799988,23.090487877999976,55.67560545599986,,73f9067f06386e1c0d8efdf66001520b285af022e997c466b0e2aad8cfbcc739,"[512, 512]",,"225
+107","[{'file': 'ref_00_model.png', 'sha256': '66e2cd47b36a2f5b8986ea790982e049ddb6fc1436ceaebd620c9c854cd27e4d'}]","225
+107",,
+27,instruction_edit,Put a red bandana around the puppy's neck. Keep its identity and pose.,['15'],[],512,512,42,16,1,generated,35.413488027000085,23.102824190999854,58.51631221799994,,5217afae5317845a7242a0c035f70cd99dd02c3e8d6d8b1072b931d94e8f1884,"[512, 512]",,"225
+107","[{'file': 'ref_00_model.png', 'sha256': '0b58f1cd68e74a10d465eec66c2cf05134d4c4cff5d4a251316aecd9bacb00ac'}]","225
+107",,
+28,instruction_edit,Remove the blue flowerpot. Preserve the bicycle and wall.,['16'],[],512,512,42,16,1,generated,33.46504479500027,23.125787133999893,56.59083192900016,,f22ec8d6a659075ee4299b4f566dac79783e132d39cd6a88467f376514abc426,"[512, 512]",,"225
+107","[{'file': 'ref_00_model.png', 'sha256': '77a4346b4b32bc4ad225b98c19a60e4ccd68ddf4f3968778e17f6a5140747d54'}]","225
+107",,
+29,instruction_edit,"Replace only the exact text ""A7X-25"" with ""A7X-29"" in the large upper ID. Leave the lower Reference A7X-25 unchanged.",['fixture:card.png'],[],512,512,42,16,1,generated,34.49888646599993,21.088788652999938,55.58767511899987,,cfe6315a773841bc1a83b94efabaf6345bbb6c5fb35ea238e49c763bf8e3cab2,"[512, 512]",,"105
+105","[{'file': 'ref_00_model.png', 'sha256': 'bd7eec7bc60bbce9ecf24d3956e3d603c1ae735a4d3e1b075a19fa0f5e0c4047'}]","195
+109",,
+30,instruction_edit,"Replace only ""19:30"" with ""19:45"", leave every other word and position unchanged.",['fixture:poster.png'],[],512,512,42,16,1,generated,30.529543403999924,23.155806179000137,53.68534958300006,,02237be3cd1a891a6691a4a0a85fe0f972fd2ef2036eca18f17ab53cb5105386,"[512, 512]",,"195
+109","[{'file': 'ref_00_model.png', 'sha256': '41d444afa763f5910c6e2158213da5addc25da29c92bb8408d6364065e5d874c'}]","3527
+109",,
+31,img2img,Turn it into watercolor.,['13'],[],512,512,42,16,1,generated,37.47111326000004,23.09579043900021,60.56690369900025,,3115eb148c0064a1aef461b8ff89dc2281b4ab0b9ecf937a5968528e58053b8d,"[512, 512]",,"195
+109","[{'file': 'ref_00_model.png', 'sha256': '480f51f4b85d0a515a7d3ffc5453980dfe470936540590d4a57472b847d3a134'}]","2535
+109",,
+32,img2img,"Render the same scene as a soft pastel illustration, keeping subject and composition.",['14'],[],512,512,42,16,1,generated,34.49325679399999,23.107162676999906,57.600419470999896,,a15358537168539e1da869f6874b5f08763618b9a41f584e3775c828a4e64097,"[512, 512]",,"195
+109","[{'file': 'ref_00_model.png', 'sha256': '66e2cd47b36a2f5b8986ea790982e049ddb6fc1436ceaebd620c9c854cd27e4d'}]","195
+109",,
+33,img2img,Make a cinematic black-and-white photograph from this image; preserve the pose and framing.,['15'],[],512,512,42,16,1,generated,34.458139293000386,23.093571636999968,57.551710930000354,,3231a8fbff01c95b2df1828e01895931ea1227e4daf27cc1e44bfb9f527e53ac,"[512, 512]",,"195
+109","[{'file': 'ref_00_model.png', 'sha256': '0b58f1cd68e74a10d465eec66c2cf05134d4c4cff5d4a251316aecd9bacb00ac'}]","195
+109",,
+34,img2img,Re-render this library as a warm 3D architectural miniature; keep the spatial layout.,['19'],[],512,512,42,16,1,generated,34.470704295999894,23.08044020499983,57.551144500999726,,dee5c35669aa167db943c333a8b818efcf927832f40b5902400d37477c542b8a,"[512, 512]",,"195
+109","[{'file': 'ref_00_model.png', 'sha256': '513d8e4e96202c0b8f866d7a074164b1f717e2ff0c335aa0d77015c8224ae923'}]","195
+109",,
+35,img2img,Reimagine the same mountain scene as a vintage travel poster without text.,['06'],[],512,512,42,16,1,generated,35.618026712999836,22.38890540400007,58.006932116999906,,6d5fc7d9a400766c9a05fdd306815effcdaba2965bbfd09fad461922cbde8d0e,"[512, 512]",,"195
+109","[{'file': 'ref_00_model.png', 'sha256': 'f372cef6177b97f7b7be096edcb093456d1b238963cdf1df095c3e6f3083ffce'}]","3271
+109",,
+36,multi_reference,Combine the product mug from the first reference with the blue silk scarf in the second. Create a natural studio still life.,"['13', '20']",[],512,512,42,16,1,generated,35.48435891099962,30.12362348500028,65.6079823959999,,fd442bfbd563a334b37ff1f1d5bd60bcef974d716017d2b3269ad997eb2237f8,"[512, 512]",,"195
+109","[{'file': 'ref_00_model.png', 'sha256': '480f51f4b85d0a515a7d3ffc5453980dfe470936540590d4a57472b847d3a134'}, {'file': 'ref_01_model.png', 'sha256': '316e92bb7a0bbbbf637bb098b4cabd1b7a73890177a030e21f67d327b53ba013'}]","195
+109",,
+37,multi_reference,"Place the puppy from the first reference next to the red bicycle in the second, outdoors on a quiet path.","['15', '16']",[],512,512,42,16,1,generated,37.52576437100015,30.23724259799974,67.76300696899989,,c8afeb12fd77429d4a282a9a2f0f3267705999b6c07501bcb1ce1e1a1f3e219a,"[512, 512]",,"195
+109","[{'file': 'ref_00_model.png', 'sha256': '0b58f1cd68e74a10d465eec66c2cf05134d4c4cff5d4a251316aecd9bacb00ac'}, {'file': 'ref_01_model.png', 'sha256': '77a4346b4b32bc4ad225b98c19a60e4ccd68ddf4f3968778e17f6a5140747d54'}]","3975
+109",,
+38,multi_reference,"Use the person from image one, scarf from image two, and library environment from image three. Create a full portrait in the library.","['14', '20', '19']",[],512,512,42,16,1,generated,37.494864445000076,24.098960417999933,61.59382486300001,,8b69aedf63d3f0cad7ea415ef6cc83ce55706f5c1750f94b101d0d72faf7b697,"[512, 512]",,"195
+109","[{'file': 'ref_00_model.png', 'sha256': '6d76323fe66a599506fc27990fc5092d38b02c986ee588d9a9107f9acf8fcb41'}, {'file': 'ref_01_model.png', 'sha256': '381ca2cbf8788628f934395ce72e7d25480409e7b2d2d4e61f41af291322a904'}, {'file': 'ref_02_model.png', 'sha256': '71c8092be252bb165e4209ae46fffcc8a653143ad5b750303cf23b0a09703019'}]","293
+109",,
+39,multi_reference,"Arrange the first four reference icons in a 2 by 2 grid in attachment order, exactly one of each.","['fixture:icon01.png', 'fixture:icon02.png', 'fixture:icon03.png', 'fixture:icon04.png']",[],512,512,42,16,1,generated,32.4400920840003,23.098153366999668,55.538245450999966,,f93bf2ac1043e70d9be3d5fa6a8d7c95ce541e1391968b70b99d942617c08700,"[512, 512]",,"195
+109","[{'file': 'ref_00_model.png', 'sha256': '7284b8c1525aa55054c7df233367c0c904d97cb2c46c6bf5f27957a4fdcd8d74'}, {'file': 'ref_01_model.png', 'sha256': '82ac6d6b0a1c0b09292e54c88ebb73356b3c7c05d09246a38011e6cc58930c36'}, {'file': 'ref_02_model.png', 'sha256': '33b2aa820f812f551c779cee23cd6251af4a4a04afbe203df49f00d58e95bcfb'}, {'file': 'ref_03_model.png', 'sha256': '601d17b59de955faa2139ae26a4e07082d40b54834a30805dc5f4bcd9cb86d87'}]","195
+109",,
+40,multi_reference,"Make a clean two-row grid of ten separate icons, in attachment order left to right. Preserve each reference color and shape. No extra icons or words.","['fixture:icon01.png', 'fixture:icon02.png', 'fixture:icon03.png', 'fixture:icon04.png', 'fixture:icon05.png', 'fixture:icon06.png', 'fixture:icon07.png', 'fixture:icon08.png', 'fixture:icon09.png', 'fixture:icon10.png']",[],512,512,42,16,1,generated,34.65202501900012,26.117861943000207,60.76988696200033,,b5faaa7183fe4229d1fbfa28c9be443f8f7d4319468e8a9e8ad471495741fffc,"[512, 512]",,"195
+109","[{'file': 'ref_00_model.png', 'sha256': 'cf9a6567301ee4f8c05ea5216a895c1b19bdf291078f254dc974388ad3fa4bdf'}, {'file': 'ref_01_model.png', 'sha256': '8aba6a1139a76e714241b493159639d7c5540c94f33bb11ae30c73a317350b7a'}, {'file': 'ref_02_model.png', 'sha256': '0d35c250074ac3901726817c1eb12fd36976a2702dba91c5c27a913d0ec70405'}, {'file': 'ref_03_model.png', 'sha256': '8eba32c2644b24ee75d3d5cfd0e39aa4b865b9299f08838ce52ad63ff87aab22'}, {'file': 'ref_04_model.png', 'sha256': 'c5f9b6e0df92241f652c44b3343038ad50f12e991ab4ba3470c47398618d2ae5'}, {'file': 'ref_05_model.png', 'sha256': 'ae6832c30ffd2d5705af14e0db6fafa2996d1d75945267160877d003ec2dffc7'}, {'file': 'ref_06_model.png', 'sha256': '36b9a1ed99135c80339fc7d69243f6842bd0b7c724e5dddc80fa573c389e0c4c'}, {'file': 'ref_07_model.png', 'sha256': 'b3d23312af1c6624575c94d255db162846fb435eea63ba7850b7b41c76bc3d3d'}, {'file': 'ref_08_model.png', 'sha256': 'd3d4d82224a2f5be48f19b351769766621f9e4552188920fcec93e0b03d85980'}, {'file': 'ref_09_model.png', 'sha256': '5499eaed6c9797847d8f5576ed5d33d3f0f0041bc0cfc4a1cfffa933c612394a'}]","3367
+109",,
+41,layout_txt2img,A minimalist graphic poster with red circle <red> upper left and blue square <blue> lower right on cream paper.,[],"[{'id': 'red', 'desc': 'red circle', 'bbox': [100, 80, 400, 380]}, {'id': 'blue', 'desc': 'blue square', 'bbox': [600, 620, 900, 920]}]",512,512,42,16,1,generated,31.73183916700009,16.0903545809997,47.82219374799979,,997d7a526de789a1a890bc4f797d3f30217d2f2f0da895c9c759f6815c84c315,"[512, 512]",,"195
+109",[],"195
+109",True,True
+42,layout_txt2img,"Product still life with an amber bottle <bottle> on left and a clear tumbler <glass> on right, studio light.",[],"[{'id': 'bottle', 'desc': 'amber glass bottle', 'bbox': [140, 100, 850, 450]}, {'id': 'glass', 'desc': 'clear tumbler', 'bbox': [350, 580, 850, 900]}]",512,512,42,16,1,generated,47.475678589999916,17.0812112120002,64.55688980200011,,5398c32ac44f8a2bde98d8698ba977c0e4b37840d8e47b4bab4ca4121239f8f1,"[512, 512]",,"195
+109",[],"195
+109",True,True
+43,layout_txt2img,"Landscape illustration with sun <sun> upper right, mountain <peak> centered, river <river> at bottom.",[],"[{'id': 'sun', 'desc': 'golden sun', 'bbox': [50, 720, 230, 900]}, {'id': 'peak', 'desc': 'snowy mountain', 'bbox': [250, 200, 750, 800]}, {'id': 'river', 'desc': 'winding blue river', 'bbox': [750, 50, 980, 950]}]",512,512,42,16,1,generated,40.491942780000045,17.084129759999996,57.57607254000004,,76dd1bddca51a3db0dd71194b68b2ad9ade750f40381a55f7c8e1e0c85e5fe13,"[512, 512]",,"195
+109",[],"195
+109",True,True
+44,layout_txt2img,"A clean poster: exact text ""HELLO WORLD"" <headline> top center, green leaf <leaf> below, plain white background.",[],"[{'id': 'headline', 'desc': 'exact words HELLO WORLD in large black typography', 'bbox': [100, 100, 250, 900]}, {'id': 'leaf', 'desc': 'single green leaf', 'bbox': [420, 350, 800, 650]}]",512,512,42,16,1,generated,31.641955757999767,16.06928550800012,47.71124126599989,,edeca28c4ddf8fa5716c5837b83919408bc7cc953f616c7caa6fe630e7e885a9,"[512, 512]",,"195
+109",[],"195
+109",True,True
+45,layout_txt2img,"A clean diagram of three colored objects: red cube <cube>, yellow ball <ball>, green cone <cone> left to right.",[],"[{'id': 'cube', 'desc': 'red cube', 'bbox': [400, 30, 750, 300]}, {'id': 'ball', 'desc': 'yellow ball', 'bbox': [400, 365, 750, 635]}, {'id': 'cone', 'desc': 'green cone', 'bbox': [400, 700, 750, 970]}]",512,512,42,16,1,generated,41.444016452999676,16.324062092000077,57.76807854499975,,0ae9b2fb566eb3b23b1b8abd8fb5f89677ac1645d17c5e1a2b80480f911aa978,"[512, 512]",,"195
+109",[],"3687
+109",True,True
+46,layout_edit,Move red circle <red> to upper right. Keep blue square and label in place.,['fixture:layout.png'],"[{'id': 'red', 'desc': 'red circle', 'from': 'ref_image_0', 'src_bbox': [125, 78, 428, 381], 'tgt_bbox': [125, 600, 428, 903]}, {'id': 'blue', 'desc': 'blue square', 'from': 'ref_image_0', 'src_bbox': [611, 598, 924, 910], 'tgt_bbox': [611, 598, 924, 910]}, {'id': 'label', 'desc': 'KEEP THIS LABEL', 'from': 'ref_image_0', 'src_bbox': [510, 25, 580, 520], 'tgt_bbox': [510, 25, 580, 520]}]",512,512,42,16,1,generated,53.538514987000326,23.355758247000267,76.8942732340006,,ab04303a663e97b1b0401d7154dd23f1a5cc74a37d563412dc1d412b467f05ce,"[512, 512]",,"195
+109","[{'file': 'ref_00_model.png', 'sha256': 'eedd9bd94e3f29653c2f890b6cb7c0acd550ed91a38da0fdd00a96c339b58ae2'}]","3335
+109",True,True
+47,layout_edit,Recolor red circle <red> yellow without moving it. Keep other elements unchanged.,['fixture:layout.png'],"[{'id': 'red', 'desc': 'yellow circle', 'from': 'ref_image_0', 'src_bbox': [125, 78, 428, 381], 'tgt_bbox': [125, 78, 428, 381]}]",512,512,42,16,1,generated,47.4967956659998,23.346646669000165,70.84344233499996,,781a8976713e12c0e171ef11fe108fc6c166da8c8d00b8ad631d04a3bc0ff01e,"[512, 512]",,"195
+109","[{'file': 'ref_00_model.png', 'sha256': 'eedd9bd94e3f29653c2f890b6cb7c0acd550ed91a38da0fdd00a96c339b58ae2'}]","3431
+109",True,True
+48,layout_edit,Remove blue square <blue>; restore the plain cream background in that area.,['fixture:layout.png'],"[{'id': 'blue', 'desc': 'blue square', 'from': 'ref_image_0', 'src_bbox': [611, 598, 924, 910], 'tgt_bbox': None}]",512,512,42,16,1,generated,33.71566916300026,22.397704818999955,56.11337398200021,,696c9e96f62576641f5ce71454e28348f897de661a9ce69893a9f9c159847f7c,"[512, 512]",,"195
+109","[{'file': 'ref_00_model.png', 'sha256': 'eedd9bd94e3f29653c2f890b6cb7c0acd550ed91a38da0fdd00a96c339b58ae2'}]","3431
+109",True,True
+49,layout_edit,"Add a green triangle <triangle> at bottom left, preserve red circle and blue square.",['fixture:layout.png'],"[{'id': 'triangle', 'desc': 'green triangle', 'from': 'target', 'src_bbox': None, 'tgt_bbox': [640, 80, 900, 380]}, {'id': 'red', 'desc': 'red circle', 'from': 'ref_image_0', 'src_bbox': [125, 78, 428, 381], 'tgt_bbox': [125, 78, 428, 381]}, {'id': 'blue', 'desc': 'blue square', 'from': 'ref_image_0', 'src_bbox': [611, 598, 924, 910], 'tgt_bbox': [611, 598, 924, 910]}]",512,512,42,16,1,generated,61.50421140099979,24.13041821900015,85.63462961999994,,1b8ac372e3250d3c9a88c141e190d7723965f53dc3954a069eef9812fd093797,"[512, 512]",,"195
+109","[{'file': 'ref_00_model.png', 'sha256': 'eedd9bd94e3f29653c2f890b6cb7c0acd550ed91a38da0fdd00a96c339b58ae2'}]","195
+109",True,True
+50,layout_edit,"Move blue square <blue> to upper right, make it orange, keep label unchanged.",['fixture:layout.png'],"[{'id': 'blue', 'desc': 'orange square', 'from': 'ref_image_0', 'src_bbox': [611, 598, 924, 910], 'tgt_bbox': [125, 600, 428, 903]}, {'id': 'label', 'desc': 'KEEP THIS LABEL', 'from': 'ref_image_0', 'src_bbox': [510, 25, 580, 520], 'tgt_bbox': [510, 25, 580, 520]}]",512,512,42,16,1,generated,40.498536255999625,23.100176034000015,63.59871228999964,,5a1c33c9b3399e16a0efe2542b8928d725e5be766a56bb8cd1515032b7d60c87,"[512, 512]",,"195
+109","[{'file': 'ref_00_model.png', 'sha256': 'eedd9bd94e3f29653c2f890b6cb7c0acd550ed91a38da0fdd00a96c339b58ae2'}]","195
+109",True,True

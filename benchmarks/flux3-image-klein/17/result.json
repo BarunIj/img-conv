@@ -1,0 +1,24 @@
+{
+  "id": "17",
+  "kind": "txt2img",
+  "prompt": "A detailed watercolor of a quiet lakeside village backed by snowy mountains, paper texture, soft pastel tones.",
+  "refs": [],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "193\n107",
+  "pup_seconds": 41.43739930400011,
+  "generation_seconds": 16.274282519000053,
+  "total_graph_seconds": 57.71168182300016,
+  "output_sha256": "0af52a5db3820aa212ebd6591ab57ec2b7c01ba9c8829ce378de7f85cce5b295",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [],
+  "gpu_memory_after_mib": "3271\n107"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "05",
+  "kind": "txt2img",
+  "prompt": "lion at train station",
+  "refs": [],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "193\n107",
+  "pup_seconds": 52.48365726999998,
+  "generation_seconds": 29.25055807900003,
+  "total_graph_seconds": 81.73421534900001,
+  "output_sha256": "392b2ce7f2c29565499388aa35a35e08ea6619f085afa1eeb3d527394283c943",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [],
+  "gpu_memory_after_mib": "3175\n107"
+}

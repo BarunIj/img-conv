@@ -1,0 +1,100 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "flux3-image-klein-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Detailed watercolor illustration on textured cold-pressed paper, painted in soft pastel tones with translucent washes, feathered edges, and fine pigment granulation. A quiet lakeside village spreads across the lower half of the composition. In the foreground, pale blue-grey water fills the lake, its surface marked by long horizontal ripples and muted reflections of the houses and snowy peaks. Near the lower left, a narrow wooden landing projects into the water beside a small rowboat tied to a weathered post, with two empty woven baskets resting on the planks. Along the opposite shore, clustered cottages with cream walls, dusty rose and pale blue facades, and steep roofs covered in white snow sit among bare willow trees and small evergreens. Thin smoke rises from two chimneys and dissolves into the cool air. A modest stone church with a muted lavender steeple stands near the center, while a short arched bridge crosses a narrow inlet beside the village. Tiny reeds and pale wildflowers line the near bank. Behind the houses, layered snowy mountains rise across the upper half of the scene, their rounded blue-violet slopes capped with broad fields of white snow and pale lavender shadows. The tallest peaks fade into a misty peach and powder-blue sky. Low clouds drift between the summits, and the upper sky remains open and uncluttered, with visible paper fibers and uneven watercolor blooms.",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 42,
+      "steps": 16,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "benchmark/17_output",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "28",
+  "kind": "instruction_edit",
+  "prompt": "Remove the blue flowerpot. Preserve the bicycle and wall.",
+  "refs": [
+    "16"
+  ],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "225\n107",
+  "pup_seconds": 33.46504479500027,
+  "generation_seconds": 23.125787133999893,
+  "total_graph_seconds": 56.59083192900016,
+  "output_sha256": "f22ec8d6a659075ee4299b4f566dac79783e132d39cd6a88467f376514abc426",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "77a4346b4b32bc4ad225b98c19a60e4ccd68ddf4f3968778e17f6a5140747d54"
+    }
+  ],
+  "gpu_memory_after_mib": "225\n107"
+}

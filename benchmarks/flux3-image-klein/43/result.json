@@ -1,0 +1,57 @@
+{
+  "id": "43",
+  "kind": "layout_txt2img",
+  "prompt": "Landscape illustration with sun <sun> upper right, mountain <peak> centered, river <river> at bottom.",
+  "refs": [],
+  "boxes": [
+    {
+      "id": "sun",
+      "desc": "golden sun",
+      "bbox": [
+        50,
+        720,
+        230,
+        900
+      ]
+    },
+    {
+      "id": "peak",
+      "desc": "snowy mountain",
+      "bbox": [
+        250,
+        200,
+        750,
+        800
+      ]
+    },
+    {
+      "id": "river",
+      "desc": "winding blue river",
+      "bbox": [
+        750,
+        50,
+        980,
+        950
+      ]
+    }
+  ],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "195\n109",
+  "locked_boxes_reconciled": true,
+  "all_locked_ids_cited": true,
+  "pup_seconds": 40.491942780000045,
+  "generation_seconds": 17.084129759999996,
+  "total_graph_seconds": 57.57607254000004,
+  "output_sha256": "76dd1bddca51a3db0dd71194b68b2ad9ade750f40381a55f7c8e1e0c85e5fe13",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [],
+  "gpu_memory_after_mib": "195\n109"
+}

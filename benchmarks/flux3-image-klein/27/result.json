@@ -1,0 +1,31 @@
+{
+  "id": "27",
+  "kind": "instruction_edit",
+  "prompt": "Put a red bandana around the puppy's neck. Keep its identity and pose.",
+  "refs": [
+    "15"
+  ],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "225\n107",
+  "pup_seconds": 35.413488027000085,
+  "generation_seconds": 23.102824190999854,
+  "total_graph_seconds": 58.51631221799994,
+  "output_sha256": "5217afae5317845a7242a0c035f70cd99dd02c3e8d6d8b1072b931d94e8f1884",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "0b58f1cd68e74a10d465eec66c2cf05134d4c4cff5d4a251316aecd9bacb00ac"
+    }
+  ],
+  "gpu_memory_after_mib": "225\n107"
+}

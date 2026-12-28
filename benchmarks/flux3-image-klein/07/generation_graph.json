@@ -1,0 +1,100 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "flux3-image-klein-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Full-color indoor photograph, eye-level medium-wide view of a neighborhood coffee shop under mixed daylight and warm pendant lighting. In the foreground, a small round wooden table sits left of center with two ceramic cups of coffee, a glass of water, a folded paper napkin, and a teaspoon resting beside a saucer marked by a brown drip. A worn leather bench runs along the lower right, where a white woman in her thirties with fair skin and shoulder-length auburn hair sits in profile, wearing a charcoal cardigan over a cream shirt. She holds a white coffee cup near her mouth while looking toward the counter. Across from her, a Black man in his thirties with dark skin, short coiled hair, and a trimmed beard wears a faded green overshirt and rests one hand beside an open notebook. In the midground, a long walnut service counter stretches across the shop. Behind it, an East Asian woman in her twenties with fair skin and black hair tied in a low bun wears a dark brown apron over a white shirt. She stands at an espresso machine, pouring steamed milk from a stainless-steel pitcher into a cup. Beside her sit a grinder, stacked white cups, glass jars of biscuits, and a chalkboard menu reading \"COFFEE\nEspresso 3\nAmericano 4\nCappuccino 5\nFlat White 5\nTea 4\nPastries 6\" in hand-lettered cream text. A glass pastry case below the counter holds croissants, cinnamon rolls, and two slices of chocolate cake. On the left wall, a large menu board reads \"COFFEE SHOP\" above smaller illegible chalk marks. In the background, open shelves hold mismatched mugs, coffee bags, and trailing plants. Tall windows on the right admit flat morning light, with a few blurred pedestrians and parked bicycles beyond the glass. Exposed brick, hanging plants, and three amber pendant lamps fill the upper wall.",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 42,
+      "steps": 16,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "benchmark/07_output",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  }
+}

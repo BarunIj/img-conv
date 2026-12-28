@@ -1,0 +1,36 @@
+{
+  "id": "37",
+  "kind": "multi_reference",
+  "prompt": "Place the puppy from the first reference next to the red bicycle in the second, outdoors on a quiet path.",
+  "refs": [
+    "15",
+    "16"
+  ],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "195\n109",
+  "pup_seconds": 37.52576437100015,
+  "generation_seconds": 30.23724259799974,
+  "total_graph_seconds": 67.76300696899989,
+  "output_sha256": "c8afeb12fd77429d4a282a9a2f0f3267705999b6c07501bcb1ce1e1a1f3e219a",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "0b58f1cd68e74a10d465eec66c2cf05134d4c4cff5d4a251316aecd9bacb00ac"
+    },
+    {
+      "file": "ref_01_model.png",
+      "sha256": "77a4346b4b32bc4ad225b98c19a60e4ccd68ddf4f3968778e17f6a5140747d54"
+    }
+  ],
+  "gpu_memory_after_mib": "3975\n109"
+}

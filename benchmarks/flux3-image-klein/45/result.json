@@ -1,0 +1,57 @@
+{
+  "id": "45",
+  "kind": "layout_txt2img",
+  "prompt": "A clean diagram of three colored objects: red cube <cube>, yellow ball <ball>, green cone <cone> left to right.",
+  "refs": [],
+  "boxes": [
+    {
+      "id": "cube",
+      "desc": "red cube",
+      "bbox": [
+        400,
+        30,
+        750,
+        300
+      ]
+    },
+    {
+      "id": "ball",
+      "desc": "yellow ball",
+      "bbox": [
+        400,
+        365,
+        750,
+        635
+      ]
+    },
+    {
+      "id": "cone",
+      "desc": "green cone",
+      "bbox": [
+        400,
+        700,
+        750,
+        970
+      ]
+    }
+  ],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "195\n109",
+  "locked_boxes_reconciled": true,
+  "all_locked_ids_cited": true,
+  "pup_seconds": 41.444016452999676,
+  "generation_seconds": 16.324062092000077,
+  "total_graph_seconds": 57.76807854499975,
+  "output_sha256": "0ae9b2fb566eb3b23b1b8abd8fb5f89677ac1645d17c5e1a2b80480f911aa978",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [],
+  "gpu_memory_after_mib": "3687\n109"
+}

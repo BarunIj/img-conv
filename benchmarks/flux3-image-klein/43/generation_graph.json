@@ -1,0 +1,100 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "flux3-image-klein-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Landscape illustration with a broad sky <sky_1> above a centered snowy mountain <peak>, with a golden sun <sun> in the upper right. A winding blue river <river> crosses the foreground at the bottom, widening toward both lower corners. [{\"id\": \"sun\", \"desc\": \"A golden circular sun with a warm yellow center and evenly spaced orange-gold triangular rays, partially cropped by the upper-right boundary.\", \"bbox\": [50, 720, 230, 900]}, {\"id\": \"peak\", \"desc\": \"A large centered mountain with a steep triangular silhouette, dark slate-blue rocky slopes, and a broad cap of white snow broken into angular blue-gray shadow shapes.\", \"bbox\": [250, 200, 750, 800]}, {\"id\": \"river\", \"desc\": \"A winding blue river with a broad foreground channel, curved banks, deep blue water, and short pale-blue highlights following the bends.\", \"bbox\": [750, 50, 980, 950]}, {\"id\": \"sky_1\", \"bbox\": [0, 0, 750, 1000], \"desc\": \"A clear illustrated sky with a smooth gradient from pale turquoise at the top to muted blue near the horizon, rendered with restrained painterly texture and no clouds.\"}]",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 42,
+      "steps": 16,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "benchmark/43_output",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  }
+}

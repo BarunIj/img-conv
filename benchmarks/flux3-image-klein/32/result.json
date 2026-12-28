@@ -1,0 +1,31 @@
+{
+  "id": "32",
+  "kind": "img2img",
+  "prompt": "Render the same scene as a soft pastel illustration, keeping subject and composition.",
+  "refs": [
+    "14"
+  ],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "195\n109",
+  "pup_seconds": 34.49325679399999,
+  "generation_seconds": 23.107162676999906,
+  "total_graph_seconds": 57.600419470999896,
+  "output_sha256": "a15358537168539e1da869f6874b5f08763618b9a41f584e3775c828a4e64097",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "66e2cd47b36a2f5b8986ea790982e049ddb6fc1436ceaebd620c9c854cd27e4d"
+    }
+  ],
+  "gpu_memory_after_mib": "195\n109"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "39",
+  "kind": "multi_reference",
+  "prompt": "Arrange the first four reference icons in a 2 by 2 grid in attachment order, exactly one of each.",
+  "refs": [
+    "fixture:icon01.png",
+    "fixture:icon02.png",
+    "fixture:icon03.png",
+    "fixture:icon04.png"
+  ],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "195\n109",
+  "pup_seconds": 32.4400920840003,
+  "generation_seconds": 23.098153366999668,
+  "total_graph_seconds": 55.538245450999966,
+  "output_sha256": "f93bf2ac1043e70d9be3d5fa6a8d7c95ce541e1391968b70b99d942617c08700",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "7284b8c1525aa55054c7df233367c0c904d97cb2c46c6bf5f27957a4fdcd8d74"
+    },
+    {
+      "file": "ref_01_model.png",
+      "sha256": "82ac6d6b0a1c0b09292e54c88ebb73356b3c7c05d09246a38011e6cc58930c36"
+    },
+    {
+      "file": "ref_02_model.png",
+      "sha256": "33b2aa820f812f551c779cee23cd6251af4a4a04afbe203df49f00d58e95bcfb"
+    },
+    {
+      "file": "ref_03_model.png",
+      "sha256": "601d17b59de955faa2139ae26a4e07082d40b54834a30805dc5f4bcd9cb86d87"
+    }
+  ],
+  "gpu_memory_after_mib": "195\n109"
+}

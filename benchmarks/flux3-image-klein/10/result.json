@@ -1,0 +1,24 @@
+{
+  "id": "10",
+  "kind": "txt2img",
+  "prompt": "red sports car",
+  "refs": [],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "193\n107",
+  "pup_seconds": 39.715882523999994,
+  "generation_seconds": 17.075351005000016,
+  "total_graph_seconds": 56.79123352900001,
+  "output_sha256": "948a979d8c4adca58e90976b09fedd214cb7d9da50abd77123f3fd041c9ddd34",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [],
+  "gpu_memory_after_mib": "193\n107"
+}

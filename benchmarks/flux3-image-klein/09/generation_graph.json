@@ -1,0 +1,100 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "flux3-image-klein-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Photorealistic 3D render of a humanoid robot standing in a compact industrial workshop, viewed at eye level in a medium-wide shot. Cool overhead LED panels cast neutral light across the scene, while a narrow amber maintenance lamp illuminates the robot’s left side. In the center, the robot has a white and graphite-grey metal body built from overlapping armor plates, exposed black joints, bundled cables, and brushed aluminum panels. Its rounded head has a dark glass faceplate with two cyan optical sensors shaped like eyes and a small horizontal sensor slit. A scuffed white panel covers the top of its head, and a circular blue status light glows above the faceplate. The robot’s right hand is raised with articulated five-fingered mechanical fingers spread apart, while its left hand rests beside its hip. Segmented shoulder plates, ribbed elbow joints, a cylindrical torso, and a compact chest module with three illuminated blue indicator bars define the upper body. Scratches mark the forearm casing, and a loose cable hangs near the wrist. The robot stands on a low steel platform scattered with metal shavings, a hex key, and two short lengths of wire. On the left, a workbench holds a partially disassembled robotic hand beside a screwdriver and a shallow parts tray. Behind the robot, grey tool cabinets, conduit pipes, and a large articulated mechanical arm form the workshop interior. On the right, a wheeled equipment cart supports coiled cables and a small control screen filled with abstract blue interface lines. The concrete floor in the foreground carries yellow safety markings, oil stains, and reflections from the robot’s illuminated joints.",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 42,
+      "steps": 16,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "benchmark/09_output",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  }
+}

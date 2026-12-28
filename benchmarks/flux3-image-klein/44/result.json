@@ -1,0 +1,47 @@
+{
+  "id": "44",
+  "kind": "layout_txt2img",
+  "prompt": "A clean poster: exact text \"HELLO WORLD\" <headline> top center, green leaf <leaf> below, plain white background.",
+  "refs": [],
+  "boxes": [
+    {
+      "id": "headline",
+      "desc": "exact words HELLO WORLD in large black typography",
+      "bbox": [
+        100,
+        100,
+        250,
+        900
+      ]
+    },
+    {
+      "id": "leaf",
+      "desc": "single green leaf",
+      "bbox": [
+        420,
+        350,
+        800,
+        650
+      ]
+    }
+  ],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "195\n109",
+  "locked_boxes_reconciled": true,
+  "all_locked_ids_cited": true,
+  "pup_seconds": 31.641955757999767,
+  "generation_seconds": 16.06928550800012,
+  "total_graph_seconds": 47.71124126599989,
+  "output_sha256": "edeca28c4ddf8fa5716c5837b83919408bc7cc953f616c7caa6fe630e7e885a9",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [],
+  "gpu_memory_after_mib": "195\n109"
+}

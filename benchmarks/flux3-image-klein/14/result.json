@@ -1,0 +1,24 @@
+{
+  "id": "14",
+  "kind": "txt2img",
+  "prompt": "Portrait photograph of an adult woman with shoulder-length dark hair wearing a teal jacket, seated beside a window, soft daylight, neutral room background.",
+  "refs": [],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "193\n107",
+  "pup_seconds": 33.43369671300002,
+  "generation_seconds": 16.074796142999958,
+  "total_graph_seconds": 49.508492855999975,
+  "output_sha256": "709d0d887ef894dc4471b9e2e384c13efbe9f4217addd97ef9afcfb940d6187d",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [],
+  "gpu_memory_after_mib": "193\n107"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "38",
+  "kind": "multi_reference",
+  "prompt": "Use the person from image one, scarf from image two, and library environment from image three. Create a full portrait in the library.",
+  "refs": [
+    "14",
+    "20",
+    "19"
+  ],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "195\n109",
+  "pup_seconds": 37.494864445000076,
+  "generation_seconds": 24.098960417999933,
+  "total_graph_seconds": 61.59382486300001,
+  "output_sha256": "8b69aedf63d3f0cad7ea415ef6cc83ce55706f5c1750f94b101d0d72faf7b697",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "6d76323fe66a599506fc27990fc5092d38b02c986ee588d9a9107f9acf8fcb41"
+    },
+    {
+      "file": "ref_01_model.png",
+      "sha256": "381ca2cbf8788628f934395ce72e7d25480409e7b2d2d4e61f41af291322a904"
+    },
+    {
+      "file": "ref_02_model.png",
+      "sha256": "71c8092be252bb165e4209ae46fffcc8a653143ad5b750303cf23b0a09703019"
+    }
+  ],
+  "gpu_memory_after_mib": "293\n109"
+}

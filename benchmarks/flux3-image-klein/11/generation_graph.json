@@ -1,0 +1,100 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "flux3-image-klein-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Full-color outdoor photograph taken at eye level under diffused daylight, showing two elephants standing together in a broad savanna clearing. In the foreground, dry ochre soil is scattered with flattened grass, small stones, and a shallow muddy puddle reflecting a patch of pale sky. On the left stands a large adult African elephant with grey, wrinkled skin, broad ears, and two long ivory tusks curving outward. Its body faces forward while its head turns toward the second elephant, and its trunk hangs down between them, curling near the ground. On the right stands a smaller juvenile African elephant with mottled grey-brown skin and shorter, uneven ivory tusks. The juvenile presses its shoulder against the adult’s front leg and raises its trunk above its head, the tip bending toward the adult elephant’s ear. Both elephants have calm, dark eyes and relaxed ears, with dried mud marking their lower legs and feet. Behind them, sparse yellow grass stretches across the midground, broken by a low thicket and several scattered acacia trees. The background fades into a flat line of muted green shrubs beneath a pale overcast sky, with a brighter patch of cloud above the elephants.",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 42,
+      "steps": 16,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "benchmark/11_output",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  }
+}

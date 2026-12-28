@@ -1,0 +1,218 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "flux3-image-klein-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Create a clean two-row grid of ten separate flat-color icons on a plain white background, arranged evenly in two rows of five with equal spacing and consistent scale. In the top row, from frame-left to frame-right, place the red circle from the first reference, the blue square from the second reference, the green upward-pointing triangle from the third reference, the golden-yellow five-pointed star from the fourth reference, and the purple diamond from the fifth reference. In the bottom row, from frame-left to frame-right, place the orange circle from the sixth reference, the pink square from the seventh reference, the near-black upward-pointing triangle from the eighth reference, the teal five-pointed star from the ninth reference, and the brown diamond from the tenth reference. Preserve each reference’s exact solid color, silhouette, proportions, orientation, and centered placement within its own invisible grid cell. Keep every icon isolated with generous white space and no overlap, outlines, shadows, borders, labels, letters, numbers, decorative marks, or additional icons.",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 42,
+      "steps": 16,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "10",
+        0
+      ],
+      "negative": [
+        "10",
+        1
+      ],
+      "latent_image": [
+        "6",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "benchmark/40_output",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  },
+  "100": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "case40_ref00.png"
+    }
+  },
+  "101": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "case40_ref01.png"
+    }
+  },
+  "102": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "case40_ref02.png"
+    }
+  },
+  "103": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "case40_ref03.png"
+    }
+  },
+  "104": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "case40_ref04.png"
+    }
+  },
+  "105": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "case40_ref05.png"
+    }
+  },
+  "106": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "case40_ref06.png"
+    }
+  },
+  "107": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "case40_ref07.png"
+    }
+  },
+  "108": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "case40_ref08.png"
+    }
+  },
+  "109": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "case40_ref09.png"
+    }
+  },
+  "10": {
+    "class_type": "ReferenceMultiLatent",
+    "inputs": {
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ],
+      "resolution": "keep resolution",
+      "images.image0": [
+        "100",
+        0
+      ],
+      "images.image1": [
+        "101",
+        0
+      ],
+      "images.image2": [
+        "102",
+        0
+      ],
+      "images.image3": [
+        "103",
+        0
+      ],
+      "images.image4": [
+        "104",
+        0
+      ],
+      "images.image5": [
+        "105",
+        0
+      ],
+      "images.image6": [
+        "106",
+        0
+      ],
+      "images.image7": [
+        "107",
+        0
+      ],
+      "images.image8": [
+        "108",
+        0
+      ],
+      "images.image9": [
+        "109",
+        0
+      ]
+    }
+  }
+}

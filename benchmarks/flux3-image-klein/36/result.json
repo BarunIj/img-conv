@@ -1,0 +1,36 @@
+{
+  "id": "36",
+  "kind": "multi_reference",
+  "prompt": "Combine the product mug from the first reference with the blue silk scarf in the second. Create a natural studio still life.",
+  "refs": [
+    "13",
+    "20"
+  ],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "195\n109",
+  "pup_seconds": 35.48435891099962,
+  "generation_seconds": 30.12362348500028,
+  "total_graph_seconds": 65.6079823959999,
+  "output_sha256": "fd442bfbd563a334b37ff1f1d5bd60bcef974d716017d2b3269ad997eb2237f8",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "480f51f4b85d0a515a7d3ffc5453980dfe470936540590d4a57472b847d3a134"
+    },
+    {
+      "file": "ref_01_model.png",
+      "sha256": "316e92bb7a0bbbbf637bb098b4cabd1b7a73890177a030e21f67d327b53ba013"
+    }
+  ],
+  "gpu_memory_after_mib": "195\n109"
+}

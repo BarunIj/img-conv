@@ -1,0 +1,24 @@
+{
+  "id": "18",
+  "kind": "txt2img",
+  "prompt": "A clean cafe menu poster reading exactly \"MORNING BREW\" at top, \"Espresso $3.00\" and \"Flat White $4.50\" below, cream paper, dark blue type, no other text.",
+  "refs": [],
+  "boxes": [],
+  "width": 512,
+  "height": 768,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "193\n107",
+  "pup_seconds": 19.353186817999813,
+  "generation_seconds": 19.084802225999965,
+  "total_graph_seconds": 38.43798904399978,
+  "output_sha256": "80c457d729fb39ac803d9f5055d2e2951afe9a27b0e946c6b0ee845b62a2549e",
+  "output_size": [
+    512,
+    768
+  ],
+  "model_refs": [],
+  "gpu_memory_after_mib": "193\n107"
+}

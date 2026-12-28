@@ -1,0 +1,47 @@
+{
+  "id": "41",
+  "kind": "layout_txt2img",
+  "prompt": "A minimalist graphic poster with red circle <red> upper left and blue square <blue> lower right on cream paper.",
+  "refs": [],
+  "boxes": [
+    {
+      "id": "red",
+      "desc": "red circle",
+      "bbox": [
+        100,
+        80,
+        400,
+        380
+      ]
+    },
+    {
+      "id": "blue",
+      "desc": "blue square",
+      "bbox": [
+        600,
+        620,
+        900,
+        920
+      ]
+    }
+  ],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "195\n109",
+  "locked_boxes_reconciled": true,
+  "all_locked_ids_cited": true,
+  "pup_seconds": 31.73183916700009,
+  "generation_seconds": 16.0903545809997,
+  "total_graph_seconds": 47.82219374799979,
+  "output_sha256": "997d7a526de789a1a890bc4f797d3f30217d2f2f0da895c9c759f6815c84c315",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [],
+  "gpu_memory_after_mib": "195\n109"
+}

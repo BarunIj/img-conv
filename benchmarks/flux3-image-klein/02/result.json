@@ -1,0 +1,23 @@
+{
+  "id": "02",
+  "kind": "txt2img",
+  "prompt": "tiger",
+  "refs": [],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "pup_seconds": 63.76,
+  "generation_seconds": 49.26,
+  "total_graph_seconds": 113.02,
+  "timing_precision": "rounded to 0.01s from signed-in saved notebook output",
+  "output_sha256": "26f2f1ab7ee008dbe2db92046130255544f393bac1b9a5eb5730a8d67a00b2a8",
+  "output_size": [
+    512,
+    512
+  ],
+  "source": "saved notebook output; exact PNG & embedded generation graph SHA verified"
+}

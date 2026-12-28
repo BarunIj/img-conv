@@ -1,0 +1,24 @@
+{
+  "id": "08",
+  "kind": "txt2img",
+  "prompt": "city street",
+  "refs": [],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "193\n107",
+  "pup_seconds": 48.57561856500001,
+  "generation_seconds": 17.193935904,
+  "total_graph_seconds": 65.76955446900001,
+  "output_sha256": "9addf31eb3df2ec32c60e24a0439a6f5d21f092dd850a4bf7d80e04a9a8f9237",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [],
+  "gpu_memory_after_mib": "3271\n107"
+}

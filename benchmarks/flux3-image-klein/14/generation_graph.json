@@ -1,0 +1,100 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "flux3-image-klein-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Full-color indoor portrait photograph, shot at eye level in soft daylight entering through a window on the left. An adult East Asian woman in her thirties with fair skin and shoulder-length dark hair sits beside the window, framed from the chest upward. She wears a teal jacket with a folded collar and a matte woven texture over a plain charcoal top. Her hair falls in loose, uneven strands around her cheeks, with several tucked behind her right ear. She faces the camera with her head turned a few degrees toward the window, her lips closed and her gaze calm. One shoulder rests lower than the other, and her hands remain outside the crop. The window light illuminates the left side of her face while the right side falls into a mild, neutral shadow. On the left, the white-painted window frame and a pale blue-grey exterior view form a bright vertical band. Behind her, a plain warm-grey wall fills the neutral room background, with the edge of a simple wooden chair back below her jacket. The composition leaves open wall space on the right, with no decoration or readable text.",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 42,
+      "steps": 16,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "benchmark/14_output",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "flux3-image-klein-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Full-color indoor architectural photograph of a sunlit modern library, shot from a centered, eye-level wide-angle perspective with a deep depth of field and strong one-point symmetry. A long central aisle runs from the foreground to a vanishing point in the exact center, flanked by matching rows of tall warm oak bookshelves. The shelves rise in repeated rectangular bays on both sides, filled with orderly bands of books in muted red, blue, tan, green, and brown bindings, with a few open gaps and uneven rows. In the foreground, pale limestone flooring forms a broad geometric grid of narrow oak inlay lines converging toward the center. Low rectangular reading tables sit symmetrically on either side of the aisle, each holding small brass reading lamps and neat stacks of books. Long oak benches with cream upholstered cushions face the central walkway. Above them, the library opens into a high central hall framed by warm oak columns and dark bronze structural trim. A large geometric skylight fills the upper center, composed of interlocking hexagons and triangles in a black metal framework. Hard midday sunlight passes through the glass, casting bright angular patches across the shelves, tables, and floor while the recesses between the bookcases remain in warm shadow. At the far end, a broad oak staircase rises to a raised mezzanine with a matching central opening and a slim black metal balustrade. The mezzanine mirrors the lower hall, with another continuous bank of oak shelving behind it. A suspended circular reading platform occupies the central axis beneath the skylight, surrounded by a ring of pale wood and evenly spaced reading chairs. The upper walls are clad in light limestone panels, and the skylight’s crisp geometry contrasts with the warm wood grain and dense rows of books.",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 42,
+      "steps": 16,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "benchmark/19_output",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  }
+}

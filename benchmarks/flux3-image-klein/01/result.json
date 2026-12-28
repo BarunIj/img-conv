@@ -1,0 +1,23 @@
+{
+  "id": "01",
+  "kind": "txt2img",
+  "prompt": "lion",
+  "refs": [],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "pup_seconds": 70.53,
+  "generation_seconds": 51.59,
+  "total_graph_seconds": 122.12,
+  "timing_precision": "rounded to 0.01s from signed-in saved notebook output",
+  "output_sha256": "1a3601ed7f6dcf0e03a97555c5bbfef7caae310834a71c317f5b7776b839a083",
+  "output_size": [
+    512,
+    512
+  ],
+  "source": "saved notebook output; exact PNG & embedded generation graph SHA verified"
+}

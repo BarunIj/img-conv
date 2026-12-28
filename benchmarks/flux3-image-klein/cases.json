@@ -1,0 +1,958 @@
+[
+  {
+    "id": "01",
+    "kind": "txt2img",
+    "prompt": "lion",
+    "refs": [],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "02",
+    "kind": "txt2img",
+    "prompt": "tiger",
+    "refs": [],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "03",
+    "kind": "txt2img",
+    "prompt": "lion and tiger",
+    "refs": [],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "04",
+    "kind": "txt2img",
+    "prompt": "lion fighting tiger",
+    "refs": [],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "05",
+    "kind": "txt2img",
+    "prompt": "lion at train station",
+    "refs": [],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "06",
+    "kind": "txt2img",
+    "prompt": "mountain",
+    "refs": [],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "07",
+    "kind": "txt2img",
+    "prompt": "coffee shop",
+    "refs": [],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "08",
+    "kind": "txt2img",
+    "prompt": "city street",
+    "refs": [],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "09",
+    "kind": "txt2img",
+    "prompt": "robot",
+    "refs": [],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "10",
+    "kind": "txt2img",
+    "prompt": "red sports car",
+    "refs": [],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "11",
+    "kind": "txt2img",
+    "prompt": "two elephants",
+    "refs": [],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "12",
+    "kind": "txt2img",
+    "prompt": "dragon",
+    "refs": [],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "13",
+    "kind": "txt2img",
+    "prompt": "A red ceramic mug on a wooden table beside a small green plant, soft morning window light, realistic product photography.",
+    "refs": [],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "14",
+    "kind": "txt2img",
+    "prompt": "Portrait photograph of an adult woman with shoulder-length dark hair wearing a teal jacket, seated beside a window, soft daylight, neutral room background.",
+    "refs": [],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "15",
+    "kind": "txt2img",
+    "prompt": "A golden retriever puppy sitting on a quiet grassy path at sunrise, full body, natural outdoor photography.",
+    "refs": [],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "16",
+    "kind": "txt2img",
+    "prompt": "A red bicycle leaning against a white brick wall with one blue flowerpot nearby, clean photographic composition.",
+    "refs": [],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "17",
+    "kind": "txt2img",
+    "prompt": "A detailed watercolor of a quiet lakeside village backed by snowy mountains, paper texture, soft pastel tones.",
+    "refs": [],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "18",
+    "kind": "txt2img",
+    "prompt": "A clean cafe menu poster reading exactly \"MORNING BREW\" at top, \"Espresso $3.00\" and \"Flat White $4.50\" below, cream paper, dark blue type, no other text.",
+    "refs": [],
+    "boxes": [],
+    "width": 512,
+    "height": 768,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "19",
+    "kind": "txt2img",
+    "prompt": "An architectural photograph of a sunlit modern library, warm oak shelves, a geometric skylight, strong depth and symmetry.",
+    "refs": [],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "20",
+    "kind": "txt2img",
+    "prompt": "A blue silk scarf folded neatly on a plain white tabletop, studio product photo.",
+    "refs": [],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "21",
+    "kind": "instruction_edit",
+    "prompt": "Change only the red ceramic mug to cobalt blue. Preserve the wooden table, small green plant, composition and natural morning lighting.",
+    "refs": [
+      "13"
+    ],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "22",
+    "kind": "instruction_edit",
+    "prompt": "Make the tiger white.",
+    "refs": [
+      "02"
+    ],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "23",
+    "kind": "instruction_edit",
+    "prompt": "Remove the lion.",
+    "refs": [
+      "03"
+    ],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "24",
+    "kind": "instruction_edit",
+    "prompt": "Add a small red balloon to the left side of the scene. Keep all existing subjects and background unchanged.",
+    "refs": [
+      "05"
+    ],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "25",
+    "kind": "instruction_edit",
+    "prompt": "Make it nighttime.",
+    "refs": [
+      "07"
+    ],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "26",
+    "kind": "instruction_edit",
+    "prompt": "Change the teal jacket to warm mustard yellow, preserve the face, hair and background.",
+    "refs": [
+      "14"
+    ],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "27",
+    "kind": "instruction_edit",
+    "prompt": "Put a red bandana around the puppy's neck. Keep its identity and pose.",
+    "refs": [
+      "15"
+    ],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "28",
+    "kind": "instruction_edit",
+    "prompt": "Remove the blue flowerpot. Preserve the bicycle and wall.",
+    "refs": [
+      "16"
+    ],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "29",
+    "kind": "instruction_edit",
+    "prompt": "Replace only the exact text \"A7X-25\" with \"A7X-29\" in the large upper ID. Leave the lower Reference A7X-25 unchanged.",
+    "refs": [
+      "fixture:card.png"
+    ],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "30",
+    "kind": "instruction_edit",
+    "prompt": "Replace only \"19:30\" with \"19:45\", leave every other word and position unchanged.",
+    "refs": [
+      "fixture:poster.png"
+    ],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "31",
+    "kind": "img2img",
+    "prompt": "Turn it into watercolor.",
+    "refs": [
+      "13"
+    ],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "32",
+    "kind": "img2img",
+    "prompt": "Render the same scene as a soft pastel illustration, keeping subject and composition.",
+    "refs": [
+      "14"
+    ],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "33",
+    "kind": "img2img",
+    "prompt": "Make a cinematic black-and-white photograph from this image; preserve the pose and framing.",
+    "refs": [
+      "15"
+    ],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "34",
+    "kind": "img2img",
+    "prompt": "Re-render this library as a warm 3D architectural miniature; keep the spatial layout.",
+    "refs": [
+      "19"
+    ],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "35",
+    "kind": "img2img",
+    "prompt": "Reimagine the same mountain scene as a vintage travel poster without text.",
+    "refs": [
+      "06"
+    ],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "36",
+    "kind": "multi_reference",
+    "prompt": "Combine the product mug from the first reference with the blue silk scarf in the second. Create a natural studio still life.",
+    "refs": [
+      "13",
+      "20"
+    ],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "37",
+    "kind": "multi_reference",
+    "prompt": "Place the puppy from the first reference next to the red bicycle in the second, outdoors on a quiet path.",
+    "refs": [
+      "15",
+      "16"
+    ],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "38",
+    "kind": "multi_reference",
+    "prompt": "Use the person from image one, scarf from image two, and library environment from image three. Create a full portrait in the library.",
+    "refs": [
+      "14",
+      "20",
+      "19"
+    ],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "39",
+    "kind": "multi_reference",
+    "prompt": "Arrange the first four reference icons in a 2 by 2 grid in attachment order, exactly one of each.",
+    "refs": [
+      "fixture:icon01.png",
+      "fixture:icon02.png",
+      "fixture:icon03.png",
+      "fixture:icon04.png"
+    ],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "40",
+    "kind": "multi_reference",
+    "prompt": "Make a clean two-row grid of ten separate icons, in attachment order left to right. Preserve each reference color and shape. No extra icons or words.",
+    "refs": [
+      "fixture:icon01.png",
+      "fixture:icon02.png",
+      "fixture:icon03.png",
+      "fixture:icon04.png",
+      "fixture:icon05.png",
+      "fixture:icon06.png",
+      "fixture:icon07.png",
+      "fixture:icon08.png",
+      "fixture:icon09.png",
+      "fixture:icon10.png"
+    ],
+    "boxes": [],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "41",
+    "kind": "layout_txt2img",
+    "prompt": "A minimalist graphic poster with red circle <red> upper left and blue square <blue> lower right on cream paper.",
+    "refs": [],
+    "boxes": [
+      {
+        "id": "red",
+        "desc": "red circle",
+        "bbox": [
+          100,
+          80,
+          400,
+          380
+        ]
+      },
+      {
+        "id": "blue",
+        "desc": "blue square",
+        "bbox": [
+          600,
+          620,
+          900,
+          920
+        ]
+      }
+    ],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "42",
+    "kind": "layout_txt2img",
+    "prompt": "Product still life with an amber bottle <bottle> on left and a clear tumbler <glass> on right, studio light.",
+    "refs": [],
+    "boxes": [
+      {
+        "id": "bottle",
+        "desc": "amber glass bottle",
+        "bbox": [
+          140,
+          100,
+          850,
+          450
+        ]
+      },
+      {
+        "id": "glass",
+        "desc": "clear tumbler",
+        "bbox": [
+          350,
+          580,
+          850,
+          900
+        ]
+      }
+    ],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "43",
+    "kind": "layout_txt2img",
+    "prompt": "Landscape illustration with sun <sun> upper right, mountain <peak> centered, river <river> at bottom.",
+    "refs": [],
+    "boxes": [
+      {
+        "id": "sun",
+        "desc": "golden sun",
+        "bbox": [
+          50,
+          720,
+          230,
+          900
+        ]
+      },
+      {
+        "id": "peak",
+        "desc": "snowy mountain",
+        "bbox": [
+          250,
+          200,
+          750,
+          800
+        ]
+      },
+      {
+        "id": "river",
+        "desc": "winding blue river",
+        "bbox": [
+          750,
+          50,
+          980,
+          950
+        ]
+      }
+    ],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "44",
+    "kind": "layout_txt2img",
+    "prompt": "A clean poster: exact text \"HELLO WORLD\" <headline> top center, green leaf <leaf> below, plain white background.",
+    "refs": [],
+    "boxes": [
+      {
+        "id": "headline",
+        "desc": "exact words HELLO WORLD in large black typography",
+        "bbox": [
+          100,
+          100,
+          250,
+          900
+        ]
+      },
+      {
+        "id": "leaf",
+        "desc": "single green leaf",
+        "bbox": [
+          420,
+          350,
+          800,
+          650
+        ]
+      }
+    ],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "45",
+    "kind": "layout_txt2img",
+    "prompt": "A clean diagram of three colored objects: red cube <cube>, yellow ball <ball>, green cone <cone> left to right.",
+    "refs": [],
+    "boxes": [
+      {
+        "id": "cube",
+        "desc": "red cube",
+        "bbox": [
+          400,
+          30,
+          750,
+          300
+        ]
+      },
+      {
+        "id": "ball",
+        "desc": "yellow ball",
+        "bbox": [
+          400,
+          365,
+          750,
+          635
+        ]
+      },
+      {
+        "id": "cone",
+        "desc": "green cone",
+        "bbox": [
+          400,
+          700,
+          750,
+          970
+        ]
+      }
+    ],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "46",
+    "kind": "layout_edit",
+    "prompt": "Move red circle <red> to upper right. Keep blue square and label in place.",
+    "refs": [
+      "fixture:layout.png"
+    ],
+    "boxes": [
+      {
+        "id": "red",
+        "desc": "red circle",
+        "from": "ref_image_0",
+        "src_bbox": [
+          125,
+          78,
+          428,
+          381
+        ],
+        "tgt_bbox": [
+          125,
+          600,
+          428,
+          903
+        ]
+      },
+      {
+        "id": "blue",
+        "desc": "blue square",
+        "from": "ref_image_0",
+        "src_bbox": [
+          611,
+          598,
+          924,
+          910
+        ],
+        "tgt_bbox": [
+          611,
+          598,
+          924,
+          910
+        ]
+      },
+      {
+        "id": "label",
+        "desc": "KEEP THIS LABEL",
+        "from": "ref_image_0",
+        "src_bbox": [
+          510,
+          25,
+          580,
+          520
+        ],
+        "tgt_bbox": [
+          510,
+          25,
+          580,
+          520
+        ]
+      }
+    ],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "47",
+    "kind": "layout_edit",
+    "prompt": "Recolor red circle <red> yellow without moving it. Keep other elements unchanged.",
+    "refs": [
+      "fixture:layout.png"
+    ],
+    "boxes": [
+      {
+        "id": "red",
+        "desc": "yellow circle",
+        "from": "ref_image_0",
+        "src_bbox": [
+          125,
+          78,
+          428,
+          381
+        ],
+        "tgt_bbox": [
+          125,
+          78,
+          428,
+          381
+        ]
+      }
+    ],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "48",
+    "kind": "layout_edit",
+    "prompt": "Remove blue square <blue>; restore the plain cream background in that area.",
+    "refs": [
+      "fixture:layout.png"
+    ],
+    "boxes": [
+      {
+        "id": "blue",
+        "desc": "blue square",
+        "from": "ref_image_0",
+        "src_bbox": [
+          611,
+          598,
+          924,
+          910
+        ],
+        "tgt_bbox": null
+      }
+    ],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "49",
+    "kind": "layout_edit",
+    "prompt": "Add a green triangle <triangle> at bottom left, preserve red circle and blue square.",
+    "refs": [
+      "fixture:layout.png"
+    ],
+    "boxes": [
+      {
+        "id": "triangle",
+        "desc": "green triangle",
+        "from": "target",
+        "src_bbox": null,
+        "tgt_bbox": [
+          640,
+          80,
+          900,
+          380
+        ]
+      },
+      {
+        "id": "red",
+        "desc": "red circle",
+        "from": "ref_image_0",
+        "src_bbox": [
+          125,
+          78,
+          428,
+          381
+        ],
+        "tgt_bbox": [
+          125,
+          78,
+          428,
+          381
+        ]
+      },
+      {
+        "id": "blue",
+        "desc": "blue square",
+        "from": "ref_image_0",
+        "src_bbox": [
+          611,
+          598,
+          924,
+          910
+        ],
+        "tgt_bbox": [
+          611,
+          598,
+          924,
+          910
+        ]
+      }
+    ],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  },
+  {
+    "id": "50",
+    "kind": "layout_edit",
+    "prompt": "Move blue square <blue> to upper right, make it orange, keep label unchanged.",
+    "refs": [
+      "fixture:layout.png"
+    ],
+    "boxes": [
+      {
+        "id": "blue",
+        "desc": "orange square",
+        "from": "ref_image_0",
+        "src_bbox": [
+          611,
+          598,
+          924,
+          910
+        ],
+        "tgt_bbox": [
+          125,
+          600,
+          428,
+          903
+        ]
+      },
+      {
+        "id": "label",
+        "desc": "KEEP THIS LABEL",
+        "from": "ref_image_0",
+        "src_bbox": [
+          510,
+          25,
+          580,
+          520
+        ],
+        "tgt_bbox": [
+          510,
+          25,
+          580,
+          520
+        ]
+      }
+    ],
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 16,
+    "cfg": 1
+  }
+]

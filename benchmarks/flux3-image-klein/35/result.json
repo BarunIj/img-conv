@@ -1,0 +1,31 @@
+{
+  "id": "35",
+  "kind": "img2img",
+  "prompt": "Reimagine the same mountain scene as a vintage travel poster without text.",
+  "refs": [
+    "06"
+  ],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "195\n109",
+  "pup_seconds": 35.618026712999836,
+  "generation_seconds": 22.38890540400007,
+  "total_graph_seconds": 58.006932116999906,
+  "output_sha256": "6d5fc7d9a400766c9a05fdd306815effcdaba2965bbfd09fad461922cbde8d0e",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "f372cef6177b97f7b7be096edcb093456d1b238963cdf1df095c3e6f3083ffce"
+    }
+  ],
+  "gpu_memory_after_mib": "3271\n109"
+}

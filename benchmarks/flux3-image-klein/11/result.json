@@ -1,0 +1,24 @@
+{
+  "id": "11",
+  "kind": "txt2img",
+  "prompt": "two elephants",
+  "refs": [],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "193\n107",
+  "pup_seconds": 37.16887799099993,
+  "generation_seconds": 16.266657945999896,
+  "total_graph_seconds": 53.43553593699983,
+  "output_sha256": "1bb7c5f79788c433a21bce5f46ba948bbc3907bc274817aa4813ef037dfdc609",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [],
+  "gpu_memory_after_mib": "3463\n107"
+}

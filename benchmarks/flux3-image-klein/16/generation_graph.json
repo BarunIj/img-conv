@@ -1,0 +1,100 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "flux3-image-klein-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Full-color outdoor photograph, shot straight-on at eye level with a clean, balanced composition and even overcast daylight. A white-painted brick wall fills the background, its rectangular bricks and pale mortar joints forming a regular grid with a few minor chips along the mortar lines. In the center-left, a red bicycle leans against the wall at a shallow angle, its front wheel turned toward frame-left and its frame resting against the bricks. The bicycle has a matte red steel frame, two thin black tires, silver spokes, straight black handlebars, a black saddle, and a small dark chain. The rear wheel sits lower than the front wheel, and the handlebar and frame cast a restrained shadow across the wall. Near the lower center, the bicycle’s kickstand rests on a smooth light-grey concrete pavement. On the right side of the bicycle, one blue ceramic flowerpot stands nearby on the pavement, holding a compact cluster of green leaves and several blue flowers. The pot has a rounded body, a narrow rim, and a glossy cobalt-blue glaze with a darker patch near its base. The bicycle and flowerpot are separated by open wall space, with no other objects present. The pavement forms a narrow horizontal band across the bottom, showing only a few fine surface seams and a muted shadow beneath the bicycle.",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 42,
+      "steps": 16,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "benchmark/16_output",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  }
+}

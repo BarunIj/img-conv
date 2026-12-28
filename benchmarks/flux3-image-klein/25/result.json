@@ -1,0 +1,31 @@
+{
+  "id": "25",
+  "kind": "instruction_edit",
+  "prompt": "Make it nighttime.",
+  "refs": [
+    "07"
+  ],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "225\n107",
+  "pup_seconds": 37.42136425900003,
+  "generation_seconds": 23.27318295000009,
+  "total_graph_seconds": 60.69454720900012,
+  "output_sha256": "33c738d24652c5253c2c781a24816053cc170cc1b56428e7634f474166a6fee3",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "f3f979a059480860083b4505980eba169f0a342a85b44a4235113f26a080fd87"
+    }
+  ],
+  "gpu_memory_after_mib": "3495\n107"
+}

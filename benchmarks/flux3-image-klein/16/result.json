@@ -1,0 +1,24 @@
+{
+  "id": "16",
+  "kind": "txt2img",
+  "prompt": "A red bicycle leaning against a white brick wall with one blue flowerpot nearby, clean photographic composition.",
+  "refs": [],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "193\n107",
+  "pup_seconds": 38.539987333,
+  "generation_seconds": 16.246916499000008,
+  "total_graph_seconds": 54.78690383200001,
+  "output_sha256": "5de1166aa2820e75ae17dfcd499cbfb0b20fe4a8513023d129d87ca4e27876ed",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [],
+  "gpu_memory_after_mib": "3335\n107"
+}

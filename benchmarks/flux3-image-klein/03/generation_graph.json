@@ -1,0 +1,100 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "flux3-image-klein-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Full-color outdoor wildlife photograph, shot at eye level under diffused daylight in a broad savanna clearing. In the foreground, an adult male lion and an adult Bengal tiger stand together on dry ochre soil, their bodies turned toward the camera. On the left, the lion has a tawny coat, a thick dark golden-brown mane, rounded ears, amber eyes, and a broad muzzle. He stands with all four paws planted, his head raised and his mane spreading around his neck and shoulders in uneven tufts. On the right, the tiger has a dense orange coat covered with black stripes, white fur around the eyes, cheeks, chest, and inner legs, and a long white whisker fringe. The tiger stands close beside the lion’s front leg, its body angled toward the viewer and its head turned inward, looking toward the lion. Its striped tail curves behind its hindquarters. The lion’s nose nearly touches the tiger’s forehead, and both animals hold calm, alert expressions. Small stones, flattened grass, and a few dry leaves lie around their paws. In the midground, pale grasses and low green shrubs form an irregular band across the clearing. Behind the animals, scattered acacia trees rise against a muted beige sky, with a hazy line of distant grassland and low hills. The lion’s mane catches a narrow patch of brighter light while the tiger’s striped flank remains in open shade.",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 42,
+      "steps": 16,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "benchmark/03_output",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  }
+}

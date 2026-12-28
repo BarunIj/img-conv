@@ -1,0 +1,24 @@
+{
+  "id": "06",
+  "kind": "txt2img",
+  "prompt": "mountain",
+  "refs": [],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "193\n107",
+  "pup_seconds": 38.79988093499992,
+  "generation_seconds": 21.314773158000094,
+  "total_graph_seconds": 60.11465409300001,
+  "output_sha256": "8b18ae08ef8d2b60677f34e5817c0f76de7596e41c32a33e7f1eede68d508a3e",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [],
+  "gpu_memory_after_mib": "2983\n107"
+}

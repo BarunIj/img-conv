@@ -1,0 +1,100 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "flux3-image-klein-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Studio product photograph, shot at table height with a medium depth of field and soft morning window light entering from the left. A red ceramic mug sits near the center on a warm brown wooden table, its rounded handle facing frame-right. The mug has a glossy deep red glaze, a thick curved rim, and a dark coffee surface inside, with a narrow highlight running along the left side where the window light reflects. A small crescent-shaped coffee stain marks the inner rim. Beside the mug on the right rests a small green plant in a plain off-white ceramic pot. Several compact leaves with visible veins rise from short stems, and the pot casts a short shadow across the tabletop. The plant and mug form a close grouping, with the mug larger and lower in the composition than the plant. In the foreground, the wood grain runs horizontally across the frame, interrupted by a few shallow scratches and a darker knot near the lower left. Behind the objects, a pale window occupies the upper left background, its bright panes diffused by a sheer white curtain. The light creates a broad rectangular highlight across the table and a muted shadow behind the mug. The background fades into a plain warm beige wall, while the plant’s leaves cast delicate overlapping shadows toward the right.",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 42,
+      "steps": 16,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "benchmark/13_output",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  }
+}

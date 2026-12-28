@@ -1,0 +1,24 @@
+{
+  "id": "09",
+  "kind": "txt2img",
+  "prompt": "robot",
+  "refs": [],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "193\n107",
+  "pup_seconds": 46.41198564700005,
+  "generation_seconds": 18.08066614900008,
+  "total_graph_seconds": 64.49265179600013,
+  "output_sha256": "2375fbf6abef4ab982c0ae646a99b0f20dd55a54e8cffe8a13fe9ae7fa018492",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [],
+  "gpu_memory_after_mib": "193\n107"
+}

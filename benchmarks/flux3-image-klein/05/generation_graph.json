@@ -1,0 +1,100 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "flux3-image-klein-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Full-color outdoor photograph taken at eye level under flat overcast daylight, showing a full-grown male lion standing beside a passenger train at a busy railway station. In the foreground, the lion occupies the center of the platform, facing left in profile with his head turned toward the camera. He has a thick tawny-brown mane, a pale muzzle, amber eyes, rounded ears, and a dark nose. His muscular body stands on all four paws beside a scuffed yellow safety line, with his tail hanging behind him and the tuft curling near the ground. A few loose strands of mane cross his shoulder. On the left, a silver passenger train with dark windows and blue doors runs parallel to the platform, its nearest carriage cropped by the edge of the image. The lion stands between the train and a row of metal benches, close enough to the carriage that the nearest window reflects part of his mane. Behind him, a station canopy stretches across the upper frame with steel beams, hanging lamps, and a rectangular sign reading \"CENTRAL STATION\" in bold black sans-serif letters on a cream panel. A round station clock above the sign reads \"10:42\". Several travelers in coats stand farther down the platform as small figures, some holding umbrellas and wheeled suitcases. On the right, a red suitcase rests near a wooden bench beside a discarded paper ticket. In the background, parallel tracks, overhead electrical wires, signal lights, and a second station building recede into grey haze. Damp patches and scattered leaves mark the concrete platform around the lion’s paws.",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 42,
+      "steps": 16,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "benchmark/05_output",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  }
+}

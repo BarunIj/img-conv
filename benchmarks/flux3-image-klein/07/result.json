@@ -1,0 +1,24 @@
+{
+  "id": "07",
+  "kind": "txt2img",
+  "prompt": "coffee shop",
+  "refs": [],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "193\n107",
+  "pup_seconds": 56.49946227400005,
+  "generation_seconds": 20.083329860999925,
+  "total_graph_seconds": 76.58279213499998,
+  "output_sha256": "1e621f1c55a51f49b61aac2509b41fdf4a3d97cdbced49365f56d5ddfbdb6bb5",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [],
+  "gpu_memory_after_mib": "193\n107"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "20",
+  "kind": "txt2img",
+  "prompt": "A blue silk scarf folded neatly on a plain white tabletop, studio product photo.",
+  "refs": [],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "193\n107",
+  "pup_seconds": 29.36373410300007,
+  "generation_seconds": 16.075250603000086,
+  "total_graph_seconds": 45.438984706000156,
+  "output_sha256": "2bfab8b8a4a895b9e221d98f46a454fd5f41a53bd3c524d35b9fdb94b1de8483",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [],
+  "gpu_memory_after_mib": "193\n107"
+}

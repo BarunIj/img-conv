@@ -1,0 +1,31 @@
+{
+  "id": "30",
+  "kind": "instruction_edit",
+  "prompt": "Replace only \"19:30\" with \"19:45\", leave every other word and position unchanged.",
+  "refs": [
+    "fixture:poster.png"
+  ],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "195\n109",
+  "pup_seconds": 30.529543403999924,
+  "generation_seconds": 23.155806179000137,
+  "total_graph_seconds": 53.68534958300006,
+  "output_sha256": "02237be3cd1a891a6691a4a0a85fe0f972fd2ef2036eca18f17ab53cb5105386",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "41d444afa763f5910c6e2158213da5addc25da29c92bb8408d6364065e5d874c"
+    }
+  ],
+  "gpu_memory_after_mib": "3527\n109"
+}

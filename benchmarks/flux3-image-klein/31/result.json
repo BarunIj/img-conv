@@ -1,0 +1,31 @@
+{
+  "id": "31",
+  "kind": "img2img",
+  "prompt": "Turn it into watercolor.",
+  "refs": [
+    "13"
+  ],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "195\n109",
+  "pup_seconds": 37.47111326000004,
+  "generation_seconds": 23.09579043900021,
+  "total_graph_seconds": 60.56690369900025,
+  "output_sha256": "3115eb148c0064a1aef461b8ff89dc2281b4ab0b9ecf937a5968528e58053b8d",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "480f51f4b85d0a515a7d3ffc5453980dfe470936540590d4a57472b847d3a134"
+    }
+  ],
+  "gpu_memory_after_mib": "2535\n109"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "40",
+  "kind": "multi_reference",
+  "prompt": "Make a clean two-row grid of ten separate icons, in attachment order left to right. Preserve each reference color and shape. No extra icons or words.",
+  "refs": [
+    "fixture:icon01.png",
+    "fixture:icon02.png",
+    "fixture:icon03.png",
+    "fixture:icon04.png",
+    "fixture:icon05.png",
+    "fixture:icon06.png",
+    "fixture:icon07.png",
+    "fixture:icon08.png",
+    "fixture:icon09.png",
+    "fixture:icon10.png"
+  ],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "195\n109",
+  "pup_seconds": 34.65202501900012,
+  "generation_seconds": 26.117861943000207,
+  "total_graph_seconds": 60.76988696200033,
+  "output_sha256": "b5faaa7183fe4229d1fbfa28c9be443f8f7d4319468e8a9e8ad471495741fffc",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "cf9a6567301ee4f8c05ea5216a895c1b19bdf291078f254dc974388ad3fa4bdf"
+    },
+    {
+      "file": "ref_01_model.png",
+      "sha256": "8aba6a1139a76e714241b493159639d7c5540c94f33bb11ae30c73a317350b7a"
+    },
+    {
+      "file": "ref_02_model.png",
+      "sha256": "0d35c250074ac3901726817c1eb12fd36976a2702dba91c5c27a913d0ec70405"
+    },
+    {
+      "file": "ref_03_model.png",
+      "sha256": "8eba32c2644b24ee75d3d5cfd0e39aa4b865b9299f08838ce52ad63ff87aab22"
+    },
+    {
+      "file": "ref_04_model.png",
+      "sha256": "c5f9b6e0df92241f652c44b3343038ad50f12e991ab4ba3470c47398618d2ae5"
+    },
+    {
+      "file": "ref_05_model.png",
+      "sha256": "ae6832c30ffd2d5705af14e0db6fafa2996d1d75945267160877d003ec2dffc7"
+    },
+    {
+      "file": "ref_06_model.png",
+      "sha256": "36b9a1ed99135c80339fc7d69243f6842bd0b7c724e5dddc80fa573c389e0c4c"
+    },
+    {
+      "file": "ref_07_model.png",
+      "sha256": "b3d23312af1c6624575c94d255db162846fb435eea63ba7850b7b41c76bc3d3d"
+    },
+    {
+      "file": "ref_08_model.png",
+      "sha256": "d3d4d82224a2f5be48f19b351769766621f9e4552188920fcec93e0b03d85980"
+    },
+    {
+      "file": "ref_09_model.png",
+      "sha256": "5499eaed6c9797847d8f5576ed5d33d3f0f0041bc0cfc4a1cfffa933c612394a"
+    }
+  ],
+  "gpu_memory_after_mib": "3367\n109"
+}

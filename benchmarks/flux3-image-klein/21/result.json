@@ -1,0 +1,31 @@
+{
+  "id": "21",
+  "kind": "instruction_edit",
+  "prompt": "Change only the red ceramic mug to cobalt blue. Preserve the wooden table, small green plant, composition and natural morning lighting.",
+  "refs": [
+    "13"
+  ],
+  "boxes": [],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "193\n107",
+  "pup_seconds": 32.551052360000085,
+  "generation_seconds": 25.093718858000102,
+  "total_graph_seconds": 57.64477121800019,
+  "output_sha256": "44ed9d24265fc61c47f2d09f1c189fec7b280083747f2a44dd3b8003098543f4",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "480f51f4b85d0a515a7d3ffc5453980dfe470936540590d4a57472b847d3a134"
+    }
+  ],
+  "gpu_memory_after_mib": "225\n107"
+}

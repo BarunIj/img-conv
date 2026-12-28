@@ -1,0 +1,46 @@
+{
+  "id": "48",
+  "kind": "layout_edit",
+  "prompt": "Remove blue square <blue>; restore the plain cream background in that area.",
+  "refs": [
+    "fixture:layout.png"
+  ],
+  "boxes": [
+    {
+      "id": "blue",
+      "desc": "blue square",
+      "from": "ref_image_0",
+      "src_bbox": [
+        611,
+        598,
+        924,
+        910
+      ],
+      "tgt_bbox": null
+    }
+  ],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "195\n109",
+  "locked_boxes_reconciled": true,
+  "all_locked_ids_cited": true,
+  "pup_seconds": 33.71566916300026,
+  "generation_seconds": 22.397704818999955,
+  "total_graph_seconds": 56.11337398200021,
+  "output_sha256": "696c9e96f62576641f5ce71454e28348f897de661a9ce69893a9f9c159847f7c",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "eedd9bd94e3f29653c2f890b6cb7c0acd550ed91a38da0fdd00a96c339b58ae2"
+    }
+  ],
+  "gpu_memory_after_mib": "3431\n109"
+}

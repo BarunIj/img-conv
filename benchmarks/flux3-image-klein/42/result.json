@@ -1,0 +1,47 @@
+{
+  "id": "42",
+  "kind": "layout_txt2img",
+  "prompt": "Product still life with an amber bottle <bottle> on left and a clear tumbler <glass> on right, studio light.",
+  "refs": [],
+  "boxes": [
+    {
+      "id": "bottle",
+      "desc": "amber glass bottle",
+      "bbox": [
+        140,
+        100,
+        850,
+        450
+      ]
+    },
+    {
+      "id": "glass",
+      "desc": "clear tumbler",
+      "bbox": [
+        350,
+        580,
+        850,
+        900
+      ]
+    }
+  ],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "195\n109",
+  "locked_boxes_reconciled": true,
+  "all_locked_ids_cited": true,
+  "pup_seconds": 47.475678589999916,
+  "generation_seconds": 17.0812112120002,
+  "total_graph_seconds": 64.55688980200011,
+  "output_sha256": "5398c32ac44f8a2bde98d8698ba977c0e4b37840d8e47b4bab4ca4121239f8f1",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [],
+  "gpu_memory_after_mib": "195\n109"
+}

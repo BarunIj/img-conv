@@ -1,0 +1,100 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "flux3-image-klein-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Full-color outdoor wildlife photograph, shot from a low eye-level angle under hard midday sunlight, capturing a male lion fighting a Bengal tiger in a dry savanna clearing. In the foreground, the two large cats collide in the center of the frame with their bodies twisting around each other. The tawny lion lunges from the left, forelegs extended and one hind paw digging into the dust, his thick mane flaring around his head in a tangled mass of dark brown and golden fur. His jaws are open, exposing long white fangs, while his right forepaw strikes the tiger’s shoulder. On the right, the muscular orange tiger twists toward the attack with its striped body arched, one hind leg braced against the ground and its front paws reaching across the lion’s chest. Its mouth is open, showing curved black canines, and its long white whiskers whip through the air. Dense black stripes cover the tiger’s orange coat, with white fur around its eyes, cheeks, throat, and inner legs. Dust and dry soil burst outward beneath their paws, with several loose clods suspended near the bottom center. The lion’s tail curves behind him, while the tiger’s long striped tail sweeps toward the right edge. In the midground, flattened yellow grass and patches of bare earth surround the fight. Behind them, scattered acacia trees and a low line of muted green shrubs stretch across the horizon beneath a pale blue sky. Heat haze softens the distant vegetation, and a dark cloud of dust hangs behind the animals without obscuring their heads.",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 42,
+      "steps": 16,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "benchmark/04_output",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  }
+}

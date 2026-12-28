@@ -1,0 +1,100 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "flux3-image-klein-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Minimalist poster design on a plain white background <background_1>, with a centered headline <headline> at the top and a single green leaf <leaf> centered below it. [{\"id\": \"headline\", \"desc\": \"The exact uppercase text \\\"HELLO WORLD\\\" in large, bold, black sans-serif typography, centered on one line with even letter spacing.\", \"bbox\": [100, 100, 250, 900]}, {\"id\": \"leaf\", \"desc\": \"A single stylized green leaf with a pointed oval silhouette, a short stem, a central vein, and several branching veins, rendered in solid green with restrained tonal variation.\", \"bbox\": [420, 350, 800, 650]}, {\"id\": \"background_1\", \"bbox\": [0, 0, 1000, 1000], \"desc\": \"A plain, untextured white poster background with generous empty space around the typography and illustration.\"}]",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 42,
+      "steps": 16,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "benchmark/44_output",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  }
+}

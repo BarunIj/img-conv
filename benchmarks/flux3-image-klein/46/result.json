@@ -1,0 +1,85 @@
+{
+  "id": "46",
+  "kind": "layout_edit",
+  "prompt": "Move red circle <red> to upper right. Keep blue square and label in place.",
+  "refs": [
+    "fixture:layout.png"
+  ],
+  "boxes": [
+    {
+      "id": "red",
+      "desc": "red circle",
+      "from": "ref_image_0",
+      "src_bbox": [
+        125,
+        78,
+        428,
+        381
+      ],
+      "tgt_bbox": [
+        125,
+        600,
+        428,
+        903
+      ]
+    },
+    {
+      "id": "blue",
+      "desc": "blue square",
+      "from": "ref_image_0",
+      "src_bbox": [
+        611,
+        598,
+        924,
+        910
+      ],
+      "tgt_bbox": [
+        611,
+        598,
+        924,
+        910
+      ]
+    },
+    {
+      "id": "label",
+      "desc": "KEEP THIS LABEL",
+      "from": "ref_image_0",
+      "src_bbox": [
+        510,
+        25,
+        580,
+        520
+      ],
+      "tgt_bbox": [
+        510,
+        25,
+        580,
+        520
+      ]
+    }
+  ],
+  "width": 512,
+  "height": 512,
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "195\n109",
+  "locked_boxes_reconciled": true,
+  "all_locked_ids_cited": true,
+  "pup_seconds": 53.538514987000326,
+  "generation_seconds": 23.355758247000267,
+  "total_graph_seconds": 76.8942732340006,
+  "output_sha256": "ab04303a663e97b1b0401d7154dd23f1a5cc74a37d563412dc1d412b467f05ce",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "eedd9bd94e3f29653c2f890b6cb7c0acd550ed91a38da0fdd00a96c339b58ae2"
+    }
+  ],
+  "gpu_memory_after_mib": "3335\n109"
+}
