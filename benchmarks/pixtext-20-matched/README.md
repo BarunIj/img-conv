@@ -5,8 +5,8 @@
 | Variant | Actual completed | Pending |
 |---|---:|---:|
 | MeanFlow | 5/20 | 15 |
-| Teacher | 4/20 | 16 |
-| Matched pairs | 4/20 | 16 |
+| Teacher | 5/20 | 15 |
+| Matched pairs | 5/20 | 15 |
 
 ## Protocol
 
@@ -16,9 +16,9 @@
 
 | Metric | MeanFlow | Teacher |
 |---|---:|---:|
-| Exact target ROI OCR (4 matched cases) | 0 | 1 |
-| Zero pixels changed outside actual crop (4 matched cases) | 4 | 4 |
-| Mean inference seconds (4 matched cases) | 93.70 | 660.40 |
+| Exact target ROI OCR (5 matched cases) | 0 | 1 |
+| Zero pixels changed outside actual crop (5 matched cases) | 5 | 5 |
+| Mean inference seconds (5 matched cases) | 97.32 | 696.69 |
 
 OCR is diagnostic and may misread stylized letters, as E01 demonstrates. Exact preservation outside expanded crop does not imply pixel preservation outside the narrower requested bbox; metrics show both. No strict overall winner declared on incomplete suite.
 
@@ -93,11 +93,11 @@ OCR is diagnostic and may misread stylized letters, as E01 demonstrates. Exact p
 
 | PixText MeanFlow | PixText Teacher |
 |---|---|
-| <img src="meanflow/E05/output.png" width="400" alt="meanflow/E05/output.png"> | Pending — no output |
-| 111.77s; 4 steps; new CPU run | Not measured |
-| ROI OCR: Fe cone Lo &#124;<br>Exact target: no<br>Pixels changed outside actual crop: 0<br>Outside requested bbox: 1299 | Not scored |
+| <img src="meanflow/E05/output.png" width="400" alt="meanflow/E05/output.png"> | <img src="teacher/E05/output.png" width="400" alt="teacher/E05/output.png"> |
+| 111.77s; 4 steps; new CPU run | 841.86s; 25 steps; new CPU run |
+| ROI OCR: Fe cone Lo &#124;<br>Exact target: no<br>Pixels changed outside actual crop: 0<br>Outside requested bbox: 1299 | ROI OCR: (empty)<br>Exact target: no<br>Pixels changed outside actual crop: 0<br>Outside requested bbox: 1284 |
 
-**Visual verdict:** Not scored head-to-head — Teacher pending. MeanFlow appears PEACH-like, but crosses/dark specks and fragmented strokes remain and OCR misses exact PEACH. Teacher not yet available.
+**Visual verdict:** No exact winner; MeanFlow relative preference. Both show PEACH-like damaged glyphs; MeanFlow slightly more legible, while Teacher leaves more disconnected strokes and OCR blank. Original style not preserved, both preserve beyond actual crop exactly.
 
 ## Pending cases
 No outputs or scores are invented. Exact 20-case [manifest](cases.json), all actual planned inputs and evaluation masks, pinned model manifests, scripts and [reproduction guide](reproduction/REPRODUCTION.md) are preserved. As new original PNGs and result JSONs become available, this report will be expanded.
