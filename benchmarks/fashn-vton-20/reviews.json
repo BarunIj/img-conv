@@ -52,5 +52,11 @@
     "preservation_score": 1,
     "verdict": "Partial \u2014 polo stripes and collar strongly transferred, localized pattern drift",
     "reason": "Navy and cream horizontal stripes, short sleeves, polo collar and front placket are recognizable and the shirt conforms naturally to the seated posture. Shoulder and lower-left stripe segments are warped or interrupted compared with the synthetic flat-lay, and button spacing changes. Hat, face, seated pose, beige trousers and boots remain largely recognizable; tattoo is partly retained, belt is hidden under the new hem, hand and tattoo fine details vary. Strong garment appearance, not exact preservation."
+  },
+  "V10": {
+    "garment_score": 2,
+    "preservation_score": 1,
+    "verdict": "Partial \u2014 coherent striped polo on second pose with fit and edge drift",
+    "reason": "The same navy/cream striped polo from V09 appears clearly on the front-facing model with convincing collar, placket, buttons, sleeves and broad horizontal bands. Stripes bow around the chest and warp into the sleeves/waist with a notch near the shoulder; button geometry differs. Face, hairstyle, light backdrop and overall pose are close to the input, while the shirt hangs untucked, torso fit and waist/hand boundaries shift. Good category, pattern and color fidelity; not precise selective preservation."
   }
 }
