@@ -1,0 +1,40 @@
+{
+  "id": "T10",
+  "task": "text_to_image",
+  "prompt": "red sports car",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "prior_prompt_id": "S10",
+  "model": "carlofkl/DreamLite-base",
+  "model_revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-base",
+    "revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 28,
+    "guidance_scale": 3.5,
+    "image_guidance_scale": 1.5,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 71.09284853000008,
+  "wall_seconds_including_reference_prep_and_save": 71.81305480599985,
+  "output": "outputs/T10.png",
+  "output_sha256": "5fe3c422b2f1f602f31576b6be2ac9280deae25e4746962aac60ce02e905e766",
+  "output_bytes": 797535,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8618603008,
+  "peak_cuda_reserved_bytes": 8757706752,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 72.39415725631645,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "T33",
+  "task": "text_to_image",
+  "prompt": "A claymation-style miniature cafe kitchen with a steaming kettle, cups and shelves",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "extension": "new_text_only_case",
+  "model": "carlofkl/DreamLite-base",
+  "model_revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-base",
+    "revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 28,
+    "guidance_scale": 3.5,
+    "image_guidance_scale": 1.5,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 71.42307310700016,
+  "wall_seconds_including_reference_prep_and_save": 72.21710548699957,
+  "output": "outputs/T33.png",
+  "output_sha256": "2c310b32ce25149b3478e63f50d80b49a2617c74f8515c9762a7aced7069d3bb",
+  "output_bytes": 891114,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8649038336,
+  "peak_cuda_reserved_bytes": 8787066880,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 65.20542873663635,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

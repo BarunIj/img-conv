@@ -1,0 +1,7 @@
+{
+  "historical_verified_in_notebook": 0,
+  "expected_historical": 20,
+  "source_archive": "DreamLite_Base_Card20_COMPLETE.zip",
+  "source_archive_sha256": "71271c6b03e3090b63a544187d6cd837f961bb70e924d7f76cc2e1d8dadfec55",
+  "default_policy": "historical CPU evidence only; no fresh GPU card run unless RUN_DREAMLITE_TINY_GPU=True"
+}

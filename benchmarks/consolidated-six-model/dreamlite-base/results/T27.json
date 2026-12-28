@@ -1,0 +1,40 @@
+{
+  "id": "T27",
+  "task": "text_to_image",
+  "prompt": "A child-sized blue bicycle leaning against a brick wall, with a yellow flower basket on its handlebars",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "extension": "new_text_only_case",
+  "model": "carlofkl/DreamLite-base",
+  "model_revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-base",
+    "revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 28,
+    "guidance_scale": 3.5,
+    "image_guidance_scale": 1.5,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 71.26833174700005,
+  "wall_seconds_including_reference_prep_and_save": 72.10827177400006,
+  "output": "outputs/T27.png",
+  "output_sha256": "80d929b6f92c57280a492214035c5e849f7431a05f3156e47814a7524816c48b",
+  "output_bytes": 1674252,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8655697408,
+  "peak_cuda_reserved_bytes": 8789164032,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 70.3249591560877,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

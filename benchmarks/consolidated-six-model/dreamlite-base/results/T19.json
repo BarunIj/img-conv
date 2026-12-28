@@ -1,0 +1,40 @@
+{
+  "id": "T19",
+  "task": "text_to_image",
+  "prompt": "A poster with the exact title \"NIGHT GARDEN\" and subtitle \"OPEN SATURDAY\"",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "prior_moss_case_id": "T19",
+  "model": "carlofkl/DreamLite-base",
+  "model_revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-base",
+    "revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 28,
+    "guidance_scale": 3.5,
+    "image_guidance_scale": 1.5,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 71.50616058000014,
+  "wall_seconds_including_reference_prep_and_save": 72.14327170700017,
+  "output": "outputs/T19.png",
+  "output_sha256": "84ba7c10c76aad4e6bebd8ca565d3d503437b781c5c2d8b35a38540536426935",
+  "output_bytes": 674573,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8658753024,
+  "peak_cuda_reserved_bytes": 8791261184,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 57.8102506837694,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

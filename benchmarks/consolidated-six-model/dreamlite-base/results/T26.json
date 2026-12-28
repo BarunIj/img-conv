@@ -1,0 +1,40 @@
+{
+  "id": "T26",
+  "task": "text_to_image",
+  "prompt": "Five wooden blocks stacked vertically, from bottom to top: red, blue, yellow, green, orange",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "extension": "new_text_only_case",
+  "model": "carlofkl/DreamLite-base",
+  "model_revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-base",
+    "revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 28,
+    "guidance_scale": 3.5,
+    "image_guidance_scale": 1.5,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 71.47208326599957,
+  "wall_seconds_including_reference_prep_and_save": 72.12450167899988,
+  "output": "outputs/T26.png",
+  "output_sha256": "1e433467007c8b9fe05d3bd6004856a7d2c909aa021de166aa2434ff3e9e2734",
+  "output_bytes": 690507,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8655697408,
+  "peak_cuda_reserved_bytes": 8789164032,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 67.23692017412539,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

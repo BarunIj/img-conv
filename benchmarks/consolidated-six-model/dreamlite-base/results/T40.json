@@ -1,0 +1,40 @@
+{
+  "id": "T40",
+  "task": "text_to_image",
+  "prompt": "A cozy reading nook with a red armchair, a floor lamp and three stacked books under rainy window light",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "extension": "new_text_only_case",
+  "model": "carlofkl/DreamLite-base",
+  "model_revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-base",
+    "revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 28,
+    "guidance_scale": 3.5,
+    "image_guidance_scale": 1.5,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 71.39114668999991,
+  "wall_seconds_including_reference_prep_and_save": 72.17042157499964,
+  "output": "outputs/T40.png",
+  "output_sha256": "28a28870677b987900ea5e85ac6666e987e0d4af36bd7682f6ab23a143606a34",
+  "output_bytes": 1028529,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8659908096,
+  "peak_cuda_reserved_bytes": 8793358336,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 64.58442447692615,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}
