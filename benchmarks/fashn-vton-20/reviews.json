@@ -34,5 +34,11 @@
     "preservation_score": 1,
     "verdict": "Partial \u2014 teal crewneck consistent across pose, sleeves shortened",
     "reason": "The same synthetic teal knit garment used in V05 is rendered with a convincing color, crewneck and fitted long-sleeve shape on the second model; fabric shading and elbow folds are plausible. Both sleeves end well above the wrists and the original mottled knit texture is smoothed out. Face, hair, studio background and hand pose are broadly retained, while new untucked hem, waist seam and hand edge differ from the original. Good try-on preview rather than exact garment/pixel-preserving transfer."
+  },
+  "V07": {
+    "garment_score": 2,
+    "preservation_score": 1,
+    "verdict": "Partial \u2014 strong striped button-up transfer, some fine details drift",
+    "reason": "Cobalt short-sleeve shirt with vertical cream pinstripes, visible contrasting buttons and chest pocket matches the synthetic garment convincingly; folded stripes track the seated posture. Collar becomes simplified and a small notch appears at the shoulder/neck edge. Hat, face, pose, pants/boots and background remain broadly recognizable, and the left forearm tattoo is more retained than V01/V03, but its fine shape and contrast are altered, belt detail changes and hand contours shift slightly."
   }
 }

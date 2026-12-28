@@ -1,6 +1,6 @@
 # FASHN VTON v1.5 — 20-case local CPU virtual try-on benchmark
 
-**Status: PARTIAL CHECKPOINT — benchmark in progress. Verified actual output images: 6/20.** This is a maskless virtual try-on task (no text-prompt model input), not a generic image-editing benchmark. Each case received the exact target person and garment PNGs shown. Expected task descriptions below are human-readable criteria only. No image generator supplied any evaluation outputs.
+**Status: PARTIAL CHECKPOINT — benchmark in progress. Verified actual output images: 7/20.** This is a maskless virtual try-on task (no text-prompt model input), not a generic image-editing benchmark. Each case received the exact target person and garment PNGs shown. Expected task descriptions below are human-readable criteria only. No image generator supplied any evaluation outputs.
 
 ## Model and methodology
 
@@ -14,18 +14,18 @@
 
 | Status | Count |
 |---|---:|
-| Actual output images SHA verified | 6/20 |
-| Current local CPU results | 5/19 |
+| Actual output images SHA verified | 7/20 |
+| Current local CPU results | 6/19 |
 | Historical verified prior result | 1 |
 | Failed attempts (not generated) | 0 |
-| Not yet generated | 14 |
-| Strict visual pass | 0/6 reviewed |
+| Not yet generated | 13 |
+| Strict visual pass | 0/7 reviewed |
 
 | Timing | Seconds |
 |---|---:|
-| New inference mean | 2298.238 |
-| New load mean | 3.652 |
-| Total new inference | 11491.188 |
+| New inference mean | 2288.091 |
+| New load mean | 3.493 |
+| Total new inference | 13728.547 |
 | Peak new RSS (GiB) | 4.483 |
 | Historical V01 inference (separate) | 1235.941 |
 
@@ -165,10 +165,17 @@
 <table><tr><th>Exact person input</th><th>Exact garment input</th><th>Actual FASHN output</th></tr><tr>
 <td><img alt="V07 target person" src="fixtures/P01.png" width="250"></td>
 <td><img alt="V07 garment reference" src="fixtures/G03.png" width="250"></td>
-<td>Not generated yet</td>
+<td><img alt="V07 original FASHN result" src="results/V07/output.png" width="250"></td>
 </tr></table>
 
-**Status:** pending. No result has been claimed.
+**Time:** 2237.359s inference (pose + parsing included), 2.702s model load; output 576×864; peak RSS 4.394GiB.
+
+**Verdict:** Partial — strong striped button-up transfer, some fine details drift (garment 2/2; preservation 1/2). Cobalt short-sleeve shirt with vertical cream pinstripes, visible contrasting buttons and chest pocket matches the synthetic garment convincingly; folded stripes track the seated posture. Collar becomes simplified and a small notch appears at the shoulder/neck edge. Hat, face, pose, pants/boots and background remain broadly recognizable, and the left forearm tattoo is more retained than V01/V03, but its fine shape and contrast are altered, belt detail changes and hand contours shift slightly.
+
+**Fixed-region RGB MAE (0–255):** face 2.59, hat 1.82, background_topleft 3.61, background_topright 3.73, pants_if_tops 1.78.
+
+**Output SHA256:** `11699ee09362557962833e4fdbe65114d1c1925458ee36a15a2c6bb6517ddffb`
+[Actual metrics and settings JSON](results/V07/result.json)
 
 **Input SHA256:** person `d32bde1c4db5412a1d4202b548c437a29e380e444474bd4fade4f4fabafd218b`; garment `3b38f15f33623fefd52ffb7e356e1e52742ceaaca6f0925415dc6c43e8816570`.
 
