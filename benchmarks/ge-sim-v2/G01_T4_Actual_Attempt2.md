@@ -1,0 +1,25 @@
+# GE-Sim V2 G01 FP32 T4: genuine replay reaches VAE decode; CUDA OOM
+
+**Result: 0/3 distinct G01 scenario outputs; 0 completed decoded frames.** The first exact public `demo_001` 25-frame action replay reached the actual model inference stage, but did not return frames. No success rate, video comparison, physics score, latency score, nor closed-loop evaluation is claimed.
+
+## Actual runtime and evidence
+
+- Pinned official G01 checkpoint, source and exact recorded action bundle from the [preflight report](README.md). Corrected v2 selected and SHA-verified all six exact files, 4,777,599,552 bytes total; no substitution.
+- Tesla T4 (compute capability 7.5), 14.5622 GiB total; 14.4442 GiB initially free; Torch 2.11.0+cu130/CUDA 13.0/Python 3.13.16. Explicit publisher-supported float32 mode, four-step distilled checkpoint; optional fused flags false; memory-efficient SDPA only (math fallback disabled). Actual exact-length eligibility and small CUDA kernel test passed.
+- Official merged checkpoint loaded with `missing_keys=[]`, `unexpected_keys=[]`, `mismatched_keys=[]`; actual server started. This is verified by raw server log, not inferred from metadata.
+- Recorded replay `demo_001` (move facial cleanser into basket), first 25 of 299 original actions, three original views, official 384×512 model/camera setup. Four-step initial denoise phase progressed 4/4 in 3m53s (progress-bar 58.27s/it); second four-step phase progressed 4/4 in ~3s. These are partial internal phase timings only, not an end-to-end output metric.
+- Failure in the actual request `/step`: model pipeline `pipeline_cosmos_acwm_PE_eff.py:792`, `vae.decode(...)`, decoder upsampling `Conv2D`; omitted response due CUDA OOM. It tried to allocate 432.00 MiB; only 6.81 MiB free (14.56 GiB total), 13.63 GiB allocated by PyTorch, 696.47 MiB reserved but unallocated. Native FP32 full replay does not fit this tested T4 configuration. No additional T4 attempt.
+
+The official G01 release includes exactly three compatible public distinct scenarios (pour water, cleanser-to-basket, towel mirror wiping). Other two scenarios were not run after the first OOM. The separate native G02/YAM BF16 route still requires suitable native-BF16 GPU and has 10/10 official inputs/geometry preflight only, no generated outcomes. Do not relabel these as successful tests; do not substitute G01/G02 scenario formats.
+
+## Durable artifacts
+
+- [Actual attempt 2 raw evidence ZIP](GE_Sim_G01_T4_Actual_Attempt2_VAE_OOM.zip), SHA-256 `e0f8d95b22635ff7652ed30db71a5211363b37d99acd067485ccaf0044eccf86`: GPU/status records, server log, exact runtime config, six-file weight manifest, dependency setup log, internal checksums. Credentials and server connection tokens are not included.
+- [Corrected G01 v2 notebook](GE_Sim_V2_G01_FP32_T4_25_Frame_Smoke_v2.ipynb) and [native G02 v2](GE_Sim_V2_Official_G02_10_Validation_and_G01_Smoke_v2.ipynb).
+- GPU session explicitly stopped after archive recovery. A larger suitable GPU may resolve the native decode allocation, but this is not yet proven.
+
+## Optional staged-memory experiment for a future authorized run (not executed)
+
+Pinned [pipeline lines 775–815](https://github.com/AgibotTech/GE-Sim-V2/blob/508c60f1a737a54ad2aaa974e63489c7f0c1b1a2/src/gesim/models/gesim_v2/pipelines/pipeline_cosmos_acwm_PE_eff.py#L775-L815) show the pose branch finishes before the pre-decode latent normalization and exact original `vae.decode`. There is no further transformer forward call in that invocation. A separately labeled patch could move only the existing transformer/Pose Expert module to CPU **after** both four-step denoising phases and before this exact decode, keep the latent and original FP32 VAE on CUDA, release unused cached allocator blocks, and verify free VRAM and CPU available RAM. Since the merged model stores 2,132,831,276 tensor elements, its static FP32 model tensors alone are approximately 7.95 GiB; moving them can free substantial VRAM, but GPU tensors retained by live references or unregistered caches and decoder peak memory remain unverified. No change to precision, weights, seed, resolution, step count, attention implementation, input trajectory or VAE decoder would be warranted.
+
+The [wrapper `inference`](https://github.com/AgibotTech/GE-Sim-V2/blob/508c60f1a737a54ad2aaa974e63489c7f0c1b1a2/src/gesim/models/gesim_v2/model.py#L767-L838) consumes VAE frames and pose prediction afterwards and saves frame history on CPU; defer restoration of the exact transformer to GPU until before a next fresh scenario/step and after all transient decoded GPU tensors are released. Verify model tensor device, dtype, state dictionary/weight integrity and no pending GPU model calls. For one bounded first chunk there is no need to restore before server exit. This is a source-compatible **hypothesis**, not a verified implementation or performance result. The official VAE additionally implements `use_slicing` across batch items; using it would be a separate behavior switch, not silently enabled in a matched benchmark. No further GPU attempt now.
