@@ -1,0 +1,27 @@
+_init_continuous_input
+_init_continuous_input
+_init_continuous_input
+_init_continuous_input
+_init_continuous_input
+_init_continuous_input
+_init_continuous_input
+_init_continuous_input
+_init_continuous_input
+_init_continuous_input
+_init_continuous_input
+_init_continuous_input
+_init_continuous_input
+_init_continuous_input
+_init_continuous_input
+<class 'model_lib.nets.layers.unet_blocks.custom_down_blocks.DWMixTFDownBlock2D'>
+/workspace/scratch/ab4a07e1e0f5/.venv/lib/python3.12/site-packages/torch/functional.py:554: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4322.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+<class 'model_lib.nets.layers.unet_blocks.custom_down_blocks.DWMixTFDownBlock2D'>
+<class 'model_lib.nets.layers.unet_blocks.custom_down_blocks.DWMixTFDownBlock2D'>
+<All keys matched successfully>
+An error occurred while trying to fetch /workspace/scratch/ab4a07e1e0f5/moebius20/weights/vae: Error no file named diffusion_pytorch_model.safetensors found in directory /workspace/scratch/ab4a07e1e0f5/moebius20/weights/vae.
+Defaulting to unsafe serialization. Pass `allow_pickle=False` to raise an error instead.
+[Info]: removal_model.num_embeddings: 20, half: 10
+[Info]: Load pipeline succeeded.
+  0%|          | 0/19 [00:00<?, ?it/s]  5%|▌         | 1/19 [00:16<04:53, 16.30s/it] 11%|█         | 2/19 [00:26<03:39, 12.93s/it] 16%|█▌        | 3/19 [00:35<02:56, 11.01s/it] 21%|██        | 4/19 [00:42<02:21,  9.43s/it] 26%|██▋       | 5/19 [00:48<01:52,  8.06s/it] 32%|███▏      | 6/19 [00:54<01:36,  7.41s/it] 37%|███▋      | 7/19 [01:00<01:24,  7.08s/it] 42%|████▏     | 8/19 [01:07<01:18,  7.10s/it] 47%|████▋     | 9/19 [01:16<01:16,  7.62s/it] 53%|█████▎    | 10/19 [01:26<01:15,  8.35s/it] 58%|█████▊    | 11/19 [01:35<01:07,  8.41s/it] 63%|██████▎   | 12/19 [01:41<00:53,  7.69s/it] 68%|██████▊   | 13/19 [01:47<00:44,  7.40s/it] 74%|███████▎  | 14/19 [01:55<00:36,  7.38s/it] 79%|███████▉  | 15/19 [02:03<00:30,  7.71s/it] 84%|████████▍ | 16/19 [02:12<00:24,  8.14s/it] 89%|████████▉ | 17/19 [02:20<00:16,  8.06s/it] 95%|█████████▍| 18/19 [02:27<00:07,  7.68s/it]100%|██████████| 19/19 [02:34<00:00,  7.55s/it]100%|██████████| 19/19 [02:34<00:00,  8.15s/it]
+RESULT {"id": "M17", "scene": "Product shelf", "task": "Remove red elliptical obstruction", "mask_description": "White pixels are to be inpainted, black pixels retained", "seed": 42, "width": 512, "height": 512, "source_sha256": "067921b1b41c17c8ed0473f17355f34dbbfcb1f3dbed4fb7dcfd1c39d731dcf0", "mask_sha256": "66c8f08798a7407d7bae82b9bfb0669309ecf80ca6138f83f2ef68195ff1bd01", "clean_eval_sha256": "e1f7f1a701a7ad9204855659595edfe928975e0c3938c30dce3906da7b0a7c2e", "mask_fraction": 0.048221588134765625, "source": "cases/M17/source.png", "mask": "cases/M17/mask.png", "clean_eval": "cases/M17/clean_eval.png", "status": "generated", "code_commit": "aa1438078b4a04fb2028adf8651cae0cb93c330f", "weights_revision": "084ddbf609ca74d06ed3e2552341c52825415a5b", "vae_revision": "b4d6c8e8fcb428b617c8d31c4be35dcd3bfeefe8", "precision": "FP32", "threads": 4, "steps_requested": 20, "actual_steps": 19, "strength": 0.99, "CFG": 2.0, "scheduler": "DDIM", "noise_offset": 0.0357, "model": "Moebius ft_places2", "text_conditioning": false, "weight_sha256": "6525afb888e55f9b5c74fa0a5d19ca0762d720d6c716fb0f8422fbeb6868a09a", "vae_sha256": "a59d7ea697f2942d22002dc3469e8c53db807a6b78f7f5ec03bd4c1f70f98efe", "torch": "2.8.0+cpu", "hardware": "x86_64", "packages": {"diffusers": "0.38.0", "accelerate": "1.16.0", "transformers": "4.57.6", "Pillow": "13.0.0", "timm": "1.0.32", "einops": "0.8.2"}, "student_parameters": 226041531, "vae_parameters": 83653863, "load_seconds": 9.10956078199888, "inference_seconds": 189.62341120600104, "composite_seconds": 0.18460254200181225, "raw_sha256": "532549ba97645cb90986339cd231880d473b9ff4d3f99a6cc1bbf872dce0492e", "composite_sha256": "7fe4b6896e93d37be79b6e3e4721b6c6b76185faf2148d41d925aa5fcedb2310", "raw_mae_inside_vs_clean": 16.958784906257417, "composite_mae_inside_vs_clean": 16.811090894707696, "source_mae_inside_vs_clean": 81.68219813833294, "raw_outside_mask_mae": 2.5931164488336145, "composite_outside_mask_mae": 0.010462132051852415, "raw_changed_outside_mask_pixels": 248265, "composite_changed_outside_mask_pixels": 2716, "composite_changed_outside_blurred_mask_pixels": 0, "timing_scope": "fresh CPU run", "peak_RSS_KiB": 3054552, "total_process_seconds": 215.27808147500036}
