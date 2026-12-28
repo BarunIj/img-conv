@@ -58,5 +58,11 @@
     "preservation_score": 1,
     "verdict": "Partial \u2014 coherent striped polo on second pose with fit and edge drift",
     "reason": "The same navy/cream striped polo from V09 appears clearly on the front-facing model with convincing collar, placket, buttons, sleeves and broad horizontal bands. Stripes bow around the chest and warp into the sleeves/waist with a notch near the shoulder; button geometry differs. Face, hairstyle, light backdrop and overall pose are close to the input, while the shirt hangs untucked, torso fit and waist/hand boundaries shift. Good category, pattern and color fidelity; not precise selective preservation."
+  },
+  "V11": {
+    "garment_score": 1,
+    "preservation_score": 1,
+    "verdict": "Partial \u2014 drawstrings and pouch transferred, hood construction incomplete",
+    "reason": "Sage green pullover, white drawstrings, front kangaroo pouch and long-sleeve look match the synthetic source recognizable features. The hood itself is not clearly visible (a raised crewneck/collar substitutes), cuffs stop above the wrists, mottled knit is smoothed, and the pouch edges are unnaturally rigid. Face, hair, studio background and hand pose remain close, but waist/hem and hand edges shift. Partial construction fidelity and preservation."
   }
 }
