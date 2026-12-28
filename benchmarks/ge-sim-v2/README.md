@@ -1,6 +1,6 @@
 # GE-Sim 2.0 — official G02 validation preparation, G01 replay smoke plan
 
-**Status: 10/10 exact official G02 inputs and CPU geometry preflights verified; 0/10 actual world-model rollouts.** The separate G01 FP32 T4 smoke is prepared but not yet run. No generated-video quality, physics score, closed-loop policy success or latency claim is made.
+**Status: 10/10 exact official G02 inputs and CPU geometry preflights verified; 0/10 actual world-model rollouts.** The separate G01 FP32 T4 attempt passed hardware/attention preflight but stopped at a corrected notebook manifest error, with zero generated frames. [Actual attempt 1 evidence, precise diagnosis and v2 notebooks](G01_T4_Actual_Attempt1.md). No generated-video quality, physics score, closed-loop policy success or latency claim is made.
 
 ## Official artifacts and weight inventory
 
