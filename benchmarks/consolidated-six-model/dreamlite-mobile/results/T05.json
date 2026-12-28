@@ -1,0 +1,40 @@
+{
+  "id": "T05",
+  "task": "text_to_image",
+  "prompt": "lion at train station",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "prior_prompt_id": "S05",
+  "model": "carlofkl/DreamLite-mobile",
+  "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-mobile",
+    "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": null,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 13.316522416000225,
+  "wall_seconds_including_reference_prep_and_save": 14.171502185999998,
+  "output": "outputs/T05.png",
+  "output_sha256": "8f625ae1360f858f250d10dcc0cdda535cbab476b52912f9693b4c4b269a5fcb",
+  "output_bytes": 1512424,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8570922496,
+  "peak_cuda_reserved_bytes": 8698986496,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 76.69879337188469,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

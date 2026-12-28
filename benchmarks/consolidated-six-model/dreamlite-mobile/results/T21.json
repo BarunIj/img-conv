@@ -1,0 +1,40 @@
+{
+  "id": "T21",
+  "task": "text_to_image",
+  "prompt": "A wildlife photograph of a kingfisher perched on a mossy branch over still water, crisp blue and orange plumage",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "extension": "new_text_only_case",
+  "model": "carlofkl/DreamLite-mobile",
+  "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-mobile",
+    "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": null,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 13.21512310900016,
+  "wall_seconds_including_reference_prep_and_save": 14.039154143999895,
+  "output": "outputs/T21.png",
+  "output_sha256": "9db7a13bca9d4c8c99f3cc316af5b56fb0e0d26a81945c988c6c67c0842c9fde",
+  "output_bytes": 1303633,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8593836032,
+  "peak_cuda_reserved_bytes": 8724152320,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 61.24644791723302,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

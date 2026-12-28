@@ -1,0 +1,40 @@
+{
+  "id": "T17",
+  "task": "text_to_image",
+  "prompt": "A white porcelain teapot and two cups on a blue linen cloth",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "prior_moss_case_id": "T17",
+  "model": "carlofkl/DreamLite-mobile",
+  "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-mobile",
+    "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": null,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 13.348054535999836,
+  "wall_seconds_including_reference_prep_and_save": 14.20283779500005,
+  "output": "outputs/T17.png",
+  "output_sha256": "396b3efb88237fc8e69c48aafe2a8841e93190e2655cf9c72fca8bebcc0623b9",
+  "output_bytes": 1092559,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8580870656,
+  "peak_cuda_reserved_bytes": 8707375104,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 75.60913732703321,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

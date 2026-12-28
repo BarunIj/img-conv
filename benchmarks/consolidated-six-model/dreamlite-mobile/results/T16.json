@@ -1,0 +1,40 @@
+{
+  "id": "T16",
+  "task": "text_to_image",
+  "prompt": "A cinematic shot of two astronauts walking on a rocky moon beneath a pale planet",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "prior_moss_case_id": "T16",
+  "model": "carlofkl/DreamLite-mobile",
+  "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-mobile",
+    "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": null,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 13.22808582000016,
+  "wall_seconds_including_reference_prep_and_save": 14.029428857999847,
+  "output": "outputs/T16.png",
+  "output_sha256": "fe0285df86b3abce95fa4279b85b5b1c302d125fd16e30b0659c8128b70de9c4",
+  "output_bytes": 1009693,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8583934464,
+  "peak_cuda_reserved_bytes": 8713666560,
+  "rgb_min": 1,
+  "rgb_max": 255,
+  "rgb_std": 48.767265511958165,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

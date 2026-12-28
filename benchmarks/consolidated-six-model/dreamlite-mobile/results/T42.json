@@ -1,0 +1,40 @@
+{
+  "id": "T42",
+  "task": "text_to_image",
+  "prompt": "An underwater coral reef with a sea turtle, colorful fish and shafts of sunlight",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "extension": "new_text_only_case",
+  "model": "carlofkl/DreamLite-mobile",
+  "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-mobile",
+    "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": null,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 13.236228797999956,
+  "wall_seconds_including_reference_prep_and_save": 14.061192760999802,
+  "output": "outputs/T42.png",
+  "output_sha256": "6642705a9b8185bd8a5419a7ef7d385afb4a161937749f82e62894e0119293ab",
+  "output_bytes": 1464594,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8584417792,
+  "peak_cuda_reserved_bytes": 8713666560,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 71.25300201328612,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

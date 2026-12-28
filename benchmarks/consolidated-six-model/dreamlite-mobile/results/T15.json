@@ -1,0 +1,40 @@
+{
+  "id": "T15",
+  "task": "text_to_image",
+  "prompt": "An empty modern library with sweeping wooden staircases and natural light",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "prior_moss_case_id": "T15",
+  "model": "carlofkl/DreamLite-mobile",
+  "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-mobile",
+    "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": null,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 13.288056599000356,
+  "wall_seconds_including_reference_prep_and_save": 14.209443704000023,
+  "output": "outputs/T15.png",
+  "output_sha256": "4306a39be761304a6d039529346fd386dc3f04509aadc0d8f1a9eff5cad66428",
+  "output_bytes": 1239193,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8580387328,
+  "peak_cuda_reserved_bytes": 8707375104,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 65.15284373802199,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

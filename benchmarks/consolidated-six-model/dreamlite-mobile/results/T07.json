@@ -1,0 +1,40 @@
+{
+  "id": "T07",
+  "task": "text_to_image",
+  "prompt": "coffee shop",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "prior_prompt_id": "S07",
+  "model": "carlofkl/DreamLite-mobile",
+  "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-mobile",
+    "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": null,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 13.198191738000332,
+  "wall_seconds_including_reference_prep_and_save": 14.07772197200029,
+  "output": "outputs/T07.png",
+  "output_sha256": "fa038dd275d4c1c57adfb8ade8d1bfc01e2ed7eb741f99053b870c5ba30707ea",
+  "output_bytes": 1277476,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8569262592,
+  "peak_cuda_reserved_bytes": 8696889344,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 68.24283306123566,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "T28",
+  "task": "text_to_image",
+  "prompt": "A transparent glass filled halfway with water beside a bright orange slice on a dark slate surface",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "extension": "new_text_only_case",
+  "model": "carlofkl/DreamLite-mobile",
+  "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-mobile",
+    "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": null,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 13.309900687999743,
+  "wall_seconds_including_reference_prep_and_save": 14.135441627000091,
+  "output": "outputs/T28.png",
+  "output_sha256": "fcf658db58cebc028040f3936c63c71bf8b3d394c91c610a24cd9389e4d0751a",
+  "output_bytes": 1123720,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8585106432,
+  "peak_cuda_reserved_bytes": 8715763712,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 54.57461772673823,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

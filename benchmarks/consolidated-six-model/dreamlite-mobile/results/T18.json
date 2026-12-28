@@ -1,0 +1,40 @@
+{
+  "id": "T18",
+  "task": "text_to_image",
+  "prompt": "A watercolor painting of a rainy old city alley with umbrellas",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "prior_moss_case_id": "T18",
+  "model": "carlofkl/DreamLite-mobile",
+  "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-mobile",
+    "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": null,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 13.264095281000209,
+  "wall_seconds_including_reference_prep_and_save": 14.06743311900027,
+  "output": "outputs/T18.png",
+  "output_sha256": "a977c8bf0076fa0aff55a7a9ece4450ace47ada3a5aa39fe5bc85a2d1bcf30e4",
+  "output_bytes": 1952002,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8580870656,
+  "peak_cuda_reserved_bytes": 8707375104,
+  "rgb_min": 2,
+  "rgb_max": 255,
+  "rgb_std": 60.61530853370581,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "T44",
+  "task": "text_to_image",
+  "prompt": "A vibrant comic-book illustration of two friendly robots playing chess on a wooden table",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "extension": "new_text_only_case",
+  "model": "carlofkl/DreamLite-mobile",
+  "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-mobile",
+    "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": null,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 13.213905980000163,
+  "wall_seconds_including_reference_prep_and_save": 14.069881978000012,
+  "output": "outputs/T44.png",
+  "output_sha256": "02b02b0469be008ea57873ed7e1f41a1924b74478800f947cc6b7c28bbf72d09",
+  "output_bytes": 1668398,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8583934464,
+  "peak_cuda_reserved_bytes": 8713666560,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 78.11989325937307,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

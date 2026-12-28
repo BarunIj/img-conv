@@ -1,0 +1,37 @@
+{
+  "slug": "DreamLite_Mobile_FullSuite",
+  "title": "DreamLite Mobile — 10 generation + 10 exact editing",
+  "repo": "carlofkl/DreamLite-mobile",
+  "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "family": "dreamlite",
+  "variant": "Mobile",
+  "editing": true,
+  "gated": false,
+  "license": "CC-BY-NC-4.0",
+  "diffusers_version": "0.39.0",
+  "transformers_version": "4.57.3",
+  "pip": [
+    "diffusers==0.39.0",
+    "transformers==4.57.3",
+    "accelerate",
+    "safetensors",
+    "sentencepiece"
+  ],
+  "min_vram_gib": 12,
+  "allow_patterns": [
+    "model_index.json",
+    "scheduler/*",
+    "tokenizer/*",
+    "processor/*",
+    "text_encoder/*",
+    "unet/*",
+    "vae/*",
+    "README.md",
+    "LICENSE*"
+  ],
+  "docs": [
+    "https://huggingface.co/carlofkl/DreamLite-mobile",
+    "https://huggingface.co/docs/diffusers/api/pipelines/dreamlite"
+  ],
+  "prior_slug": "DreamLite_Mobile_Matched20"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "T49",
+  "task": "text_to_image",
+  "prompt": "A clean square infographic with three horizontal colored bars labeled exactly \"ONE\", \"TWO\", and \"THREE\"",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "extension": "new_text_only_case",
+  "model": "carlofkl/DreamLite-mobile",
+  "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-mobile",
+    "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": null,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 13.526543901999958,
+  "wall_seconds_including_reference_prep_and_save": 14.097975342999689,
+  "output": "outputs/T49.png",
+  "output_sha256": "4d622328e026beb22d01ed44d684a52d794f81713cbed6e4af8497034db07151",
+  "output_bytes": 384204,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8591996416,
+  "peak_cuda_reserved_bytes": 8722055168,
+  "rgb_min": 23,
+  "rgb_max": 255,
+  "rgb_std": 68.27321017627797,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

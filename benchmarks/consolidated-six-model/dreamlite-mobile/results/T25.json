@@ -1,0 +1,40 @@
+{
+  "id": "T25",
+  "task": "text_to_image",
+  "prompt": "A red apple on the left of a green pear, both on a plain white table against a blue wall",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "extension": "new_text_only_case",
+  "model": "carlofkl/DreamLite-mobile",
+  "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-mobile",
+    "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": null,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 13.211329264000142,
+  "wall_seconds_including_reference_prep_and_save": 14.065692263999608,
+  "output": "outputs/T25.png",
+  "output_sha256": "02fd43eea1a7a16504fc5656ad54c99b2d55971e8df718056932b37e46b7e519",
+  "output_bytes": 998866,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8589470720,
+  "peak_cuda_reserved_bytes": 8717860864,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 71.06803799902461,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

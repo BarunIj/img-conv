@@ -1,0 +1,40 @@
+{
+  "id": "T48",
+  "task": "text_to_image",
+  "prompt": "A minimal botanical poster with the exact title \"GREEN HOUSE\" above a single illustrated fern",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "extension": "new_text_only_case",
+  "model": "carlofkl/DreamLite-mobile",
+  "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-mobile",
+    "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": null,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 13.333483206999972,
+  "wall_seconds_including_reference_prep_and_save": 13.990351525999813,
+  "output": "outputs/T48.png",
+  "output_sha256": "e6b1cfb0eb88d81bfa6ad607a6d705d81bc94e5028d636f0e49c29df5409b333",
+  "output_bytes": 781687,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8585106432,
+  "peak_cuda_reserved_bytes": 8715763712,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 51.15111459942374,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

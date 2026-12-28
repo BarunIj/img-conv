@@ -1,0 +1,40 @@
+{
+  "id": "T20",
+  "task": "text_to_image",
+  "prompt": "A colorful tropical fruit market with pineapples, mangoes and baskets of oranges",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "prior_moss_case_id": "T20",
+  "model": "carlofkl/DreamLite-mobile",
+  "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-mobile",
+    "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": null,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 13.227973308999935,
+  "wall_seconds_including_reference_prep_and_save": 14.022115539999959,
+  "output": "outputs/T20.png",
+  "output_sha256": "6ee6096f591fc4617b40300ba9b37a0e6a822528c21779ec51a8ae8fbf1b6d1d",
+  "output_bytes": 1852465,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8584417792,
+  "peak_cuda_reserved_bytes": 8713666560,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 71.88951158576255,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

@@ -1,0 +1,40 @@
+{
+  "id": "T23",
+  "task": "text_to_image",
+  "prompt": "A snow leopard crossing a rocky mountain ridge during light snowfall, full body visible",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "extension": "new_text_only_case",
+  "model": "carlofkl/DreamLite-mobile",
+  "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-mobile",
+    "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": null,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 13.247368669000025,
+  "wall_seconds_including_reference_prep_and_save": 14.036389752000105,
+  "output": "outputs/T23.png",
+  "output_sha256": "74375b3878bd27e818fb879a3ff01a002dd3db762141d985dc97eaf18f400bd3",
+  "output_bytes": 1234541,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8584417792,
+  "peak_cuda_reserved_bytes": 8713666560,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 59.3352286123662,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

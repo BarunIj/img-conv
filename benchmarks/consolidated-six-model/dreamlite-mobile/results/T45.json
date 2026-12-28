@@ -1,0 +1,40 @@
+{
+  "id": "T45",
+  "task": "text_to_image",
+  "prompt": "An editorial poster with the exact large title \"SUMMER STUDIO\" and smaller line \"DRAW EVERY DAY\"",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "extension": "new_text_only_case",
+  "model": "carlofkl/DreamLite-mobile",
+  "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-mobile",
+    "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": null,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 13.253221395999844,
+  "wall_seconds_including_reference_prep_and_save": 14.093039123999915,
+  "output": "outputs/T45.png",
+  "output_sha256": "0a7d2a7cf5b6da484529bd21c9c3c95da4b33dcda3e2906814ebc9da45b30f72",
+  "output_bytes": 1223513,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8591512064,
+  "peak_cuda_reserved_bytes": 8717860864,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 91.01539204644894,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

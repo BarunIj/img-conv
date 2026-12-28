@@ -1,0 +1,40 @@
+{
+  "id": "T13",
+  "task": "text_to_image",
+  "prompt": "Portrait photograph of a woman with curly hair wearing a green jacket in soft window light",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "prior_moss_case_id": "T13",
+  "model": "carlofkl/DreamLite-mobile",
+  "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-mobile",
+    "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": null,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 13.13219174599999,
+  "wall_seconds_including_reference_prep_and_save": 13.923365008000019,
+  "output": "outputs/T13.png",
+  "output_sha256": "46e625a6253a6cede9870295e30ed19ed738816685469e69935f976489e7dfad",
+  "output_bytes": 1086691,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8584417792,
+  "peak_cuda_reserved_bytes": 8713666560,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 75.18514734379538,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}

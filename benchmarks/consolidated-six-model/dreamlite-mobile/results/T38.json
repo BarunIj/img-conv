@@ -1,0 +1,40 @@
+{
+  "id": "T38",
+  "task": "text_to_image",
+  "prompt": "A stylish sneaker in navy blue and white on a neutral gray studio backdrop",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "extension": "new_text_only_case",
+  "model": "carlofkl/DreamLite-mobile",
+  "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-mobile",
+    "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": null,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "status": "generated",
+  "inference_seconds": 13.188627644000007,
+  "wall_seconds_including_reference_prep_and_save": 13.924722903999736,
+  "output": "outputs/T38.png",
+  "output_sha256": "ee1c85e89a6d3455d4c4b8cd50b9f3aa798011d73e6cfbb5add0d548f8fdcaba",
+  "output_bytes": 839936,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "peak_cuda_allocated_bytes": 8583934464,
+  "peak_cuda_reserved_bytes": 8713666560,
+  "rgb_min": 0,
+  "rgb_max": 255,
+  "rgb_std": 65.27929390066333,
+  "visually_review_before_publication": true,
+  "near_constant_diagnostic": false
+}
