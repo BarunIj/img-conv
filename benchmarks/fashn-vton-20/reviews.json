@@ -88,5 +88,11 @@
     "preservation_score": 1,
     "verdict": "Partial \u2014 green pinstripes recognizable, sleeveless construction changed",
     "reason": "Forest-green base and white vertical pinstripes remain recognizable, but the requested sleeveless tank is rendered with small capped sleeves covering the shoulders. Hue is brighter than the fixture, stripes become irregular or broken with a pale patch near the chest, and the hem is longer/untucked. Face, hair, backdrop and pose are broadly retained while new waist/hand contours differ. Garment construction and fine-line fidelity are only partial."
+  },
+  "V16": {
+    "garment_score": 0,
+    "preservation_score": 2,
+    "verdict": "Fail \u2014 indigo thighs only, long pants not transferred",
+    "reason": "Dark indigo appears as smooth knee-length shorts covering the upper legs, but both original tan trouser lower legs remain sharply visible underneath, rather than the requested continuous long denim pants. Denim seams and texture are absent. White shirt, hat, face, tattoo, fingers, seated pose, brown boots and background are strikingly well retained. The garment category/length is a clear failure despite accurate preservation of non-target areas."
   }
 }
