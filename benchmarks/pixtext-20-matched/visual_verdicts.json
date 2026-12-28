@@ -1,0 +1,102 @@
+[
+  {
+    "id": "E01",
+    "preference": "Teacher",
+    "reason": "Both visibly render A7X-29 with a white blemish in 9; Teacher OCR reads exact and 9 is slightly cleaner."
+  },
+  {
+    "id": "E02",
+    "preference": "Teacher",
+    "reason": "Both replace print with cursive-like damaged letters; Teacher strokes are a little more separated. Neither preserves the source style or reads exact."
+  },
+  {
+    "id": "E03",
+    "preference": "Tie / neither",
+    "reason": "Both show CLOSE-like fragments and debris, with no clearly readable final D. Neither meets CLOSED."
+  },
+  {
+    "id": "E04",
+    "preference": "MeanFlow",
+    "reason": "Both badly distort MINT; MeanFlow is less cluttered and has a stronger continuous silhouette. Neither is readable exact."
+  },
+  {
+    "id": "E05",
+    "preference": "MeanFlow",
+    "reason": "Both fail PEACH; MeanFlow retains a recognizable PEACH-like silhouette with fewer disconnected strokes."
+  },
+  {
+    "id": "E06",
+    "preference": "Teacher",
+    "reason": "Readable ROOM 4, less ghosting than visibly doubled, smeared MeanFlow text; font is still heavier than input."
+  },
+  {
+    "id": "E07",
+    "preference": "MeanFlow",
+    "reason": "Both visibly read LINE 8; MeanFlow keeps a cleaner final digit and receives exact OCR, though both modify letter texture."
+  },
+  {
+    "id": "E08",
+    "preference": "Tie",
+    "reason": "Both 08:45 are crisp, correctly aligned, legible, and visually close."
+  },
+  {
+    "id": "E09",
+    "preference": "Teacher",
+    "reason": "Both read $4.80; Teacher numerals have slightly cleaner strokes, though each leaves a noisy dollar sign."
+  },
+  {
+    "id": "E10",
+    "preference": "MeanFlow",
+    "reason": "Both stylize FOREST into outlined letters and debris. MeanFlow is slightly more readable and OCR exact, not faithful printed typography."
+  },
+  {
+    "id": "E11",
+    "preference": "Tie / neither",
+    "reason": "Both appear to omit N (GREE-like) and have warped strokes. Both fail exact GREEN."
+  },
+  {
+    "id": "E12",
+    "preference": "MeanFlow",
+    "reason": "R-019-like sequence remains discernible despite doubled blurry strokes; Teacher has intrusive geometry inside 0 and along 1. Both fail OCR."
+  },
+  {
+    "id": "E13",
+    "preference": "Tie / neither",
+    "reason": "Both read SUNRIS-like but distort final E; similar illegibility. Neither reliably meets SUNRISE."
+  },
+  {
+    "id": "E14",
+    "preference": "Teacher",
+    "reason": "OOLONG is visually more defined in Teacher; both add spurious miniature glyphs beneath, so neither is clean."
+  },
+  {
+    "id": "E15",
+    "preference": "MeanFlow",
+    "reason": "FRIDAY is readable with fewer dark fragmented outline marks; Teacher has added outline fragments. Both changed the font."
+  },
+  {
+    "id": "E16",
+    "preference": "MeanFlow",
+    "reason": "ROVER is readable with clean uniform glyphs; Teacher adds a stray E-like stroke before ROVER and faint extra mark after."
+  },
+  {
+    "id": "E17",
+    "preference": "Tie / neither",
+    "reason": "Both heavily warp the middle of SILENT, MeanFlow smears and Teacher fragments strokes. Neither reliably reads target."
+  },
+  {
+    "id": "E18",
+    "preference": "Tie / neither",
+    "reason": "Both ORION-like with outlined/twisted letters, unintended small artifacts and unreliable OCR."
+  },
+  {
+    "id": "E19",
+    "preference": "Tie / neither",
+    "reason": "Both SUGA-like with very pale disconnected R at right; neither reliable for SUGAR."
+  },
+  {
+    "id": "E20",
+    "preference": "MeanFlow",
+    "reason": "Both read MIX 07; MeanFlow has firmer strokes with fewer split letter fragments, though font is unlike the source."
+  }
+]

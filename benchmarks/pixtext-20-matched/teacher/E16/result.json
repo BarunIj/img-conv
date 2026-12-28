@@ -1,0 +1,94 @@
+{
+  "id": "E16",
+  "input": "inputs/E16.png",
+  "old_text": "ROBOT",
+  "new_text": "ROVER",
+  "prompt": "Replace only the exact text \"ROBOT\" with \"ROVER\". Preserve all remaining text, color, style and layout.",
+  "bbox": [
+    36,
+    127,
+    139,
+    162
+  ],
+  "controls": [
+    "TOY BOX",
+    "PLAY SERIES",
+    "Ages 8+"
+  ],
+  "fixture": "synthetic toy box",
+  "seed": 42,
+  "sample_id": "E16",
+  "source_sha256": "8847b042554592d7fdf23e443a6b9567cf1f391a0cf17536d31788a739dc3949",
+  "historical": false,
+  "target_font_size": 28,
+  "mask": "masks/E16.png",
+  "mask_sha256": "a3f98028d04312f3b6593638b38a2bbc5a6abdbd7c59024d40330a223684fc89",
+  "variant": "teacher",
+  "status": "generated",
+  "steps": 25,
+  "guidance_scale": 3.3,
+  "precision": "CUDA FP32",
+  "platform": "Kaggle T4 GPU",
+  "backend": "upstream exact dense routing mask; eager chunked CUDA math SDPA; weights unchanged",
+  "threads": 4,
+  "torch": "2.8.0+cu126",
+  "hardware": "Tesla T4",
+  "source_commit": "3ba8100171ab54ce26271590332ddb5481664d7b",
+  "model_revision": "f0630bd03a83a0b3e9012e306359fbb09a8bc491",
+  "weight_sha256": "4717506a7934334fd04755e5d5f22f398fd31c170cc6f3ea76b48cd99458ec28",
+  "model_load_seconds": 7.290255688000002,
+  "inference_seconds": 24.57315008400019,
+  "gpu_inference_seconds": 24.57315008400019,
+  "gpu_peak_allocated_bytes": 3943607808,
+  "loaded_parameters": 951979840,
+  "peak_rss_kib": 2882736,
+  "official_metadata": {
+    "model_id": "PixText-Teacher",
+    "variant": "teacher",
+    "seed": 42,
+    "sample_id": "E16",
+    "steps": 25,
+    "guidance_scale": 3.3,
+    "guidance_interval": [
+      0.1,
+      1.0
+    ],
+    "precision": "torch.float32",
+    "geometry": [
+      {
+        "offset": 0,
+        "selected_font_indices": [
+          0
+        ],
+        "reference_size": [
+          512,
+          320
+        ],
+        "crops": [
+          [
+            32,
+            121,
+            112,
+            48
+          ]
+        ]
+      }
+    ]
+  },
+  "output_sha256": "b38c0daf49969a35d79db3de96f135daf6be865e4bd6d0979eefabaefb5b56cf",
+  "changed_pixels_total": 4949,
+  "changed_pixels_outside_actual_crop": 0,
+  "changed_pixels_outside_target_bbox": 1481,
+  "outside_actual_crop_mae": 0.0,
+  "ocr": {
+    "input_roi_raw": "ROBOT",
+    "target_roi_raw": "tROVER",
+    "target_exact": true,
+    "full_raw": "(ROVER\n\na)\n\nPLAY SERIES\n\nAges 8+",
+    "controls": {
+      "TOY BOX": false,
+      "PLAY SERIES": true,
+      "Ages 8+": true
+    }
+  }
+}

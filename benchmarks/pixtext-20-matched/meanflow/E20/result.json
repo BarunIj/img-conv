@@ -1,0 +1,94 @@
+{
+  "id": "E20",
+  "input": "inputs/E20.png",
+  "old_text": "MIX 03",
+  "new_text": "MIX 07",
+  "prompt": "Replace only the exact text \"MIX 03\" with \"MIX 07\". Preserve all remaining text, color, style and layout.",
+  "bbox": [
+    36,
+    135,
+    125,
+    167
+  ],
+  "controls": [
+    "ART STUDIO",
+    "COLOR STUDY",
+    "Test swatch"
+  ],
+  "fixture": "synthetic art studio",
+  "seed": 42,
+  "sample_id": "E20",
+  "source_sha256": "a404d09c3689d794dd71889245f7094d4a4e85418c7a6b12bcb1a291fa18c928",
+  "historical": false,
+  "target_font_size": 24,
+  "mask": "masks/E20.png",
+  "mask_sha256": "1cc18bdce04923a96cf9ae6c59d58f852b21a4bf4df51993fb2702c231e0f335",
+  "variant": "meanflow",
+  "status": "generated",
+  "steps": 4,
+  "guidance_scale": 3.3,
+  "precision": "CUDA FP32",
+  "platform": "Kaggle T4 GPU",
+  "backend": "upstream exact dense routing mask; eager chunked CUDA math SDPA; weights unchanged",
+  "threads": 4,
+  "torch": "2.8.0+cu126",
+  "hardware": "Tesla T4",
+  "source_commit": "3ba8100171ab54ce26271590332ddb5481664d7b",
+  "model_revision": "f0630bd03a83a0b3e9012e306359fbb09a8bc491",
+  "weight_sha256": "d622bb403165c17853bcb9050e6df97330617df7d22516840f2be719240a08ea",
+  "model_load_seconds": 7.33231419699996,
+  "inference_seconds": 3.311932213000091,
+  "gpu_inference_seconds": 3.311932213000091,
+  "gpu_peak_allocated_bytes": 3952055808,
+  "loaded_parameters": 953948480,
+  "peak_rss_kib": 2886620,
+  "official_metadata": {
+    "model_id": "PixText-MeanFlow",
+    "variant": "meanflow",
+    "seed": 42,
+    "sample_id": "E20",
+    "steps": 4,
+    "guidance_scale": 3.3,
+    "guidance_interval": [
+      0.1,
+      1.0
+    ],
+    "precision": "torch.float32",
+    "geometry": [
+      {
+        "offset": 0,
+        "selected_font_indices": [
+          0
+        ],
+        "reference_size": [
+          512,
+          320
+        ],
+        "crops": [
+          [
+            33,
+            135,
+            96,
+            32
+          ]
+        ]
+      }
+    ]
+  },
+  "output_sha256": "e6b9bcb1c99d81cb2d409a634eba8213c68a8e6bfa74faaaa2592eb6e13f75cd",
+  "changed_pixels_total": 3023,
+  "changed_pixels_outside_actual_crop": 0,
+  "changed_pixels_outside_target_bbox": 211,
+  "outside_actual_crop_mae": 0.0,
+  "ocr": {
+    "input_roi_raw": "MIX 03",
+    "target_roi_raw": "MIX 07",
+    "target_exact": true,
+    "full_raw": "MIX 07\n\nCOLOR STUDY\n\nTest swatch",
+    "controls": {
+      "ART STUDIO": false,
+      "COLOR STUDY": true,
+      "Test swatch": true
+    }
+  }
+}

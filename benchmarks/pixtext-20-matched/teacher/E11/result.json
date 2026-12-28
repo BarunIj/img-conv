@@ -1,0 +1,94 @@
+{
+  "id": "E11",
+  "input": "inputs/E11.png",
+  "old_text": "BLUE",
+  "new_text": "GREEN",
+  "prompt": "Replace only the exact text \"BLUE\" with \"GREEN\". Preserve all remaining text, color, style and layout.",
+  "bbox": [
+    56,
+    135,
+    155,
+    170
+  ],
+  "controls": [
+    "MUSEUM LABEL",
+    "Ceramic collection",
+    "Object study"
+  ],
+  "fixture": "synthetic museum label",
+  "seed": 42,
+  "sample_id": "E11",
+  "source_sha256": "8ef8452c82fd6b1f983c40a847e0f6e67c4c2811a8141115340985025ebfa870",
+  "historical": false,
+  "target_font_size": 27,
+  "mask": "masks/E11.png",
+  "mask_sha256": "44391c09d8cf818cd45b0ad4cff76ba96a81247a1693824ac07d3a6b5297cd0a",
+  "variant": "teacher",
+  "status": "generated",
+  "steps": 25,
+  "guidance_scale": 3.3,
+  "precision": "CUDA FP32",
+  "platform": "Kaggle T4 GPU",
+  "backend": "upstream exact dense routing mask; eager chunked CUDA math SDPA; weights unchanged",
+  "threads": 4,
+  "torch": "2.8.0+cu126",
+  "hardware": "Tesla T4",
+  "source_commit": "3ba8100171ab54ce26271590332ddb5481664d7b",
+  "model_revision": "f0630bd03a83a0b3e9012e306359fbb09a8bc491",
+  "weight_sha256": "4717506a7934334fd04755e5d5f22f398fd31c170cc6f3ea76b48cd99458ec28",
+  "model_load_seconds": 7.290255688000002,
+  "inference_seconds": 23.450694352000028,
+  "gpu_inference_seconds": 23.450694352000028,
+  "gpu_peak_allocated_bytes": 3943607808,
+  "loaded_parameters": 951979840,
+  "peak_rss_kib": 2882736,
+  "official_metadata": {
+    "model_id": "PixText-Teacher",
+    "variant": "teacher",
+    "seed": 42,
+    "sample_id": "E11",
+    "steps": 25,
+    "guidance_scale": 3.3,
+    "guidance_interval": [
+      0.1,
+      1.0
+    ],
+    "precision": "torch.float32",
+    "geometry": [
+      {
+        "offset": 0,
+        "selected_font_indices": [
+          0
+        ],
+        "reference_size": [
+          512,
+          320
+        ],
+        "crops": [
+          [
+            50,
+            129,
+            112,
+            48
+          ]
+        ]
+      }
+    ]
+  },
+  "output_sha256": "34dc8578ef590da88bcb2cbb5ea063d3479bcace757dfc35b06b877cf1a6c229",
+  "changed_pixels_total": 3838,
+  "changed_pixels_outside_actual_crop": 0,
+  "changed_pixels_outside_target_bbox": 1256,
+  "outside_actual_crop_mae": 0.0,
+  "ocr": {
+    "input_roi_raw": "BLUE",
+    "target_roi_raw": "GreE",
+    "target_exact": false,
+    "full_raw": "GreE\n\nCeramic collection\n\nObject study",
+    "controls": {
+      "MUSEUM LABEL": false,
+      "Ceramic collection": true,
+      "Object study": true
+    }
+  }
+}

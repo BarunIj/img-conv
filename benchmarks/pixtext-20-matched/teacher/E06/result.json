@@ -1,0 +1,94 @@
+{
+  "id": "E06",
+  "input": "inputs/E06.png",
+  "old_text": "ROOM 2",
+  "new_text": "ROOM 4",
+  "prompt": "Replace only the exact text \"ROOM 2\" with \"ROOM 4\". Preserve all remaining text, color, style and layout.",
+  "bbox": [
+    36,
+    117,
+    147,
+    151
+  ],
+  "controls": [
+    "GALLERY SIGN",
+    "EXHIBITION",
+    "East wing"
+  ],
+  "fixture": "synthetic gallery sign",
+  "seed": 42,
+  "sample_id": "E06",
+  "source_sha256": "6cab9f10a776cab69b71300455a533c79cd616a72be718e684ce9e1ba2384a18",
+  "historical": false,
+  "target_font_size": 26,
+  "mask": "masks/E06.png",
+  "mask_sha256": "3448c83579b126271b9fd9acc68933b2f3b896053b9bbb69284403f1f7757a99",
+  "variant": "teacher",
+  "status": "generated",
+  "steps": 25,
+  "guidance_scale": 3.3,
+  "precision": "CUDA FP32",
+  "platform": "Kaggle T4 GPU",
+  "backend": "upstream exact dense routing mask; eager chunked CUDA math SDPA; weights unchanged",
+  "threads": 4,
+  "torch": "2.8.0+cu126",
+  "hardware": "Tesla T4",
+  "source_commit": "3ba8100171ab54ce26271590332ddb5481664d7b",
+  "model_revision": "f0630bd03a83a0b3e9012e306359fbb09a8bc491",
+  "weight_sha256": "4717506a7934334fd04755e5d5f22f398fd31c170cc6f3ea76b48cd99458ec28",
+  "model_load_seconds": 8.027769302000024,
+  "inference_seconds": 21.59845369599998,
+  "gpu_inference_seconds": 21.59845369599998,
+  "gpu_peak_allocated_bytes": 3943343616,
+  "loaded_parameters": 951979840,
+  "peak_rss_kib": 2883376,
+  "official_metadata": {
+    "model_id": "PixText-Teacher",
+    "variant": "teacher",
+    "seed": 42,
+    "sample_id": "E06",
+    "steps": 25,
+    "guidance_scale": 3.3,
+    "guidance_interval": [
+      0.1,
+      1.0
+    ],
+    "precision": "torch.float32",
+    "geometry": [
+      {
+        "offset": 0,
+        "selected_font_indices": [
+          0
+        ],
+        "reference_size": [
+          512,
+          320
+        ],
+        "crops": [
+          [
+            36,
+            110,
+            112,
+            48
+          ]
+        ]
+      }
+    ]
+  },
+  "output_sha256": "58153857f9772bc86b19c5a2c786605733b909c3179d739e6476a944681472ba",
+  "changed_pixels_total": 4739,
+  "changed_pixels_outside_actual_crop": 0,
+  "changed_pixels_outside_target_bbox": 1243,
+  "outside_actual_crop_mae": 0.0,
+  "ocr": {
+    "input_roi_raw": "ROOM 2",
+    "target_roi_raw": "ROOM 4",
+    "target_exact": true,
+    "full_raw": "ROOM 4\n\nEXHIBITION\n\nEast wing",
+    "controls": {
+      "GALLERY SIGN": false,
+      "EXHIBITION": true,
+      "East wing": true
+    }
+  }
+}

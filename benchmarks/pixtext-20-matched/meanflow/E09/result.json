@@ -1,0 +1,94 @@
+{
+  "id": "E09",
+  "input": "inputs/E09.png",
+  "old_text": "$4.20",
+  "new_text": "$4.80",
+  "prompt": "Replace only the exact text \"$4.20\" with \"$4.80\". Preserve all remaining text, color, style and layout.",
+  "bbox": [
+    56,
+    115,
+    132,
+    152
+  ],
+  "controls": [
+    "BAKERY MENU",
+    "Chocolate cake",
+    "Daily special"
+  ],
+  "fixture": "synthetic bakery menu",
+  "seed": 42,
+  "sample_id": "E09",
+  "source_sha256": "4136ba38b2f0aa9d5778ab059ab10851b1b0372ead5a164d2e19373014e3a6bb",
+  "historical": false,
+  "target_font_size": 24,
+  "mask": "masks/E09.png",
+  "mask_sha256": "8837c117be0a7f7af7cece87de8877d3ac6895ce761a2a64e7733eb163ec5b04",
+  "variant": "meanflow",
+  "status": "generated",
+  "steps": 4,
+  "guidance_scale": 3.3,
+  "precision": "CUDA FP32",
+  "platform": "Kaggle T4 GPU",
+  "backend": "upstream exact dense routing mask; eager chunked CUDA math SDPA; weights unchanged",
+  "threads": 4,
+  "torch": "2.8.0+cu126",
+  "hardware": "Tesla T4",
+  "source_commit": "3ba8100171ab54ce26271590332ddb5481664d7b",
+  "model_revision": "f0630bd03a83a0b3e9012e306359fbb09a8bc491",
+  "weight_sha256": "d622bb403165c17853bcb9050e6df97330617df7d22516840f2be719240a08ea",
+  "model_load_seconds": 7.33231419699996,
+  "inference_seconds": 3.2357418689999804,
+  "gpu_inference_seconds": 3.2357418689999804,
+  "gpu_peak_allocated_bytes": 3952175616,
+  "loaded_parameters": 953948480,
+  "peak_rss_kib": 2886620,
+  "official_metadata": {
+    "model_id": "PixText-MeanFlow",
+    "variant": "meanflow",
+    "seed": 42,
+    "sample_id": "E09",
+    "steps": 4,
+    "guidance_scale": 3.3,
+    "guidance_interval": [
+      0.1,
+      1.0
+    ],
+    "precision": "torch.float32",
+    "geometry": [
+      {
+        "offset": 0,
+        "selected_font_indices": [
+          0
+        ],
+        "reference_size": [
+          512,
+          320
+        ],
+        "crops": [
+          [
+            54,
+            110,
+            80,
+            48
+          ]
+        ]
+      }
+    ]
+  },
+  "output_sha256": "a98caada15e7b45565a6c9e60b364e9ed15ea9ec76323c64392fb0c8e289698e",
+  "changed_pixels_total": 3344,
+  "changed_pixels_outside_actual_crop": 0,
+  "changed_pixels_outside_target_bbox": 757,
+  "outside_actual_crop_mae": 0.0,
+  "ocr": {
+    "input_roi_raw": "$4.20",
+    "target_roi_raw": "$4.80",
+    "target_exact": true,
+    "full_raw": "$4.80\n\nChocolate cake\n\nDaily special",
+    "controls": {
+      "BAKERY MENU": false,
+      "Chocolate cake": true,
+      "Daily special": true
+    }
+  }
+}

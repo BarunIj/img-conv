@@ -1,0 +1,94 @@
+{
+  "id": "E10",
+  "input": "inputs/E10.png",
+  "old_text": "OCEAN",
+  "new_text": "FOREST",
+  "prompt": "Replace only the exact text \"OCEAN\" with \"FOREST\". Preserve all remaining text, color, style and layout.",
+  "bbox": [
+    36,
+    127,
+    149,
+    162
+  ],
+  "controls": [
+    "TRAVEL POSTER",
+    "VISIT THE COAST",
+    "Art print"
+  ],
+  "fixture": "synthetic travel poster",
+  "seed": 42,
+  "sample_id": "E10",
+  "source_sha256": "29e4e3d713b237996d09c777f10bb829c8f4fa814b3b9547b7e2bbd69b3f7861",
+  "historical": false,
+  "target_font_size": 28,
+  "mask": "masks/E10.png",
+  "mask_sha256": "01a989ee3bf84aa2896609b8738d604cceded733e9e38c1327a1d55362b723ee",
+  "variant": "teacher",
+  "status": "generated",
+  "steps": 25,
+  "guidance_scale": 3.3,
+  "precision": "CUDA FP32",
+  "platform": "Kaggle T4 GPU",
+  "backend": "upstream exact dense routing mask; eager chunked CUDA math SDPA; weights unchanged",
+  "threads": 4,
+  "torch": "2.8.0+cu126",
+  "hardware": "Tesla T4",
+  "source_commit": "3ba8100171ab54ce26271590332ddb5481664d7b",
+  "model_revision": "f0630bd03a83a0b3e9012e306359fbb09a8bc491",
+  "weight_sha256": "4717506a7934334fd04755e5d5f22f398fd31c170cc6f3ea76b48cd99458ec28",
+  "model_load_seconds": 7.290255688000002,
+  "inference_seconds": 23.23069408799995,
+  "gpu_inference_seconds": 23.23069408799995,
+  "gpu_peak_allocated_bytes": 3944591360,
+  "loaded_parameters": 951979840,
+  "peak_rss_kib": 2882736,
+  "official_metadata": {
+    "model_id": "PixText-Teacher",
+    "variant": "teacher",
+    "seed": 42,
+    "sample_id": "E10",
+    "steps": 25,
+    "guidance_scale": 3.3,
+    "guidance_interval": [
+      0.1,
+      1.0
+    ],
+    "precision": "torch.float32",
+    "geometry": [
+      {
+        "offset": 0,
+        "selected_font_indices": [
+          0
+        ],
+        "reference_size": [
+          512,
+          320
+        ],
+        "crops": [
+          [
+            29,
+            121,
+            128,
+            48
+          ]
+        ]
+      }
+    ]
+  },
+  "output_sha256": "24b65ded58c77ed2802bcb8b420529fd95cfb9b0fb2c1f43b3bbd8bc67f7da33",
+  "changed_pixels_total": 5507,
+  "changed_pixels_outside_actual_crop": 0,
+  "changed_pixels_outside_target_bbox": 1817,
+  "outside_actual_crop_mae": 0.0,
+  "ocr": {
+    "input_roi_raw": "OCEAN",
+    "target_roi_raw": "FORESi",
+    "target_exact": false,
+    "full_raw": "ORES,\n\nVISIT THE COAST\n\nArt print",
+    "controls": {
+      "TRAVEL POSTER": false,
+      "VISIT THE COAST": true,
+      "Art print": true
+    }
+  }
+}

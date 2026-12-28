@@ -1,0 +1,94 @@
+{
+  "id": "E19",
+  "input": "inputs/E19.png",
+  "old_text": "SALT",
+  "new_text": "SUGAR",
+  "prompt": "Replace only the exact text \"SALT\" with \"SUGAR\". Preserve all remaining text, color, style and layout.",
+  "bbox": [
+    56,
+    127,
+    164,
+    163
+  ],
+  "controls": [
+    "JAR LABEL",
+    "PANTRY",
+    "Store dry"
+  ],
+  "fixture": "synthetic jar label",
+  "seed": 42,
+  "sample_id": "E19",
+  "source_sha256": "e33fb733a0698b5a983d28a7825d5bd4bc722b7f5153b1d4c7690e311edabe4a",
+  "historical": false,
+  "target_font_size": 29,
+  "mask": "masks/E19.png",
+  "mask_sha256": "7b5e63bb6b50d4ae6f819a7550e2d78d5c843877576008f550a15c49fa538343",
+  "variant": "teacher",
+  "status": "generated",
+  "steps": 25,
+  "guidance_scale": 3.3,
+  "precision": "CUDA FP32",
+  "platform": "Kaggle T4 GPU",
+  "backend": "upstream exact dense routing mask; eager chunked CUDA math SDPA; weights unchanged",
+  "threads": 4,
+  "torch": "2.8.0+cu126",
+  "hardware": "Tesla T4",
+  "source_commit": "3ba8100171ab54ce26271590332ddb5481664d7b",
+  "model_revision": "f0630bd03a83a0b3e9012e306359fbb09a8bc491",
+  "weight_sha256": "4717506a7934334fd04755e5d5f22f398fd31c170cc6f3ea76b48cd99458ec28",
+  "model_load_seconds": 7.290255688000002,
+  "inference_seconds": 24.647390588999997,
+  "gpu_inference_seconds": 24.647390588999997,
+  "gpu_peak_allocated_bytes": 3943607808,
+  "loaded_parameters": 951979840,
+  "peak_rss_kib": 2882736,
+  "official_metadata": {
+    "model_id": "PixText-Teacher",
+    "variant": "teacher",
+    "seed": 42,
+    "sample_id": "E19",
+    "steps": 25,
+    "guidance_scale": 3.3,
+    "guidance_interval": [
+      0.1,
+      1.0
+    ],
+    "precision": "torch.float32",
+    "geometry": [
+      {
+        "offset": 0,
+        "selected_font_indices": [
+          0
+        ],
+        "reference_size": [
+          512,
+          320
+        ],
+        "crops": [
+          [
+            54,
+            121,
+            112,
+            48
+          ]
+        ]
+      }
+    ]
+  },
+  "output_sha256": "6a5693a3a0de26cd97ecc61bc4c54593d25bfc48138a872b6c7e1c7c1b45316d",
+  "changed_pixels_total": 4955,
+  "changed_pixels_outside_actual_crop": 0,
+  "changed_pixels_outside_target_bbox": 1261,
+  "outside_actual_crop_mae": 0.0,
+  "ocr": {
+    "input_roi_raw": "SALT",
+    "target_roi_raw": "SUG*",
+    "target_exact": false,
+    "full_raw": "SUG*\n\nPANTRY\n\nStore dry",
+    "controls": {
+      "JAR LABEL": false,
+      "PANTRY": true,
+      "Store dry": true
+    }
+  }
+}

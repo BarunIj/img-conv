@@ -1,0 +1,94 @@
+{
+  "id": "E18",
+  "input": "inputs/E18.png",
+  "old_text": "NOVA",
+  "new_text": "ORION",
+  "prompt": "Replace only the exact text \"NOVA\" with \"ORION\". Preserve all remaining text, color, style and layout.",
+  "bbox": [
+    36,
+    118,
+    143,
+    155
+  ],
+  "controls": [
+    "FICTION POSTER",
+    "SCIENCE FAIR",
+    "Illustrated demo"
+  ],
+  "fixture": "synthetic fiction poster",
+  "seed": 42,
+  "sample_id": "E18",
+  "source_sha256": "711274a55301e53484afc79010a8c57e35aab03d8400257a09668a5ddd8f53cd",
+  "historical": false,
+  "target_font_size": 30,
+  "mask": "masks/E18.png",
+  "mask_sha256": "c01c499647ef82aec6168bf3c86c0c5689de5c4472ec8a7bd96dbfd2d823b176",
+  "variant": "teacher",
+  "status": "generated",
+  "steps": 25,
+  "guidance_scale": 3.3,
+  "precision": "CUDA FP32",
+  "platform": "Kaggle T4 GPU",
+  "backend": "upstream exact dense routing mask; eager chunked CUDA math SDPA; weights unchanged",
+  "threads": 4,
+  "torch": "2.8.0+cu126",
+  "hardware": "Tesla T4",
+  "source_commit": "3ba8100171ab54ce26271590332ddb5481664d7b",
+  "model_revision": "f0630bd03a83a0b3e9012e306359fbb09a8bc491",
+  "weight_sha256": "4717506a7934334fd04755e5d5f22f398fd31c170cc6f3ea76b48cd99458ec28",
+  "model_load_seconds": 7.290255688000002,
+  "inference_seconds": 24.54842911700007,
+  "gpu_inference_seconds": 24.54842911700007,
+  "gpu_peak_allocated_bytes": 3943607808,
+  "loaded_parameters": 951979840,
+  "peak_rss_kib": 2882736,
+  "official_metadata": {
+    "model_id": "PixText-Teacher",
+    "variant": "teacher",
+    "seed": 42,
+    "sample_id": "E18",
+    "steps": 25,
+    "guidance_scale": 3.3,
+    "guidance_interval": [
+      0.1,
+      1.0
+    ],
+    "precision": "torch.float32",
+    "geometry": [
+      {
+        "offset": 0,
+        "selected_font_indices": [
+          0
+        ],
+        "reference_size": [
+          512,
+          320
+        ],
+        "crops": [
+          [
+            34,
+            113,
+            112,
+            48
+          ]
+        ]
+      }
+    ]
+  },
+  "output_sha256": "0a6d1bec6a255c7f20cd152bd59ced091477e6d8dc171e673882eb72a24a3e8c",
+  "changed_pixels_total": 4745,
+  "changed_pixels_outside_actual_crop": 0,
+  "changed_pixels_outside_target_bbox": 1062,
+  "outside_actual_crop_mae": 0.0,
+  "ocr": {
+    "input_roi_raw": "NOVA",
+    "target_roi_raw": "URK@N",
+    "target_exact": false,
+    "full_raw": "Q\n\nN\n\nSCIENCE FAIR\n\nillustrated demo",
+    "controls": {
+      "FICTION POSTER": false,
+      "SCIENCE FAIR": true,
+      "Illustrated demo": false
+    }
+  }
+}

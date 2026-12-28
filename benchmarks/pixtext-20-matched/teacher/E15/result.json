@@ -1,0 +1,94 @@
+{
+  "id": "E15",
+  "input": "inputs/E15.png",
+  "old_text": "MONDAY",
+  "new_text": "FRIDAY",
+  "prompt": "Replace only the exact text \"MONDAY\" with \"FRIDAY\". Preserve all remaining text, color, style and layout.",
+  "bbox": [
+    56,
+    117,
+    171,
+    149
+  ],
+  "controls": [
+    "DESK NOTEPAD",
+    "Weekly list",
+    "Keep notes here"
+  ],
+  "fixture": "synthetic desk notepad",
+  "seed": 42,
+  "sample_id": "E15",
+  "source_sha256": "56998cce7db6413c1979f7eae6885590a54924eeb36fd45098ee5c7ade3f60fd",
+  "historical": false,
+  "target_font_size": 24,
+  "mask": "masks/E15.png",
+  "mask_sha256": "9dcfebbd924edf5a250e876acddb64e601b9b5e0ea8af37423eea5d4fa4a59c0",
+  "variant": "teacher",
+  "status": "generated",
+  "steps": 25,
+  "guidance_scale": 3.3,
+  "precision": "CUDA FP32",
+  "platform": "Kaggle T4 GPU",
+  "backend": "upstream exact dense routing mask; eager chunked CUDA math SDPA; weights unchanged",
+  "threads": 4,
+  "torch": "2.8.0+cu126",
+  "hardware": "Tesla T4",
+  "source_commit": "3ba8100171ab54ce26271590332ddb5481664d7b",
+  "model_revision": "f0630bd03a83a0b3e9012e306359fbb09a8bc491",
+  "weight_sha256": "4717506a7934334fd04755e5d5f22f398fd31c170cc6f3ea76b48cd99458ec28",
+  "model_load_seconds": 7.290255688000002,
+  "inference_seconds": 24.072133966000138,
+  "gpu_inference_seconds": 24.072133966000138,
+  "gpu_peak_allocated_bytes": 3942487552,
+  "loaded_parameters": 951979840,
+  "peak_rss_kib": 2882736,
+  "official_metadata": {
+    "model_id": "PixText-Teacher",
+    "variant": "teacher",
+    "seed": 42,
+    "sample_id": "E15",
+    "steps": 25,
+    "guidance_scale": 3.3,
+    "guidance_interval": [
+      0.1,
+      1.0
+    ],
+    "precision": "torch.float32",
+    "geometry": [
+      {
+        "offset": 0,
+        "selected_font_indices": [
+          0
+        ],
+        "reference_size": [
+          512,
+          320
+        ],
+        "crops": [
+          [
+            50,
+            117,
+            128,
+            32
+          ]
+        ]
+      }
+    ]
+  },
+  "output_sha256": "a0681785d2da6d215868b48a39d19d47ecde327f72c92e649f700aaa5247a0ee",
+  "changed_pixels_total": 3793,
+  "changed_pixels_outside_actual_crop": 0,
+  "changed_pixels_outside_target_bbox": 308,
+  "outside_actual_crop_mae": 0.0,
+  "ocr": {
+    "input_roi_raw": "MONDAY",
+    "target_roi_raw": "‘FRINBDAY",
+    "target_exact": false,
+    "full_raw": "‘FRIDAY\n\nWeekly list\n\nKeep notes here",
+    "controls": {
+      "DESK NOTEPAD": false,
+      "Weekly list": true,
+      "Keep notes here": true
+    }
+  }
+}

@@ -1,0 +1,402 @@
+[
+  {
+    "variant": "meanflow",
+    "id": "E01",
+    "platform": "CPU historical",
+    "steps": 4,
+    "inference_seconds": 68.6236667610001,
+    "target_ocr": "A7X-2S",
+    "output_sha256": "e215cf2e9fd9330a7da69634767a894d56f15d1835e6c39eb79e8a67af1af65b",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "meanflow",
+    "id": "E02",
+    "platform": "Dot CPU",
+    "steps": 4,
+    "inference_seconds": 107.88703775800013,
+    "target_ocr": "MOCaAd",
+    "output_sha256": "4946c65613b067b0c453b1c46c40b8b668df06b9b8fcadad8ec6d765e2f72f18",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "meanflow",
+    "id": "E03",
+    "platform": "Dot CPU",
+    "steps": 4,
+    "inference_seconds": 92.22228565700016,
+    "target_ocr": "",
+    "output_sha256": "7b23c5a4f33c560ccbedfbff0ce0ea9bc3f9fb9e15661e479cc695dcc17993ad",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "meanflow",
+    "id": "E04",
+    "platform": "Dot CPU",
+    "steps": 4,
+    "inference_seconds": 106.08357570700082,
+    "target_ocr": "Wei.",
+    "output_sha256": "f93289249a4dac5fb4a73cd2b3d2ca0282ba2aa97db86749c5865c7a77635de9",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "meanflow",
+    "id": "E05",
+    "platform": "Dot CPU",
+    "steps": 4,
+    "inference_seconds": 111.77438633599922,
+    "target_ocr": "Fe cone Lo |",
+    "output_sha256": "621a3d389128e2fd7fbbb26740490aa5dccdb0cb91746c0f6bfeb9379f2153e2",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "meanflow",
+    "id": "E06",
+    "platform": "Dot CPU",
+    "steps": 4,
+    "inference_seconds": 114.59035860600125,
+    "target_ocr": "ROOM 4",
+    "output_sha256": "7925bf840c6976c18aefbd460a77a23d31a27a342bae881406b54d34cb01c477",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "meanflow",
+    "id": "E07",
+    "platform": "Kaggle T4 GPU",
+    "steps": 4,
+    "inference_seconds": 3.633054737000066,
+    "target_ocr": "LINE 8",
+    "output_sha256": "e0960fc56ee4bc8ec09713808655beb39bd33190efe126a38c8b0f5649468330",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "meanflow",
+    "id": "E08",
+    "platform": "Kaggle T4 GPU",
+    "steps": 4,
+    "inference_seconds": 3.219443957000067,
+    "target_ocr": "08:45",
+    "output_sha256": "721dbbcd8112a3cafce4c9406ae827c4452a85f5fc857b5353f1a1397c60f2c2",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "meanflow",
+    "id": "E09",
+    "platform": "Kaggle T4 GPU",
+    "steps": 4,
+    "inference_seconds": 3.2357418689999804,
+    "target_ocr": "$4.80",
+    "output_sha256": "a98caada15e7b45565a6c9e60b364e9ed15ea9ec76323c64392fb0c8e289698e",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "meanflow",
+    "id": "E10",
+    "platform": "Kaggle T4 GPU",
+    "steps": 4,
+    "inference_seconds": 3.260922189999974,
+    "target_ocr": "FOREST",
+    "output_sha256": "67978710fc39a3585922309459b19eccd4c233808a2ec2235aee716923ada6cc",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "meanflow",
+    "id": "E11",
+    "platform": "Kaggle T4 GPU",
+    "steps": 4,
+    "inference_seconds": 3.272481573999926,
+    "target_ocr": "GREE",
+    "output_sha256": "d230af903f5aba244f1b7aae284469b8b2a4a58228214ba63229144451723398",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "meanflow",
+    "id": "E12",
+    "platform": "Kaggle T4 GPU",
+    "steps": 4,
+    "inference_seconds": 3.267163903999972,
+    "target_ocr": "FOTO",
+    "output_sha256": "743f6b58306077a435fdfdc9668a3ca69e2d55e58f5f1a018c255d536b95e0c9",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "meanflow",
+    "id": "E13",
+    "platform": "Kaggle T4 GPU",
+    "steps": 4,
+    "inference_seconds": 3.3046605639999598,
+    "target_ocr": "SUNKSS",
+    "output_sha256": "3e072fcc8574a565664bf90ae452463e0190310a6c2c62f2f7e768dcda5ec2eb",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "meanflow",
+    "id": "E14",
+    "platform": "Kaggle T4 GPU",
+    "steps": 4,
+    "inference_seconds": 3.303556372999992,
+    "target_ocr": "",
+    "output_sha256": "e8bb1ff437ecf0cee4de56564b509599efd7c0c313d82f53cbc4ffa57eaa4fcd",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "meanflow",
+    "id": "E15",
+    "platform": "Kaggle T4 GPU",
+    "steps": 4,
+    "inference_seconds": 3.2778349559999924,
+    "target_ocr": "FRIDAY",
+    "output_sha256": "8649a4d5adc03b066aab5735a46ff36f480afda9ec4b11a2d87bc42a4e89b5a1",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "meanflow",
+    "id": "E16",
+    "platform": "Kaggle T4 GPU",
+    "steps": 4,
+    "inference_seconds": 3.323819358000037,
+    "target_ocr": "ROVER",
+    "output_sha256": "bd641a19015d727d66363899a7fa9e5ed18e8cc0cde3340a0e1a453d94b9422c",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "meanflow",
+    "id": "E17",
+    "platform": "Kaggle T4 GPU",
+    "steps": 4,
+    "inference_seconds": 3.332002684000031,
+    "target_ocr": "SIXT",
+    "output_sha256": "ce5e69c8f16aa6b6477139ea1e307a06307d27e83bbc8ed24a71db9e4daf4e98",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "meanflow",
+    "id": "E18",
+    "platform": "Kaggle T4 GPU",
+    "steps": 4,
+    "inference_seconds": 3.340946927999994,
+    "target_ocr": "IRON",
+    "output_sha256": "d3eff2956be0eeab33e77a98dda8cef414a732a3075850c441b8db8a116b0b2a",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "meanflow",
+    "id": "E19",
+    "platform": "Kaggle T4 GPU",
+    "steps": 4,
+    "inference_seconds": 3.345941704999973,
+    "target_ocr": "SUG",
+    "output_sha256": "557c928d93e28df2d8b65cbe696caae6cbc5bd6d9805a2a570f73f6e1807ba28",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "meanflow",
+    "id": "E20",
+    "platform": "Kaggle T4 GPU",
+    "steps": 4,
+    "inference_seconds": 3.311932213000091,
+    "target_ocr": "MIX 07",
+    "output_sha256": "e6b9bcb1c99d81cb2d409a634eba8213c68a8e6bfa74faaaa2592eb6e13f75cd",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "teacher",
+    "id": "E01",
+    "platform": "CPU historical",
+    "steps": 25,
+    "inference_seconds": 450.92621505999995,
+    "target_ocr": "A7X-29",
+    "output_sha256": "7ddcefff0a328db6690b01c3a5570cda78cb1ebdfcbcb2c5bf9161eaadcf5ab9",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "teacher",
+    "id": "E02",
+    "platform": "Dot CPU",
+    "steps": 25,
+    "inference_seconds": 742.0657680940003,
+    "target_ocr": "MORAL",
+    "output_sha256": "24c515ed345500628b7fc167eed1f8567947f38f2c38c94122cc2fcc9433b0c5",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "teacher",
+    "id": "E03",
+    "platform": "Dot CPU",
+    "steps": 25,
+    "inference_seconds": 781.8052780269991,
+    "target_ocr": "",
+    "output_sha256": "6de261b01b61b50e32a4559fcf78fe981a2b935ef727dabec22df985e47ac93d",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "teacher",
+    "id": "E04",
+    "platform": "Dot CPU",
+    "steps": 25,
+    "inference_seconds": 666.7939513429992,
+    "target_ocr": "",
+    "output_sha256": "b6dc8d6755006b3e55d05bcf347f1750514c16d4df7e65e6dee6ebf653663362",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "teacher",
+    "id": "E05",
+    "platform": "Dot CPU",
+    "steps": 25,
+    "inference_seconds": 841.8648635670015,
+    "target_ocr": "",
+    "output_sha256": "a02491032c7ab73057c856414607e75d81d6db164ea29fce148d01218452f0d5",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "teacher",
+    "id": "E06",
+    "platform": "Kaggle T4 GPU",
+    "steps": 25,
+    "inference_seconds": 21.59845369599998,
+    "target_ocr": "ROOM 4",
+    "output_sha256": "58153857f9772bc86b19c5a2c786605733b909c3179d739e6476a944681472ba",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "teacher",
+    "id": "E07",
+    "platform": "Kaggle T4 GPU",
+    "steps": 25,
+    "inference_seconds": 22.573989554000036,
+    "target_ocr": "LINES",
+    "output_sha256": "c25619117f0e20d56e959846563f9d389293fa2f1feb469c3b52ace98bba8e27",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "teacher",
+    "id": "E08",
+    "platform": "Kaggle T4 GPU",
+    "steps": 25,
+    "inference_seconds": 22.29291810999996,
+    "target_ocr": "08:45",
+    "output_sha256": "a18eb3838d1561f17e920b346d72f6d4078e1c426ff22fe0f9ece5be9dd70f19",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "teacher",
+    "id": "E09",
+    "platform": "Kaggle T4 GPU",
+    "steps": 25,
+    "inference_seconds": 22.810269450999954,
+    "target_ocr": "$4.80",
+    "output_sha256": "901ce755f480cc394b9203097f34bd776afbd2c0730886a84337a86665e98446",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "teacher",
+    "id": "E10",
+    "platform": "Kaggle T4 GPU",
+    "steps": 25,
+    "inference_seconds": 23.23069408799995,
+    "target_ocr": "FORESi",
+    "output_sha256": "24b65ded58c77ed2802bcb8b420529fd95cfb9b0fb2c1f43b3bbd8bc67f7da33",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "teacher",
+    "id": "E11",
+    "platform": "Kaggle T4 GPU",
+    "steps": 25,
+    "inference_seconds": 23.450694352000028,
+    "target_ocr": "GreE",
+    "output_sha256": "34dc8578ef590da88bcb2cbb5ea063d3479bcace757dfc35b06b877cf1a6c229",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "teacher",
+    "id": "E12",
+    "platform": "Kaggle T4 GPU",
+    "steps": 25,
+    "inference_seconds": 23.549470589000066,
+    "target_ocr": "IRGTD",
+    "output_sha256": "acb9a97b9867d960bd23b6b0350ccfd6e3adf4a6b102aef3eba9eb6fb2feb4be",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "teacher",
+    "id": "E13",
+    "platform": "Kaggle T4 GPU",
+    "steps": 25,
+    "inference_seconds": 23.851713466000092,
+    "target_ocr": "SUNRISS",
+    "output_sha256": "b4d0f9b41f77ba464d6be26d72af01b8b28c010b07e822203b98ce153c8df648",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "teacher",
+    "id": "E14",
+    "platform": "Kaggle T4 GPU",
+    "steps": 25,
+    "inference_seconds": 24.11136780700008,
+    "target_ocr": "",
+    "output_sha256": "32bb29bcbd3cb467205f6cd924e9a56b705121a2a9df0c36c22dfac24dee28e9",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "teacher",
+    "id": "E15",
+    "platform": "Kaggle T4 GPU",
+    "steps": 25,
+    "inference_seconds": 24.072133966000138,
+    "target_ocr": "\u2018FRINBDAY",
+    "output_sha256": "a0681785d2da6d215868b48a39d19d47ecde327f72c92e649f700aaa5247a0ee",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "teacher",
+    "id": "E16",
+    "platform": "Kaggle T4 GPU",
+    "steps": 25,
+    "inference_seconds": 24.57315008400019,
+    "target_ocr": "tROVER",
+    "output_sha256": "b38c0daf49969a35d79db3de96f135daf6be865e4bd6d0979eefabaefb5b56cf",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "teacher",
+    "id": "E17",
+    "platform": "Kaggle T4 GPU",
+    "steps": 25,
+    "inference_seconds": 24.680382966000025,
+    "target_ocr": "SWEAT",
+    "output_sha256": "299792ae4e865999e577bdd167259c498c37c0fa28281f6812ec8d3a50cd736f",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "teacher",
+    "id": "E18",
+    "platform": "Kaggle T4 GPU",
+    "steps": 25,
+    "inference_seconds": 24.54842911700007,
+    "target_ocr": "URK@N",
+    "output_sha256": "0a6d1bec6a255c7f20cd152bd59ced091477e6d8dc171e673882eb72a24a3e8c",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "teacher",
+    "id": "E19",
+    "platform": "Kaggle T4 GPU",
+    "steps": 25,
+    "inference_seconds": 24.647390588999997,
+    "target_ocr": "SUG*",
+    "output_sha256": "6a5693a3a0de26cd97ecc61bc4c54593d25bfc48138a872b6c7e1c7c1b45316d",
+    "changed_pixels_outside_actual_crop": 0
+  },
+  {
+    "variant": "teacher",
+    "id": "E20",
+    "platform": "Kaggle T4 GPU",
+    "steps": 25,
+    "inference_seconds": 24.495290535000095,
+    "target_ocr": "MIX 07",
+    "output_sha256": "b6f44885edde5825e84352973c215245799ec59f6124312854fa8db089dc18b4",
+    "changed_pixels_outside_actual_crop": 0
+  }
+]

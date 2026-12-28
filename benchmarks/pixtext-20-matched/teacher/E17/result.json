@@ -1,0 +1,94 @@
+{
+  "id": "E17",
+  "input": "inputs/E17.png",
+  "old_text": "QUIET",
+  "new_text": "SILENT",
+  "prompt": "Replace only the exact text \"QUIET\" with \"SILENT\". Preserve all remaining text, color, style and layout.",
+  "bbox": [
+    56,
+    135,
+    153,
+    172
+  ],
+  "controls": [
+    "LIBRARY SIGN",
+    "READING AREA",
+    "Books welcome"
+  ],
+  "fixture": "synthetic library sign",
+  "seed": 42,
+  "sample_id": "E17",
+  "source_sha256": "cf4217d26d6e85fff808520e61b80c085c3b63a372ca284e5d41118969c84149",
+  "historical": false,
+  "target_font_size": 26,
+  "mask": "masks/E17.png",
+  "mask_sha256": "2bffc8a76ba0117af972254b799dd58427cd5d3949435d2942642e8328844c35",
+  "variant": "teacher",
+  "status": "generated",
+  "steps": 25,
+  "guidance_scale": 3.3,
+  "precision": "CUDA FP32",
+  "platform": "Kaggle T4 GPU",
+  "backend": "upstream exact dense routing mask; eager chunked CUDA math SDPA; weights unchanged",
+  "threads": 4,
+  "torch": "2.8.0+cu126",
+  "hardware": "Tesla T4",
+  "source_commit": "3ba8100171ab54ce26271590332ddb5481664d7b",
+  "model_revision": "f0630bd03a83a0b3e9012e306359fbb09a8bc491",
+  "weight_sha256": "4717506a7934334fd04755e5d5f22f398fd31c170cc6f3ea76b48cd99458ec28",
+  "model_load_seconds": 7.290255688000002,
+  "inference_seconds": 24.680382966000025,
+  "gpu_inference_seconds": 24.680382966000025,
+  "gpu_peak_allocated_bytes": 3943607808,
+  "loaded_parameters": 951979840,
+  "peak_rss_kib": 2882736,
+  "official_metadata": {
+    "model_id": "PixText-Teacher",
+    "variant": "teacher",
+    "seed": 42,
+    "sample_id": "E17",
+    "steps": 25,
+    "guidance_scale": 3.3,
+    "guidance_interval": [
+      0.1,
+      1.0
+    ],
+    "precision": "torch.float32",
+    "geometry": [
+      {
+        "offset": 0,
+        "selected_font_indices": [
+          0
+        ],
+        "reference_size": [
+          512,
+          320
+        ],
+        "crops": [
+          [
+            49,
+            130,
+            112,
+            48
+          ]
+        ]
+      }
+    ]
+  },
+  "output_sha256": "299792ae4e865999e577bdd167259c498c37c0fa28281f6812ec8d3a50cd736f",
+  "changed_pixels_total": 4122,
+  "changed_pixels_outside_actual_crop": 0,
+  "changed_pixels_outside_target_bbox": 1056,
+  "outside_actual_crop_mae": 0.0,
+  "ocr": {
+    "input_roi_raw": "QUIET",
+    "target_roi_raw": "SWEAT",
+    "target_exact": false,
+    "full_raw": "UAT\n\nREADING AREA\n\nBooks welcome",
+    "controls": {
+      "LIBRARY SIGN": false,
+      "READING AREA": true,
+      "Books welcome": true
+    }
+  }
+}

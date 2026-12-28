@@ -1,0 +1,94 @@
+{
+  "id": "E07",
+  "input": "inputs/E07.png",
+  "old_text": "LINE 5",
+  "new_text": "LINE 8",
+  "prompt": "Replace only the exact text \"LINE 5\" with \"LINE 8\". Preserve all remaining text, color, style and layout.",
+  "bbox": [
+    56,
+    126,
+    143,
+    159
+  ],
+  "controls": [
+    "BUS STOP",
+    "Local route",
+    "Every 15 min"
+  ],
+  "fixture": "synthetic bus stop",
+  "seed": 42,
+  "sample_id": "E07",
+  "source_sha256": "00bed3ab5e820a715f64654c355de04b464e3d0ee7b0aacc8a59b161d3d582cf",
+  "historical": false,
+  "target_font_size": 25,
+  "mask": "masks/E07.png",
+  "mask_sha256": "5958dcc786b303411ef14d17f9c90c695cdb0c088a273f361ec3b6d4b2d4c53d",
+  "variant": "meanflow",
+  "status": "generated",
+  "steps": 4,
+  "guidance_scale": 3.3,
+  "precision": "CUDA FP32",
+  "platform": "Kaggle T4 GPU",
+  "backend": "upstream exact dense routing mask; eager chunked CUDA math SDPA; weights unchanged",
+  "threads": 4,
+  "torch": "2.8.0+cu126",
+  "hardware": "Tesla T4",
+  "source_commit": "3ba8100171ab54ce26271590332ddb5481664d7b",
+  "model_revision": "f0630bd03a83a0b3e9012e306359fbb09a8bc491",
+  "weight_sha256": "d622bb403165c17853bcb9050e6df97330617df7d22516840f2be719240a08ea",
+  "model_load_seconds": 7.33231419699996,
+  "inference_seconds": 3.633054737000066,
+  "gpu_inference_seconds": 3.633054737000066,
+  "gpu_peak_allocated_bytes": 3952366080,
+  "loaded_parameters": 953948480,
+  "peak_rss_kib": 2886620,
+  "official_metadata": {
+    "model_id": "PixText-MeanFlow",
+    "variant": "meanflow",
+    "seed": 42,
+    "sample_id": "E07",
+    "steps": 4,
+    "guidance_scale": 3.3,
+    "guidance_interval": [
+      0.1,
+      1.0
+    ],
+    "precision": "torch.float32",
+    "geometry": [
+      {
+        "offset": 0,
+        "selected_font_indices": [
+          0
+        ],
+        "reference_size": [
+          512,
+          320
+        ],
+        "crops": [
+          [
+            52,
+            119,
+            96,
+            48
+          ]
+        ]
+      }
+    ]
+  },
+  "output_sha256": "e0960fc56ee4bc8ec09713808655beb39bd33190efe126a38c8b0f5649468330",
+  "changed_pixels_total": 4239,
+  "changed_pixels_outside_actual_crop": 0,
+  "changed_pixels_outside_target_bbox": 1457,
+  "outside_actual_crop_mae": 0.0,
+  "ocr": {
+    "input_roi_raw": "LINE 5",
+    "target_roi_raw": "LINE 8",
+    "target_exact": true,
+    "full_raw": "LINES\n\nLocal route\n\nEvery 15 min",
+    "controls": {
+      "BUS STOP": false,
+      "Local route": true,
+      "Every 15 min": true
+    }
+  }
+}

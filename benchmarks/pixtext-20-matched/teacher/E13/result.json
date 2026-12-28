@@ -1,0 +1,94 @@
+{
+  "id": "E13",
+  "input": "inputs/E13.png",
+  "old_text": "SUNSET",
+  "new_text": "SUNRISE",
+  "prompt": "Replace only the exact text \"SUNSET\" with \"SUNRISE\". Preserve all remaining text, color, style and layout.",
+  "bbox": [
+    56,
+    126,
+    178,
+    161
+  ],
+  "controls": [
+    "RECORD SLEEVE",
+    "VOL. 01",
+    "Instrumental"
+  ],
+  "fixture": "synthetic record sleeve",
+  "seed": 42,
+  "sample_id": "E13",
+  "source_sha256": "b25585ff4d65fafeae1dd60f935b69faaac703e62d7e31911f6d88fbcf8bb250",
+  "historical": false,
+  "target_font_size": 27,
+  "mask": "masks/E13.png",
+  "mask_sha256": "83d6f0459cfe11522edd401059c03f595a7fd51920ab6388ba4910351ea6fa07",
+  "variant": "teacher",
+  "status": "generated",
+  "steps": 25,
+  "guidance_scale": 3.3,
+  "precision": "CUDA FP32",
+  "platform": "Kaggle T4 GPU",
+  "backend": "upstream exact dense routing mask; eager chunked CUDA math SDPA; weights unchanged",
+  "threads": 4,
+  "torch": "2.8.0+cu126",
+  "hardware": "Tesla T4",
+  "source_commit": "3ba8100171ab54ce26271590332ddb5481664d7b",
+  "model_revision": "f0630bd03a83a0b3e9012e306359fbb09a8bc491",
+  "weight_sha256": "4717506a7934334fd04755e5d5f22f398fd31c170cc6f3ea76b48cd99458ec28",
+  "model_load_seconds": 7.290255688000002,
+  "inference_seconds": 23.851713466000092,
+  "gpu_inference_seconds": 23.851713466000092,
+  "gpu_peak_allocated_bytes": 3944591360,
+  "loaded_parameters": 951979840,
+  "peak_rss_kib": 2882736,
+  "official_metadata": {
+    "model_id": "PixText-Teacher",
+    "variant": "teacher",
+    "seed": 42,
+    "sample_id": "E13",
+    "steps": 25,
+    "guidance_scale": 3.3,
+    "guidance_interval": [
+      0.1,
+      1.0
+    ],
+    "precision": "torch.float32",
+    "geometry": [
+      {
+        "offset": 0,
+        "selected_font_indices": [
+          0
+        ],
+        "reference_size": [
+          512,
+          320
+        ],
+        "crops": [
+          [
+            53,
+            120,
+            128,
+            48
+          ]
+        ]
+      }
+    ]
+  },
+  "output_sha256": "b4d0f9b41f77ba464d6be26d72af01b8b28c010b07e822203b98ce153c8df648",
+  "changed_pixels_total": 4977,
+  "changed_pixels_outside_actual_crop": 0,
+  "changed_pixels_outside_target_bbox": 1375,
+  "outside_actual_crop_mae": 0.0,
+  "ocr": {
+    "input_roi_raw": "SUNSET",
+    "target_roi_raw": "SUNRISS",
+    "target_exact": false,
+    "full_raw": "SUNRISY\n\nVOL. 01\n\nInstrumental",
+    "controls": {
+      "RECORD SLEEVE": false,
+      "VOL. 01": true,
+      "Instrumental": true
+    }
+  }
+}

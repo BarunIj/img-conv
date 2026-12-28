@@ -1,0 +1,94 @@
+{
+  "id": "E12",
+  "input": "inputs/E12.png",
+  "old_text": "R-017",
+  "new_text": "R-019",
+  "prompt": "Replace only the exact text \"R-017\" with \"R-019\". Preserve all remaining text, color, style and layout.",
+  "bbox": [
+    36,
+    117,
+    119,
+    150
+  ],
+  "controls": [
+    "WORKSHOP LABEL",
+    "TOOL BOX",
+    "Sample equipment"
+  ],
+  "fixture": "synthetic workshop label",
+  "seed": 42,
+  "sample_id": "E12",
+  "source_sha256": "acdc88065fe896be264bd537ddf48b9c05e4f79b4dc29c994cdf6e22a126472a",
+  "historical": false,
+  "target_font_size": 25,
+  "mask": "masks/E12.png",
+  "mask_sha256": "591496cc7ba33b9b8e5449aba2dbd74158310739a388704947bd0bbc11544714",
+  "variant": "teacher",
+  "status": "generated",
+  "steps": 25,
+  "guidance_scale": 3.3,
+  "precision": "CUDA FP32",
+  "platform": "Kaggle T4 GPU",
+  "backend": "upstream exact dense routing mask; eager chunked CUDA math SDPA; weights unchanged",
+  "threads": 4,
+  "torch": "2.8.0+cu126",
+  "hardware": "Tesla T4",
+  "source_commit": "3ba8100171ab54ce26271590332ddb5481664d7b",
+  "model_revision": "f0630bd03a83a0b3e9012e306359fbb09a8bc491",
+  "weight_sha256": "4717506a7934334fd04755e5d5f22f398fd31c170cc6f3ea76b48cd99458ec28",
+  "model_load_seconds": 7.290255688000002,
+  "inference_seconds": 23.549470589000066,
+  "gpu_inference_seconds": 23.549470589000066,
+  "gpu_peak_allocated_bytes": 3943371264,
+  "loaded_parameters": 951979840,
+  "peak_rss_kib": 2882736,
+  "official_metadata": {
+    "model_id": "PixText-Teacher",
+    "variant": "teacher",
+    "seed": 42,
+    "sample_id": "E12",
+    "steps": 25,
+    "guidance_scale": 3.3,
+    "guidance_interval": [
+      0.1,
+      1.0
+    ],
+    "precision": "torch.float32",
+    "geometry": [
+      {
+        "offset": 0,
+        "selected_font_indices": [
+          0
+        ],
+        "reference_size": [
+          512,
+          320
+        ],
+        "crops": [
+          [
+            30,
+            110,
+            96,
+            48
+          ]
+        ]
+      }
+    ]
+  },
+  "output_sha256": "acb9a97b9867d960bd23b6b0350ccfd6e3adf4a6b102aef3eba9eb6fb2feb4be",
+  "changed_pixels_total": 4069,
+  "changed_pixels_outside_actual_crop": 0,
+  "changed_pixels_outside_target_bbox": 1490,
+  "outside_actual_crop_mae": 0.0,
+  "ocr": {
+    "input_roi_raw": "R-017",
+    "target_roi_raw": "IRGTD",
+    "target_exact": false,
+    "full_raw": "IRGID\n\nTOOL BOX\n\nsample equipment",
+    "controls": {
+      "WORKSHOP LABEL": false,
+      "TOOL BOX": true,
+      "Sample equipment": false
+    }
+  }
+}

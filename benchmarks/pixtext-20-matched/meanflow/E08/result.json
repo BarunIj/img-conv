@@ -1,0 +1,94 @@
+{
+  "id": "E08",
+  "input": "inputs/E08.png",
+  "old_text": "08:30",
+  "new_text": "08:45",
+  "prompt": "Replace only the exact text \"08:30\" with \"08:45\". Preserve all remaining text, color, style and layout.",
+  "bbox": [
+    36,
+    135,
+    114,
+    167
+  ],
+  "controls": [
+    "SAMPLE TIMER",
+    "Workshop timer",
+    "DEMO ONLY"
+  ],
+  "fixture": "synthetic sample timer",
+  "seed": 42,
+  "sample_id": "E08",
+  "source_sha256": "bed3d8521b40b171eb130321fe1394a6d2e0071923d3c3ada3a129f3fe4783ea",
+  "historical": false,
+  "target_font_size": 24,
+  "mask": "masks/E08.png",
+  "mask_sha256": "20e5744176a8c215b21df3ad0a642dd42ffe503eab7f96e1a809c2c1f1c36140",
+  "variant": "meanflow",
+  "status": "generated",
+  "steps": 4,
+  "guidance_scale": 3.3,
+  "precision": "CUDA FP32",
+  "platform": "Kaggle T4 GPU",
+  "backend": "upstream exact dense routing mask; eager chunked CUDA math SDPA; weights unchanged",
+  "threads": 4,
+  "torch": "2.8.0+cu126",
+  "hardware": "Tesla T4",
+  "source_commit": "3ba8100171ab54ce26271590332ddb5481664d7b",
+  "model_revision": "f0630bd03a83a0b3e9012e306359fbb09a8bc491",
+  "weight_sha256": "d622bb403165c17853bcb9050e6df97330617df7d22516840f2be719240a08ea",
+  "model_load_seconds": 7.33231419699996,
+  "inference_seconds": 3.219443957000067,
+  "gpu_inference_seconds": 3.219443957000067,
+  "gpu_peak_allocated_bytes": 3951918080,
+  "loaded_parameters": 953948480,
+  "peak_rss_kib": 2886620,
+  "official_metadata": {
+    "model_id": "PixText-MeanFlow",
+    "variant": "meanflow",
+    "seed": 42,
+    "sample_id": "E08",
+    "steps": 4,
+    "guidance_scale": 3.3,
+    "guidance_interval": [
+      0.1,
+      1.0
+    ],
+    "precision": "torch.float32",
+    "geometry": [
+      {
+        "offset": 0,
+        "selected_font_indices": [
+          0
+        ],
+        "reference_size": [
+          512,
+          320
+        ],
+        "crops": [
+          [
+            35,
+            135,
+            80,
+            32
+          ]
+        ]
+      }
+    ]
+  },
+  "output_sha256": "721dbbcd8112a3cafce4c9406ae827c4452a85f5fc857b5353f1a1397c60f2c2",
+  "changed_pixels_total": 2470,
+  "changed_pixels_outside_actual_crop": 0,
+  "changed_pixels_outside_target_bbox": 58,
+  "outside_actual_crop_mae": 0.0,
+  "ocr": {
+    "input_roi_raw": "08:30",
+    "target_roi_raw": "08:45",
+    "target_exact": true,
+    "full_raw": "08:45\n\nWorkshop timer\n\nDEMO ONLY",
+    "controls": {
+      "SAMPLE TIMER": false,
+      "Workshop timer": true,
+      "DEMO ONLY": true
+    }
+  }
+}
