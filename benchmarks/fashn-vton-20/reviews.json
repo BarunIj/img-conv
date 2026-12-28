@@ -64,5 +64,11 @@
     "preservation_score": 1,
     "verdict": "Partial \u2014 drawstrings and pouch transferred, hood construction incomplete",
     "reason": "Sage green pullover, white drawstrings, front kangaroo pouch and long-sleeve look match the synthetic source recognizable features. The hood itself is not clearly visible (a raised crewneck/collar substitutes), cuffs stop above the wrists, mottled knit is smoothed, and the pouch edges are unnaturally rigid. Face, hair, studio background and hand pose remain close, but waist/hem and hand edges shift. Partial construction fidelity and preservation."
+  },
+  "V12": {
+    "garment_score": 2,
+    "preservation_score": 1,
+    "verdict": "Partial \u2014 clear V-neck and yellow tee, exact hue and waist differ",
+    "reason": "The mustard short-sleeved V-neck design transfers cleanly with a recognizable V neckline, sleeve hems and smooth drape. Yellow is slightly brighter/more saturated than the illustrated mustard fixture and the fitted garment is rendered longer and untucked. Face, hairstyle, studio background and frontal hand pose remain close, but waist/hand contours and original trouser waistband are changed. Strong garment category/neckline match, incomplete exact preservation."
   }
 }
