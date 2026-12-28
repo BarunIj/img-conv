@@ -1,6 +1,6 @@
 # Seoul World Model v1 and WorldCam 1.3B — pinned preflight and bounded experimental results
 
-**Status:** SWM has 0 model-generated videos; WorldCam's originally failed attempt was followed by a successful **experimental T4 one-AR smoke** with 37 decoded frames including only four new model-generated tail frames. [View actual output, visual evidence and timings](worldcam/T4_SHORT_HORIZON_SMOKE.md). [Ten distinct bounded short-horizon scene/control case comparison](worldcam/T4_SHORT10_SCENE_CONTROL_COMPARISON.md) now has 6/10 actual verified scenarios; subsequent cases are in progress. Native H100 50-AR benchmark remains unrun. The original neutral conditioning MP4 is a self-authored analytic **input**, not model output.
+**Status:** SWM has 0 model-generated videos; WorldCam's originally failed attempt was followed by a successful **experimental T4 one-AR smoke** with 37 decoded frames including only four new model-generated tail frames. [View actual output, visual evidence and timings](worldcam/T4_SHORT_HORIZON_SMOKE.md). [Ten distinct bounded short-horizon scene/control case comparison](worldcam/T4_SHORT10_SCENE_CONTROL_COMPARISON.md) completed 10/10 actual verified scenarios (40 new generated tail frames); the original evidence and final executed notebook are backed up and the GPU released. Native H100 50-AR benchmark remains unrun. The original neutral conditioning MP4 is a self-authored analytic **input**, not model output.
 
 | Model | Pinned official code | Weight/release | Runtime and licensing |
 |---|---|---|---|

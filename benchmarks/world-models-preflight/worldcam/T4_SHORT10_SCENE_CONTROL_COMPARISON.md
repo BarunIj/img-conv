@@ -1,6 +1,6 @@
 # WorldCam 1.3B experimental T4 — ten distinct short-horizon scene/control scenarios
 
-**Actual complete: 6/10 distinct scenarios, 24 newly generated tail frames, 6 original full previews.** The separate original smoke does not count toward these ten. Each full preview is 37 decoded frames, including 33 retained/reconstructed prior frames; only model-generated tail 33–36 counts. All ten scenes use a 65-frame aligned analytic source guide (not model output). New scene layouts and camera controls diverge immediately at target pose33. This tests progressive short-horizon generation within the 65-frame guide; it does NOT demonstrate continuation beyond all 65 supplied frames, native 50-AR long horizon, long-term memory, or real-time operation.
+**Actual complete: 10/10 distinct scenarios, 40 newly generated tail frames, 10 original full previews.** The separate original smoke does not count toward these ten. Each full preview is 37 decoded frames, including 33 retained/reconstructed prior frames; only model-generated tail 33–36 counts. All ten scenes use a 65-frame aligned analytic source guide (not model output). New scene layouts and camera controls diverge immediately at target pose33. This tests progressive short-horizon generation within the 65-frame guide; it does NOT demonstrate continuation beyond all 65 supplied frames, native 50-AR long horizon, long-term memory, or real-time operation.
 
 ## Reproducibility
 
@@ -21,12 +21,12 @@ Exact common prompt:
 | WC04 | Staggered atrium | gentle left arc | (-0.1125, 0.0000, 0.2000) | -3.125 | 306.528 | 4 | Actual output |
 | WC05 | Central plinth room | gentle right arc | (0.1125, 0.0000, 0.2000) | 3.125 | 308.564 | 4 | Actual output |
 | WC06 | Tall pillars | stationary right turn | (0.0000, 0.0000, 0.0000) | 5.625 | 307.024 | 4 | Actual output |
-| WC07 | Low geometric seats | stationary left turn | (0.0000, 0.0000, 0.0000) | -5.625 | — | — | Pending |
-| WC08 | Compact display corridor | rise slowly | (0.0000, -0.0437, 0.1500) | 0.000 | — | — | Pending |
-| WC09 | Symmetric installation | lower slightly | (0.0000, 0.0375, 0.1500) | 0.000 | — | — | Pending |
-| WC10 | Offset sculpture passage | forward and return | (0.0000, 0.0000, 0.2125) | 1.875 | — | — | Pending |
+| WC07 | Low geometric seats | stationary left turn | (0.0000, 0.0000, 0.0000) | -5.625 | 306.842 | 4 | Actual output |
+| WC08 | Compact display corridor | rise slowly | (0.0000, -0.0437, 0.1500) | 0.000 | 306.818 | 4 | Actual output |
+| WC09 | Symmetric installation | lower slightly | (0.0000, 0.0375, 0.1500) | 0.000 | 306.307 | 4 | Actual output |
+| WC10 | Offset sculpture passage | forward and return | (0.0000, 0.0000, 0.2125) | 1.875 | 306.961 | 4 | Actual output |
 
-Mean per completed scenario inference: 305.739 s (excludes shared 264.09s CPU text load/encode and model download). Peak allocated GPU among completed cases: 4.942 GiB. This is decidedly not real-time.
+Mean per completed scenario inference: 306.136 s (excludes shared 264.09s CPU text load/encode and model download). Peak allocated GPU among completed cases: 4.942 GiB. This is decidedly not real-time.
 
 ## Actual input / generated output comparisons
 The guide images and output PNGs are exact decoded frames from original respective video files. Color centroid offsets are approximate image-space diagnostics, not proof of exact camera trajectory. Guide-vs-output MAE and temporal MAE are illustrative pixel comparisons only, not model-quality scores.
@@ -139,5 +139,91 @@ Guide-vs-output MAE frames 33–36 (8-bit RGB) 3.40, 3.49, 3.33, 3.62; temporal 
 
 Visual observation: Lavender tall-pillared gallery, stationary right yaw (+5.625°) rather than translation; perspective/vanishing point and both sculptures shift left. Teal guide −41.02 px, generated −42.28px; ochre guide −25.96px, generated −26.07px. Very close short camera rotation, no displacement of static geometry beyond perspective; subtle floor grid artifacts and column softness. No extraneous objects.
 
+### WC07 — Low geometric seats, stationary left turn
+
+Target displacement (m): [0.0, 0.0, 0.0]; target yaw -5.625°. Inference 306.842s, peak 4.942GiB.
+
+| Exact guide frame 33 | Actual generated frame 33 |
+|--|--|
+| ![guide 33](short10/WC07/guide_input_033.png) | ![generated 33](short10/WC07/new_generated_033.png) |
+| **Exact guide frame 36** | **Actual generated frame 36** |
+| ![guide 36](short10/WC07/guide_input_036.png) | ![generated 36](short10/WC07/new_generated_036.png) |
+
+All four actual tail PNGs: [33](short10/WC07/new_generated_033.png), [34](short10/WC07/new_generated_034.png), [35](short10/WC07/new_generated_035.png), [36](short10/WC07/new_generated_036.png). [Original source MP4](short10/WC07/WC07_conditioning.mp4) · [full original 37-frame model preview](short10/WC07/output.mp4) · [four-frame generated-only preview](short10/WC07/generated_tail_4_frames_preview.mp4) · [exact metadata/pose hashes and metrics](short10/WC07/result.json).
+
+Guide-vs-output MAE frames 33–36 (8-bit RGB) 3.65, 3.59, 3.37, 3.63; temporal 33→36 MAE generated 11.06, guide 10.79.
+- Teal guide centroid motion (+12.1, -2.6) px; generated (+20.5, -2.4) px.
+- Ochre guide centroid motion (+29.5, +1.9) px; generated (+29.1, +2.6) px.
+
+Visual observation: Low geometric seats, tan floor, left yaw −5.625° causes scene features to shift right. Ochre guide +29.54px, generated +29.14px; teal aggregate color guide +12.13px, generated +20.48px (threshold also captures secondary teal/gray geometry near left edge, so less reliable). Visual comparison shows the small teal block itself moving right ~28px in both guide and generated frames, edge column enters, walls preserve perspective. Minor tile flicker/softness.
+
+### WC08 — Compact display corridor, rise slowly
+
+Target displacement (m): [0.0, -0.043749999999999956, 0.14999999999999997]; target yaw 0.0°. Inference 306.818s, peak 4.940GiB.
+
+| Exact guide frame 33 | Actual generated frame 33 |
+|--|--|
+| ![guide 33](short10/WC08/guide_input_033.png) | ![generated 33](short10/WC08/new_generated_033.png) |
+| **Exact guide frame 36** | **Actual generated frame 36** |
+| ![guide 36](short10/WC08/guide_input_036.png) | ![generated 36](short10/WC08/new_generated_036.png) |
+
+All four actual tail PNGs: [33](short10/WC08/new_generated_033.png), [34](short10/WC08/new_generated_034.png), [35](short10/WC08/new_generated_035.png), [36](short10/WC08/new_generated_036.png). [Original source MP4](short10/WC08/WC08_conditioning.mp4) · [full original 37-frame model preview](short10/WC08/output.mp4) · [four-frame generated-only preview](short10/WC08/generated_tail_4_frames_preview.mp4) · [exact metadata/pose hashes and metrics](short10/WC08/result.json).
+
+Guide-vs-output MAE frames 33–36 (8-bit RGB) 3.02, 2.98, 3.00, 3.12; temporal 33→36 MAE generated 6.27, guide 5.84.
+- Teal guide centroid motion (-4.2, +4.8) px; generated (-3.8, +5.2) px.
+- Ochre guide centroid motion (+5.0, +3.0) px; generated (+5.1, +3.5) px.
+
+Visual observation: Compact mint corridor with partly cropped close teal block and strong right ochre block. Rise + forward causes scene points to move downward with outward parallax, consistent guide versus generated: teal (−4.20,+4.80)px guide vs (−3.83,+5.16)px output; ochre (+5.00,+3.00)px guide vs (+5.13,+3.54)px output. Original partially off-screen geometry and room bounds maintained. Slight tile and edge softness; no unrelated subject.
+
+### WC09 — Symmetric installation, lower slightly
+
+Target displacement (m): [0.0, 0.03750000000000009, 0.14999999999999997]; target yaw 0.0°. Inference 306.307s, peak 4.941GiB.
+
+| Exact guide frame 33 | Actual generated frame 33 |
+|--|--|
+| ![guide 33](short10/WC09/guide_input_033.png) | ![generated 33](short10/WC09/new_generated_033.png) |
+| **Exact guide frame 36** | **Actual generated frame 36** |
+| ![guide 36](short10/WC09/guide_input_036.png) | ![generated 36](short10/WC09/new_generated_036.png) |
+
+All four actual tail PNGs: [33](short10/WC09/new_generated_033.png), [34](short10/WC09/new_generated_034.png), [35](short10/WC09/new_generated_035.png), [36](short10/WC09/new_generated_036.png). [Original source MP4](short10/WC09/WC09_conditioning.mp4) · [full original 37-frame model preview](short10/WC09/output.mp4) · [four-frame generated-only preview](short10/WC09/generated_tail_4_frames_preview.mp4) · [exact metadata/pose hashes and metrics](short10/WC09/result.json).
+
+Guide-vs-output MAE frames 33–36 (8-bit RGB) 3.28, 3.05, 3.11, 3.26; temporal 33→36 MAE generated 4.41, guide 3.93.
+- Teal guide centroid motion (-9.2, +1.0) px; generated (-3.1, -0.2) px.
+- Ochre guide centroid motion (+3.0, -1.0) px; generated (+3.3, -1.1) px.
+
+Visual observation: Purple symmetric gallery, subtle lowering + forward target. Ochre tracks guide closely (+3.04,−0.99)px versus generated (+3.28,−1.12), showing expected outward parallax and slight upward movement in image. Teal aggregate centroid guide (−9.15,+1.02), generated (−3.10,−0.21); threshold mixes wall/column colors and the tiny vertical displacement is not robustly resolved for teal. Visible teal sculpture tracks the small leftward shift, room geometry/color preserved, floors softened. This is weaker evidence for the tiny vertical control than WC08, not exact pose recovery.
+
+### WC10 — Offset sculpture passage, forward and return
+
+Target displacement (m): [0.0, 0.0, 0.21249999999999997]; target yaw 1.875°. Inference 306.961s, peak 4.940GiB.
+
+| Exact guide frame 33 | Actual generated frame 33 |
+|--|--|
+| ![guide 33](short10/WC10/guide_input_033.png) | ![generated 33](short10/WC10/new_generated_033.png) |
+| **Exact guide frame 36** | **Actual generated frame 36** |
+| ![guide 36](short10/WC10/guide_input_036.png) | ![generated 36](short10/WC10/new_generated_036.png) |
+
+All four actual tail PNGs: [33](short10/WC10/new_generated_033.png), [34](short10/WC10/new_generated_034.png), [35](short10/WC10/new_generated_035.png), [36](short10/WC10/new_generated_036.png). [Original source MP4](short10/WC10/WC10_conditioning.mp4) · [full original 37-frame model preview](short10/WC10/output.mp4) · [four-frame generated-only preview](short10/WC10/generated_tail_4_frames_preview.mp4) · [exact metadata/pose hashes and metrics](short10/WC10/result.json).
+
+Guide-vs-output MAE frames 33–36 (8-bit RGB) 3.18, 3.04, 2.89, 2.94; temporal 33→36 MAE generated 7.74, guide 7.25.
+- Teal guide centroid motion (-12.7, +2.1) px; generated (-14.9, +0.7) px.
+- Ochre guide centroid motion (-4.9, +0.3) px; generated (-4.6, +0.5) px.
+
+Visual observation: Pale green-gray hall with narrow teal and broad ochre sculptures. Forward with rightward yaw produces leftward movement, matching the exact guide: teal guide −12.70px vs generated −14.86px; ochre −4.86px vs generated −4.56px. At frame 36, both sculptures, columns, perspective and room palette remain strongly aligned; tiles and edges are softened but coherent. The return segment is after the four-frame horizon and was NOT tested; this is evidence only for initial forward/right-yaw control.
+
 ## Caveats
 Full 50-AR native H100 quality/long horizon remains untested. The four-frame output preview is only ~0.13s at 30fps; the 65-frame original guide contains those target poses. Original source imagery was authored from analytic neutral geometry and not extracted from WorldCam's upstream assets. Actual output frames undergo visual review before publication.
+
+## Final aggregate and reproducibility record
+
+All ten exact distinct scenes completed and were independently visually reviewed. Across the 40 actual generated tail frames, mean guide-vs-output RGB MAE was **3.096/255** (individual frame range 2.470–3.649; mean per-case range 2.589–3.561). Mean generated frame 33→36 temporal MAE was 7.945/255 versus guide 7.411/255. Both approximate color-centroid horizontal motion signs agreed in all ten cases (20/20 measurable sign comparisons, mean absolute displacement error 1.470 pixels). This supports the expected broad horizontal short-motion directions, not exact physical pose recovery; wall colors can confound centroid thresholds. WC09 lowering remained weaker/subtle, and WC10's later return was not tested. All scenes retained recognizable guide geometry and colors, with slight edge and floor texture drift.
+
+Total measured scenario inference 3,061.362 s; mean 306.136 s/case, peak allocated CUDA 4.942 GiB. Shared CPU UMT5 preparation/encoding 264.091 s, host peak RSS 13,029,308 KiB. All four pinned official weights were used; exact original UMT5 tensors were loaded via strict mmap/meta assignment. All thirty video streams (10 source, 10 original full output, 10 generated-only previews) were verified silent. All 40 generated tail PNGs and all 10 full output MP4s are individually unique, with hashes recorded in each case.
+
+- [Final executed notebook (includes runtime evidence)](short10/WorldCam_Short10_COMPLETE_Executed.ipynb), SHA256 `52525c90c5b2d7c09ccdfe8217c723f5d4527861307b688d468cfc48898ef44a`
+- [Final actual progress record](short10/progress.json)
+- [Independent visual review notes](short10/short10_visual_notes.json)
+- Separate preserved complete original evidence ZIP SHA256 `dce55f38628b88d9fda98894e10ba5978ffcdd98b574c90c2f6e0885e5153078`.
+- Exact fixture ZIP SHA256 `d988cc8beb494a7b656d15ac5a0b91b10b148d9ea19d4df156ae85704d52b343`.
+
+The free T4 session was stopped and accelerator turned off **after** the final notebook and original evidence were durably preserved.
