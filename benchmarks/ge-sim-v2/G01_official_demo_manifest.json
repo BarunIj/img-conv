@@ -1,0 +1,56 @@
+{
+  "source_revision": "508c60f1a737a54ad2aaa974e63489c7f0c1b1a2",
+  "cases": [
+    {
+      "episode": "demo_000",
+      "task": "Pick up the kettle on the table with right arm and pour the water into the cup.",
+      "recorded_actions": 456,
+      "files": {
+        "actions_0.npy": "f84b98700b9120ecff182d1841e364a63a80913bc82b5dda6e878695219fb524",
+        "cur_head.png": "3419824c3b8d61630da5c19610febd58e2b7bca811bd093271be92caef9a2997",
+        "cur_left.png": "8a1f5ae04b2a083182c53955e36e682452426fe55ede7a1908c70cc60944569a",
+        "cur_right.png": "665e2ca048520d1d29c8987bb41032583902652b0f1a80ea914495577e9118a5",
+        "eef_poses_0.npy": "e48091d70003796c0bd55dcd3088a5f207dfca3aa2a727a6997cd84777899686",
+        "extrinsic_alignstate_0.npy": "3c854b9d147ece27ce7eecf3a27929304da920983e61f5f1493bc3c0e515bc1e",
+        "intrinsic.npy": "f9a123c3ef23c081f1da5b1f4ad89f6ff4f849174e1bc095dcff9ebb102789c6",
+        "state_eef_poses_0.npy": "acffb06f4a9ab40f634f458f94f88e7d20e3a0c2d7f49c74e01068c85ad115fd",
+        "state_joints_0.npy": "86a72e7ee1eb35022ebbdfcf9b8b81b773b81d80795693c6f2200c7b4d012b93",
+        "task.txt": "337af9711d1ecde984539c7a3cb4827f10e6f880e3bc04a837555fe69f2d1e29"
+      }
+    },
+    {
+      "episode": "demo_001",
+      "task": "Pick up the facial cleanser on the table. Place the held facial cleanser into the gray square plastic basket on the table.",
+      "recorded_actions": 299,
+      "files": {
+        "actions_0.npy": "2d52cf9c954192f4f45bfea01442bbc2490f8b09445a1e4c8b2f714dcbfd2525",
+        "cur_head.png": "3fdadb354e3eaeff3b7016169450e60dc0279b1786d936189657eb5286b4b5ed",
+        "cur_left.png": "4e8a8083007e1bbf42019db67e3fd89579ea309663fc0913d08fe1bfd473d1d8",
+        "cur_right.png": "b8f354cf70fe2390d2a5b3ab99a702991d4441e08eda6b5e1d83bf9990e10fbb",
+        "eef_poses_0.npy": "e74f1635fb665dec7a73fb62c69bd3b22866ac78e52a0a955867c99579646631",
+        "extrinsic_alignstate_0.npy": "85d2d2aa856476cc234d4e5782984a0bb4685d13ff72d15c0a74d28e4ebb8013",
+        "intrinsic.npy": "f9a123c3ef23c081f1da5b1f4ad89f6ff4f849174e1bc095dcff9ebb102789c6",
+        "state_eef_poses_0.npy": "d53bbfc912c4f52ab7534c574d4711c4e67ebbc04920701d8cb8c8023fb69061",
+        "state_joints_0.npy": "12af03a7a15ade241374f93b697757186e6e77ec3e4cd135b4c2478c1a24e667",
+        "task.txt": "d2ffcccaec5bc3baccbd2acd9146032348ccde5f49297f4b131f32f0a468af13"
+      }
+    },
+    {
+      "episode": "demo_002",
+      "task": "Left arm picks up the towel and wipe the stains on the mirror surface clean.",
+      "recorded_actions": 625,
+      "files": {
+        "actions_0.npy": "4cac367e3fba5111d9e66853d26129476482bc8b141d9822ec614951f9becb98",
+        "cur_head.png": "4984caee80ca3589b04d59f7141a9a36ef37fbe98377e363f6dba44a9dc76b0b",
+        "cur_left.png": "ec98b9e54bc904f300c95ce14988e3c62e3758770398a7f90d0a283e6d87bbb6",
+        "cur_right.png": "26c26087b95ef8f18204770e8edf950398deb1b5e155e3e40a74eb8aec75fb73",
+        "eef_poses_0.npy": "c9d40fc8ca2200a348c015b6a2038504457291d6ff01fba7aeb15f180988b690",
+        "extrinsic_alignstate_0.npy": "2fb28af829f72e67cf0b5569acb2a10fc3a33099136c7ef4f0b376bc6d8f0789",
+        "intrinsic.npy": "f9a123c3ef23c081f1da5b1f4ad89f6ff4f849174e1bc095dcff9ebb102789c6",
+        "state_eef_poses_0.npy": "30f8ff780f0a2646d66da6469116e75d429e1397e802e44d0b09da20bcb38955",
+        "state_joints_0.npy": "ec881e29e3cb291af987d7d8363c4df59bcc4798c12005ee0481171afec0b26c",
+        "task.txt": "56f84d1f3d76d97de2ecda813df7af27bdd8e938c5b92f5433b0788d0c26058f"
+      }
+    }
+  ]
+}

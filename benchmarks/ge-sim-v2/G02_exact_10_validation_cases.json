@@ -1,0 +1,783 @@
+{
+  "dataset_repo": "WorldOracle/worldoracle-validation",
+  "dataset_revision": "f1eb3cb313b6631c57b74dee22688b5380a4acea",
+  "dataset_license": "CC BY-NC-SA 4.0",
+  "source_manifest_sha256": "5c4ca655565822a5924b81c7fd8933769ac1f6b1b126ebd67364d20f6836b73c",
+  "input_checksums_sha256": "9e64e5efc8c655f69780c6c3f5fd80417266729babdb837e0f0c544352789881",
+  "model_repo": "agibot-world/Genie-Envisioner-Sim-v2.0",
+  "model_revision": "65bce46a20966507be85e4d33359e5cc3c7d7751",
+  "source_revision": "508c60f1a737a54ad2aaa974e63489c7f0c1b1a2",
+  "selection": "first sorted official human-operated validation episode IDs; 3 towel, 3 fruit, 2 water, 2 drawers; official exact recorded action/state/calibration and first RGB only",
+  "cases": [
+    {
+      "id": "G02-01",
+      "task": "hangtowel",
+      "episode": "ep000018",
+      "relative_path": "hangtowel/ep000018",
+      "input_files": [
+        {
+          "path": "hangtowel/ep000018/calibration.json",
+          "remote_path": "inputs/agibot/hangtowel/ep000018/calibration.json",
+          "sha256": "449b7341c3154aeff9d6d0e9f513b3a41c15b231402c0f42d3da7ff721ccc3a8",
+          "bytes": 3770
+        },
+        {
+          "path": "hangtowel/ep000018/metadata.json",
+          "remote_path": "inputs/agibot/hangtowel/ep000018/metadata.json",
+          "sha256": "dc915a131bf4d6032dae38473307653fd2ca9abe01ce4ebd47942d0adec23337",
+          "bytes": 490
+        },
+        {
+          "path": "hangtowel/ep000018/observations/hand_left.png",
+          "remote_path": "inputs/agibot/hangtowel/ep000018/observations/hand_left.png",
+          "sha256": "407c72cd899f3364610160bceb2fd2bea39bd16192b9b5421563d98b1ca10352",
+          "bytes": 412271
+        },
+        {
+          "path": "hangtowel/ep000018/observations/hand_right.png",
+          "remote_path": "inputs/agibot/hangtowel/ep000018/observations/hand_right.png",
+          "sha256": "ba965852724f19bc7e52622136d95b99ea6647ff7e749366b5d35e584326a610",
+          "bytes": 357181
+        },
+        {
+          "path": "hangtowel/ep000018/observations/top_head.png",
+          "remote_path": "inputs/agibot/hangtowel/ep000018/observations/top_head.png",
+          "sha256": "5bce776672cdef17979a311afddb6a68bb791a51a2279a06245f77fed9e3e2d2",
+          "bytes": 253093
+        },
+        {
+          "path": "hangtowel/ep000018/trajectory.parquet",
+          "remote_path": "inputs/agibot/hangtowel/ep000018/trajectory.parquet",
+          "sha256": "cbe1c7c4b434170908e05a1371a8db021db4c57ea3b48e5bdd1ce1542df2cb81",
+          "bytes": 2229585
+        },
+        {
+          "path": "hangtowel/schema.json",
+          "remote_path": "inputs/agibot/hangtowel/schema.json",
+          "sha256": "bc1324bed0254ea74c1176070441715110efab807264bb352878ec66a454d93a",
+          "bytes": 20384
+        },
+        {
+          "path": "hangtowel/task.json",
+          "remote_path": "inputs/agibot/hangtowel/task.json",
+          "sha256": "75c9482b2b78da24b65e24e70bf8cf9b8033aad1d02ac8e8a3c0c2403f738167",
+          "bytes": 20645
+        },
+        {
+          "path": "schema.json",
+          "remote_path": "inputs/agibot/schema.json",
+          "sha256": "78d55a1cbe17601b8adb48bb876de655f938045dae8958961bee833d7092161c",
+          "bytes": 248
+        }
+      ],
+      "ground_truth": {
+        "remote_path": "data/agibot/hangtowel/ep000018.tar",
+        "sha256": "df1b56d4c0e830ae9a5869861f3d69eb0f3967b317f4cfa3bf4b4197a3a454c0",
+        "bytes": 963778560,
+        "downloaded": false,
+        "scope": "Optional held separate; never model input"
+      },
+      "recorded_frames": 3526,
+      "fps": 30.0,
+      "duration_seconds": 117.53333333333333,
+      "inference_steps": 20,
+      "chunk_size": 25,
+      "n_previous": 4,
+      "seed": 42,
+      "status": "verified_input_not_inferred"
+    },
+    {
+      "id": "G02-02",
+      "task": "hangtowel",
+      "episode": "ep000019",
+      "relative_path": "hangtowel/ep000019",
+      "input_files": [
+        {
+          "path": "hangtowel/ep000019/calibration.json",
+          "remote_path": "inputs/agibot/hangtowel/ep000019/calibration.json",
+          "sha256": "449b7341c3154aeff9d6d0e9f513b3a41c15b231402c0f42d3da7ff721ccc3a8",
+          "bytes": 3770
+        },
+        {
+          "path": "hangtowel/ep000019/metadata.json",
+          "remote_path": "inputs/agibot/hangtowel/ep000019/metadata.json",
+          "sha256": "dc01199209959da9c91c4fd88fadbe72e87f7ab4c1e44b35dac2a18deeeb65d5",
+          "bytes": 490
+        },
+        {
+          "path": "hangtowel/ep000019/observations/hand_left.png",
+          "remote_path": "inputs/agibot/hangtowel/ep000019/observations/hand_left.png",
+          "sha256": "46e9be2165e59b5f8396a030dfd5fbee9ef70205080595dbc09128c84810c2c6",
+          "bytes": 341167
+        },
+        {
+          "path": "hangtowel/ep000019/observations/hand_right.png",
+          "remote_path": "inputs/agibot/hangtowel/ep000019/observations/hand_right.png",
+          "sha256": "2acad7aba1f936c10ef824492ac655a9e0bc876317de7445acda031e916e20fd",
+          "bytes": 384794
+        },
+        {
+          "path": "hangtowel/ep000019/observations/top_head.png",
+          "remote_path": "inputs/agibot/hangtowel/ep000019/observations/top_head.png",
+          "sha256": "4deb00b2562e036f812191ac915d0a303cf5a541a04b98576b3d77d42948f425",
+          "bytes": 241159
+        },
+        {
+          "path": "hangtowel/ep000019/trajectory.parquet",
+          "remote_path": "inputs/agibot/hangtowel/ep000019/trajectory.parquet",
+          "sha256": "fc3d4001d0fa1db16f5a75d906e9455ed8b8e161b2ee93b0fced1bd94bba5b71",
+          "bytes": 2213561
+        },
+        {
+          "path": "hangtowel/schema.json",
+          "remote_path": "inputs/agibot/hangtowel/schema.json",
+          "sha256": "bc1324bed0254ea74c1176070441715110efab807264bb352878ec66a454d93a",
+          "bytes": 20384
+        },
+        {
+          "path": "hangtowel/task.json",
+          "remote_path": "inputs/agibot/hangtowel/task.json",
+          "sha256": "75c9482b2b78da24b65e24e70bf8cf9b8033aad1d02ac8e8a3c0c2403f738167",
+          "bytes": 20645
+        },
+        {
+          "path": "schema.json",
+          "remote_path": "inputs/agibot/schema.json",
+          "sha256": "78d55a1cbe17601b8adb48bb876de655f938045dae8958961bee833d7092161c",
+          "bytes": 248
+        }
+      ],
+      "ground_truth": {
+        "remote_path": "data/agibot/hangtowel/ep000019.tar",
+        "sha256": "51e4bdc9feee025ff4df27e077955010b04ea72a7af0b6e20ab7369f0ed2facd",
+        "bytes": 940625920,
+        "downloaded": false,
+        "scope": "Optional held separate; never model input"
+      },
+      "recorded_frames": 3519,
+      "fps": 30.0,
+      "duration_seconds": 117.3,
+      "inference_steps": 20,
+      "chunk_size": 25,
+      "n_previous": 4,
+      "seed": 42,
+      "status": "verified_input_not_inferred"
+    },
+    {
+      "id": "G02-03",
+      "task": "hangtowel",
+      "episode": "ep000020",
+      "relative_path": "hangtowel/ep000020",
+      "input_files": [
+        {
+          "path": "hangtowel/ep000020/calibration.json",
+          "remote_path": "inputs/agibot/hangtowel/ep000020/calibration.json",
+          "sha256": "449b7341c3154aeff9d6d0e9f513b3a41c15b231402c0f42d3da7ff721ccc3a8",
+          "bytes": 3770
+        },
+        {
+          "path": "hangtowel/ep000020/metadata.json",
+          "remote_path": "inputs/agibot/hangtowel/ep000020/metadata.json",
+          "sha256": "3dc394243c17ff5896973f50b70f1226c5feedc73579d65fbe92d600802ca311",
+          "bytes": 490
+        },
+        {
+          "path": "hangtowel/ep000020/observations/hand_left.png",
+          "remote_path": "inputs/agibot/hangtowel/ep000020/observations/hand_left.png",
+          "sha256": "269d8f2af66c31e2b557f0593dc060ac3f09b68d6fa401c48e56a55ea0a4be7f",
+          "bytes": 407761
+        },
+        {
+          "path": "hangtowel/ep000020/observations/hand_right.png",
+          "remote_path": "inputs/agibot/hangtowel/ep000020/observations/hand_right.png",
+          "sha256": "2ff34c836f408bc9bdfd9f02d765e92a50505c2f29ae22e17e17a6fc44e2a59a",
+          "bytes": 325155
+        },
+        {
+          "path": "hangtowel/ep000020/observations/top_head.png",
+          "remote_path": "inputs/agibot/hangtowel/ep000020/observations/top_head.png",
+          "sha256": "0a7fb673a720856d63f87742d39878fcbb3df16e5300b3cec095c95ef0f7d82d",
+          "bytes": 227525
+        },
+        {
+          "path": "hangtowel/ep000020/trajectory.parquet",
+          "remote_path": "inputs/agibot/hangtowel/ep000020/trajectory.parquet",
+          "sha256": "d52845a71263bf3cba1c137b5be6e3380c2517e2ca962718e34df9ef554d3dfb",
+          "bytes": 2280454
+        },
+        {
+          "path": "hangtowel/schema.json",
+          "remote_path": "inputs/agibot/hangtowel/schema.json",
+          "sha256": "bc1324bed0254ea74c1176070441715110efab807264bb352878ec66a454d93a",
+          "bytes": 20384
+        },
+        {
+          "path": "hangtowel/task.json",
+          "remote_path": "inputs/agibot/hangtowel/task.json",
+          "sha256": "75c9482b2b78da24b65e24e70bf8cf9b8033aad1d02ac8e8a3c0c2403f738167",
+          "bytes": 20645
+        },
+        {
+          "path": "schema.json",
+          "remote_path": "inputs/agibot/schema.json",
+          "sha256": "78d55a1cbe17601b8adb48bb876de655f938045dae8958961bee833d7092161c",
+          "bytes": 248
+        }
+      ],
+      "ground_truth": {
+        "remote_path": "data/agibot/hangtowel/ep000020.tar",
+        "sha256": "6b0e875586cb5815541c171f6b080de976b04f8a1c2b96ebf5abba9f24c76646",
+        "bytes": 1006960640,
+        "downloaded": false,
+        "scope": "Optional held separate; never model input"
+      },
+      "recorded_frames": 3711,
+      "fps": 30.0,
+      "duration_seconds": 123.7,
+      "inference_steps": 20,
+      "chunk_size": 25,
+      "n_previous": 4,
+      "seed": 42,
+      "status": "verified_input_not_inferred"
+    },
+    {
+      "id": "G02-04",
+      "task": "pickfruit",
+      "episode": "ep000014",
+      "relative_path": "pickfruit/ep000014",
+      "input_files": [
+        {
+          "path": "pickfruit/ep000014/calibration.json",
+          "remote_path": "inputs/agibot/pickfruit/ep000014/calibration.json",
+          "sha256": "449b7341c3154aeff9d6d0e9f513b3a41c15b231402c0f42d3da7ff721ccc3a8",
+          "bytes": 3770
+        },
+        {
+          "path": "pickfruit/ep000014/metadata.json",
+          "remote_path": "inputs/agibot/pickfruit/ep000014/metadata.json",
+          "sha256": "25067a8bdd016bf5ddfd27052fc55e4a3faf3c0edfcba56ab857c2f37fa9ebbb",
+          "bytes": 490
+        },
+        {
+          "path": "pickfruit/ep000014/observations/hand_left.png",
+          "remote_path": "inputs/agibot/pickfruit/ep000014/observations/hand_left.png",
+          "sha256": "06a5f77b16021e924ba080b8b5546ea8948e005f38c9f015c7590eaab689086f",
+          "bytes": 363370
+        },
+        {
+          "path": "pickfruit/ep000014/observations/hand_right.png",
+          "remote_path": "inputs/agibot/pickfruit/ep000014/observations/hand_right.png",
+          "sha256": "dba4f99c56b852f8f24e59612c8bd244c67979ef9e1ed9794f9e7ab0ccc68329",
+          "bytes": 331260
+        },
+        {
+          "path": "pickfruit/ep000014/observations/top_head.png",
+          "remote_path": "inputs/agibot/pickfruit/ep000014/observations/top_head.png",
+          "sha256": "b66a0773987964c68cf1c54e777dd361bd2bc86f05d527ab661c27fb9022df11",
+          "bytes": 235951
+        },
+        {
+          "path": "pickfruit/ep000014/trajectory.parquet",
+          "remote_path": "inputs/agibot/pickfruit/ep000014/trajectory.parquet",
+          "sha256": "55a7034227cba52f09a265f1fb6f444faebe5c8a40fa4c7404979cd5be65abf4",
+          "bytes": 2126546
+        },
+        {
+          "path": "pickfruit/schema.json",
+          "remote_path": "inputs/agibot/pickfruit/schema.json",
+          "sha256": "bc1324bed0254ea74c1176070441715110efab807264bb352878ec66a454d93a",
+          "bytes": 20384
+        },
+        {
+          "path": "pickfruit/task.json",
+          "remote_path": "inputs/agibot/pickfruit/task.json",
+          "sha256": "de3afdb9065ff6eeb7882d01202b862f031c653aa6c056989db89104ebd16ef5",
+          "bytes": 20645
+        },
+        {
+          "path": "schema.json",
+          "remote_path": "inputs/agibot/schema.json",
+          "sha256": "78d55a1cbe17601b8adb48bb876de655f938045dae8958961bee833d7092161c",
+          "bytes": 248
+        }
+      ],
+      "ground_truth": {
+        "remote_path": "data/agibot/pickfruit/ep000014.tar",
+        "sha256": "d819393532a6394917e068c017544fd5c31c7aa91d776572a8854fbb665e513f",
+        "bytes": 981524480,
+        "downloaded": false,
+        "scope": "Optional held separate; never model input"
+      },
+      "recorded_frames": 3546,
+      "fps": 30.0,
+      "duration_seconds": 118.2,
+      "inference_steps": 20,
+      "chunk_size": 25,
+      "n_previous": 4,
+      "seed": 42,
+      "status": "verified_input_not_inferred"
+    },
+    {
+      "id": "G02-05",
+      "task": "pickfruit",
+      "episode": "ep000028",
+      "relative_path": "pickfruit/ep000028",
+      "input_files": [
+        {
+          "path": "pickfruit/ep000028/calibration.json",
+          "remote_path": "inputs/agibot/pickfruit/ep000028/calibration.json",
+          "sha256": "449b7341c3154aeff9d6d0e9f513b3a41c15b231402c0f42d3da7ff721ccc3a8",
+          "bytes": 3770
+        },
+        {
+          "path": "pickfruit/ep000028/metadata.json",
+          "remote_path": "inputs/agibot/pickfruit/ep000028/metadata.json",
+          "sha256": "c77a5de349cb7982ff81fb92ece8aa5288b8c3e1708dc6abe98144d7850c3bc5",
+          "bytes": 490
+        },
+        {
+          "path": "pickfruit/ep000028/observations/hand_left.png",
+          "remote_path": "inputs/agibot/pickfruit/ep000028/observations/hand_left.png",
+          "sha256": "020d91e61e7611738d2cecb8a9183a47ea378eec21ee1fd3db8c5777be6994e5",
+          "bytes": 369118
+        },
+        {
+          "path": "pickfruit/ep000028/observations/hand_right.png",
+          "remote_path": "inputs/agibot/pickfruit/ep000028/observations/hand_right.png",
+          "sha256": "669656eaa8d8b9b29fb87669f3222a262fc610dbd20bc1452dff2cbb8bc1fba1",
+          "bytes": 321364
+        },
+        {
+          "path": "pickfruit/ep000028/observations/top_head.png",
+          "remote_path": "inputs/agibot/pickfruit/ep000028/observations/top_head.png",
+          "sha256": "fe6bf8cf76209977d46eddc7581568feb5384852f54205049c39168b8f80d8b9",
+          "bytes": 232713
+        },
+        {
+          "path": "pickfruit/ep000028/trajectory.parquet",
+          "remote_path": "inputs/agibot/pickfruit/ep000028/trajectory.parquet",
+          "sha256": "aaa30029dfdb19840de264f4539641dcf43ed2ab91afb0cc64ee8e99be909be1",
+          "bytes": 2183579
+        },
+        {
+          "path": "pickfruit/schema.json",
+          "remote_path": "inputs/agibot/pickfruit/schema.json",
+          "sha256": "bc1324bed0254ea74c1176070441715110efab807264bb352878ec66a454d93a",
+          "bytes": 20384
+        },
+        {
+          "path": "pickfruit/task.json",
+          "remote_path": "inputs/agibot/pickfruit/task.json",
+          "sha256": "de3afdb9065ff6eeb7882d01202b862f031c653aa6c056989db89104ebd16ef5",
+          "bytes": 20645
+        },
+        {
+          "path": "schema.json",
+          "remote_path": "inputs/agibot/schema.json",
+          "sha256": "78d55a1cbe17601b8adb48bb876de655f938045dae8958961bee833d7092161c",
+          "bytes": 248
+        }
+      ],
+      "ground_truth": {
+        "remote_path": "data/agibot/pickfruit/ep000028.tar",
+        "sha256": "9087c7ec2eb96d5a5c52a44d16da912854bb9933e5c0113c99bf6754b5d8ac24",
+        "bytes": 966717440,
+        "downloaded": false,
+        "scope": "Optional held separate; never model input"
+      },
+      "recorded_frames": 3529,
+      "fps": 30.0,
+      "duration_seconds": 117.63333333333334,
+      "inference_steps": 20,
+      "chunk_size": 25,
+      "n_previous": 4,
+      "seed": 42,
+      "status": "verified_input_not_inferred"
+    },
+    {
+      "id": "G02-06",
+      "task": "pickfruit",
+      "episode": "ep000040",
+      "relative_path": "pickfruit/ep000040",
+      "input_files": [
+        {
+          "path": "pickfruit/ep000040/calibration.json",
+          "remote_path": "inputs/agibot/pickfruit/ep000040/calibration.json",
+          "sha256": "449b7341c3154aeff9d6d0e9f513b3a41c15b231402c0f42d3da7ff721ccc3a8",
+          "bytes": 3770
+        },
+        {
+          "path": "pickfruit/ep000040/metadata.json",
+          "remote_path": "inputs/agibot/pickfruit/ep000040/metadata.json",
+          "sha256": "35f361d92f746bb86add437efb10fc32bbcc61f8e3a65a65be413ee2a11af231",
+          "bytes": 490
+        },
+        {
+          "path": "pickfruit/ep000040/observations/hand_left.png",
+          "remote_path": "inputs/agibot/pickfruit/ep000040/observations/hand_left.png",
+          "sha256": "76067e5a474d70250d9a89edde3a79f616e2e58a76752341bb466b821c72b703",
+          "bytes": 392263
+        },
+        {
+          "path": "pickfruit/ep000040/observations/hand_right.png",
+          "remote_path": "inputs/agibot/pickfruit/ep000040/observations/hand_right.png",
+          "sha256": "86cede26e8c5ce1f7c9b6e39853718b854ba29d140042e28d2bbb1c272c64925",
+          "bytes": 350007
+        },
+        {
+          "path": "pickfruit/ep000040/observations/top_head.png",
+          "remote_path": "inputs/agibot/pickfruit/ep000040/observations/top_head.png",
+          "sha256": "48809c945187bb948f47a6bcbea201cd77c52a3debff9858bccfbb5682ed08e1",
+          "bytes": 291301
+        },
+        {
+          "path": "pickfruit/ep000040/trajectory.parquet",
+          "remote_path": "inputs/agibot/pickfruit/ep000040/trajectory.parquet",
+          "sha256": "55434c1336bbcfc5f1ee2bb20e6dd3010f40a101fc54ed1756662e301206136b",
+          "bytes": 2187949
+        },
+        {
+          "path": "pickfruit/schema.json",
+          "remote_path": "inputs/agibot/pickfruit/schema.json",
+          "sha256": "bc1324bed0254ea74c1176070441715110efab807264bb352878ec66a454d93a",
+          "bytes": 20384
+        },
+        {
+          "path": "pickfruit/task.json",
+          "remote_path": "inputs/agibot/pickfruit/task.json",
+          "sha256": "de3afdb9065ff6eeb7882d01202b862f031c653aa6c056989db89104ebd16ef5",
+          "bytes": 20645
+        },
+        {
+          "path": "schema.json",
+          "remote_path": "inputs/agibot/schema.json",
+          "sha256": "78d55a1cbe17601b8adb48bb876de655f938045dae8958961bee833d7092161c",
+          "bytes": 248
+        }
+      ],
+      "ground_truth": {
+        "remote_path": "data/agibot/pickfruit/ep000040.tar",
+        "sha256": "0cd2821e3ab5dac87c7cc50cf6967bfedca5680a095517077caad335436619b3",
+        "bytes": 1030215680,
+        "downloaded": false,
+        "scope": "Optional held separate; never model input"
+      },
+      "recorded_frames": 3577,
+      "fps": 30.0,
+      "duration_seconds": 119.23333333333333,
+      "inference_steps": 20,
+      "chunk_size": 25,
+      "n_previous": 4,
+      "seed": 42,
+      "status": "verified_input_not_inferred"
+    },
+    {
+      "id": "G02-07",
+      "task": "pourwater",
+      "episode": "ep000005",
+      "relative_path": "pourwater/ep000005",
+      "input_files": [
+        {
+          "path": "pourwater/ep000005/calibration.json",
+          "remote_path": "inputs/agibot/pourwater/ep000005/calibration.json",
+          "sha256": "97bb29bbc0e87e873e9a4b275ac391a1ac5842aa1ff4270a82e638704062a36b",
+          "bytes": 3778
+        },
+        {
+          "path": "pourwater/ep000005/metadata.json",
+          "remote_path": "inputs/agibot/pourwater/ep000005/metadata.json",
+          "sha256": "25e5e5f8c7beee683b454d985007cf5cd20d5e7aab18793eb734693580eea606",
+          "bytes": 489
+        },
+        {
+          "path": "pourwater/ep000005/observations/hand_left.png",
+          "remote_path": "inputs/agibot/pourwater/ep000005/observations/hand_left.png",
+          "sha256": "f583470e2a39ea606a175740447340911d156f39f52d954ab3c80c250094e3cb",
+          "bytes": 291257
+        },
+        {
+          "path": "pourwater/ep000005/observations/hand_right.png",
+          "remote_path": "inputs/agibot/pourwater/ep000005/observations/hand_right.png",
+          "sha256": "4d0ef39aa1e9a44837a8e16d8ce2abe97d3a0b6c3f121b84b47704761a19d6a0",
+          "bytes": 274473
+        },
+        {
+          "path": "pourwater/ep000005/observations/top_head.png",
+          "remote_path": "inputs/agibot/pourwater/ep000005/observations/top_head.png",
+          "sha256": "b17d600b351408dd4bed8411d96b46e642fa23836671087cb1bc0bfb343c3b67",
+          "bytes": 223845
+        },
+        {
+          "path": "pourwater/ep000005/trajectory.parquet",
+          "remote_path": "inputs/agibot/pourwater/ep000005/trajectory.parquet",
+          "sha256": "d59c6187b16f4ec5bff192fe6aa4015045c045c4a1ea2f53dc2776dfa73bf479",
+          "bytes": 2118555
+        },
+        {
+          "path": "pourwater/schema.json",
+          "remote_path": "inputs/agibot/pourwater/schema.json",
+          "sha256": "bc1324bed0254ea74c1176070441715110efab807264bb352878ec66a454d93a",
+          "bytes": 20384
+        },
+        {
+          "path": "pourwater/task.json",
+          "remote_path": "inputs/agibot/pourwater/task.json",
+          "sha256": "6a05c5828f669991235bef363ca32e5131504e893c21baaafb2681f8187fe8ac",
+          "bytes": 20645
+        },
+        {
+          "path": "schema.json",
+          "remote_path": "inputs/agibot/schema.json",
+          "sha256": "78d55a1cbe17601b8adb48bb876de655f938045dae8958961bee833d7092161c",
+          "bytes": 248
+        }
+      ],
+      "ground_truth": {
+        "remote_path": "data/agibot/pourwater/ep000005.tar",
+        "sha256": "94c1e79d9f3990d41ba0c9800914749d8282ee745c748c35bda1dcefcac4b76c",
+        "bytes": 793702400,
+        "downloaded": false,
+        "scope": "Optional held separate; never model input"
+      },
+      "recorded_frames": 3569,
+      "fps": 30.0,
+      "duration_seconds": 118.96666666666667,
+      "inference_steps": 20,
+      "chunk_size": 25,
+      "n_previous": 4,
+      "seed": 42,
+      "status": "verified_input_not_inferred"
+    },
+    {
+      "id": "G02-08",
+      "task": "pourwater",
+      "episode": "ep000020",
+      "relative_path": "pourwater/ep000020",
+      "input_files": [
+        {
+          "path": "pourwater/ep000020/calibration.json",
+          "remote_path": "inputs/agibot/pourwater/ep000020/calibration.json",
+          "sha256": "97bb29bbc0e87e873e9a4b275ac391a1ac5842aa1ff4270a82e638704062a36b",
+          "bytes": 3778
+        },
+        {
+          "path": "pourwater/ep000020/metadata.json",
+          "remote_path": "inputs/agibot/pourwater/ep000020/metadata.json",
+          "sha256": "c35da2f41dbc195205b739d34b5b82aff6adc8806d93acbadb392018971d5c87",
+          "bytes": 490
+        },
+        {
+          "path": "pourwater/ep000020/observations/hand_left.png",
+          "remote_path": "inputs/agibot/pourwater/ep000020/observations/hand_left.png",
+          "sha256": "d07d6d00857cd3060ee2d477268066e38416a9f7c6900fac4170409f1248afca",
+          "bytes": 301976
+        },
+        {
+          "path": "pourwater/ep000020/observations/hand_right.png",
+          "remote_path": "inputs/agibot/pourwater/ep000020/observations/hand_right.png",
+          "sha256": "ae7061ad17fe7c0c0d2cdb7e45c43638e8fb6b6fbcd7150b59649f7d80f05378",
+          "bytes": 265155
+        },
+        {
+          "path": "pourwater/ep000020/observations/top_head.png",
+          "remote_path": "inputs/agibot/pourwater/ep000020/observations/top_head.png",
+          "sha256": "40782efa3ff9b9ca3764a4c5aeaf2c9556703b6dfea7b34d8a444bcf0fcdbbcd",
+          "bytes": 197143
+        },
+        {
+          "path": "pourwater/ep000020/trajectory.parquet",
+          "remote_path": "inputs/agibot/pourwater/ep000020/trajectory.parquet",
+          "sha256": "982404e1812880a46b1d9532ef6c6da87f790eeacd7ab283d13551ca7ed47be3",
+          "bytes": 2291650
+        },
+        {
+          "path": "pourwater/schema.json",
+          "remote_path": "inputs/agibot/pourwater/schema.json",
+          "sha256": "bc1324bed0254ea74c1176070441715110efab807264bb352878ec66a454d93a",
+          "bytes": 20384
+        },
+        {
+          "path": "pourwater/task.json",
+          "remote_path": "inputs/agibot/pourwater/task.json",
+          "sha256": "6a05c5828f669991235bef363ca32e5131504e893c21baaafb2681f8187fe8ac",
+          "bytes": 20645
+        },
+        {
+          "path": "schema.json",
+          "remote_path": "inputs/agibot/schema.json",
+          "sha256": "78d55a1cbe17601b8adb48bb876de655f938045dae8958961bee833d7092161c",
+          "bytes": 248
+        }
+      ],
+      "ground_truth": {
+        "remote_path": "data/agibot/pourwater/ep000020.tar",
+        "sha256": "df7b51895a973ba69aa9eb9b9c1f399cf7ebf72c997d254b32df957f11d13d87",
+        "bytes": 883374080,
+        "downloaded": false,
+        "scope": "Optional held separate; never model input"
+      },
+      "recorded_frames": 3826,
+      "fps": 30.0,
+      "duration_seconds": 127.53333333333333,
+      "inference_steps": 20,
+      "chunk_size": 25,
+      "n_previous": 4,
+      "seed": 42,
+      "status": "verified_input_not_inferred"
+    },
+    {
+      "id": "G02-09",
+      "task": "pulldrawer",
+      "episode": "ep000026",
+      "relative_path": "pulldrawer/ep000026",
+      "input_files": [
+        {
+          "path": "pulldrawer/ep000026/calibration.json",
+          "remote_path": "inputs/agibot/pulldrawer/ep000026/calibration.json",
+          "sha256": "449b7341c3154aeff9d6d0e9f513b3a41c15b231402c0f42d3da7ff721ccc3a8",
+          "bytes": 3770
+        },
+        {
+          "path": "pulldrawer/ep000026/metadata.json",
+          "remote_path": "inputs/agibot/pulldrawer/ep000026/metadata.json",
+          "sha256": "2f0043b08ceaa8c77457e620817a014b24093ab204fe3aa365d1acae571aed49",
+          "bytes": 491
+        },
+        {
+          "path": "pulldrawer/ep000026/observations/hand_left.png",
+          "remote_path": "inputs/agibot/pulldrawer/ep000026/observations/hand_left.png",
+          "sha256": "08228d84c40e17581976a3b9ae139277f7a00c5db944bbc8493475325d1b7889",
+          "bytes": 378937
+        },
+        {
+          "path": "pulldrawer/ep000026/observations/hand_right.png",
+          "remote_path": "inputs/agibot/pulldrawer/ep000026/observations/hand_right.png",
+          "sha256": "48fc982c2f8f3fd0b880200faa88914c7ee1004296374efc97d717317f988b08",
+          "bytes": 338305
+        },
+        {
+          "path": "pulldrawer/ep000026/observations/top_head.png",
+          "remote_path": "inputs/agibot/pulldrawer/ep000026/observations/top_head.png",
+          "sha256": "873eb664cd0e7980a252c59967f3e9eb4908bfa186ec2f04c9da29db7ee02a50",
+          "bytes": 201848
+        },
+        {
+          "path": "pulldrawer/ep000026/trajectory.parquet",
+          "remote_path": "inputs/agibot/pulldrawer/ep000026/trajectory.parquet",
+          "sha256": "387098a2a40991166ea6efde078e248a6eab250692fa39e9494cab6b8014fb9e",
+          "bytes": 2051100
+        },
+        {
+          "path": "pulldrawer/schema.json",
+          "remote_path": "inputs/agibot/pulldrawer/schema.json",
+          "sha256": "bc1324bed0254ea74c1176070441715110efab807264bb352878ec66a454d93a",
+          "bytes": 20384
+        },
+        {
+          "path": "pulldrawer/task.json",
+          "remote_path": "inputs/agibot/pulldrawer/task.json",
+          "sha256": "df111bf6c7323153b2276a004f1d758e483040e885e6d07619741c00544456d5",
+          "bytes": 20646
+        },
+        {
+          "path": "schema.json",
+          "remote_path": "inputs/agibot/schema.json",
+          "sha256": "78d55a1cbe17601b8adb48bb876de655f938045dae8958961bee833d7092161c",
+          "bytes": 248
+        }
+      ],
+      "ground_truth": {
+        "remote_path": "data/agibot/pulldrawer/ep000026.tar",
+        "sha256": "e3e96538d549eb8ee7e79ee96b63c89f59d5d0380c3c535974869c710ca3b24b",
+        "bytes": 936632320,
+        "downloaded": false,
+        "scope": "Optional held separate; never model input"
+      },
+      "recorded_frames": 3563,
+      "fps": 30.0,
+      "duration_seconds": 118.76666666666667,
+      "inference_steps": 20,
+      "chunk_size": 25,
+      "n_previous": 4,
+      "seed": 42,
+      "status": "verified_input_not_inferred"
+    },
+    {
+      "id": "G02-10",
+      "task": "pulldrawer",
+      "episode": "ep000032",
+      "relative_path": "pulldrawer/ep000032",
+      "input_files": [
+        {
+          "path": "pulldrawer/ep000032/calibration.json",
+          "remote_path": "inputs/agibot/pulldrawer/ep000032/calibration.json",
+          "sha256": "449b7341c3154aeff9d6d0e9f513b3a41c15b231402c0f42d3da7ff721ccc3a8",
+          "bytes": 3770
+        },
+        {
+          "path": "pulldrawer/ep000032/metadata.json",
+          "remote_path": "inputs/agibot/pulldrawer/ep000032/metadata.json",
+          "sha256": "5100a4a107cc1c9c5dc4ce95ee4f777e916ff40d22bb28c3d6f3c41a25c3a429",
+          "bytes": 491
+        },
+        {
+          "path": "pulldrawer/ep000032/observations/hand_left.png",
+          "remote_path": "inputs/agibot/pulldrawer/ep000032/observations/hand_left.png",
+          "sha256": "d30608447fcbdfa5b24e54fd9d87eb7dc26a30e02d64e0af969a7d318ca731b5",
+          "bytes": 350854
+        },
+        {
+          "path": "pulldrawer/ep000032/observations/hand_right.png",
+          "remote_path": "inputs/agibot/pulldrawer/ep000032/observations/hand_right.png",
+          "sha256": "94416c64cc61dd2a6b8dbac70a4d7c8f32967324dc1542ff06c13b3dd6cf17f6",
+          "bytes": 360923
+        },
+        {
+          "path": "pulldrawer/ep000032/observations/top_head.png",
+          "remote_path": "inputs/agibot/pulldrawer/ep000032/observations/top_head.png",
+          "sha256": "192b2c066efa604cfdadb26551bf0943dd3198eee54347f510b80079041a2d12",
+          "bytes": 234544
+        },
+        {
+          "path": "pulldrawer/ep000032/trajectory.parquet",
+          "remote_path": "inputs/agibot/pulldrawer/ep000032/trajectory.parquet",
+          "sha256": "f598c66e7335f9e70362fff51d4a0ef229ff9ea75f481580d1c521f9bf6981e6",
+          "bytes": 2010903
+        },
+        {
+          "path": "pulldrawer/schema.json",
+          "remote_path": "inputs/agibot/pulldrawer/schema.json",
+          "sha256": "bc1324bed0254ea74c1176070441715110efab807264bb352878ec66a454d93a",
+          "bytes": 20384
+        },
+        {
+          "path": "pulldrawer/task.json",
+          "remote_path": "inputs/agibot/pulldrawer/task.json",
+          "sha256": "df111bf6c7323153b2276a004f1d758e483040e885e6d07619741c00544456d5",
+          "bytes": 20646
+        },
+        {
+          "path": "schema.json",
+          "remote_path": "inputs/agibot/schema.json",
+          "sha256": "78d55a1cbe17601b8adb48bb876de655f938045dae8958961bee833d7092161c",
+          "bytes": 248
+        }
+      ],
+      "ground_truth": {
+        "remote_path": "data/agibot/pulldrawer/ep000032.tar",
+        "sha256": "aa16ee57eb0ce43c18a3eacdcd47dc342ac874a3f34a1f2e29fcb6ec937dfb80",
+        "bytes": 911247360,
+        "downloaded": false,
+        "scope": "Optional held separate; never model input"
+      },
+      "recorded_frames": 3507,
+      "fps": 30.0,
+      "duration_seconds": 116.9,
+      "inference_steps": 20,
+      "chunk_size": 25,
+      "n_previous": 4,
+      "seed": 42,
+      "status": "verified_input_not_inferred"
+    }
+  ]
+}

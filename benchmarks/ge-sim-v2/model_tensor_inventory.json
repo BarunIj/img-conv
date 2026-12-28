@@ -1,0 +1,58 @@
+{
+  "G02": {
+    "name": "G02",
+    "path": "checkpoints/gesim_community_v2.0.1_g02_2B/model.safetensors",
+    "header_bytes": 66872,
+    "header_sha256": "cebe986c6dc2e3b0c2325493118268b03d206d20b2b0ad287ed10e5d5f94d2fe",
+    "parameter_or_buffer_elements": 1969082368,
+    "dtype_elements": {
+      "BF16": 1969082368
+    },
+    "tensor_count": 570
+  },
+  "G01": {
+    "name": "G01",
+    "path": "checkpoints/gesim_community_v2.0.1_g01op_distill_2B/model.safetensors",
+    "header_bytes": 141208,
+    "header_sha256": "035bce24fc06f1534aa040a0fa8124c05d19393a70dbf060df2df4c4fcf21623",
+    "parameter_or_buffer_elements": 2132831276,
+    "dtype_elements": {
+      "BF16": 2132831276
+    },
+    "tensor_count": 1284
+  },
+  "VAE": {
+    "name": "VAE",
+    "path": "checkpoints/gesim_community_v2.0.1_g01op_distill_2B/vae/diffusion_pytorch_model.safetensors",
+    "header_bytes": 21760,
+    "header_sha256": "29d493c1c50b7860ffdaa286269a9d84c244d7acddbe6f6109ce83ac47bee378",
+    "parameter_or_buffer_elements": 126892531,
+    "dtype_elements": {
+      "F32": 126892531
+    },
+    "tensor_count": 194
+  },
+  "YAM": {
+    "name": "YAM",
+    "path": "checkpoints/gesim_community_v2.0.1_yam_2B/model.safetensors",
+    "header_bytes": 66872,
+    "header_sha256": "cebe986c6dc2e3b0c2325493118268b03d206d20b2b0ad287ed10e5d5f94d2fe",
+    "parameter_or_buffer_elements": 1969082368,
+    "dtype_elements": {
+      "BF16": 1969082368
+    },
+    "tensor_count": 570
+  },
+  "pi05": {
+    "name": "pi05",
+    "path": "checkpoints/pi05_gesim_g01op_test/model.safetensors",
+    "header_bytes": 135056,
+    "header_sha256": "18a4598e186dba5b8cf3d0e538e435f158b2ae7553a1a45ccfff1c92c7c9950c",
+    "parameter_or_buffer_elements": 3616757520,
+    "dtype_elements": {
+      "F32": 119720608,
+      "BF16": 3497036912
+    },
+    "tensor_count": 812
+  }
+}
