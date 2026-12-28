@@ -28,5 +28,11 @@
     "preservation_score": 1,
     "verdict": "Partial \u2014 teal sweater matches color/style but shortened cuffs and texture",
     "reason": "The synthetic teal crewneck long-sleeve design becomes a plausible fitted knit top with folds on the seated pose. The hue and broad sleeve shape are accurate, but sleeves finish noticeably above the wrists and the source mottled knit texture is mostly smoothed away. Hat, face, pose, hands, pants, boots and background are recognizable; waistband/belt detail is changed. Tattoo mostly hidden by changed sleeve coverage, so it is not itself proof of tattoo deletion in this case."
+  },
+  "V06": {
+    "garment_score": 1,
+    "preservation_score": 1,
+    "verdict": "Partial \u2014 teal crewneck consistent across pose, sleeves shortened",
+    "reason": "The same synthetic teal knit garment used in V05 is rendered with a convincing color, crewneck and fitted long-sleeve shape on the second model; fabric shading and elbow folds are plausible. Both sleeves end well above the wrists and the original mottled knit texture is smoothed out. Face, hair, studio background and hand pose are broadly retained, while new untucked hem, waist seam and hand edge differ from the original. Good try-on preview rather than exact garment/pixel-preserving transfer."
   }
 }

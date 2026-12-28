@@ -1,6 +1,6 @@
 # FASHN VTON v1.5 — 20-case local CPU virtual try-on benchmark
 
-**Status: PARTIAL CHECKPOINT — benchmark in progress. Verified actual output images: 5/20.** This is a maskless virtual try-on task (no text-prompt model input), not a generic image-editing benchmark. Each case received the exact target person and garment PNGs shown. Expected task descriptions below are human-readable criteria only. No image generator supplied any evaluation outputs.
+**Status: PARTIAL CHECKPOINT — benchmark in progress. Verified actual output images: 6/20.** This is a maskless virtual try-on task (no text-prompt model input), not a generic image-editing benchmark. Each case received the exact target person and garment PNGs shown. Expected task descriptions below are human-readable criteria only. No image generator supplied any evaluation outputs.
 
 ## Model and methodology
 
@@ -14,19 +14,19 @@
 
 | Status | Count |
 |---|---:|
-| Actual output images SHA verified | 5/20 |
-| Current local CPU results | 4/19 |
+| Actual output images SHA verified | 6/20 |
+| Current local CPU results | 5/19 |
 | Historical verified prior result | 1 |
 | Failed attempts (not generated) | 0 |
-| Not yet generated | 15 |
-| Strict visual pass | 0/5 reviewed |
+| Not yet generated | 14 |
+| Strict visual pass | 0/6 reviewed |
 
 | Timing | Seconds |
 |---|---:|
-| New inference mean | 2262.626 |
-| New load mean | 3.369 |
-| Total new inference | 9050.503 |
-| Peak new RSS (GiB) | 4.474 |
+| New inference mean | 2298.238 |
+| New load mean | 3.652 |
+| Total new inference | 11491.188 |
+| Peak new RSS (GiB) | 4.483 |
 | Historical V01 inference (separate) | 1235.941 |
 
 ## Individual outputs
@@ -144,10 +144,17 @@
 <table><tr><th>Exact person input</th><th>Exact garment input</th><th>Actual FASHN output</th></tr><tr>
 <td><img alt="V06 target person" src="fixtures/P02.png" width="250"></td>
 <td><img alt="V06 garment reference" src="fixtures/G02.png" width="250"></td>
-<td>Not generated yet</td>
+<td><img alt="V06 original FASHN result" src="results/V06/output.png" width="250"></td>
 </tr></table>
 
-**Status:** pending. No result has been claimed.
+**Time:** 2440.685s inference (pose + parsing included), 4.783s model load; output 576×864; peak RSS 4.483GiB.
+
+**Verdict:** Partial — teal crewneck consistent across pose, sleeves shortened (garment 1/2; preservation 1/2). The same synthetic teal knit garment used in V05 is rendered with a convincing color, crewneck and fitted long-sleeve shape on the second model; fabric shading and elbow folds are plausible. Both sleeves end well above the wrists and the original mottled knit texture is smoothed out. Face, hair, studio background and hand pose are broadly retained, while new untucked hem, waist seam and hand edge differ from the original. Good try-on preview rather than exact garment/pixel-preserving transfer.
+
+**Fixed-region RGB MAE (0–255):** face 0.57, hair 0.36, background_topleft 0.45, background_topright 0.40, pants_if_tops 8.37.
+
+**Output SHA256:** `232d8a0a8f040b50f197990169495ae7ba96f76166d880b4d8cfe603df3ab7f6`
+[Actual metrics and settings JSON](results/V06/result.json)
 
 **Input SHA256:** person `9065b0c73c31f08b1fe332c47e04e1dc2afca34724433768cc9de17a3dac86a2`; garment `c1fb3861c012958d2b0545f60ba25c40bc8fe518960b7ab2ee2486df5722bfd2`.
 
