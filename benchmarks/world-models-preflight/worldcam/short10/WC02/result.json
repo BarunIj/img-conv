@@ -1,0 +1,271 @@
+{
+  "id": "WC02",
+  "trajectory": "strafe left",
+  "description": "Translate 1.5 m left while keeping forward heading.",
+  "prompt": "An empty peaceful stylized 3D architectural game environment, first-person camera exploring a clean indoor courtyard with geometric teal and ochre sculptures, softly lit walls and tiled floor. Keep architecture, geometry and object appearance stable as the viewpoint changes.",
+  "seed": 42,
+  "cond_video": "WC02_conditioning.mp4",
+  "cond_frames": 65,
+  "pose_frames": 233,
+  "pose_path": "WC02_poses_palindrome.npy",
+  "intrinsics_path": "WC02_intrinsics_palindrome.npy",
+  "pose_sha256": "78938fef5f1156b04e7f16bfd286d77ae7973e7f792927b45834641f6aff4308",
+  "intrinsics_sha256": "0d671232b6b0fcc75a586a3d3c1d6ee4efdc155db9d6d37c40b63305d21d2443",
+  "width": 832,
+  "height": 480,
+  "fps": "30/1",
+  "camera_convention": "RDF/OpenCV camera-to-world 4x4; K=(fx,fy,cx,cy) in original 1920x1080 units (scaled to rendered view)",
+  "bounded_control_divergence_frame": 33,
+  "expected_one_AR_generated_frame_indices": [
+    33,
+    34,
+    35,
+    36
+  ],
+  "target_pose_displacement_32_to_36_m": [
+    -0.1875,
+    0.0,
+    0.0
+  ],
+  "target_yaw_32_to_36_deg": 0.0,
+  "scene": "Narrow sculpture hall",
+  "scene_geometry": {
+    "objects": [
+      [
+        [
+          -4.1,
+          -3.25,
+          3.9
+        ],
+        [
+          -3.2,
+          0,
+          4.800000000000001
+        ],
+        [
+          35,
+          141,
+          147
+        ]
+      ],
+      [
+        [
+          2.4,
+          -1.62,
+          8.3
+        ],
+        [
+          3.4,
+          0,
+          9.4
+        ],
+        [
+          203,
+          137,
+          60
+        ]
+      ],
+      [
+        [
+          -4.4,
+          -3.2,
+          11.8
+        ],
+        [
+          -3.75,
+          0,
+          12.5
+        ],
+        [
+          166,
+          181,
+          189
+        ]
+      ],
+      [
+        [
+          3.7,
+          -3.2,
+          12.2
+        ],
+        [
+          4.35,
+          0,
+          12.9
+        ],
+        [
+          166,
+          181,
+          189
+        ]
+      ],
+      [
+        [
+          -1.4200000000000002,
+          -0.45100000000000007,
+          11.950000000000001
+        ],
+        [
+          0.78,
+          0,
+          13.35
+        ],
+        [
+          112,
+          145,
+          177
+        ]
+      ],
+      [
+        [
+          -4.9,
+          -2,
+          2.2
+        ],
+        [
+          -4.3,
+          0,
+          3.6
+        ],
+        [
+          134,
+          164,
+          166
+        ]
+      ]
+    ],
+    "room_bounds": [
+      [
+        -6.0,
+        -5.0,
+        -4.0
+      ],
+      [
+        6.0,
+        0.0,
+        20.0
+      ]
+    ],
+    "wall_rgb": [
+      [
+        225,
+        214,
+        198
+      ],
+      [
+        220,
+        221,
+        208
+      ],
+      [
+        200,
+        182,
+        155
+      ]
+    ],
+    "floor_rgb": [
+      [
+        180,
+        170,
+        157
+      ],
+      [
+        165,
+        152,
+        140
+      ]
+    ],
+    "ceil_rgb": [
+      223,
+      225,
+      225
+    ],
+    "band_rgb": [
+      102,
+      157,
+      168
+    ]
+  },
+  "conditioning_sha256": "de49a597818673d0f4de08bcfa5a149260546c71fd97227fb47ff4a3425501bf",
+  "decoded_reference_frames": {
+    "WC02_conditioning_decoded_000.png": "9c0336077ef90cc83f0ec11f9a014f48f69eea7c7109ed2a11d006f38e32ce77",
+    "WC02_conditioning_decoded_032.png": "025ed05e44d045c6d0f6e171316e0d7f5f481f638096968f79be5fc95d2a1538",
+    "WC02_conditioning_decoded_064.png": "740091f740b8a0ac6669622b0a7ba6952b60d3a65517f344a1dfa91e4cd3a4e2"
+  },
+  "ar_rollouts": 1,
+  "short_horizon": true,
+  "text_encoding_seconds_shared": 264.090948312,
+  "precision": "original CPU BF16 UMT5, original VAE/DiT experimental FP16 compute + upstream offload",
+  "note": "Native one AR yields frames 33\u201336, inside 65 supplied guide; 33 retained decoded frames excluded from generated count. Different scene/control immediately at pose33, not long-horizon continuation.",
+  "inference_seconds": 307.2707043389996,
+  "peak_allocated_gib": 4.941226482391357,
+  "video_sha256": "e61f864ed09001eb0e962d45ff7cf52addcea598d0c7850549f1bc86ca88d326",
+  "frames": 37,
+  "audio_streams": 0,
+  "decoded_frames": {
+    "decoded_000.png": "8573ef8dfc7ea43daa575df1aaa2b9edfef51d6a43e853528b1dc40f9607e33e",
+    "decoded_018.png": "94490d7476762aedd9c400f6fd328bc4fc06a95365f14ebb6bfc6db67a90d516",
+    "decoded_036.png": "e8c12acf36780a5a8ea67cd39b4600628f26cfc0603451ec8bc9c78a9d8bc898"
+  },
+  "new_generated_tail_frames": 4,
+  "new_tail_frame_hashes": {
+    "new_generated_033.png": "22689804997d64e3581be2eacbb2b191c629e336e41072388e6209d6721af3dd",
+    "new_generated_034.png": "4a5b399eb1e6776c3d0a1b021c66fb719636e8d4a6214545fec7368ca3a57867",
+    "new_generated_035.png": "d93cc11d7bb050da7937cb0442397d3e12adc713764227a16fc1b63b5c6a667a",
+    "new_generated_036.png": "e8c12acf36780a5a8ea67cd39b4600628f26cfc0603451ec8bc9c78a9d8bc898"
+  },
+  "guide_tail_frame_hashes": {
+    "guide_input_033.png": "6dad92f4dbfda87b25b86a488817754496b3d7a4e0830e4267e6c70791bf1c3d",
+    "guide_input_034.png": "97a4c66b1bbfde5a5ce271be61c196a2f91d529887aed7296cc786dba384d277",
+    "guide_input_035.png": "d816720bca0773969bbcce132b9a43b2d1d1737bf4759edbd228c547fade09a8",
+    "guide_input_036.png": "9240d8ad9a2e6104348896576b4c1a187f2d92bf27645d2257826e0e8ef9f151"
+  },
+  "tail_preview_sha256": "2e2799a69e9aafa50e79796c810aa5a84aaa152b69f0f70cbfc977054aa9577f",
+  "guide_vs_generated_mae_0_255": [
+    2.9379173344017095,
+    2.7936965811965813,
+    2.765218516292735,
+    2.811047676282051
+  ],
+  "temporal_33_to_36_mae_generated": 5.774818042200855,
+  "temporal_33_to_36_mae_guide": 4.9787660256410255,
+  "centroid_measurements": {
+    "teal": {
+      "guide_f33": [
+        135.3719630958483,
+        234.74274730907226
+      ],
+      "guide_f36": [
+        146.43166383701188,
+        234.4953310696095
+      ],
+      "generated_f33": [
+        131.43731219562738,
+        235.62817324629572
+      ],
+      "generated_f36": [
+        142.6038711741495,
+        235.78100671856672
+      ]
+    },
+    "ochre": {
+      "guide_f33": [
+        525.8549160671463,
+        270.5263788968825
+      ],
+      "guide_f36": [
+        531.0389082462253,
+        270.4883855981417
+      ],
+      "generated_f33": [
+        525.3747044917258,
+        270.5472813238771
+      ],
+      "generated_f36": [
+        529.9060324825986,
+        271.13109048723896
+      ]
+    }
+  },
+  "status": "generated_unreviewed"
+}
