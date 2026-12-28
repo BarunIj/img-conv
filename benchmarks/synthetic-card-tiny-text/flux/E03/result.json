@@ -1,0 +1,82 @@
+{
+  "id": "E03",
+  "prompt": "Replace only the exact text \"Cedar Gallery\" with \"Dune Gallery\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/E03.png",
+  "old_text": "Cedar Gallery",
+  "new_text": "Dune Gallery",
+  "unchanged_text": [
+    "Nilan Cove",
+    "DEMO-072",
+    "Ink: blue",
+    "Version 3.1",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    267,
+    478,
+    284
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "022988bbfa0d536b8fc16f03228c72430d828b7c00cd4b62b2332a7fd4d79d01",
+  "expected": "expected/E03.png",
+  "expected_sha256": "aeac537127c7b92961bf8e3717b82bda43bd6da1979aac09dbcbd1bc5b6805fc",
+  "text_size_px": 12,
+  "edit_type": "replace",
+  "kind": "instruction_edit",
+  "refs": [
+    "inputs/E03.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "227\n109",
+  "pup_seconds": 48.596463790999906,
+  "generation_seconds": 31.258955813000057,
+  "total_graph_seconds": 79.85541960399996,
+  "output_sha256": "ada131520789387421cbdcbcf9938980b559132c58d994e25678543e9c4d44e7",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "022988bbfa0d536b8fc16f03228c72430d828b7c00cd4b62b2332a7fd4d79d01"
+    }
+  ],
+  "gpu_memory_after_mib": "3719\n109",
+  "wall_seconds_including_reference_prep": 83.96321619599996,
+  "ocr": {
+    "status": "complete",
+    "ocr_engine": "tesseract",
+    "bbox": [
+      173,
+      267,
+      478,
+      284
+    ],
+    "input": {
+      "target_roi_raw": "Cedar Gallery",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB.\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\nCedar Gallery\n\nDESIGN NOTE\n\nILLUSTRATED.\n\nInk: blue\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nVersion 2.1\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+    },
+    "output": {
+      "target_roi_raw": "Dune Gallery",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\nDune Gallery\n\nDESIGN NOTE\n\nILLUSTRATED\n\n‘SAMPLE AVATAR\n\nInk: blue\n\nEXTRA NOTE\n\nVersion 3.1\n\n‘TYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid fer identification"
+    },
+    "edit_type": "replace",
+    "new_text_in_target_roi": true,
+    "old_text_in_target_roi": false,
+    "target_removal_diagnostic": null,
+    "unchanged_text_detected": {
+      "Nilan Cove": true,
+      "DEMO-072": true,
+      "Ink: blue": true,
+      "Version 3.1": true,
+      "DEMO / NOT IDENTIFICATION": true
+    }
+  }
+}

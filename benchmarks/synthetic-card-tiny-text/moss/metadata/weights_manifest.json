@@ -1,0 +1,65 @@
+{
+  "base": {
+    "repo": "unsloth/MOSS-Image-Base-GGUF",
+    "file": "MOSS-Image-Base-UD-Q4_K_XL.gguf",
+    "revision": "f621aa285f779e8305553686c8fe8826d3b65bde",
+    "size": 3419844768,
+    "sha256": "0274efa9945413c456c9c3ec2ed9989e13c57a3241c513889e1a03f591004354"
+  },
+  "sft": {
+    "repo": "unsloth/MOSS-Image-SFT-GGUF",
+    "file": "MOSS-Image-SFT-UD-Q4_K_XL.gguf",
+    "revision": "40d3b35cea314e6069cd09bd5ac9a4005760b3b1",
+    "size": 3419844768,
+    "sha256": "efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f"
+  },
+  "distilled": {
+    "repo": "mischiefaudio/MOSS-Image-SFT-4step-merged-GGUF",
+    "file": "MOSS-Image-SFT-4step-v2.0-merged-Q4_0.gguf",
+    "revision": "14f3b3b547e1a72bc91bf5fd753fac57d7a8cae2",
+    "size": 3327400800,
+    "sha256": "f23faecd6fe0ddb3e6fedb7dd31f760c5c67f917b5078e8fee343d2635be556d"
+  },
+  "llm": {
+    "repo": "unsloth/Qwen3.5-9B-GGUF",
+    "file": "Qwen3.5-9B-Q4_K_M.gguf",
+    "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+    "size": 5680522464,
+    "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8"
+  },
+  "vision": {
+    "repo": "unsloth/Qwen3.5-9B-GGUF",
+    "file": "mmproj-BF16.gguf",
+    "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+    "size": 921705024,
+    "sha256": "853698ce7aa6c7ba732478bad280240969ddf7b0fcbf93900046f63903a83383"
+  },
+  "vae": {
+    "repo": "Comfy-Org/MOSS-Image",
+    "file": "vae/flux2-vae_small.safetensors",
+    "revision": "2929efe3cdd506c0a430bcfca70a9a8d805cc095",
+    "size": 249521340,
+    "sha256": "d8d52ba036475f5fb07c8b435e176d3d97ebfa82f0d1a1c317f9cc1e25bd013b"
+  },
+  "tokenizer": {
+    "repo": "OpenMOSS-Team/MOSS-Image-Base",
+    "file": "tokenizer/tokenizer.json",
+    "revision": "85975793d8b3d432f1b6e27f352abaa4c2a4c0d3",
+    "size": 19989325,
+    "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
+  },
+  "edit": {
+    "repo": "akhaliq/MOSS-Image-Edit-HQ",
+    "file": "armV5-moss-edit-lora.safetensors",
+    "revision": "ee1493ba577437e70b88bc4499b85cc7aa4594ca",
+    "size": 495529280,
+    "sha256": "5f17fd0a8e7ef3080601e5cd161b70288a635659a5f9afb6b27aaf3d1b895273"
+  },
+  "control": {
+    "repo": "Comfy-Org/MOSS-Image",
+    "file": "loras/moss_image_color_depth_control.safetensors",
+    "revision": "2929efe3cdd506c0a430bcfca70a9a8d805cc095",
+    "size": 313063368,
+    "sha256": "e5c0c3efd05e4269207a39de6005798f14c90c6687c89c54eaffe4b76c43a763"
+  }
+}

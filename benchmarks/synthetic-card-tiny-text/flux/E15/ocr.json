@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "ocr_engine": "tesseract",
+  "bbox": [
+    173,
+    343,
+    478,
+    358
+  ],
+  "input": {
+    "target_roi_raw": "Edition B",
+    "full_raw": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORK\n\nDISPLAY LABEL\n\nKael Reed\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nOrchard Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nGrid: 08\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nEdition 8\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+  },
+  "output": {
+    "target_roi_raw": "",
+    "full_raw": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORKS\n\nDISPLAY LABEL\n\nKael Reed\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nOrchard Room\n\n—_\n\nDESIGN NOTE\n\nILLUSTRATED.\n\nSAMPLE AVATAR\n\nGnd: 08\n\nEXTRA NOTE\n\n‘TYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artworke not valid for identification."
+  },
+  "edit_type": "remove",
+  "new_text_in_target_roi": null,
+  "old_text_in_target_roi": false,
+  "target_removal_diagnostic": true,
+  "unchanged_text_detected": {
+    "Kael Reed": true,
+    "TEST-950": true,
+    "Orchard Room": true,
+    "Grid: 08": false,
+    "DEMO / NOT IDENTIFICATION": true
+  }
+}

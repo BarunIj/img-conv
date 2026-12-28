@@ -1,0 +1,82 @@
+{
+  "id": "E02",
+  "prompt": "Replace only the exact text \"DEMO-072\" with \"DEMO-079\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/E02.png",
+  "old_text": "DEMO-072",
+  "new_text": "DEMO-079",
+  "unchanged_text": [
+    "Nilan Cove",
+    "Cedar Gallery",
+    "Ink: blue",
+    "Version 3.1",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    231,
+    478,
+    249
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "022988bbfa0d536b8fc16f03228c72430d828b7c00cd4b62b2332a7fd4d79d01",
+  "expected": "expected/E02.png",
+  "expected_sha256": "14b84ef0f5e0624b7df22e03b5505345e80ed68795d86a5fa5bcaba8b53dbcad",
+  "text_size_px": 13,
+  "edit_type": "replace",
+  "kind": "instruction_edit",
+  "refs": [
+    "inputs/E02.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "227\n109",
+  "pup_seconds": 45.65731456100002,
+  "generation_seconds": 46.17633621999994,
+  "total_graph_seconds": 91.83365078099996,
+  "output_sha256": "28a64d5174eb1ad12247aae7b6cbc9eb155b61ba33c02ed310b99f8503f57540",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "022988bbfa0d536b8fc16f03228c72430d828b7c00cd4b62b2332a7fd4d79d01"
+    }
+  ],
+  "gpu_memory_after_mib": "3687\n109",
+  "wall_seconds_including_reference_prep": 95.93124018199995,
+  "ocr": {
+    "status": "complete",
+    "ocr_engine": "tesseract",
+    "bbox": [
+      173,
+      231,
+      478,
+      249
+    ],
+    "input": {
+      "target_roi_raw": "DEMO-072",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB.\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\nCedar Gallery\n\nDESIGN NOTE\n\nILLUSTRATED.\n\nInk: blue\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nVersion 2.1\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+    },
+    "output": {
+      "target_roi_raw": "DEMO-079",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-079\n\nCOLLECTION\n\nCedar Gallery\n\nDESIGN NOTE\n\nILLUSTRATED\n\n‘SAMPLE AVATAR\n\nInk: blue\n\nEXTRA NOTE\n\nVersion 3.1\n\n‘TYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid fer identification"
+    },
+    "edit_type": "replace",
+    "new_text_in_target_roi": true,
+    "old_text_in_target_roi": false,
+    "target_removal_diagnostic": null,
+    "unchanged_text_detected": {
+      "Nilan Cove": true,
+      "Cedar Gallery": true,
+      "Ink: blue": true,
+      "Version 3.1": true,
+      "DEMO / NOT IDENTIFICATION": true
+    }
+  }
+}

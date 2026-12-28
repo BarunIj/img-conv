@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "ocr_engine": "tesseract",
+  "bbox": [
+    173,
+    267,
+    478,
+    284
+  ],
+  "input": {
+    "target_roi_raw": "Cedar Gallery",
+    "full_raw": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB.\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\nCedar Gallery\n\nDESIGN NOTE\n\nILLUSTRATED.\n\nInk: blue\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nVersion 2.1\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+  },
+  "output": {
+    "target_roi_raw": "Dune Gallery",
+    "full_raw": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\nDune Gallery\n\nDESIGN NOTE\n\nILLUSTRATED\n\n‘SAMPLE AVATAR\n\nInk: blue\n\nEXTRA NOTE\n\nVersion 3.1\n\n‘TYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid fer identification"
+  },
+  "edit_type": "replace",
+  "new_text_in_target_roi": true,
+  "old_text_in_target_roi": false,
+  "target_removal_diagnostic": null,
+  "unchanged_text_detected": {
+    "Nilan Cove": true,
+    "DEMO-072": true,
+    "Ink: blue": true,
+    "Version 3.1": true,
+    "DEMO / NOT IDENTIFICATION": true
+  }
+}

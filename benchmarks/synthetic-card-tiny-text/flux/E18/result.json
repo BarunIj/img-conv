@@ -1,0 +1,82 @@
+{
+  "id": "E18",
+  "prompt": "Replace only the exact text \"Quartz Studio\" with \"Opal Studio\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/E18.png",
+  "old_text": "Quartz Studio",
+  "new_text": "Opal Studio",
+  "unchanged_text": [
+    "Ari Flint",
+    "MOCK-264",
+    "Type: serif",
+    "Revision 12",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    267,
+    478,
+    284
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "d6aff2dc63e5e4e8c1bdf7ab172b1654ed7e2d9f6e77c10b571d9af48120b6d4",
+  "expected": "expected/E18.png",
+  "expected_sha256": "c3048d231029e476b43981d90f3c16b06a79206ffdfb35982befaeb809e6461c",
+  "text_size_px": 12,
+  "edit_type": "replace",
+  "kind": "instruction_edit",
+  "refs": [
+    "inputs/E18.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "227\n109",
+  "pup_seconds": 38.51565134900011,
+  "generation_seconds": 27.114697595000052,
+  "total_graph_seconds": 65.63034894400016,
+  "output_sha256": "e2a4bb398b54fa81d6f07873bf91b1edacdc4db8b000812187b47ca28a496968",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "d6aff2dc63e5e4e8c1bdf7ab172b1654ed7e2d9f6e77c10b571d9af48120b6d4"
+    }
+  ],
+  "gpu_memory_after_mib": "227\n109",
+  "wall_seconds_including_reference_prep": 69.7251120410001,
+  "ocr": {
+    "status": "complete",
+    "ocr_engine": "tesseract",
+    "bbox": [
+      173,
+      267,
+      478,
+      284
+    ],
+    "input": {
+      "target_roi_raw": "Quartz Studio",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nDISPLAY LABEL\n\nAri Flint\n\nSAMPLE CODE\n\nMOCK264\n\nCOLLECTION\n\nQuartz Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nType: serif\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nRevision 12\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+    },
+    "output": {
+      "target_roi_raw": "Opal Studio",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nDISPLAY LABEL\n\nAri Flint\n\nSAMPLE CODE\n\nMOCK 264\n\nCOLLESTION\n\nOpal Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nSAMPLE AVATAR\n\nType: serif\n\nEXTRA NOTE\n\nRevision 12\n\n‘TYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid fer identiReation"
+    },
+    "edit_type": "replace",
+    "new_text_in_target_roi": true,
+    "old_text_in_target_roi": false,
+    "target_removal_diagnostic": null,
+    "unchanged_text_detected": {
+      "Ari Flint": true,
+      "MOCK-264": false,
+      "Type: serif": true,
+      "Revision 12": true,
+      "DEMO / NOT IDENTIFICATION": true
+    }
+  }
+}

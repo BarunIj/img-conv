@@ -1,0 +1,128 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "flux3-image-klein-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Create a graphic edit of the existing identification-card mockup, preserving the original pale pink card, rounded corners, thin purple outline, soft gray drop shadow, straight-on viewpoint, and all existing colors and layout exactly as shown. Remove only the exact text \"Draft 07\" from the small text block beneath \"EXTRA NOTE\", filling that narrow area seamlessly with the same uniform pale pink card background so no trace of the removed words remains. Preserve \"EXTRA NOTE\" unchanged above the filled area. Keep the prominent dark-purple header reading \"DEMO / NOT IDENTIFICATION\" and \"MOSAIC TYPE STUDIO\" unchanged. Retain the illustrated circular avatar, its purple-and-beige rings, dark-purple pedestal, the outlined avatar frame, \"ILLUSTRATED SAMPLE AVATAR\", the complete left-side information block, the right-side label and details, the pale geometric bar-chart motif, the thin purple divider line, and the footer text \"TYPE-EDIT BENCHMARK SAMPLE • NOT A CREDENTIAL\" and \"Fictional demonstration artwork; not valid for identification.\" Do not alter any other typography, spacing, icons, illustrations, borders, shadows, or background elements.",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 42,
+      "steps": 16,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "10",
+        0
+      ],
+      "negative": [
+        "10",
+        1
+      ],
+      "latent_image": [
+        "6",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "benchmark/E10_output",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  },
+  "100": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "E10_canonical.png"
+    }
+  },
+  "10": {
+    "class_type": "ReferenceMultiLatent",
+    "inputs": {
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ],
+      "resolution": "keep resolution",
+      "images.image0": [
+        "100",
+        0
+      ]
+    }
+  }
+}

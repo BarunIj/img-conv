@@ -1,0 +1,82 @@
+{
+  "id": "E20",
+  "prompt": "Remove only the exact text \"Revision 12\" and fill the small area with the existing card background. Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/E20.png",
+  "old_text": "Revision 12",
+  "new_text": "",
+  "unchanged_text": [
+    "Ari Flint",
+    "MOCK-264",
+    "Quartz Studio",
+    "Type: serif",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    343,
+    478,
+    358
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "d6aff2dc63e5e4e8c1bdf7ab172b1654ed7e2d9f6e77c10b571d9af48120b6d4",
+  "expected": "expected/E20.png",
+  "expected_sha256": "42774e056c8566a562a6e6e80810ae866dcf0a5ea1771b293079777e52f00293",
+  "text_size_px": 10,
+  "edit_type": "remove",
+  "kind": "instruction_edit",
+  "refs": [
+    "inputs/E20.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "227\n109",
+  "pup_seconds": 35.447086302000116,
+  "generation_seconds": 25.24366814400014,
+  "total_graph_seconds": 60.690754446000255,
+  "output_sha256": "ef81ba4304b9729bf65243847464c5b918a5469ebfa0cf53a553a25064962167",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "d6aff2dc63e5e4e8c1bdf7ab172b1654ed7e2d9f6e77c10b571d9af48120b6d4"
+    }
+  ],
+  "gpu_memory_after_mib": "4007\n109",
+  "wall_seconds_including_reference_prep": 64.82543725999994,
+  "ocr": {
+    "status": "complete",
+    "ocr_engine": "tesseract",
+    "bbox": [
+      173,
+      343,
+      478,
+      358
+    ],
+    "input": {
+      "target_roi_raw": "Revision 12",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nDISPLAY LABEL\n\nAri Flint\n\nSAMPLE CODE\n\nMOCK264\n\nCOLLECTION\n\nQuartz Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nType: serif\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nRevision 12\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+    },
+    "output": {
+      "target_roi_raw": "",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nDISPLAY LABEL\n\nAri Flint\n\nSAMPLE CODE\n\nMock264\n\nCOLLECTION\n\nQuartz Studio\n\nDESIGN NOTE\n\nILLUSTRATED.\n\nSAMPLE AVATAR\n\nType: serif\n\n‘TYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid fer identiRation"
+    },
+    "edit_type": "remove",
+    "new_text_in_target_roi": null,
+    "old_text_in_target_roi": false,
+    "target_removal_diagnostic": true,
+    "unchanged_text_detected": {
+      "Ari Flint": true,
+      "MOCK-264": false,
+      "Quartz Studio": true,
+      "Type: serif": true,
+      "DEMO / NOT IDENTIFICATION": true
+    }
+  }
+}

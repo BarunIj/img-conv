@@ -1,0 +1,128 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "flux3-image-klein-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Create a clean flat graphic edit of the existing identification-card mockup, preserving the first image exactly as the canvas while removing only the exact text \"Version 3.1\" from the small text block beneath \"EXTRA NOTE\". Fill that small area seamlessly with the same pale blue card background, matching the surrounding color, texture, and alignment without any visible trace of the removed lettering. Keep every other element unchanged: the rounded rectangular card with its dark navy border and soft gray drop shadow; the navy header containing the prominent white warning \"DEMO / NOT IDENTIFICATION\" and the smaller \"ATLAS DESIGN LAB\"; the white illustrated avatar panel with its orange circular portrait and navy pedestal; the \"ILLUSTRATED SAMPLE AVATAR\" label; all remaining display text and labels; the white bar-chart motif; the orange divider line; and the footer text \"TYPE-EDIT BENCHMARK SAMPLE • NOT A CREDENTIAL\" and \"Fictional demonstration artwork; not valid for identification.\" Preserve the original typography, spacing, colors, proportions, and placement of every untouched element exactly as shown.",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 42,
+      "steps": 16,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "10",
+        0
+      ],
+      "negative": [
+        "10",
+        1
+      ],
+      "latent_image": [
+        "6",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "benchmark/E05_output",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  },
+  "100": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "E05_canonical.png"
+    }
+  },
+  "10": {
+    "class_type": "ReferenceMultiLatent",
+    "inputs": {
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ],
+      "resolution": "keep resolution",
+      "images.image0": [
+        "100",
+        0
+      ]
+    }
+  }
+}

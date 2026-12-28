@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "ocr_engine": "tesseract",
+  "bbox": [
+    173,
+    267,
+    478,
+    284
+  ],
+  "input": {
+    "target_roi_raw": "Quartz Studio",
+    "full_raw": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nDISPLAY LABEL\n\nAri Flint\n\nSAMPLE CODE\n\nMOCK264\n\nCOLLECTION\n\nQuartz Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nType: serif\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nRevision 12\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+  },
+  "output": {
+    "target_roi_raw": "Opal Studio",
+    "full_raw": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nDISPLAY LABEL\n\nAri Flint\n\nSAMPLE CODE\n\nMOCK 264\n\nCOLLESTION\n\nOpal Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nSAMPLE AVATAR\n\nType: serif\n\nEXTRA NOTE\n\nRevision 12\n\n‘TYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid fer identiReation"
+  },
+  "edit_type": "replace",
+  "new_text_in_target_roi": true,
+  "old_text_in_target_roi": false,
+  "target_removal_diagnostic": null,
+  "unchanged_text_detected": {
+    "Ari Flint": true,
+    "MOCK-264": false,
+    "Type: serif": true,
+    "Revision 12": true,
+    "DEMO / NOT IDENTIFICATION": true
+  }
+}

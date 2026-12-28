@@ -1,0 +1,82 @@
+{
+  "id": "E11",
+  "prompt": "Replace only the exact text \"Kael Reed\" with \"Sena Moss\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/E11.png",
+  "old_text": "Kael Reed",
+  "new_text": "Sena Moss",
+  "unchanged_text": [
+    "TEST-950",
+    "Orchard Room",
+    "Grid: 08",
+    "Edition B",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    193,
+    478,
+    213
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "fea7fedcc8c421e7040ada9f4aa3a2d3cc5feaa5a897a5697a622843cf258518",
+  "expected": "expected/E11.png",
+  "expected_sha256": "0718231dc3c5c309ba40f22db257058c27c01c0dee7a5046475444ddd4028c27",
+  "text_size_px": 15,
+  "edit_type": "replace",
+  "kind": "instruction_edit",
+  "refs": [
+    "inputs/E11.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "227\n109",
+  "pup_seconds": 34.50613624100015,
+  "generation_seconds": 26.12448647799988,
+  "total_graph_seconds": 60.63062271900003,
+  "output_sha256": "8627413cfb0ff413cd4d664ae4dba2601bd85d6f62d711cb23bb08056ff304ea",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "fea7fedcc8c421e7040ada9f4aa3a2d3cc5feaa5a897a5697a622843cf258518"
+    }
+  ],
+  "gpu_memory_after_mib": "227\n109",
+  "wall_seconds_including_reference_prep": 64.72734784099998,
+  "ocr": {
+    "status": "complete",
+    "ocr_engine": "tesseract",
+    "bbox": [
+      173,
+      193,
+      478,
+      213
+    ],
+    "input": {
+      "target_roi_raw": "Kael Reed",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORK\n\nDISPLAY LABEL\n\nKael Reed\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nOrchard Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nGrid: 08\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nEdition 8\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+    },
+    "output": {
+      "target_roi_raw": "Sena Moss",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORKS\n\nDISPLAY LABEL\n\nSena Moss\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nOrchard Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nSAMPLE AVATAR\n\nGnd: 08\n\nEXTRA NOTE\n\nEdition 8\n\n‘TYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artworle not valid for identification."
+    },
+    "edit_type": "replace",
+    "new_text_in_target_roi": true,
+    "old_text_in_target_roi": false,
+    "target_removal_diagnostic": null,
+    "unchanged_text_detected": {
+      "TEST-950": true,
+      "Orchard Room": true,
+      "Grid: 08": false,
+      "Edition B": false,
+      "DEMO / NOT IDENTIFICATION": true
+    }
+  }
+}

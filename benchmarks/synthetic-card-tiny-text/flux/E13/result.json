@@ -1,0 +1,82 @@
+{
+  "id": "E13",
+  "prompt": "Replace only the exact text \"Orchard Room\" with \"Meadow Room\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/E13.png",
+  "old_text": "Orchard Room",
+  "new_text": "Meadow Room",
+  "unchanged_text": [
+    "Kael Reed",
+    "TEST-950",
+    "Grid: 08",
+    "Edition B",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    267,
+    478,
+    284
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "fea7fedcc8c421e7040ada9f4aa3a2d3cc5feaa5a897a5697a622843cf258518",
+  "expected": "expected/E13.png",
+  "expected_sha256": "6be55146460c33dc387fc15dc68c914faeb0f73a55567312bdeb013b72b4195a",
+  "text_size_px": 12,
+  "edit_type": "replace",
+  "kind": "instruction_edit",
+  "refs": [
+    "inputs/E13.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "227\n109",
+  "pup_seconds": 41.81455762900009,
+  "generation_seconds": 26.09961672899999,
+  "total_graph_seconds": 67.91417435800008,
+  "output_sha256": "f71a3298e474c5960806fda668e0c60921dbf1f035034a51f759a7a793631a93",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "fea7fedcc8c421e7040ada9f4aa3a2d3cc5feaa5a897a5697a622843cf258518"
+    }
+  ],
+  "gpu_memory_after_mib": "227\n109",
+  "wall_seconds_including_reference_prep": 72.00241614700008,
+  "ocr": {
+    "status": "complete",
+    "ocr_engine": "tesseract",
+    "bbox": [
+      173,
+      267,
+      478,
+      284
+    ],
+    "input": {
+      "target_roi_raw": "Orchard Room",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORK\n\nDISPLAY LABEL\n\nKael Reed\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nOrchard Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nGrid: 08\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nEdition 8\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+    },
+    "output": {
+      "target_roi_raw": "Meadow Room",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nLUMEN SAMPLE WORKS\n\nDISPLAY LABEL\n\nKael Reed\n\nSAMPLE CODE\n\nTEST-950\n\nCOLLECTION\n\nMeadow Room\n\nDESIGN NOTE\n\nILLUSTRATED\n\nSAMPLE AVTTAR\n\nGrid: 08\n\nTRA NOTE\n\nEdition\n\n‘TYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid fer identification"
+    },
+    "edit_type": "replace",
+    "new_text_in_target_roi": true,
+    "old_text_in_target_roi": false,
+    "target_removal_diagnostic": null,
+    "unchanged_text_detected": {
+      "Kael Reed": true,
+      "TEST-950": true,
+      "Grid: 08": true,
+      "Edition B": false,
+      "DEMO / NOT IDENTIFICATION": true
+    }
+  }
+}

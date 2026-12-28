@@ -1,0 +1,82 @@
+{
+  "id": "E05",
+  "prompt": "Remove only the exact text \"Version 3.1\" and fill the small area with the existing card background. Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/E05.png",
+  "old_text": "Version 3.1",
+  "new_text": "",
+  "unchanged_text": [
+    "Nilan Cove",
+    "DEMO-072",
+    "Cedar Gallery",
+    "Ink: blue",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    343,
+    478,
+    358
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "022988bbfa0d536b8fc16f03228c72430d828b7c00cd4b62b2332a7fd4d79d01",
+  "expected": "expected/E05.png",
+  "expected_sha256": "89c0f68ec0ab2412ebae8a2297aa4e036dea9604d9c037f366795e9acc7cd8a6",
+  "text_size_px": 10,
+  "edit_type": "remove",
+  "kind": "instruction_edit",
+  "refs": [
+    "inputs/E05.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "227\n109",
+  "pup_seconds": 35.51493923999999,
+  "generation_seconds": 32.23547060999999,
+  "total_graph_seconds": 67.75040984999998,
+  "output_sha256": "a450a3eb3e0ac3e9ee21f6bae43a0e083128d96ca307f096b09de48e86f37a33",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "022988bbfa0d536b8fc16f03228c72430d828b7c00cd4b62b2332a7fd4d79d01"
+    }
+  ],
+  "gpu_memory_after_mib": "3047\n109",
+  "wall_seconds_including_reference_prep": 71.873108151,
+  "ocr": {
+    "status": "complete",
+    "ocr_engine": "tesseract",
+    "bbox": [
+      173,
+      343,
+      478,
+      358
+    ],
+    "input": {
+      "target_roi_raw": "Version 3.1",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB.\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\nCedar Gallery\n\nDESIGN NOTE\n\nILLUSTRATED.\n\nInk: blue\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nVersion 2.1\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+    },
+    "output": {
+      "target_roi_raw": "",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nATLAS DESIGN LAB\n\nDISPLAY LABEL\n\nNilan Cove\n\nSAMPLE CODE\n\nDEMO-072\n\nCOLLECTION\n\nCedar Gallery\n\nDESIGN NOTE\n\nILLUSTRATED.\n\n‘SAMPLE AVATAR\n\nInlc blue\n\nEXTRA NOTE\n\n‘TYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork, nat valid fer identiRation"
+    },
+    "edit_type": "remove",
+    "new_text_in_target_roi": null,
+    "old_text_in_target_roi": false,
+    "target_removal_diagnostic": true,
+    "unchanged_text_detected": {
+      "Nilan Cove": true,
+      "DEMO-072": true,
+      "Cedar Gallery": true,
+      "Ink: blue": false,
+      "DEMO / NOT IDENTIFICATION": true
+    }
+  }
+}

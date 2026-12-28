@@ -1,0 +1,622 @@
+{
+  "aggregate": {
+    "flux": {
+      "replacements": 12,
+      "removal_old_absent": 4,
+      "control_total": 79,
+      "all5": 4,
+      "mean_wall": 72.95767385745002,
+      "mean_mae": 3.479708957672119
+    },
+    "moss": {
+      "replacements": 4,
+      "removal_old_absent": 4,
+      "control_total": 15,
+      "all5": 0,
+      "mean_wall": 297.36097744065,
+      "mean_mae": 9.078007364273072
+    }
+  },
+  "cases": [
+    {
+      "id": "E01",
+      "edit_type": "replace",
+      "text_size": 15,
+      "note": "FLUX changes the requested name in its original field and retains readable surrounding fields, border, avatar and warning; MOSS changes the name too but removes most surrounding labels and values and alters the avatar.",
+      "flux": {
+        "target_found": true,
+        "old_absent": true,
+        "controls_detected": 4,
+        "controls_total": 5,
+        "roi_ocr": "Mira Vale",
+        "wall_seconds": 98.54264745400002,
+        "outside_roi_mae": 3.5488157272338867,
+        "outside_roi_changed_pixel_fraction": 0.9959147646498258,
+        "pup_seconds": 43.31362199900002,
+        "generation_seconds": 51.17172679599997
+      },
+      "moss": {
+        "target_found": true,
+        "old_absent": true,
+        "controls_detected": 0,
+        "controls_total": 5,
+        "roi_ocr": "Mira Vale",
+        "wall_seconds": 293.78474577000003,
+        "outside_roi_mae": 10.901841163635254,
+        "outside_roi_changed_pixel_fraction": 0.9972192279451969,
+        "pup_seconds": null,
+        "generation_seconds": null
+      }
+    },
+    {
+      "id": "E02",
+      "edit_type": "replace",
+      "text_size": 13,
+      "note": "FLUX shows DEMO-079 in the sample-code field and retains the surrounding card. MOSS places DEMO-079 near the upper-right, deletes most text and changes the avatar; correct value is not enough.",
+      "flux": {
+        "target_found": true,
+        "old_absent": true,
+        "controls_detected": 5,
+        "controls_total": 5,
+        "roi_ocr": "DEMO-079",
+        "wall_seconds": 95.93124018199995,
+        "outside_roi_mae": 3.5431253910064697,
+        "outside_roi_changed_pixel_fraction": 0.9959907112299049,
+        "pup_seconds": 45.65731456100002,
+        "generation_seconds": 46.17633621999994
+      },
+      "moss": {
+        "target_found": false,
+        "old_absent": true,
+        "controls_detected": 0,
+        "controls_total": 5,
+        "roi_ocr": "7",
+        "wall_seconds": 296.32786201199997,
+        "outside_roi_mae": 10.62348747253418,
+        "outside_roi_changed_pixel_fraction": 0.9967582815775324,
+        "pup_seconds": null,
+        "generation_seconds": null
+      }
+    },
+    {
+      "id": "E03",
+      "edit_type": "replace",
+      "text_size": 12,
+      "note": "FLUX shows Dune Gallery in its field, retaining the rest of the card. MOSS removes the collection area and changes the flat avatar into an orb scene.",
+      "flux": {
+        "target_found": true,
+        "old_absent": true,
+        "controls_detected": 5,
+        "controls_total": 5,
+        "roi_ocr": "Dune Gallery",
+        "wall_seconds": 83.96321619599996,
+        "outside_roi_mae": 3.4932861328125,
+        "outside_roi_changed_pixel_fraction": 0.9958203448799224,
+        "pup_seconds": 48.596463790999906,
+        "generation_seconds": 31.258955813000057
+      },
+      "moss": {
+        "target_found": false,
+        "old_absent": true,
+        "controls_detected": 1,
+        "controls_total": 5,
+        "roi_ocr": "| |",
+        "wall_seconds": 296.06691690799994,
+        "outside_roi_mae": 15.253101348876953,
+        "outside_roi_changed_pixel_fraction": 0.9994240326277734,
+        "pup_seconds": null,
+        "generation_seconds": null
+      }
+    },
+    {
+      "id": "E04",
+      "edit_type": "replace",
+      "text_size": 11,
+      "note": "FLUX reads Ink: teal with other fields intact visually. MOSS duplicates/mangles multiple green text snippets, does not perform a local edit, and alters the avatar.",
+      "flux": {
+        "target_found": true,
+        "old_absent": true,
+        "controls_detected": 5,
+        "controls_total": 5,
+        "roi_ocr": "Ink: teal",
+        "wall_seconds": 78.74704757400002,
+        "outside_roi_mae": 3.4120981693267822,
+        "outside_roi_changed_pixel_fraction": 0.9957553330430997,
+        "pup_seconds": 43.51356530999999,
+        "generation_seconds": 31.12779989899991
+      },
+      "moss": {
+        "target_found": false,
+        "old_absent": true,
+        "controls_detected": 0,
+        "controls_total": 5,
+        "roi_ocr": "Inks",
+        "wall_seconds": 296.41631957000004,
+        "outside_roi_mae": 10.059343338012695,
+        "outside_roi_changed_pixel_fraction": 0.9983829840164189,
+        "pup_seconds": null,
+        "generation_seconds": null
+      }
+    },
+    {
+      "id": "E05",
+      "edit_type": "remove",
+      "text_size": 10,
+      "note": "FLUX leaves the extra-note value blank while the heading and other fields remain. MOSS deletes most other fields as well and damages the lower warning text. Removal is diagnostic rather than automatic pass.",
+      "flux": {
+        "target_found": null,
+        "old_absent": true,
+        "controls_detected": 4,
+        "controls_total": 5,
+        "roi_ocr": "",
+        "wall_seconds": 71.873108151,
+        "outside_roi_mae": 3.3996922969818115,
+        "outside_roi_changed_pixel_fraction": 0.9962029592070474,
+        "pup_seconds": 35.51493923999999,
+        "generation_seconds": 32.23547060999999
+      },
+      "moss": {
+        "target_found": null,
+        "old_absent": true,
+        "controls_detected": 1,
+        "controls_total": 5,
+        "roi_ocr": "ry} yt yd dt",
+        "wall_seconds": 296.7596919340001,
+        "outside_roi_mae": 8.625001907348633,
+        "outside_roi_changed_pixel_fraction": 0.9981946585186882,
+        "pup_seconds": null,
+        "generation_seconds": null
+      }
+    },
+    {
+      "id": "E06",
+      "edit_type": "replace",
+      "text_size": 15,
+      "note": "Both show Tavi West. FLUX preserves the field arrangement and illustrated avatar much more closely; MOSS removes many unrelated values and changes avatar.",
+      "flux": {
+        "target_found": true,
+        "old_absent": true,
+        "controls_detected": 3,
+        "controls_total": 5,
+        "roi_ocr": "Tavi West",
+        "wall_seconds": 72.76393763199997,
+        "outside_roi_mae": 3.438777446746826,
+        "outside_roi_changed_pixel_fraction": 0.9954578119385731,
+        "pup_seconds": 40.56972893699992,
+        "generation_seconds": 28.10257552400003
+      },
+      "moss": {
+        "target_found": true,
+        "old_absent": true,
+        "controls_detected": 1,
+        "controls_total": 5,
+        "roi_ocr": "Tavi West:",
+        "wall_seconds": 296.86012346100006,
+        "outside_roi_mae": 8.914863586425781,
+        "outside_roi_changed_pixel_fraction": 0.9976175969755199,
+        "pup_seconds": null,
+        "generation_seconds": null
+      }
+    },
+    {
+      "id": "E07",
+      "edit_type": "replace",
+      "text_size": 13,
+      "note": "FLUX shows SAMPLE.416 (punctuation is not the requested hyphen), while most layout survives. MOSS target is absent together with several unrelated fields. Neither exact replacement succeeds; FLUX is closer.",
+      "flux": {
+        "target_found": false,
+        "old_absent": true,
+        "controls_detected": 4,
+        "controls_total": 5,
+        "roi_ocr": "SAMPLE.416",
+        "wall_seconds": 62.72108329499997,
+        "outside_roi_mae": 3.257330894470215,
+        "outside_roi_changed_pixel_fraction": 0.9947828594138411,
+        "pup_seconds": 32.50190326000006,
+        "generation_seconds": 26.133568158000003
+      },
+      "moss": {
+        "target_found": false,
+        "old_absent": true,
+        "controls_detected": 1,
+        "controls_total": 5,
+        "roi_ocr": "",
+        "wall_seconds": 296.2357894940001,
+        "outside_roi_mae": 8.361955642700195,
+        "outside_roi_changed_pixel_fraction": 0.9976115704411387,
+        "pup_seconds": null,
+        "generation_seconds": null
+      }
+    },
+    {
+      "id": "E08",
+      "edit_type": "replace",
+      "text_size": 12,
+      "note": "FLUX places Birch Annex in collection field; MOSS moves/duplicates Birch and Annex and corrupts neighboring labels. FLUX keeps layout and avatar more faithfully.",
+      "flux": {
+        "target_found": true,
+        "old_absent": true,
+        "controls_detected": 3,
+        "controls_total": 5,
+        "roi_ocr": "Birch Annex",
+        "wall_seconds": 71.75566508300005,
+        "outside_roi_mae": 3.4437944889068604,
+        "outside_roi_changed_pixel_fraction": 0.992282815546449,
+        "pup_seconds": 41.55932384399989,
+        "generation_seconds": 26.105145336999954
+      },
+      "moss": {
+        "target_found": false,
+        "old_absent": true,
+        "controls_detected": 1,
+        "controls_total": 5,
+        "roi_ocr": "i eae",
+        "wall_seconds": 295.96018542499996,
+        "outside_roi_mae": 8.66675090789795,
+        "outside_roi_changed_pixel_fraction": 0.9975871637109422,
+        "pup_seconds": null,
+        "generation_seconds": null
+      }
+    },
+    {
+      "id": "E09",
+      "edit_type": "replace",
+      "text_size": 11,
+      "note": "FLUX target reads Panel zight rather than exact Panel: right; other fields largely remain. MOSS garbles the fields and changes avatar. Neither exact target succeeds; FLUX is closer.",
+      "flux": {
+        "target_found": false,
+        "old_absent": true,
+        "controls_detected": 4,
+        "controls_total": 5,
+        "roi_ocr": "Panel zight",
+        "wall_seconds": 68.84406249000006,
+        "outside_roi_mae": 3.18314790725708,
+        "outside_roi_changed_pixel_fraction": 0.9920742894458611,
+        "pup_seconds": 38.64020619700011,
+        "generation_seconds": 26.108929434000174
+      },
+      "moss": {
+        "target_found": false,
+        "old_absent": true,
+        "controls_detected": 1,
+        "controls_total": 5,
+        "roi_ocr": "lots.",
+        "wall_seconds": 295.9537019610002,
+        "outside_roi_mae": 9.346003532409668,
+        "outside_roi_changed_pixel_fraction": 0.9979087629827725,
+        "pup_seconds": null,
+        "generation_seconds": null
+      }
+    },
+    {
+      "id": "E10",
+      "edit_type": "remove",
+      "text_size": 10,
+      "note": "FLUX removes Draft 07 while preserving extra-note heading, other fields and warning visually. MOSS broadly erases card interior, chart and lower text; not selective removal.",
+      "flux": {
+        "target_found": null,
+        "old_absent": true,
+        "controls_detected": 4,
+        "controls_total": 5,
+        "roi_ocr": "",
+        "wall_seconds": 67.880784575,
+        "outside_roi_mae": 3.425434112548828,
+        "outside_roi_changed_pixel_fraction": 0.9954070559733509,
+        "pup_seconds": 37.67276128799995,
+        "generation_seconds": 26.118651636999857
+      },
+      "moss": {
+        "target_found": null,
+        "old_absent": true,
+        "controls_detected": 1,
+        "controls_total": 5,
+        "roi_ocr": "",
+        "wall_seconds": 298.465486265,
+        "outside_roi_mae": 7.134035110473633,
+        "outside_roi_changed_pixel_fraction": 0.9973055763698271,
+        "pup_seconds": null,
+        "generation_seconds": null
+      }
+    },
+    {
+      "id": "E11",
+      "edit_type": "replace",
+      "text_size": 15,
+      "note": "Both show Sena Moss. FLUX keeps other fields/graphic and avatar layout close; MOSS removes middle values and changes orange inner circle to solid green.",
+      "flux": {
+        "target_found": true,
+        "old_absent": true,
+        "controls_detected": 3,
+        "controls_total": 5,
+        "roi_ocr": "Sena Moss",
+        "wall_seconds": 64.72734784099998,
+        "outside_roi_mae": 3.2480809688568115,
+        "outside_roi_changed_pixel_fraction": 0.9959069534923685,
+        "pup_seconds": 34.50613624100015,
+        "generation_seconds": 26.12448647799988
+      },
+      "moss": {
+        "target_found": true,
+        "old_absent": true,
+        "controls_detected": 1,
+        "controls_total": 5,
+        "roi_ocr": "Sena Moss",
+        "wall_seconds": 300.61617855600025,
+        "outside_roi_mae": 8.448701858520508,
+        "outside_roi_changed_pixel_fraction": 0.9985588414491259,
+        "pup_seconds": null,
+        "generation_seconds": null
+      }
+    },
+    {
+      "id": "E12",
+      "edit_type": "replace",
+      "text_size": 13,
+      "note": "FLUX shows TEST 958 instead of requested TEST-958, while most remaining fields survive. MOSS target appears in wrong location and fields disappear. Neither exact target succeeds; FLUX is closer.",
+      "flux": {
+        "target_found": false,
+        "old_absent": true,
+        "controls_detected": 4,
+        "controls_total": 5,
+        "roi_ocr": "TEST 958",
+        "wall_seconds": 72.91295365700012,
+        "outside_roi_mae": 3.391347885131836,
+        "outside_roi_changed_pixel_fraction": 0.9963180001090963,
+        "pup_seconds": 42.534621375999905,
+        "generation_seconds": 26.27816497599997
+      },
+      "moss": {
+        "target_found": false,
+        "old_absent": true,
+        "controls_detected": 1,
+        "controls_total": 5,
+        "roi_ocr": "= a",
+        "wall_seconds": 297.5878333109995,
+        "outside_roi_mae": 8.446269035339355,
+        "outside_roi_changed_pixel_fraction": 0.9986635704099683,
+        "pup_seconds": null,
+        "generation_seconds": null
+      }
+    },
+    {
+      "id": "E13",
+      "edit_type": "replace",
+      "text_size": 12,
+      "note": "FLUX shows Meadow Room in collection field with surrounding structure largely retained. MOSS removes collection/name/code values and changes avatar to solid disk.",
+      "flux": {
+        "target_found": true,
+        "old_absent": true,
+        "controls_detected": 4,
+        "controls_total": 5,
+        "roi_ocr": "Meadow Room",
+        "wall_seconds": 72.00241614700008,
+        "outside_roi_mae": 3.543090581893921,
+        "outside_roi_changed_pixel_fraction": 0.9963184788234699,
+        "pup_seconds": 41.81455762900009,
+        "generation_seconds": 26.09961672899999
+      },
+      "moss": {
+        "target_found": false,
+        "old_absent": true,
+        "controls_detected": 1,
+        "controls_total": 5,
+        "roi_ocr": "| |",
+        "wall_seconds": 296.4504597639998,
+        "outside_roi_mae": 8.186074256896973,
+        "outside_roi_changed_pixel_fraction": 0.9988597402698485,
+        "pup_seconds": null,
+        "generation_seconds": null
+      }
+    },
+    {
+      "id": "E14",
+      "edit_type": "replace",
+      "text_size": 11,
+      "note": "FLUX shows Grid: 06 in proper design-note area; MOSS erases many central fields and corrupts headings. FLUX retains the card more faithfully.",
+      "flux": {
+        "target_found": true,
+        "old_absent": true,
+        "controls_detected": 4,
+        "controls_total": 5,
+        "roi_ocr": "Grid: 06",
+        "wall_seconds": 66.80078546699997,
+        "outside_roi_mae": 3.322502613067627,
+        "outside_roi_changed_pixel_fraction": 0.9962334411343989,
+        "pup_seconds": 36.60702216699997,
+        "generation_seconds": 26.10696970700019
+      },
+      "moss": {
+        "target_found": false,
+        "old_absent": true,
+        "controls_detected": 1,
+        "controls_total": 5,
+        "roi_ocr": "SN LS",
+        "wall_seconds": 296.7053925549999,
+        "outside_roi_mae": 8.286739349365234,
+        "outside_roi_changed_pixel_fraction": 0.9990282355867902,
+        "pup_seconds": null,
+        "generation_seconds": null
+      }
+    },
+    {
+      "id": "E15",
+      "edit_type": "remove",
+      "text_size": 10,
+      "note": "FLUX removes Edition B value and keeps other fields/heading; MOSS removes the entire middle text group and alters avatar. Only FLUX looks selective, with OCR caveats.",
+      "flux": {
+        "target_found": null,
+        "old_absent": true,
+        "controls_detected": 4,
+        "controls_total": 5,
+        "roi_ocr": "",
+        "wall_seconds": 64.91709021700012,
+        "outside_roi_mae": 3.340914487838745,
+        "outside_roi_changed_pixel_fraction": 0.9964553187689512,
+        "pup_seconds": 34.72321675199987,
+        "generation_seconds": 26.098194308000075
+      },
+      "moss": {
+        "target_found": null,
+        "old_absent": true,
+        "controls_detected": 1,
+        "controls_total": 5,
+        "roi_ocr": "",
+        "wall_seconds": 298.3916439300001,
+        "outside_roi_mae": 8.471089363098145,
+        "outside_roi_changed_pixel_fraction": 0.9980937146939267,
+        "pup_seconds": null,
+        "generation_seconds": null
+      }
+    },
+    {
+      "id": "E16",
+      "edit_type": "replace",
+      "text_size": 15,
+      "note": "Both show Vela Frost, but MOSS duplicates the target over avatar and in text area and removes unrelated fields. FLUX places replacement in correct field and preserves layout.",
+      "flux": {
+        "target_found": true,
+        "old_absent": true,
+        "controls_detected": 3,
+        "controls_total": 5,
+        "roi_ocr": "Vela Frost",
+        "wall_seconds": 72.35371282300002,
+        "outside_roi_mae": 3.681166887283325,
+        "outside_roi_changed_pixel_fraction": 0.9911226195497649,
+        "pup_seconds": 41.615244759999996,
+        "generation_seconds": 26.44367781899996
+      },
+      "moss": {
+        "target_found": true,
+        "old_absent": true,
+        "controls_detected": 0,
+        "controls_total": 5,
+        "roi_ocr": "Vela Frost",
+        "wall_seconds": 299.3885301780001,
+        "outside_roi_mae": 9.610485076904297,
+        "outside_roi_changed_pixel_fraction": 0.9987931761728452,
+        "pup_seconds": null,
+        "generation_seconds": null
+      }
+    },
+    {
+      "id": "E17",
+      "edit_type": "replace",
+      "text_size": 13,
+      "note": "FLUX reads MOCK 269 instead of exact MOCK-269; most layout survives. MOSS places stray code-like text away from field and erases unrelated values. Neither exact replacement succeeds; FLUX is closer.",
+      "flux": {
+        "target_found": false,
+        "old_absent": true,
+        "controls_detected": 5,
+        "controls_total": 5,
+        "roi_ocr": "MOCK 269",
+        "wall_seconds": 67.88514929600001,
+        "outside_roi_mae": 3.61657452583313,
+        "outside_roi_changed_pixel_fraction": 0.9909644891566077,
+        "pup_seconds": 36.65971874699994,
+        "generation_seconds": 27.12968789599995
+      },
+      "moss": {
+        "target_found": false,
+        "old_absent": true,
+        "controls_detected": 1,
+        "controls_total": 5,
+        "roi_ocr": "",
+        "wall_seconds": 298.929073839,
+        "outside_roi_mae": 8.171034812927246,
+        "outside_roi_changed_pixel_fraction": 0.9986285037443406,
+        "pup_seconds": null,
+        "generation_seconds": null
+      }
+    },
+    {
+      "id": "E18",
+      "edit_type": "replace",
+      "text_size": 12,
+      "note": "FLUX renders Opal Studio in collection field and preserves adjacent fields. MOSS removes central values including collection and alters avatar.",
+      "flux": {
+        "target_found": true,
+        "old_absent": true,
+        "controls_detected": 4,
+        "controls_total": 5,
+        "roi_ocr": "Opal Studio",
+        "wall_seconds": 69.7251120410001,
+        "outside_roi_mae": 3.774747371673584,
+        "outside_roi_changed_pixel_fraction": 0.9909518639160333,
+        "pup_seconds": 38.51565134900011,
+        "generation_seconds": 27.114697595000052
+      },
+      "moss": {
+        "target_found": false,
+        "old_absent": true,
+        "controls_detected": 1,
+        "controls_total": 5,
+        "roi_ocr": "",
+        "wall_seconds": 298.43842963099996,
+        "outside_roi_mae": 8.277249336242676,
+        "outside_roi_changed_pixel_fraction": 0.9990932405558863,
+        "pup_seconds": null,
+        "generation_seconds": null
+      }
+    },
+    {
+      "id": "E19",
+      "edit_type": "replace",
+      "text_size": 11,
+      "note": "FLUX renders Type: sans near its original field with small typography drift. MOSS relocates and mangles text near top and changes avatar. FLUX retains substantially more.",
+      "flux": {
+        "target_found": true,
+        "old_absent": true,
+        "controls_detected": 3,
+        "controls_total": 5,
+        "roi_ocr": "Type: sans .",
+        "wall_seconds": 69.98067976800007,
+        "outside_roi_mae": 3.7069365978240967,
+        "outside_roi_changed_pixel_fraction": 0.9924202375769637,
+        "pup_seconds": 39.50570735899987,
+        "generation_seconds": 26.37725605500009
+      },
+      "moss": {
+        "target_found": false,
+        "old_absent": true,
+        "controls_detected": 1,
+        "controls_total": 5,
+        "roi_ocr": "er OO NS—e SS PE Ee",
+        "wall_seconds": 300.45312414900036,
+        "outside_roi_mae": 8.638501167297363,
+        "outside_roi_changed_pixel_fraction": 0.999008800298526,
+        "pup_seconds": null,
+        "generation_seconds": null
+      }
+    },
+    {
+      "id": "E20",
+      "edit_type": "remove",
+      "text_size": 10,
+      "note": "FLUX removes Revision 12 while leaving extra-note heading and adjacent fields. MOSS deletes most middle text and alters avatar; not selective removal.",
+      "flux": {
+        "target_found": null,
+        "old_absent": true,
+        "controls_detected": 4,
+        "controls_total": 5,
+        "roi_ocr": "",
+        "wall_seconds": 64.82543725999994,
+        "outside_roi_mae": 3.823314666748047,
+        "outside_roi_changed_pixel_fraction": 0.9951779911402382,
+        "pup_seconds": 35.447086302000116,
+        "generation_seconds": 25.24366814400014
+      },
+      "moss": {
+        "target_found": null,
+        "old_absent": true,
+        "controls_detected": 0,
+        "controls_total": 5,
+        "roi_ocr": "",
+        "wall_seconds": 297.42806010000004,
+        "outside_roi_mae": 7.1376190185546875,
+        "outside_roi_changed_pixel_fraction": 0.997969476140374,
+        "pup_seconds": null,
+        "generation_seconds": null
+      }
+    }
+  ]
+}

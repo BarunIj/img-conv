@@ -1,0 +1,82 @@
+{
+  "id": "E16",
+  "prompt": "Replace only the exact text \"Ari Flint\" with \"Vela Frost\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/E16.png",
+  "old_text": "Ari Flint",
+  "new_text": "Vela Frost",
+  "unchanged_text": [
+    "MOCK-264",
+    "Quartz Studio",
+    "Type: serif",
+    "Revision 12",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    193,
+    478,
+    213
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "d6aff2dc63e5e4e8c1bdf7ab172b1654ed7e2d9f6e77c10b571d9af48120b6d4",
+  "expected": "expected/E16.png",
+  "expected_sha256": "9b2bc7208140977194fe13a6eeb227cd694c670033e34211a1a45b1099516de7",
+  "text_size_px": 15,
+  "edit_type": "replace",
+  "kind": "instruction_edit",
+  "refs": [
+    "inputs/E16.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "227\n109",
+  "pup_seconds": 41.615244759999996,
+  "generation_seconds": 26.44367781899996,
+  "total_graph_seconds": 68.05892257899995,
+  "output_sha256": "8f64af4debaa71bf5861ebb7970eb236cebf407151d88d8f59a738a539f874ca",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "d6aff2dc63e5e4e8c1bdf7ab172b1654ed7e2d9f6e77c10b571d9af48120b6d4"
+    }
+  ],
+  "gpu_memory_after_mib": "3399\n109",
+  "wall_seconds_including_reference_prep": 72.35371282300002,
+  "ocr": {
+    "status": "complete",
+    "ocr_engine": "tesseract",
+    "bbox": [
+      173,
+      193,
+      478,
+      213
+    ],
+    "input": {
+      "target_roi_raw": "Ari Flint",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nDISPLAY LABEL\n\nAri Flint\n\nSAMPLE CODE\n\nMOCK264\n\nCOLLECTION\n\nQuartz Studio\n\nDESIGN NOTE\n\nILLUSTRATED\n\nType: serif\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nRevision 12\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+    },
+    "output": {
+      "target_roi_raw": "Vela Frost",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nPAPER FORM PROJECT\n\nDISPLAY LABEL\n\nVela Frost\n\nSAMPLE CODE\n\nMock264\n\nCOLLECTION\n\nQuartz Studio\n\nDESIGN NOTE\n\nILLUSTRATED.\n\n‘SAMPLE AVATAR\n\nToe: serif\n\nEXTRA NOTE\n\nRevision 12\n\n‘TYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwork, not valid fer identiReation"
+    },
+    "edit_type": "replace",
+    "new_text_in_target_roi": true,
+    "old_text_in_target_roi": false,
+    "target_removal_diagnostic": null,
+    "unchanged_text_detected": {
+      "MOCK-264": false,
+      "Quartz Studio": true,
+      "Type: serif": false,
+      "Revision 12": true,
+      "DEMO / NOT IDENTIFICATION": true
+    }
+  }
+}

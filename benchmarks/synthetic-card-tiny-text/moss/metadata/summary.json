@@ -1,0 +1,10 @@
+{
+  "expected_jobs": 20,
+  "unique_prompts": 20,
+  "completed_jobs": 20,
+  "setup_seconds": 35.58126579999998,
+  "gpu": "Tesla T4, 15360 MiB, 7.5\nTesla T4, 15360 MiB, 7.5",
+  "source_revision": "400a53052b71177602590abfb33f8a39829d7d0a",
+  "runs_include_model_load": true,
+  "control_status": "not_run"
+}

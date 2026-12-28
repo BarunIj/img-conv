@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "ocr_engine": "tesseract",
+  "bbox": [
+    173,
+    231,
+    478,
+    249
+  ],
+  "input": {
+    "target_roi_raw": "SAMPLE-418",
+    "full_raw": "DEMO / NOT IDENTIFICATION\n\nc\n\nMOSAIC TYPE\n\nUDIO\n\nDISPLAY LABEL\n\nOren Pike\n\nSAMPLE CODE\n\nSAMPLE-418\n\nCOLLECTION\n\nMaple Annex\n\nDESIGN NOTE\n\nILLUSTRATED.\n\nPanel: left\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nDraft 07\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+  },
+  "output": {
+    "target_roi_raw": "SAMPLE.416",
+    "full_raw": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYPE STUDIO\n\nDISPLAY LABEL\n\nOren Pike\n\nSAMPLE CODE\n\nSAMPLE.416\n\nCOLLECTION\n\n=\n\nMaple Annex\n\nDESIGN NOTE\n\nILLUSTRATED\n\nSAMPLE AVATAR\n\nPanel: left\n\nEXTRA NOTE\n\nDra 07\n\n‘TYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artworkc not valid for identification."
+  },
+  "edit_type": "replace",
+  "new_text_in_target_roi": false,
+  "old_text_in_target_roi": false,
+  "target_removal_diagnostic": null,
+  "unchanged_text_detected": {
+    "Oren Pike": true,
+    "Maple Annex": true,
+    "Panel: left": true,
+    "Draft 07": false,
+    "DEMO / NOT IDENTIFICATION": true
+  }
+}

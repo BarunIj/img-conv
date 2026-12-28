@@ -1,0 +1,128 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "flux3-image-klein-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Create a graphic edit of the existing identification-card design, preserving the first image exactly as the canvas while changing only the text \"Orchard Room\" to \"Meadow Room\" in the same location and with the same typography. Keep the pale mint background, rounded dark-green outer border, thin inner outline, soft gray drop shadow, and the dark-green header panel unchanged. Preserve the prominent white text \"DEMO / NOT IDENTIFICATION\", the subtitle \"LUMEN SAMPLE WORKS\", the illustrated circular sample avatar, its white outlined frame, the label \"ILLUSTRATED SAMPLE AVATAR\", and every other line of text exactly as shown. Retain \"DISPLAY LABEL\", \"Kael Reed\", \"SAMPLE CODE\", \"TEST-950\", \"COLLECTION\", \"DESIGN NOTE\", \"Grid: 08\", \"EXTRA NOTE\", \"Edition B\", the pale bar-chart motif, the horizontal divider, and the footer text \"TYPE-EDIT BENCHMARK SAMPLE • NOT A CREDENTIAL\" and \"Fictional demonstration artwork; not valid for identification.\" Replace only \"Orchard Room\" with \"Meadow Room\", matching the original dark charcoal sans-serif font, size, weight, baseline, spacing, and alignment within the collection-information block. Leave all other colors, illustrations, spacing, and layout untouched.",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 42,
+      "steps": 16,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "10",
+        0
+      ],
+      "negative": [
+        "10",
+        1
+      ],
+      "latent_image": [
+        "6",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "benchmark/E13_output",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  },
+  "100": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "E13_canonical.png"
+    }
+  },
+  "10": {
+    "class_type": "ReferenceMultiLatent",
+    "inputs": {
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ],
+      "resolution": "keep resolution",
+      "images.image0": [
+        "100",
+        0
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "official CUDA12 release",
+  "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1352-400a530/sd-master-400a530-bin-Linux-Ubuntu-24.04-x86_64-cuda12.zip",
+  "sha256": "371de58a09cde25469771796e8d7fdd49d81d902bd8c722ec7bf110aa2abb4ef",
+  "revision": "400a53052b71177602590abfb33f8a39829d7d0a",
+  "path": "/kaggle/temp/moss_benchmark/release_400a530_cuda12/sd-cli"
+}

@@ -1,0 +1,82 @@
+{
+  "id": "E09",
+  "prompt": "Replace only the exact text \"Panel: left\" with \"Panel: right\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/E09.png",
+  "old_text": "Panel: left",
+  "new_text": "Panel: right",
+  "unchanged_text": [
+    "Oren Pike",
+    "SAMPLE-418",
+    "Maple Annex",
+    "Draft 07",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    305,
+    478,
+    321
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "fd356a79c44eac7ca641245fcdf1618ec082c50343a25d9afe438ba48103312c",
+  "expected": "expected/E09.png",
+  "expected_sha256": "b8fa422fab016d7e18b27fb7382d2a3c24e44ed38502f6eba5dc02ec419faa36",
+  "text_size_px": 11,
+  "edit_type": "replace",
+  "kind": "instruction_edit",
+  "refs": [
+    "inputs/E09.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "227\n109",
+  "pup_seconds": 38.64020619700011,
+  "generation_seconds": 26.108929434000174,
+  "total_graph_seconds": 64.74913563100029,
+  "output_sha256": "7e0f6a3f0a8e882579a255d5af7a0e94f67407836bc4a99caabdfe872ab9932e",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "fd356a79c44eac7ca641245fcdf1618ec082c50343a25d9afe438ba48103312c"
+    }
+  ],
+  "gpu_memory_after_mib": "227\n109",
+  "wall_seconds_including_reference_prep": 68.84406249000006,
+  "ocr": {
+    "status": "complete",
+    "ocr_engine": "tesseract",
+    "bbox": [
+      173,
+      305,
+      478,
+      321
+    ],
+    "input": {
+      "target_roi_raw": "Panel: left",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nc\n\nMOSAIC TYPE\n\nUDIO\n\nDISPLAY LABEL\n\nOren Pike\n\nSAMPLE CODE\n\nSAMPLE-418\n\nCOLLECTION\n\nMaple Annex\n\nDESIGN NOTE\n\nILLUSTRATED.\n\nPanel: left\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nDraft 07\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+    },
+    "output": {
+      "target_roi_raw": "Panel zight",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYPE STUDIO\n\nDISPLAY LABEL\n\nOren Pike\n\nSAMPLE CODE\n\nSAMPLE-418\n\nCOLLECTION\n\n==\n\nMaple Annex\n\nDESIGN NOTE\n\nILLUSTRATED\n\nPanel vight\n\nSAMPLEAVATAR\n\nExIGA NOTE\n\nos\n\n7\n\n‘TYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artwark, not valid fer identification"
+    },
+    "edit_type": "replace",
+    "new_text_in_target_roi": false,
+    "old_text_in_target_roi": false,
+    "target_removal_diagnostic": null,
+    "unchanged_text_detected": {
+      "Oren Pike": true,
+      "SAMPLE-418": true,
+      "Maple Annex": true,
+      "Draft 07": false,
+      "DEMO / NOT IDENTIFICATION": true
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "E07",
+  "prompt": "Replace only the exact text \"SAMPLE-418\" with \"SAMPLE-416\". Preserve all other text, layout, colors, illustrated avatar, and the prominent DEMO / NOT IDENTIFICATION warning unchanged.",
+  "input": "inputs/E07.png",
+  "old_text": "SAMPLE-418",
+  "new_text": "SAMPLE-416",
+  "unchanged_text": [
+    "Oren Pike",
+    "Maple Annex",
+    "Panel: left",
+    "Draft 07",
+    "DEMO / NOT IDENTIFICATION"
+  ],
+  "bbox": [
+    173,
+    231,
+    478,
+    249
+  ],
+  "width": 512,
+  "height": 512,
+  "input_sha256": "fd356a79c44eac7ca641245fcdf1618ec082c50343a25d9afe438ba48103312c",
+  "expected": "expected/E07.png",
+  "expected_sha256": "d4c8ef14b993ef62da1227feee13eec495e3d1160aa5300ba348de4662ef0389",
+  "text_size_px": 13,
+  "edit_type": "replace",
+  "kind": "instruction_edit",
+  "refs": [
+    "inputs/E07.png"
+  ],
+  "boxes": [],
+  "seed": 42,
+  "steps": 16,
+  "cfg": 1,
+  "status": "generated",
+  "gpu_memory_before_mib": "227\n109",
+  "pup_seconds": 32.50190326000006,
+  "generation_seconds": 26.133568158000003,
+  "total_graph_seconds": 58.635471418000066,
+  "output_sha256": "a380be1fa677754dc812795128006a18fe13afffecaf7eb3a0db493e4e91cf3e",
+  "output_size": [
+    512,
+    512
+  ],
+  "model_refs": [
+    {
+      "file": "ref_00_model.png",
+      "sha256": "fd356a79c44eac7ca641245fcdf1618ec082c50343a25d9afe438ba48103312c"
+    }
+  ],
+  "gpu_memory_after_mib": "227\n109",
+  "wall_seconds_including_reference_prep": 62.72108329499997,
+  "ocr": {
+    "status": "complete",
+    "ocr_engine": "tesseract",
+    "bbox": [
+      173,
+      231,
+      478,
+      249
+    ],
+    "input": {
+      "target_roi_raw": "SAMPLE-418",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nc\n\nMOSAIC TYPE\n\nUDIO\n\nDISPLAY LABEL\n\nOren Pike\n\nSAMPLE CODE\n\nSAMPLE-418\n\nCOLLECTION\n\nMaple Annex\n\nDESIGN NOTE\n\nILLUSTRATED.\n\nPanel: left\n\nSAMPLE AVATAR\n\nEXTRA NOTE\n\nDraft 07\n\n‘TYPE-EDIT BENCHMARK SAMPLE » NOT A CREDENTIAL\n\nFictional demonstration artwork: not valid for identification."
+    },
+    "output": {
+      "target_roi_raw": "SAMPLE.416",
+      "full_raw": "DEMO / NOT IDENTIFICATION\n\nMOSAIC TYPE STUDIO\n\nDISPLAY LABEL\n\nOren Pike\n\nSAMPLE CODE\n\nSAMPLE.416\n\nCOLLECTION\n\n=\n\nMaple Annex\n\nDESIGN NOTE\n\nILLUSTRATED\n\nSAMPLE AVATAR\n\nPanel: left\n\nEXTRA NOTE\n\nDra 07\n\n‘TYPE-EDIT BENCHMARK SAMPLE « NOT A CREDENTIAL\n\nFictional demonstration artworkc not valid for identification."
+    },
+    "edit_type": "replace",
+    "new_text_in_target_roi": false,
+    "old_text_in_target_roi": false,
+    "target_removal_diagnostic": null,
+    "unchanged_text_detected": {
+      "Oren Pike": true,
+      "Maple Annex": true,
+      "Panel: left": true,
+      "Draft 07": false,
+      "DEMO / NOT IDENTIFICATION": true
+    }
+  }
+}
