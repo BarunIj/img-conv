@@ -178,6 +178,21 @@ Exact untextured mesh + color reference, original generated front/back and 2048 
 
 **Further work on completed models** (optional, not outstanding promised coverage): 50 same prompts at common native resolution where supported; a separate 1024×1024 quality panel and 512 edit panel, at least three seeds; cold vs warm wall and denoise-only timers, peak host/GPU memory and exact model component size. For generation count/color/order/layout, anatomy, exact words, print-quality glyphs and realistic products, independent reviewers and predefined rubric. For editing use ≥20 exact repeated reference PNGs with local target/collateral preservation and OCR, multilingual separate fixtures, selective removals separated; score all cases and record failed outputs rather than excluding. For Moebius and ColorMF broaden real licensed photo fixtures and masks while retaining clean reference only for evaluation; VTON include fit, logo, garment detail, identity and occlusions (avoid claiming strict success from an output existing). World video use controlled short and long trajectory tests, frame throughput vs playback, consistency and mesh/occlusion geometry with exact camera arrays. Direct3D assess texture seam/back consistency, UV coverage, preservation and GLB integrity, not just visual front appearance. First supported smoke then batch only; save originals and hashes before any GPU release or restart. Hardware, revision and precision always explicit.
 
+
+## 4a. Manual Colab work split (2026-12-29)
+
+Five distinct restartable notebooks were delivered for the maintainer's L4/A100 Colab runtimes; these cases are reserved for that manual work rather than duplicated in Kaggle. Syntax and fixture/preflight checks passed; actual GPU results are not yet verified. Use separate runtimes, check available RAM/VRAM, validate the first actual output before continuing, and preserve downloadable original output ZIPs.
+
+| Notebook | Remaining tests | Source |
+|---|---:|---|
+| MOSS Base | 23 | [Colab notebooks and instructions](moss-image/colab/) |
+| MOSS community 4-step | 35 | [Colab notebooks and instructions](moss-image/colab/) |
+| SeFi 1B Base | 12 | [Colab notebooks and instructions](colab-ready/sefi-1b/) |
+| SeFi 1B Turbo | 11 | [Colab notebooks and instructions](colab-ready/sefi-1b/) |
+| GE-Sim G02 | 10 bounded first 25-frame chunks, three views | [Native BF16 notebook](ge-sim-v2/GE_Sim_G02_Colab_Native_BF16_10_Cases.ipynb) |
+
+A100 is preferred for GE-Sim; L4 requires at least 19 GiB free VRAM. GE-Sim and SeFi use native BF16 with host memory checks; MOSS uses its original quantized settings. Normal-RAM Colab is not guaranteed to meet each runtime's measured free-memory guard. GE-Sim's ten bounded tests do not imply ten complete long-horizon episodes. No test is marked complete solely because a notebook was delivered.
+
 ## 5. Reproducibility and limitations
 
 Each linked per-model report records exact official pinned model/source, original inputs and outputs, SHA256 and timing/diagnostic records, and reproducible notebook/source where available. Representative screenshots or contact sheets are labeled previews and not used in place of original images/videos. Historical archive coverage is incomplete for some pre-chat results; the recovered original GenFirst/SeFi gallery publishes verified bytes, while missing earlier archives remain transcript-only. No private credentials, original model weights or private storage references are included here. Official model/weight terms differ by component and adapter, including noncommercial terms; check exact upstream terms rather than equating open source code license with unrestricted model deployment. No paid compute or substituted model. T4×2 allocation does not automatically pool VRAM; dual execution specifically verified only on applicable exact component or block split experiments. One-seed subjective comparisons and approximate OCR/MAE are benchmark-specific, not universal model ratings.
