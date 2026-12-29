@@ -170,7 +170,7 @@ Exact untextured mesh + color reference, original generated front/back and 2048 
 | 6 | Seoul World Model | 0/10 | 10 | Exact upstream required models, H100-class hardware, and authorized gated dependency; actual geometry/control videos, no guide input counted as output. |
 | 7 | FlashWorld | 0/10 | 10 | Native BF16 and memory-compatible hardware, exact original SPZ/PLY+rendered video. Hosted demo twice failed; no paid/gate bypass or repeated identical attempt. |
 | 8 | Direct3D geometry | 0 (not the albedo task) | 10 proposed | Explicit geometry-only benchmark if requested; independent topology/manifold/camera appearance criteria, official model and license. |
-| 9 | Qwen Image 2.1 Base & Turbo | 0 actual outputs | T2I first; optional full 50 exact cases | Exact current public checkpoints and [guarded A100 notebooks](additional-models-preflight/README.md) published; Base ~33.05GB weights, Turbo requires ≥21GiB available host. No inference yet. Editing not asserted. |
+| 9 | Qwen Image 2.1 Base & Turbo | Turbo **10/10 first panel**, Base0 | Turbo remaining40 optional to full50; Base panel pending | [Actual matched Qwen Turbo report](qwen21-turbo-dual-t4-10/README.md): experimental FP16 TE/DiT, original FP32 VAE, exact 1024² 8 steps CFG1; 6 full, 1 partial, 3 semantic fails; mean core42.848s/process wall166.778s. [Guarded native BF16 A100 notebooks](additional-models-preflight/README.md) untested. Editing not asserted. |
 | 10 | Ming-Image 0.2 Design / Design-Layer | 0 actual outputs | proposed matched set | [Official preflight](additional-models-preflight/README.md): publisher validated minimum one BF16 80GiB GPU; no substitute, L4/A10040 not verified. |
 | 11 | Microsoft Mage-Flow variants | 0 actual outputs | pending original checkpoint access, then matched set | [Official source/access preflight](additional-models-preflight/README.md): inaccessible exact original HF pages via current lookup; earlier unauthorized. Comfy supported BF16/FP32 only; no bypass or FP16 substitution. |
 | 12 | Krea 2 Turbo / Raw | 0 actual outputs | first T2I smoke then matched 50 if valid | [Official partner INT8 T4 guarded smoke](additional-models-preflight/Krea2_Turbo_Comfy_INT8_T4_PREFLIGHT.md) published. Owner license/AUP acceptance required; native Turing kernels, memory and exact original output still to verify. Raw and Turbo original HF gate separate; no output claim. |
@@ -215,7 +215,7 @@ The maintainer explicitly reserved the following six jobs for their own testing.
 
 ### Revised Kaggle staged-subprocess plan (2026-12-29 22:48 IST)
 
-The maintainer supplied a two-phase loader proposal. Source inspection confirmed the useful separation principle, but not its claimed memory/speed guarantees: Turing T4 has no native BF16, SeFi's previous actual FP16 DiT failed, Qwen Turbo's original encoder is a single 17.5GB file, MOSS excludes FP16 transformer computation, and GE-Sim G02 hardcodes BF16 with the optional kernels already disabled. All four are specifically labeled new guarded experiments, not original generated outputs. Finish the single running A07 case first, then test in this order on the sole Kaggle slot; no parallel competing GPU sessions. First smoke and actual measured memory/speed determine whether the remaining cases fit available quota. Never rerun completed cases or delete unrelated cache/datasets.
+The maintainer supplied a two-phase loader proposal. Source inspection confirmed the useful separation principle, but not its claimed memory/speed guarantees: Turing T4 has no native BF16, SeFi's previous actual FP16 DiT failed, Qwen Turbo's original encoder is a single 17.5GB file, MOSS excludes FP16 transformer computation, and GE-Sim G02 hardcodes BF16 with the optional kernels already disabled. All four routes were prepared as guarded experiments; later actual successful originals are recorded separately. Finish the single running A07 case first, then test in this order on the sole Kaggle slot; no parallel competing GPU sessions. First smoke and actual measured memory/speed determine whether the remaining cases fit available quota. Never rerun completed cases or delete unrelated cache/datasets.
 
 | Priority | Exact source-verified staged approach |
 |---|---|
@@ -224,7 +224,7 @@ The maintainer supplied a two-phase loader proposal. Source inspection confirmed
 | MOSS Color/Depth | [Staged native INT8 FP32 compute C01/D01](moss-image/kaggle-staged/) — official ConvRot encoder GPU1 with full exact conditioning tuple saved, subprocess exit, native original INT8 DiT and control adapters FP32 computation on GPU0, same maps and settings. |
 | GE-Sim G02 | [Experimental FP16 DiT, FP32 VAE dual-T4 smoke](ge-sim-v2/G02_Dual_T4_Source_Verified_Experimental_Plan.md) — exact official FPS tensor, original 25-frame three-view latent API and FP32 camera-view sliced VAE; no text tower required, no claimed native BF16. |
 
-All four notebooks compile and source guards were inspected. At this checkpoint SeFi's staged route successfully generated 1/50 actual original images. Its remaining49 would need about21.72h, beyond current quota, so Qwen Turbo staged T01 is next. Remaining MOSS and GE staged routes are unverified. Krea partner INT8 T4 smoke requires maintainer Community License/AUP confirmation; do not bypass gate or consume quota before approval.
+All four notebooks compile and source guards were inspected. At this checkpoint SeFi staged generated 1/50 actual images; remaining49 need ~21.72h, beyond quota. Qwen Turbo's source-corrected native repeat_kv experimental FP16 route completed all first10 actual matched images, GPU released; MOSS control smoke now underway. Remaining GE staged route unverified. Krea partner INT8 T4 smoke requires maintainer Community License/AUP confirmation; do not bypass gate or consume quota before approval.
 
 ### Latest Direct3D albedo output — recovered A04 potted plant
 
@@ -249,6 +249,12 @@ All four notebooks compile and source guards were inspected. At this checkpoint 
 | lion | ![Actual SeFi native FP32 lion](consolidated-six-model/sefi-5b-rl-fp32-two-process-actual/outputs/T01.png) |
 
 [Full source, exact actual evidence and timings](consolidated-six-model/sefi-5b-rl-fp32-two-process-actual/README.md). Seed42, 50 steps, CFG4, measured 26m35.864s; actual original image, not the full 50-case panel. The two-subprocess separation solved the prior host-memory block without native BF16 or FP16 substitution. At measured throughput the remaining49 would take about21.72h, so not rerun on current quota.
+
+### Qwen Image 2.1 Turbo — complete 10-case matched panel
+
+![Qwen 10 original-image derived contact sheet](qwen21-turbo-dual-t4-10/contact_sheet.jpg)
+
+[All 10 original PNGs, exact input prompts, per-image timings and inline comparison against five earlier models](qwen21-turbo-dual-t4-10/README.md). Exact public official BF16-storage weights (~32.45GB stack), experimental T4 FP16 TE/DiT and original FP32 VAE; phase1 source-native repeat_kv correction resolved actual grouped-query efficient attention failure. Native 8-step schedule, CFG1 seed42, 1024². Actual mean core42.848s, mean full isolated process166.778s. Strict visual prompt fidelity 6 full/1 partial/3 fail; no all-task winner or completed50-panel claim. Base native BF16 untested and remaining Turbo40 not run. The six-model view compares only exact same first ten prompts at same size/seed; timing boundary and native steps differ.
 
 ## 5. Reproducibility and limitations
 
