@@ -200,6 +200,19 @@ Twelve distinct restartable or guarded-preflight notebooks were delivered for th
 
 A100 is preferred for GE-Sim; L4 requires at least 19 GiB free VRAM. GE-Sim and SeFi use native BF16 with host memory checks; MOSS uses its original quantized settings. Normal-RAM Colab is not guaranteed to meet each runtime's measured free-memory guard. GE-Sim's ten bounded tests do not imply ten complete long-horizon episodes. No test is marked complete solely because a notebook was delivered. MOSS Color and Depth community-control adapters (10 each) and a separate Direct3D native single-stage geometry-refinement benchmark (10) have been delivered, statically validated, and published; actual GPU inference is pending. These additional manual tasks must preserve exact source/configuration, reference fixtures, output originals and per-case evidence. A separate A07-only manual A100 notebook was delivered after actual dual-T4 OOM. SeFi 5B RL's distinct Kaggle FP32 host-memory guard stopped safely; [native BF16 A100 manual continuation delivered](colab-ready/sefi-5b-rl/).
 
+### Maintainer-reported manual progress (2026-12-29 15:51 IST)
+
+The maintainer explicitly reserved the following six jobs for their own testing. These reported counts are not independently verified original output counts; await the original result ZIPs, and do not duplicate these workloads in Kaggle.
+
+| Model | Manual cases | Maintainer-reported completed |
+|---|---:|---:|
+| MOSS community merged 4-step Q4_0 | 35 | 35 |
+| MOSS Base UD-Q4_K_XL | 23 | 1 |
+| SeFi 1B Turbo | 11 | 0 |
+| SeFi 1B Base | 12 | 0 |
+| FlashWorld | 10 | 0 |
+| Seoul World Model v1 | 10 | 0 |
+
 ### Latest Direct3D albedo output — recovered A04 potted plant
 
 | Same original reference | Actual model-textured front | Actual model-textured back |
