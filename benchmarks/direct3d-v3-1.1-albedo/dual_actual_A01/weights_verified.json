@@ -1,0 +1,14 @@
+{
+  "albedo": {
+    "repo": "wushuang98/Direct3D-V3-1.1",
+    "revision": "f0054d67677fdc33b627d7420092ea44764421fa",
+    "bytes": 6291460884,
+    "sha256": "eda525e125fe5af79297b2767462d0e17fc9af3489f24558ea490741614e5493"
+  },
+  "encoder": {
+    "repo": "facebook/dinov3-vith16plus-pretrain-lvd1689m",
+    "revision": "c807c9eeea853df70aec4069e6f56b28ddc82acc",
+    "bytes": 3362432800,
+    "sha256": "3e1d4d18b9bfa9f28fad8e9de6a783f1313532d3460efa4cd0b12521d81d1a4d"
+  }
+}

@@ -165,3 +165,7 @@ Exact simple synthetic blue toe, red heel, white sole reference and matching sup
 **Fourth checkpoint:** all original A01–A08 input and output hashes verified. Eight outcomes (five genuine originals, three actual OOMs). Cumulative archive SHA256 `92cf62be65bac2038042c5ed2a3f47ace4c74b95ee9af8b1064e24feb14183a4`. A09/A10 still pending/in progress.
 
 **Final first-pass archive:** 33,568,580 bytes, SHA256 `38b209e218031160045083746fbe29c68b75a6c4bf8badf9d2be2d86a3334144`. [Final runtime status](actual_first_pass_A09_A10/status.json). [Executed first-pass complete notebook](Direct3D_Albedo_Live_FirstPass_Completed.ipynb), SHA256 `654aa2673ac0221e4a1fa49bd8e8ee49ac0743eb9b9d7ba05ea0d23546fe22d1`. Fresh A01-only dual T4 layer-split experiment is a separate attempt, not counted here.
+
+## Separate actual A01 dual-device retry (no new texture)
+
+[Actual two-T4 execution and bake failure report](A01_Dual_T4_Actual_Attempt.md): original mug sparse80,920 completed15/15 denoise at native1024³ on both actual T4 cards, but native bake failed `Cuda error: 2[cudaMalloc(&m_gpuPtr, bytes);]` after unwrapping3,072 triangles. CUDA event first-forward stages21.003s/25.856s; exact tensor map and per-card peak records linked. No new PNG/GLB or persisted color tensors. First-pass score remains **7/10**. Both GPUs OFF; future staged bake method is unexecuted.

@@ -1,0 +1,29 @@
+{
+  "gpus": [
+    {
+      "index": 0,
+      "name": "Tesla T4",
+      "cc": [
+        7,
+        5
+      ],
+      "free_total_bytes": [
+        15526068224,
+        15636037632
+      ]
+    },
+    {
+      "index": 1,
+      "name": "Tesla T4",
+      "cc": [
+        7,
+        5
+      ],
+      "free_total_bytes": [
+        15526068224,
+        15636037632
+      ]
+    }
+  ],
+  "nvidia_smi": "0, Tesla T4, 15360, 14807\n1, Tesla T4, 15360, 14807\n"
+}
