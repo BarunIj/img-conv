@@ -181,7 +181,7 @@ Exact untextured mesh + color reference, original generated front/back and 2048 
 
 ## 4a. Manual Colab work split (2026-12-29)
 
-Seven distinct restartable or guarded-preflight notebooks were delivered for the maintainer's L4/A100 Colab runtimes; these cases are reserved for that manual work rather than duplicated in Kaggle. Syntax and fixture/preflight checks passed; actual GPU results are not yet verified. Use separate runtimes, check available RAM/VRAM, validate the first actual output before continuing, and preserve downloadable original output ZIPs.
+Ten distinct restartable or guarded-preflight notebooks were delivered for the maintainer's L4/A100 Colab runtimes; these cases are reserved for that manual work rather than duplicated in Kaggle. Syntax and fixture/preflight checks passed; actual GPU results are not yet verified. Use separate runtimes, check available RAM/VRAM, validate the first actual output before continuing, and preserve downloadable original output ZIPs.
 
 | Notebook | Remaining tests | Source |
 |---|---:|---|
@@ -192,8 +192,11 @@ Seven distinct restartable or guarded-preflight notebooks were delivered for the
 | GE-Sim G02 | 10 bounded first 25-frame chunks, three views | [Native BF16 notebook](ge-sim-v2/GE_Sim_G02_Colab_Native_BF16_10_Cases.ipynb) |
 | FlashWorld | 10 | [Native preparation and hosted failures](flashworld/README.md) — currently needs high host RAM |
 | Seoul World Model v1 | 10 | [Preflight and notebook](world-models-preflight/README.md) — H100 and gated guardrail required |
+| MOSS Color | 10 | [Color control notebook](moss-image/colab/) — synthetic region-ID maps |
+| MOSS Depth | 10 | [Depth control notebook](moss-image/colab/) — synthetic grayscale depth maps |
+| Direct3D geometry refinement | 10 | [Native 512 standalone stage and exact fixtures](direct3d-v3-1.1-geometry/) — image plus coarse mesh, not image-only generation |
 
-A100 is preferred for GE-Sim; L4 requires at least 19 GiB free VRAM. GE-Sim and SeFi use native BF16 with host memory checks; MOSS uses its original quantized settings. Normal-RAM Colab is not guaranteed to meet each runtime's measured free-memory guard. GE-Sim's ten bounded tests do not imply ten complete long-horizon episodes. No test is marked complete solely because a notebook was delivered. MOSS Color and Depth community-control adapters (10 each) and a separate Direct3D native single-stage geometry-refinement benchmark (10) are being prepared. These additional manual tasks must preserve exact source/configuration, reference fixtures, output originals and per-case evidence. The current Direct3D albedo and SeFi 5B RL continuation is reserved for Kaggle; avoid duplicate runs.
+A100 is preferred for GE-Sim; L4 requires at least 19 GiB free VRAM. GE-Sim and SeFi use native BF16 with host memory checks; MOSS uses its original quantized settings. Normal-RAM Colab is not guaranteed to meet each runtime's measured free-memory guard. GE-Sim's ten bounded tests do not imply ten complete long-horizon episodes. No test is marked complete solely because a notebook was delivered. MOSS Color and Depth community-control adapters (10 each) and a separate Direct3D native single-stage geometry-refinement benchmark (10) have been delivered, statically validated, and published; actual GPU inference is pending. These additional manual tasks must preserve exact source/configuration, reference fixtures, output originals and per-case evidence. The current Direct3D albedo and SeFi 5B RL continuation is reserved for Kaggle; avoid duplicate runs.
 
 ## 5. Reproducibility and limitations
 
