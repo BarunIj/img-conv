@@ -2,6 +2,8 @@
 
 This index records **actual generated outputs** separately from fixture preparation, smoke failures, and hardware/access gates. Original output images, matched input fixtures, prompts, timings, model revisions, and notebooks are stored in the linked reports. No generated frames from conditioning are counted as new results.
 
+**[Complete master benchmark report, chronological ledger, original results, task winners and remaining models](MASTER_BENCHMARK_REPORT.md)** · [Recovered historical original gallery](historical-models/README.md)
+
 ## 10-scenario world/texture model suite
 
 | Model | Actual distinct scenarios | Result / blocked reason | Report |
