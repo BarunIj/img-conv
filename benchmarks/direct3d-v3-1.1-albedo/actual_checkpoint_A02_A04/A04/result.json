@@ -1,0 +1,38 @@
+{
+  "id": "A04",
+  "category": "potted plant",
+  "description": "terracotta pot green leaves",
+  "task": "albedo_texture_only",
+  "mesh_file": "A04/mesh.obj",
+  "mesh_sha256": "8d0f54b0ad208bf02346772887b881e19c2359c1ead3ece3b8bf217b775d9abc",
+  "reference_file": "A04/reference.png",
+  "reference_sha256": "743eb1cfc39e79879bb733e2d7293c27f3c16a31dcefed40d3707c5a13ca0e72",
+  "vertices": 2950,
+  "triangles": 5712,
+  "camera": {
+    "position_y_up": [
+      5.085007667541504,
+      4.9800004959106445,
+      7.54561710357666
+    ],
+    "target_y_up": [
+      0.0010073184967041016,
+      0.8799999952316284,
+      0.0016169548034667969
+    ],
+    "orthographic_scale": 2.2140002250671387
+  },
+  "seed": 42,
+  "texture_size": 2048,
+  "texture_grid": 1024,
+  "steps": 15,
+  "cfg": 2.0,
+  "time_shift": 2.0,
+  "provenance": "Synthetic Blender source geometry and matching colored render. Not model-generated; no person/trademark.",
+  "backend": "experimental_t4_fp16_sdpa",
+  "model_revision": "f0054d67677fdc33b627d7420092ea44764421fa",
+  "pipeline_task": "texture_only; mesh geometry supplied by fixture",
+  "status": "failed",
+  "failure_type": "OutOfMemoryError",
+  "error": "CUDA out of memory. Tried to allocate 438.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 348.81 MiB is free. Including non-PyTorch memory, this process has 14.22 GiB memory in use. Of the allocated memory 13.29 GiB is allocated by PyTorch, and 820.84 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)"
+}

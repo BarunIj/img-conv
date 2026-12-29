@@ -1,0 +1,54 @@
+{
+  "id": "A02",
+  "category": "sneaker",
+  "description": "blue upper red heel white laces",
+  "task": "albedo_texture_only",
+  "mesh_file": "A02/mesh.obj",
+  "mesh_sha256": "8383bd618cd5370f8c023131d8655ea97d682fa9ee168427099260e89af90c18",
+  "reference_file": "A02/reference.png",
+  "reference_sha256": "862251ab6851f4d454690b47e7bc967a0e027e784015337fed66708244858b9c",
+  "vertices": 1388,
+  "triangles": 1996,
+  "camera": {
+    "position_y_up": [
+      6.912999153137207,
+      6.149999141693115,
+      10.272998809814453
+    ],
+    "target_y_up": [
+      0.0,
+      0.574999988079071,
+      0.014999866485595703
+    ],
+    "orthographic_scale": 3.0104997158050537
+  },
+  "seed": 42,
+  "texture_size": 2048,
+  "texture_grid": 1024,
+  "steps": 15,
+  "cfg": 2.0,
+  "time_shift": 2.0,
+  "provenance": "Synthetic Blender source geometry and matching colored render. Not model-generated; no person/trademark.",
+  "backend": "experimental_t4_fp16_sdpa",
+  "model_revision": "f0054d67677fdc33b627d7420092ea44764421fa",
+  "pipeline_task": "texture_only; mesh geometry supplied by fixture",
+  "status": "generated",
+  "seconds": 1815.050464405,
+  "faces": 1996,
+  "geometry_preserved": true,
+  "output_texture_size": [
+    2048,
+    2048
+  ],
+  "output_texture_rgb_std": 45.375309966271494,
+  "near_constant": false,
+  "peak_cuda_allocated_bytes": 10593378816,
+  "peak_cuda_reserved_bytes": 14868807680,
+  "outputs": {
+    "model_albedo.png": "bd6d275f65ce36a5391eecbe10f85999bafacea924491bee2427f68315ca9782",
+    "model_textured.glb": "0a32113e519fab3cf1f8fc210b15b7851d7b0170fe422d3e2c6f20d1ccd626cd",
+    "model_front_albedo.png": "2a3562f5ea745eaec59485e8fb2d7d73980e752933c1bfcf54c9d36f6264dc7d",
+    "model_back_albedo.png": "74dc110d1725c4b5e95c01988e33284caa3bce55e369e68340b7c280417ec5c6"
+  },
+  "render_note": "CPU orthographic unlit diagnostic previews of actual generated UV texture. Input reference has PBR shading; visual comparison only."
+}

@@ -1,6 +1,6 @@
-# Direct3D-V3 1.1 albedo benchmark — actual checkpoint (1/10)
+# Direct3D-V3 1.1 albedo benchmark — actual checkpoint (2/10)
 
-**Status:** 1 genuine model output (A03), 1 actual inference failure (A01), 8 independent cases still pending/in progress at this checkpoint. This is not a 10/10 completion report. No generated geometry is claimed: each texture-only test receives the exact original untextured source mesh and matching color reference. [Prior preflight and first HTTP403 history](PREFLIGHT_GATE_HISTORY.md) are preserved.
+**Status:** 2 genuine model outputs (A02, A03), 2 actual inference failures (A01, A04), 6 independent cases still pending/in progress at this checkpoint. This is not a 10/10 completion report. No generated geometry is claimed: each texture-only test receives the exact original untextured source mesh and matching color reference. [Prior preflight and first HTTP403 history](PREFLIGHT_GATE_HISTORY.md) are preserved.
 
 ## Verified original release and runtime
 
@@ -33,15 +33,36 @@ Reference: wooden seat/legs and blue back. Exact supplied 1,312-face mesh was pr
 
 [Original supplied OBJ](actual_checkpoint_A03_A01/A01/input_mesh.obj) · [Exact sanitized failure and source SHA](actual_checkpoint_A03_A01/A01/result.json). Reserved/unallocated memory may indicate fragmentation, but not proven. Failure retained; no fake texture or lower-resolution substitution.
 
+## Actual case A02 — sneaker
+
+Exact simple synthetic blue toe, red heel, white sole reference and matching supplied mesh. Model generated original 2048² UV and baked GLB; all 1,996 exact source faces survived.
+
+| Exact color-reference input | Actual model-textured front | Actual model-textured back |
+|---|---|---|
+| ![Original sneaker reference](actual_checkpoint_A02_A04/A02/input_reference.png) | ![Actual sneaker front](actual_checkpoint_A02_A04/A02/model_front_albedo.png) | ![Actual sneaker back](actual_checkpoint_A02_A04/A02/model_back_albedo.png) |
+
+![Original sneaker model UV map](actual_checkpoint_A02_A04/A02/model_albedo.png)
+
+- [Supplied original OBJ](actual_checkpoint_A02_A04/A02/input_mesh.obj) · [Baked original GLB](actual_checkpoint_A02_A04/A02/model_textured.glb) · [Original result/timings/hashes](actual_checkpoint_A02_A04/A02/result.json).
+- Genuine 15/15 denoise steps, **1815.050s** inference (30.25min), peak allocated9.866GiB and reserved13.848GiB; UV RGB std45.3753, nonconstant. The actual reference color regions are reproduced coherently from front and back, but sole is light gray rather than pure white; a few small light spots remain. This is a simple supplied geometry, not generated shape.
+
+## Actual case A04 — potted plant (failed, no texture output)
+
+| Exact input | Output |
+|---|---|
+| ![Original potted plant reference](actual_checkpoint_A02_A04/A04/input_reference.png) | **No model output.** Real CUDA OOM following 1/15 denoising step at sparse shape99,317×1,536. Attempted438.00MiB allocation;348.81MiB free,13.29GiB allocated and820.84MiB reserved/unallocated, total14.56GiB. |
+
+[Original supplied OBJ](actual_checkpoint_A02_A04/A04/input_mesh.obj) · [Exact sanitized failure and source hashes](actual_checkpoint_A02_A04/A04/result.json). No replacement, resolution reduction, or generation claim.
+
 ## Ten category status (incremental checkpoint)
 
 | ID | Category | Outcome |
 |---|---|---|
 | A01 | Ceramic mug | Actual inference OOM; no generated asset |
-| A02 | Sneaker | In progress; not yet counted |
+| A02 | Sneaker | Actual PNG/GLB/both renders, geometry preserved |
 | A03 | Wooden chair | Actual PNG/GLB/both renders, geometry preserved |
-| A04 | Potted plant | Pending |
-| A05 | Toy robot | Pending |
+| A04 | Potted plant | Actual inference OOM; no generated asset |
+| A05 | Toy robot | In progress; not yet counted |
 | A06 | Toy vehicle | Pending |
 | A07 | Fruit | Pending |
 | A08 | Animal figurine | Pending |
@@ -57,3 +78,5 @@ Reference: wooden seat/legs and blue back. Exact supplied 1,312-face mesh was pr
 - [Native official Ampere+ BF16 route](Direct3D_V3_1_1_Official_Albedo10_Native.ipynb) not executed on this T4 run; stock source requires BF16/FlashAttention2 and exact toolchain. 
 - [Actual experimental smoke notebook](https://www.kaggle.com/code/rejoansardardd/direct3d-v3-1-1-experimental-t4-albedo-smoke/edit) · [Clean independent 10-case experimental T4 source](Direct3D_Albedo10_Independent_RunAll_v2.ipynb), handles errors per fixture while keeping exact model settings. Attach exact fixtures, official masked token, enable Internet, execute required cells. 
 - [Original archive status](actual_checkpoint_A03_A01/status.json). Durable actual A03+A01 archive SHA256 `12ef1e3faf7a6417519b011ef3c0d4a7eb868ab76298375918c4c406cca31ff4`; each original asset stored separately in this repository and verified Git blob identity against exact archive bytes. Prior [gate failure archive](Direct3D_Albedo_T4_Gate403_Actual_Evidence.zip) remains a historical reproduction record. 
+
+**Second checkpoint:** all exact A01–A04 original input/output hashes verified; cumulative evidence ZIP SHA256 `7771c7b2f8802d225a2f8e4ea50cee7d65d49ec298bcbcca5f5deca0d6f2de41`. A05 onward continue independently on same original runtime.
