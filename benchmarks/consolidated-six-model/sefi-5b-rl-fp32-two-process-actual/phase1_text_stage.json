@@ -1,0 +1,107 @@
+{
+  "status": "exact_fp32_embeddings_verified",
+  "records": [
+    {
+      "prompt": "lion",
+      "file": "embedding_fc59487712bbe89b.safetensors",
+      "sha256": "c0e41f4a3ef62ce2de3129316adbed00372e333c7b884501375e3624f8291f68",
+      "seconds": 6.8732419639999875,
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        7680
+      ],
+      "actual_layer_calls": {
+        "cuda:0": 17,
+        "cuda:1": 19
+      },
+      "peak_allocated": [
+        10409920512,
+        8010631168
+      ],
+      "peak_reserved": [
+        10448011264,
+        8036286464
+      ],
+      "host": {
+        "physical_available": 30540111872,
+        "cgroup": [
+          {
+            "limit": 32212254720,
+            "current": 21371691008,
+            "inactive_file": 14105370624,
+            "raw": 10840563712,
+            "estimated": 24945934336
+          }
+        ],
+        "raw": 10840563712,
+        "estimated": 24945934336,
+        "rss": 1806860288,
+        "peak_rss": 10602786816
+      }
+    },
+    {
+      "prompt": "",
+      "file": "embedding_e3b0c44298fc1c14.safetensors",
+      "sha256": "049b89c300206285fb60c9055f776e9a0306666ef0d614b9be3819e5f78585a0",
+      "seconds": 2.569738249000011,
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        7680
+      ],
+      "actual_layer_calls": {
+        "cuda:0": 17,
+        "cuda:1": 19
+      },
+      "peak_allocated": [
+        10409920512,
+        8010631168
+      ],
+      "peak_reserved": [
+        10448011264,
+        8036286464
+      ],
+      "host": {
+        "physical_available": 30559387648,
+        "cgroup": [
+          {
+            "limit": 32212254720,
+            "current": 21403926528,
+            "inactive_file": 14136860672,
+            "raw": 10808328192,
+            "estimated": 24945188864
+          }
+        ],
+        "raw": 10808328192,
+        "estimated": 24945188864,
+        "rss": 1806868480,
+        "peak_rss": 10602786816
+      }
+    }
+  ],
+  "parameter_bytes_by_gpu": {
+    "cuda:0": 8419120128,
+    "cuda:1": 7670752256
+  },
+  "total_seconds": 41.82940459099996,
+  "host": {
+    "physical_available": 30559387648,
+    "cgroup": [
+      {
+        "limit": 32212254720,
+        "current": 21403926528,
+        "inactive_file": 14136860672,
+        "raw": 10808328192,
+        "estimated": 24945188864
+      }
+    ],
+    "raw": 10808328192,
+    "estimated": 24945188864,
+    "rss": 1806868480,
+    "peak_rss": 10602786816
+  },
+  "largest_tensor_fp32_bytes": 1555824640
+}

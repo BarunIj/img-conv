@@ -1,0 +1,19 @@
+{
+  "physical_available": 30814986240,
+  "cgroup": [
+    {
+      "limit": 32212254720,
+      "current": 22970003456,
+      "inactive_file": 1283072000,
+      "raw": 9242251264,
+      "estimated": 10525323264
+    }
+  ],
+  "raw": 9242251264,
+  "estimated": 10525323264,
+  "rss": 1771126784,
+  "peak_rss": 1770651648,
+  "stage": "before_dit_meta",
+  "required_estimated": 4294967296,
+  "required_raw": 1073741824
+}

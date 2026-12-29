@@ -1,0 +1,23 @@
+{
+  "min_raw": 4917579776,
+  "min_estimated": 6198255616,
+  "max_observed_rss": 5923512320,
+  "peak_rss": 6081921024,
+  "latest": {
+    "physical_available": 29965049856,
+    "cgroup": [
+      {
+        "limit": 32212254720,
+        "current": 23522492416,
+        "inactive_file": 1329094656,
+        "raw": 8689762304,
+        "estimated": 10018856960
+      }
+    ],
+    "raw": 8689762304,
+    "estimated": 10018856960,
+    "rss": 2111078400,
+    "peak_rss": 6081921024
+  },
+  "consecutive_low_samples": 0
+}

@@ -1,0 +1,6 @@
+{
+  "expected_cases": 50,
+  "verified_outputs": 1,
+  "all_complete": false,
+  "device_route": "FP32 explicit block split, conditional smoke only"
+}

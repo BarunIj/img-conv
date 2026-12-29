@@ -1,0 +1,19 @@
+{
+  "physical_available": 30750101504,
+  "cgroup": [
+    {
+      "limit": 32212254720,
+      "current": 22977896448,
+      "inactive_file": 1289687040,
+      "raw": 9234358272,
+      "estimated": 10524045312
+    }
+  ],
+  "raw": 9234358272,
+  "estimated": 10524045312,
+  "rss": 1772548096,
+  "peak_rss": 1772142592,
+  "stage": "before_diffusion_pytorch_model-00001-of-00006",
+  "required_estimated": 4294967296,
+  "required_raw": 1073741824
+}

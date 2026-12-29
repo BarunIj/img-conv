@@ -1,0 +1,422 @@
+{
+  "repo": "SeFi-Image/SeFi-Image-5B-RL",
+  "revision": "4e1fbe9162c68f434aa505fcd1395902c798be72",
+  "torch": "2.11.0+cu130",
+  "diffusers": "0.43.0",
+  "transformers": "5.27.1",
+  "gpu": "Tesla T4",
+  "preflight_gpu_inventory": {
+    "nvidia_smi": "0, Tesla T4, 15360, 151, 14761, 0\n1, Tesla T4, 15360, 151, 14761, 0",
+    "cuda_devices": [
+      {
+        "cuda_index": 0,
+        "name": "Tesla T4",
+        "capability": [
+          7,
+          5
+        ],
+        "total_bytes": 15636037632,
+        "free_bytes": 15477833728,
+        "memory_allocated_bytes": 8519680,
+        "memory_reserved_bytes": 20971520
+      },
+      {
+        "cuda_index": 1,
+        "name": "Tesla T4",
+        "capability": [
+          7,
+          5
+        ],
+        "total_bytes": 15636037632,
+        "free_bytes": 15477833728,
+        "memory_allocated_bytes": 8519680,
+        "memory_reserved_bytes": 20971520
+      }
+    ]
+  },
+  "fp32_efficient_sdpa_gate": [
+    {
+      "gpu": 0,
+      "seconds": 0.18651774300002444,
+      "peak_allocated_bytes": 391905280,
+      "peak_reserved_bytes": 400556032,
+      "backend": "EFFICIENT_ATTENTION only",
+      "shape": [
+        1,
+        26,
+        5120,
+        128
+      ],
+      "reference_max_abs": 1.825392246246338e-07
+    },
+    {
+      "gpu": 1,
+      "seconds": 0.20725009000000227,
+      "peak_allocated_bytes": 391905280,
+      "peak_reserved_bytes": 400556032,
+      "backend": "EFFICIENT_ATTENTION only",
+      "shape": [
+        1,
+        26,
+        5120,
+        128
+      ],
+      "reference_max_abs": 1.825392246246338e-07
+    }
+  ],
+  "weights": {
+    "repo": "SeFi-Image/SeFi-Image-5B-RL",
+    "revision": "4e1fbe9162c68f434aa505fcd1395902c798be72",
+    "files": [
+      {
+        "file": "Qwen3-VL-4B-Instruct/chat_template.json",
+        "bytes": 5502,
+        "sha256": "6f8a6a55027e3da5160105556cda5dd69f6423f1c32645f6730d32de7773d0c4",
+        "verified_official_lfs": false
+      },
+      {
+        "file": "Qwen3-VL-4B-Instruct/config.json",
+        "bytes": 1505,
+        "sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d",
+        "verified_official_lfs": false
+      },
+      {
+        "file": "Qwen3-VL-4B-Instruct/generation_config.json",
+        "bytes": 269,
+        "sha256": "8469742d1fce0de951c8909b26a2c0c0d8490837ce476efb114da9e0cefc4d44",
+        "verified_official_lfs": false
+      },
+      {
+        "file": "Qwen3-VL-4B-Instruct/merges.txt",
+        "bytes": 1671839,
+        "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+        "verified_official_lfs": false
+      },
+      {
+        "file": "Qwen3-VL-4B-Instruct/model-00001-of-00002.safetensors",
+        "bytes": 4967229296,
+        "sha256": "30a01a0556622645a3cce87b655bbbbbc1f170c196099f1b666c93202c3339a9",
+        "verified_official_lfs": true
+      },
+      {
+        "file": "Qwen3-VL-4B-Instruct/model-00002-of-00002.safetensors",
+        "bytes": 3908490048,
+        "sha256": "046296a2a387efb43b0c997d5833c789604d168834f6e0d3064bf7bb13d002a6",
+        "verified_official_lfs": true
+      },
+      {
+        "file": "Qwen3-VL-4B-Instruct/model.safetensors.index.json",
+        "bytes": 64742,
+        "sha256": "58a7841d7bff2548dd91577d216274a83cf1b500bc6a534b809d6c1b1707cf2b",
+        "verified_official_lfs": false
+      },
+      {
+        "file": "Qwen3-VL-4B-Instruct/preprocessor_config.json",
+        "bytes": 390,
+        "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+        "verified_official_lfs": false
+      },
+      {
+        "file": "Qwen3-VL-4B-Instruct/tokenizer.json",
+        "bytes": 7032403,
+        "sha256": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7",
+        "verified_official_lfs": false
+      },
+      {
+        "file": "Qwen3-VL-4B-Instruct/tokenizer_config.json",
+        "bytes": 10868,
+        "sha256": "c2da771801886ad9ae98181793ffd3dfb7f1af30f6f7c6a4e15d7dbba52e2399",
+        "verified_official_lfs": false
+      },
+      {
+        "file": "Qwen3-VL-4B-Instruct/video_preprocessor_config.json",
+        "bytes": 385,
+        "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+        "verified_official_lfs": false
+      },
+      {
+        "file": "Qwen3-VL-4B-Instruct/vocab.json",
+        "bytes": 2776833,
+        "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+        "verified_official_lfs": false
+      },
+      {
+        "file": "assets/performance_overview.png",
+        "bytes": 388449,
+        "sha256": "d325e0f07d5d681f6ac72f3fbac7ad2dfa27884e5c326831589df36160dda11b",
+        "verified_official_lfs": true
+      },
+      {
+        "file": "assets/teaser_canvas.jpg",
+        "bytes": 849753,
+        "sha256": "e790e6cc0348438891dd215a8f37d30f75847e229fb633a0f32ba680ef132d68",
+        "verified_official_lfs": true
+      },
+      {
+        "file": "assets/teaser_canvas_2.png",
+        "bytes": 11957264,
+        "sha256": "369e3473be475f3314af99f6e0900998ee388b08257cead98e106ff59585de60",
+        "verified_official_lfs": true
+      },
+      {
+        "file": "model_index.json",
+        "bytes": 376,
+        "sha256": "c50f57683fb5b73218a2518a01f5b432d60ab2eab1bc4dd11cf22491dc8e992c",
+        "verified_official_lfs": false
+      },
+      {
+        "file": "scheduler/scheduler_config.json",
+        "bytes": 486,
+        "sha256": "067afb012cef64553a763447d1efd93daeffcc0123ca7e25b09f8de20b90762e",
+        "verified_official_lfs": false
+      },
+      {
+        "file": "sefi_config.yaml",
+        "bytes": 556,
+        "sha256": "5165108fea5ad58b1987fecbc3ecca3d2e3f7fc35a7ddee00fa35bebc80913f6",
+        "verified_official_lfs": false
+      },
+      {
+        "file": "transformer/config.json",
+        "bytes": 531,
+        "sha256": "c8a88c1433f24e52c01f46766c9f519e76d91d1c00bfb43fe0db2e4ed3c84d70",
+        "verified_official_lfs": false
+      },
+      {
+        "file": "transformer/diffusion_pytorch_model-00001-of-00006.safetensors",
+        "bytes": 1868479056,
+        "sha256": "c1de9c2e6ee3c8b4d5d8e7af6de45f95ae589aa8b1549be4ca02176c13b8e651",
+        "verified_official_lfs": true
+      },
+      {
+        "file": "transformer/diffusion_pytorch_model-00002-of-00006.safetensors",
+        "bytes": 1816402224,
+        "sha256": "e8f2264dfd1ddfd04818701a30c63e23f37af3260665ea2b7499fc511b3bead9",
+        "verified_official_lfs": true
+      },
+      {
+        "file": "transformer/diffusion_pytorch_model-00003-of-00006.safetensors",
+        "bytes": 1927158824,
+        "sha256": "175f59d883e2e1ebed2f4eef64b3eb2686106443b7e7b0acbf0b5e474407f7bd",
+        "verified_official_lfs": true
+      },
+      {
+        "file": "transformer/diffusion_pytorch_model-00004-of-00006.safetensors",
+        "bytes": 1949311176,
+        "sha256": "6e35fd54fd7ce4b69f0ccfe45ddf9e5d666234a759fc1690259e28c747e800da",
+        "verified_official_lfs": true
+      },
+      {
+        "file": "transformer/diffusion_pytorch_model-00005-of-00006.safetensors",
+        "bytes": 1949314552,
+        "sha256": "c37d3322ff4d246d96629ffa1f858314ab842ae5ae831304b4a6dafc078d2d90",
+        "verified_official_lfs": true
+      },
+      {
+        "file": "transformer/diffusion_pytorch_model-00006-of-00006.safetensors",
+        "bytes": 434611456,
+        "sha256": "0db2a977c96bc1e8f866b64971788269a28ac5859a31861a98cc4ec900b08077",
+        "verified_official_lfs": true
+      },
+      {
+        "file": "transformer/diffusion_pytorch_model.safetensors.index.json",
+        "bytes": 22245,
+        "sha256": "200e1d2dad02a767bf10b627da324167ee45ac305857c346224290ce59897100",
+        "verified_official_lfs": false
+      },
+      {
+        "file": "vae/config.json",
+        "bytes": 823,
+        "sha256": "95a2592fc54e9a2201dd25b757dd901ea12fc122ab0476e2de86d3e73f44740c",
+        "verified_official_lfs": false
+      },
+      {
+        "file": "vae/diffusion_pytorch_model.safetensors",
+        "bytes": 168120878,
+        "sha256": "16c5b4578ddf1e788b6f5407b023f01deb021d49e4515a73e6cc07d67b9d5e1a",
+        "verified_official_lfs": true
+      }
+    ],
+    "download_and_verify_seconds": 173.569363361
+  },
+  "source_patches": [
+    {
+      "file": "sefi/runner.py",
+      "original_sha256": "544647f9a9539c18654469f2c8ba0d6b253b932c8622d7762692d4061b9c664b",
+      "patched_sha256": "c1ee58fde49f9c1eb93a1650dbf317de17bd7799aee865ee15a825148c5e1c9c"
+    },
+    {
+      "file": "sefi/modeling/flux2_sefi_transformer.py",
+      "original_sha256": "6a4e95e10df711a58bc49bc0c2a754401e9b745626080076db1a51012600e43d",
+      "patched_sha256": "7e8af00bfe504431fccb28b81673fd20bac90a617f6b0caa5f2034cdc9c32e3c"
+    },
+    {
+      "file": "sefi/modeling/qwen3vl_text_encoder.py",
+      "original_sha256": "0384627d6403e17ac4e4545707dd6bba5c1abf581e58ca5214be59299e2492c8",
+      "patched_sha256": "e686db0b9ca62e7c20781078715566eff6746d742ee55848d15e3bc60178d47d"
+    }
+  ],
+  "source_revision": "f5d85ef656b974a25f2e45fce4a17a3eeeea7eef",
+  "precision_path": "Original FP32 weights expanded from immutable author checkpoint, separate FP32 Qwen dual-T4 stage, FP32 DiT explicit split T4 cuda0/cuda1 efficient SDPA only, FP32 CPU VAE",
+  "steps": 50,
+  "guidance_scale": 4.0,
+  "timestep_shift_alpha": 0.3,
+  "delta_t": 0.1,
+  "model_load_seconds": 131.59718452100003,
+  "checkpoint_assignment_seconds": 66.800477,
+  "device_parameter_bytes": [
+    10009149440,
+    9881355264
+  ],
+  "split_cut": 4,
+  "after_load_gpu_inventory": {
+    "nvidia_smi": "0, Tesla T4, 15360, 9693, 5219, 0\n1, Tesla T4, 15360, 9573, 5339, 0",
+    "cuda_devices": [
+      {
+        "cuda_index": 0,
+        "name": "Tesla T4",
+        "capability": [
+          7,
+          5
+        ],
+        "total_bytes": 15636037632,
+        "free_bytes": 5472321536,
+        "memory_allocated_bytes": 10017669120,
+        "memory_reserved_bytes": 10026483712
+      },
+      {
+        "cuda_index": 1,
+        "name": "Tesla T4",
+        "capability": [
+          7,
+          5
+        ],
+        "total_bytes": 15636037632,
+        "free_bytes": 5598150656,
+        "memory_allocated_bytes": 9889874944,
+        "memory_reserved_bytes": 9900654592
+      }
+    ]
+  },
+  "separate_text_stage": {
+    "status": "exact_fp32_embeddings_verified",
+    "records": [
+      {
+        "prompt": "lion",
+        "file": "embedding_fc59487712bbe89b.safetensors",
+        "sha256": "c0e41f4a3ef62ce2de3129316adbed00372e333c7b884501375e3624f8291f68",
+        "seconds": 6.8732419639999875,
+        "dtype": "torch.float32",
+        "shape": [
+          1,
+          1024,
+          7680
+        ],
+        "actual_layer_calls": {
+          "cuda:0": 17,
+          "cuda:1": 19
+        },
+        "peak_allocated": [
+          10409920512,
+          8010631168
+        ],
+        "peak_reserved": [
+          10448011264,
+          8036286464
+        ],
+        "host": {
+          "physical_available": 30540111872,
+          "cgroup": [
+            {
+              "limit": 32212254720,
+              "current": 21371691008,
+              "inactive_file": 14105370624,
+              "raw": 10840563712,
+              "estimated": 24945934336
+            }
+          ],
+          "raw": 10840563712,
+          "estimated": 24945934336,
+          "rss": 1806860288,
+          "peak_rss": 10602786816
+        }
+      },
+      {
+        "prompt": "",
+        "file": "embedding_e3b0c44298fc1c14.safetensors",
+        "sha256": "049b89c300206285fb60c9055f776e9a0306666ef0d614b9be3819e5f78585a0",
+        "seconds": 2.569738249000011,
+        "dtype": "torch.float32",
+        "shape": [
+          1,
+          1024,
+          7680
+        ],
+        "actual_layer_calls": {
+          "cuda:0": 17,
+          "cuda:1": 19
+        },
+        "peak_allocated": [
+          10409920512,
+          8010631168
+        ],
+        "peak_reserved": [
+          10448011264,
+          8036286464
+        ],
+        "host": {
+          "physical_available": 30559387648,
+          "cgroup": [
+            {
+              "limit": 32212254720,
+              "current": 21403926528,
+              "inactive_file": 14136860672,
+              "raw": 10808328192,
+              "estimated": 24945188864
+            }
+          ],
+          "raw": 10808328192,
+          "estimated": 24945188864,
+          "rss": 1806868480,
+          "peak_rss": 10602786816
+        }
+      }
+    ],
+    "parameter_bytes_by_gpu": {
+      "cuda:0": 8419120128,
+      "cuda:1": 7670752256
+    },
+    "total_seconds": 41.82940459099996,
+    "host": {
+      "physical_available": 30559387648,
+      "cgroup": [
+        {
+          "limit": 32212254720,
+          "current": 21403926528,
+          "inactive_file": 14136860672,
+          "raw": 10808328192,
+          "estimated": 24945188864
+        }
+      ],
+      "raw": 10808328192,
+      "estimated": 24945188864,
+      "rss": 1806868480,
+      "peak_rss": 10602786816
+    },
+    "largest_tensor_fp32_bytes": 1555824640
+  },
+  "seed_path": "official FP32 torch.Generator(cuda:0), distinct from FP16 failed trial",
+  "config_fingerprint": {
+    "repo": "SeFi-Image/SeFi-Image-5B-RL",
+    "revision": "4e1fbe9162c68f434aa505fcd1395902c798be72",
+    "source_revision": "f5d85ef656b974a25f2e45fce4a17a3eeeea7eef",
+    "precision_path": "Original FP32 weights expanded from immutable author checkpoint, separate FP32 Qwen dual-T4 stage, FP32 DiT explicit split T4 cuda0/cuda1 efficient SDPA only, FP32 CPU VAE",
+    "steps": 50,
+    "guidance_scale": 4.0,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.43.0",
+    "transformers": "5.27.1",
+    "gpu": "Tesla T4",
+    "split_cut": 4
+  }
+}

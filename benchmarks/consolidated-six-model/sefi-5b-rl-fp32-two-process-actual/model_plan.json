@@ -1,0 +1,29 @@
+{
+  "slug": "SeFi_5B_RL_T4x2_FP32_TwoProcess_Smoke",
+  "title": "SeFi 5B RL official FP32 precision, experimental dual T4 block split",
+  "repo": "SeFi-Image/SeFi-Image-5B-RL",
+  "revision": "4e1fbe9162c68f434aa505fcd1395902c798be72",
+  "source_revision": "f5d85ef656b974a25f2e45fce4a17a3eeeea7eef",
+  "family": "sefi",
+  "variant": "5B-RL",
+  "editing": false,
+  "gated": true,
+  "preflight_file": "sefi_config.yaml",
+  "license": "CC-BY-NC-4.0 research-only",
+  "diffusers_version": "0.43.0",
+  "transformers_version": "5.27.1",
+  "pip": [
+    "diffusers==0.43.0",
+    "transformers==5.27.1",
+    "accelerate",
+    "safetensors",
+    "omegaconf",
+    "sentencepiece"
+  ],
+  "min_vram_gib": 13,
+  "native_bf16_required": false,
+  "docs": [
+    "https://huggingface.co/SeFi-Image/SeFi-Image-5B-RL",
+    "https://github.com/jmliu206/SeFi-Image/tree/f5d85ef656b974a25f2e45fce4a17a3eeeea7eef"
+  ]
+}

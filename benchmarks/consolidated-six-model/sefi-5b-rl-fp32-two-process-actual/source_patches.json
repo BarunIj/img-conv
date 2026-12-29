@@ -1,0 +1,17 @@
+[
+  {
+    "file": "sefi/runner.py",
+    "original_sha256": "544647f9a9539c18654469f2c8ba0d6b253b932c8622d7762692d4061b9c664b",
+    "patched_sha256": "c1ee58fde49f9c1eb93a1650dbf317de17bd7799aee865ee15a825148c5e1c9c"
+  },
+  {
+    "file": "sefi/modeling/flux2_sefi_transformer.py",
+    "original_sha256": "6a4e95e10df711a58bc49bc0c2a754401e9b745626080076db1a51012600e43d",
+    "patched_sha256": "7e8af00bfe504431fccb28b81673fd20bac90a617f6b0caa5f2034cdc9c32e3c"
+  },
+  {
+    "file": "sefi/modeling/qwen3vl_text_encoder.py",
+    "original_sha256": "0384627d6403e17ac4e4545707dd6bba5c1abf581e58ca5214be59299e2492c8",
+    "patched_sha256": "e686db0b9ca62e7c20781078715566eff6746d742ee55848d15e3bc60178d47d"
+  }
+]

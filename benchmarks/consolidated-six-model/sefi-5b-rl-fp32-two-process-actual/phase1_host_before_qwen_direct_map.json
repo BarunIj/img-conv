@@ -1,0 +1,19 @@
+{
+  "physical_available": 30933147648,
+  "cgroup": [
+    {
+      "limit": 32212254720,
+      "current": 15746473984,
+      "inactive_file": 13322514432,
+      "raw": 16465780736,
+      "estimated": 29788295168
+    }
+  ],
+  "raw": 16465780736,
+  "estimated": 29788295168,
+  "rss": 1368649728,
+  "peak_rss": 4194537472,
+  "stage": "before_qwen_direct_map",
+  "required_estimated": 6040971120,
+  "required_raw": 1073741824
+}
