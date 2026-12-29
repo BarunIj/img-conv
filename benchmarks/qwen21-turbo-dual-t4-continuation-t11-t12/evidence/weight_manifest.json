@@ -1,0 +1,126 @@
+{
+  "complete": true,
+  "model": "Qwen/Qwen-Image-2.1-Turbo",
+  "revision": "fc13ba1986fcb905854dc8de2f52eee395f49b5b",
+  "files": [
+    {
+      "file": "LICENSE",
+      "bytes": 7831,
+      "sha256": "8dc973f024ff95966bea25866efa443fd16776dcb1001e681e3d467ea572b28d",
+      "source_lfs_sha256": null,
+      "source_git_blob": "13ae08d5a5828f508cf0e852b1b316c0c0bbb9b3"
+    },
+    {
+      "file": "README.md",
+      "bytes": 15116,
+      "sha256": "9a262724d564444f1fd41a1a3fc1aae75bfb7873cd623abb3acd3d59f02ee4c5",
+      "source_lfs_sha256": null,
+      "source_git_blob": "37308417b59a016d9a2b147fb4c91f769edf3def"
+    },
+    {
+      "file": "model_index.json",
+      "bytes": 578,
+      "sha256": "97e2febeb19d93cb41fa44807cde8bd42757950b5dffeacdb0331fb2d390cf20",
+      "source_lfs_sha256": null,
+      "source_git_blob": "cdc1dae2997ff637225c42c388196b38a9bbaae8"
+    },
+    {
+      "file": "processor/chat_template.jinja",
+      "bytes": 5292,
+      "sha256": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4",
+      "source_lfs_sha256": null,
+      "source_git_blob": "124386803f142761528f710e77ae483f5f8c4fc4"
+    },
+    {
+      "file": "processor/processor_config.json",
+      "bytes": 1300,
+      "sha256": "14932921ca485d458a04dafd8069fbb0a4505622a48208d19ed247115801385b",
+      "source_lfs_sha256": null,
+      "source_git_blob": "7ad6acdf4203f22b7b990e36ccc3a1fe38563d5e"
+    },
+    {
+      "file": "processor/tokenizer.json",
+      "bytes": 11422650,
+      "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+      "source_lfs_sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+      "source_git_blob": "c7afbed2efcdf019f88ab0572ec29d3bf595dfe2"
+    },
+    {
+      "file": "processor/tokenizer_config.json",
+      "bytes": 705,
+      "sha256": "fd42a0b35a8d13cd473e88e310b50cbf1bccaa9eb60ed0fd873af5f8f0c59307",
+      "source_lfs_sha256": null,
+      "source_git_blob": "6577e86ca277ad0367551e280ba1d58ad4d42c52"
+    },
+    {
+      "file": "scheduler/scheduler_config.json",
+      "bytes": 486,
+      "sha256": "16c948c71f9152a34cce6e3a2f309e97ad2dca32beecbe5e2fd3a7925b7eb4bb",
+      "source_lfs_sha256": null,
+      "source_git_blob": "72837792c1944182b3707415cdaeb825e6bf5598"
+    },
+    {
+      "file": "text_encoder/config.json",
+      "bytes": 1542,
+      "sha256": "89050cba6b66c4f68f52305b54fc37efe28d95232246b94aa8dc0cfa36f3b734",
+      "source_lfs_sha256": null,
+      "source_git_blob": "b5881fa79f7c988a9ac2f91e4f1192deed7ac034"
+    },
+    {
+      "file": "text_encoder/generation_config.json",
+      "bytes": 241,
+      "sha256": "d04d0c6fdd1dc056cf68178425a3ecf17a0b9e848cf1a8378ad31c623263472c",
+      "source_lfs_sha256": null,
+      "source_git_blob": "5d04d3c8d7d02d1092ae021f236c5b1c11661a96"
+    },
+    {
+      "file": "text_encoder/model.safetensors",
+      "bytes": 17534340584,
+      "sha256": "a1eee8233f3063466dd3b06e857b0a2cf13a77c543908374771d51a546beb2e0",
+      "source_lfs_sha256": "a1eee8233f3063466dd3b06e857b0a2cf13a77c543908374771d51a546beb2e0",
+      "source_git_blob": "ac7ba2386468e7154ffc95e58645b9393667b666"
+    },
+    {
+      "file": "transformer/config.json",
+      "bytes": 370,
+      "sha256": "2c567038ca190824728844b8d06d94ae02360e668707afd9734e789a7eb58ce3",
+      "source_lfs_sha256": null,
+      "source_git_blob": "b3f8d1cf08a94a1d4ec09e2bfeb5344af25f2983"
+    },
+    {
+      "file": "transformer/diffusion_pytorch_model-00001-of-00002.safetensors",
+      "bytes": 9968332504,
+      "sha256": "6cccd922767f01694461bdcf1f34ea7b771f3442e4d5e338ea9aa55277431cc0",
+      "source_lfs_sha256": "6cccd922767f01694461bdcf1f34ea7b771f3442e4d5e338ea9aa55277431cc0",
+      "source_git_blob": "9f48b006b184384e7938a2f77129b340b5be29f7"
+    },
+    {
+      "file": "transformer/diffusion_pytorch_model-00002-of-00002.safetensors",
+      "bytes": 4261951904,
+      "sha256": "69f53ebb063d2f606bdaff7e22e0e2144f28d978d73dc75e6e4293fc5982eab5",
+      "source_lfs_sha256": "69f53ebb063d2f606bdaff7e22e0e2144f28d978d73dc75e6e4293fc5982eab5",
+      "source_git_blob": "eefab5a49a9a03921394a8ad658bf5188236f555"
+    },
+    {
+      "file": "transformer/diffusion_pytorch_model.safetensors.index.json",
+      "bytes": 30283,
+      "sha256": "17987f6623b1c814d0ef55a137d99142b7b3b040eb1bf241b5575dd35af803a2",
+      "source_lfs_sha256": null,
+      "source_git_blob": "bd64579cfd093a6a4ea8fb492217790018c53c0d"
+    },
+    {
+      "file": "vae/config.json",
+      "bytes": 2172,
+      "sha256": "42bfdec412459bbb7bc38a0617ab70edcfc873f84ec47e0c7d01c53ba09885a5",
+      "source_lfs_sha256": null,
+      "source_git_blob": "9b780c2dd9601cb0b93ae8f462b58dd3a7468347"
+    },
+    {
+      "file": "vae/diffusion_pytorch_model.safetensors",
+      "bytes": 675508656,
+      "sha256": "71879ffd5321e6d10c3c87513e2b474b1252efa7f3dec2969214a9bf06a6dd5c",
+      "source_lfs_sha256": "71879ffd5321e6d10c3c87513e2b474b1252efa7f3dec2969214a9bf06a6dd5c",
+      "source_git_blob": "df155420cfc5637d1692ef211fc85545e907a86f"
+    }
+  ]
+}

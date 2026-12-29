@@ -1,0 +1,34 @@
+{
+  "actual_outputs": 2,
+  "complete": false,
+  "state": "stopped",
+  "error": {
+    "case": "T13",
+    "type": "RuntimeError",
+    "message": "Bounded remaining GPU time insufficient for next 3-phase case"
+  },
+  "cases": [
+    {
+      "id": "T11",
+      "prompt": "two elephants",
+      "output_sha256": "ae395a54e127af4938e88ec610782e8d93323d2b99ed50f75bddd0d1913a3c98",
+      "embedding_sha256": "d1af3f56b69b4c445c860cef246fbf5d9ea9cc56f3b9860ba2878433a199193c",
+      "latent_sha256": "e206f50c80c377407d7579f48cfdbf9de57a0dabff9ee155b1014b14cf86f76a",
+      "encode_seconds": 3.619824255000026,
+      "denoise_seconds": 30.959964675000037,
+      "decode_seconds": 10.912560038000038,
+      "batch_case_process_seconds": 252.51597684400008
+    },
+    {
+      "id": "T12",
+      "prompt": "dragon",
+      "output_sha256": "c8bfb56e1d9490d12e6e81fcc75e5e2df0ca1fe1239f1d87d8b7e64c787f6b87",
+      "embedding_sha256": "2f605ebca089d691fc7fd363b72e4d2d2a272f5ec46cc365da569ee13e94ffd3",
+      "latent_sha256": "320e60c1e7343f28a13ef41bd39870045b84e367e9e1ac589bda57fcdd105e58",
+      "encode_seconds": 2.143655281000065,
+      "denoise_seconds": 33.14392735299998,
+      "decode_seconds": 11.522665476000157,
+      "batch_case_process_seconds": 197.88813569500007
+    }
+  ]
+}

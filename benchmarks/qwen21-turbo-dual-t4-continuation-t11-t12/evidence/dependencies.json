@@ -1,0 +1,15 @@
+{
+  "diffusers_revision": "c15a6b0ebf732d8e2aa43784943769f1b8b14670",
+  "transformers_source_revision": "7c10499824af65dad91c0f7e0122ab6282d5994c",
+  "accelerate_source_revision": "f938aab2a89a8822101937446057211b8059527b",
+  "versions": {
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.44.0.dev0",
+    "transformers": "5.27.1",
+    "accelerate": "1.16.0",
+    "safetensors": "0.8.0",
+    "huggingface-hub": "2.8.0",
+    "pillow": "13.0.0",
+    "numpy": "2.1.3"
+  }
+}
