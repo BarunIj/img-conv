@@ -1,4 +1,4 @@
-# Benchmark status — 29 December 2026 (IST; updated 08:30)
+# Benchmark status — 29 December 2026 (IST; updated 09:10)
 
 This index records **actual generated outputs** separately from fixture preparation, smoke failures, and hardware/access gates. Original output images, matched input fixtures, prompts, timings, model revisions, and notebooks are stored in the linked reports. No generated frames from conditioning are counted as new results.
 
@@ -25,9 +25,9 @@ This index records **actual generated outputs** separately from fixture preparat
 ## Image generation and editing
 
 - [MOSS and FLUX.3 matched reports](MODEL_COMPARISON.md)
-- [Four-variant 50 matched generation comparison](consolidated-six-model/GENERATION_COMPARISON.md)
+- [Five-variant 50 matched generation comparison](consolidated-six-model/GENERATION_COMPARISON.md)
 - [Four-variant 10 matched general edit comparison](consolidated-six-model/GENERAL_EDIT_COMPARISON.md)
 - [Six-variant 20 matched tiny text edits](consolidated-six-model/TINY_TEXT_COMPARISON.md)
-- Consolidated suite: 280 actual originals from FLUX.2 Klein 4B, 9B, DreamLite Mobile and Base. FLUX.3 Image Klein scored 85.5/100 on matched tiny-text edits; FLUX.2 Klein 9B 77.5, 4B 56, MOSS 18. DreamLite Base/Mobile 0. Native BF16 SeFi 5B RL and Pruna DWD paths are unsupported on pre-Ampere T4. Original Pruna DWD official Comfy workflow FP16 test is now running; experimental split dual-T4 SeFi path prepared, gated access unconfirmed. No newly generated DWD/SeFi images yet.
+- Consolidated suite: 280 actual originals from FLUX.2 Klein 4B, 9B, DreamLite Mobile and Base. FLUX.3 Image Klein scored 85.5/100 on matched tiny-text edits; FLUX.2 Klein 9B 77.5, 4B 56, MOSS 18. DreamLite Base/Mobile 0. Pruna DWD official Comfy FP16 workflow completed all 50 exact matched T2I cases, bringing the suite to 330 original outputs and the generation comparison to 250 inline images. DWD had 4 outright preferences and 4/6 exact typography cases; warm submission-to-completion 27.438s (not pure inference). Reference editing N/A. SeFi 5B RL 0/50: experimental split dual-T4 route prepared, Kaggle Secrets missing the required authorized read token (HF_Token); official gated access must be granted before download.
 
 All successful results are preserved. Blocked runs are **not** scored or described as successful. Resume Direct3D only with authorized access to the required DINOv3 checkpoint; other hardware-blocked tests require a genuinely compatible environment. No paid resources or substitute models were used.
