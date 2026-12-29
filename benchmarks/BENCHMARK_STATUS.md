@@ -1,4 +1,4 @@
-# Benchmark status — 29 December 2026 (IST; updated 10:23)
+# Benchmark status — 29 December 2026 (IST; updated 11:05)
 
 This index records **actual generated outputs** separately from fixture preparation, smoke failures, and hardware/access gates. Original output images, matched input fixtures, prompts, timings, model revisions, and notebooks are stored in the linked reports. No generated frames from conditioning are counted as new results.
 
@@ -11,7 +11,7 @@ This index records **actual generated outputs** separately from fixture preparat
 | GE-Sim 2.0 | G01 3/3 available, G02 0/10 | Three distinct official 25-action bounded G01 replays, 225 genuine camera PNG frames (3 views per case); original FP32 VAE batch slicing fixed decode. G02 requires native BF16. | [All three replays](ge-sim-v2/G01_All_Three_Actual_Distinct_Replays.md) |
 | Seoul World Model | 0/10 | Official H100/BF16 runtime and required gated Cosmos guardrail; no output | [Preflight](world-models-preflight/) |
 | FlashWorld | 0/10 | T4 incompatible with native requirements; two hosted FP8 attempts failed CUDA allocator; checkpoint license noncommercial | [Report](flashworld/README.md) |
-| Direct3D-V3 1.1 albedo | 1/10 confirmed, 1 failed, 8 ongoing | DINOv3 access granted and verified. A03 chair: actual 2048² albedo/GLB, front/back views, 508.401s; A01 mug OOM at step 3; remaining fixtures independently in progress. | [Preflight and fixtures](direct3d-v3-1.1-albedo/README.md) |
+| Direct3D-V3 1.1 albedo | 3/10 confirmed, 2 failed, 5 ongoing | DINOv3 access verified. A02 sneaker, A03 chair, A05 robot original 2048² albedo/GLB, source geometry preserved. A01 mug and A04 plant hit single-T4 OOM. Remaining fixtures and guarded two-GPU retry in plan. | [Actual report and fixtures](direct3d-v3-1.1-albedo/README.md) |
 
 ## Specialist matched-input tests
 
