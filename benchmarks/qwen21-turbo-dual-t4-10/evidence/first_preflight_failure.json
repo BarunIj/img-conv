@@ -1,0 +1,7 @@
+{
+  "stage": "startup path guard",
+  "actual_error": "RuntimeError: Use authorized Kaggle only; no alternate or paid runtime.",
+  "follow_on": "FileNotFoundError: missing /kaggle/temp/qwen21_turbo_exp_split/phase1_worker.py",
+  "correction": "Verify /kaggle/working and /kaggle/input, print resolved paths and Kaggle Interactive run type, create own /kaggle/temp directory; all original hardware guards unchanged.",
+  "actual_outputs": 0
+}

@@ -1,0 +1,114 @@
+{
+  "actual_outputs": 10,
+  "complete": true,
+  "state": "complete",
+  "error": null,
+  "cases": [
+    {
+      "id": "T01",
+      "prompt": "lion",
+      "output_sha256": "bbc64eeabc6f7fc8d1a0af53a8013eb9fe8190abe9d5f98457d23849f02dfe60",
+      "existing_verified_original": true,
+      "batch_case_process_seconds": null
+    },
+    {
+      "id": "T02",
+      "prompt": "tiger",
+      "output_sha256": "1c1cdc1e0c02d1319535745dfb0f4a8820938090aadee6bb10145b0e38a500c4",
+      "embedding_sha256": "90b765a1ad91c58b46be1a3348be4be5fee7c77d84742bd75ad634d39e3cf391",
+      "latent_sha256": "1542b1adb1b2ad6b9f9092a0f14e74e759d5ff3f9522d2aadba8cb67a3b4d454",
+      "encode_seconds": 1.6657727459999023,
+      "denoise_seconds": 28.768745686999864,
+      "decode_seconds": 9.870585678999987,
+      "batch_case_process_seconds": 164.50352430999988
+    },
+    {
+      "id": "T03",
+      "prompt": "lion and tiger",
+      "output_sha256": "ebd72f8e5482949db1baf19422ee51fe2e762eee807a6f47cacaeaeea2b11c28",
+      "embedding_sha256": "1f94e5b0c51faf65f836e248597c532b7743c5cb5e9132baa26a50af3ab13b3b",
+      "latent_sha256": "6b5e7ef76ef8b09407efbbe86fbed6ed799fdfb309ce3da9b79d16d9cb958c80",
+      "encode_seconds": 1.5507173709997915,
+      "denoise_seconds": 29.71370957199997,
+      "decode_seconds": 10.186177977999932,
+      "batch_case_process_seconds": 161.39140858099995
+    },
+    {
+      "id": "T04",
+      "prompt": "lion fighting tiger",
+      "output_sha256": "0590bb89b6362108307a0f1a1bc40b1cb697b4793b73a886455a483972216aac",
+      "embedding_sha256": "5639579fbca7f0cf6e5a8c6b46be19ddc1cc0364c5d28ad447b75cf51c117c42",
+      "latent_sha256": "ecff72780471a43bf7ca1a688e77b384e980c8c9c64e0251da75ab9442135f49",
+      "encode_seconds": 1.5350479119999818,
+      "denoise_seconds": 30.605035830000134,
+      "decode_seconds": 10.118986683000003,
+      "batch_case_process_seconds": 164.30071867700008
+    },
+    {
+      "id": "T05",
+      "prompt": "lion at train station",
+      "output_sha256": "7f153413c78b534e54aff11fd701a0de40892def39ce3c16a5b24963dbd06166",
+      "embedding_sha256": "9c9237ddce87127c4a38908486d17410cdf0647fe8e98cace0494949882ce229",
+      "latent_sha256": "e36f6a06a3f436b3c04499e25ee98b6e7c5a76f6b41aa5930d312444e879f3a5",
+      "encode_seconds": 1.5226378689999365,
+      "denoise_seconds": 31.159634895999943,
+      "decode_seconds": 10.311650468999915,
+      "batch_case_process_seconds": 164.26504952100004
+    },
+    {
+      "id": "T06",
+      "prompt": "mountain",
+      "output_sha256": "43427ea4863145a261c3e84fe3c9a078eca38e1a8a1c7ca61b884ebe04184a3f",
+      "embedding_sha256": "fb8245934ca0c73e6ddbf6d8adf8debf56192bc573af21010229fa4f6c887603",
+      "latent_sha256": "a1cc3fec49b11f581335447a59b51b55586537ed7ac86ef5f703ff1ab0e6d94d",
+      "encode_seconds": 1.5258210890001465,
+      "denoise_seconds": 31.611084437000045,
+      "decode_seconds": 10.681116929999916,
+      "batch_case_process_seconds": 167.33092345199998
+    },
+    {
+      "id": "T07",
+      "prompt": "coffee shop",
+      "output_sha256": "2e2c49f9b65b3db108094d5f1a8e35168dd821fd984a6d0a3960a1bebc818c9d",
+      "embedding_sha256": "3b4064d128d96de85c03d8da716d73782fa9b464bb9bd405385094b323f61504",
+      "latent_sha256": "0bf7fae95bac1bdc05b23e0b0b167ebbbae39e5f1275bc7ed2a79c99416e2a7e",
+      "encode_seconds": 1.4941627690000132,
+      "denoise_seconds": 32.358353480999995,
+      "decode_seconds": 10.172201635999954,
+      "batch_case_process_seconds": 167.405868501
+    },
+    {
+      "id": "T08",
+      "prompt": "city street",
+      "output_sha256": "a3c6297daec6ac7582387ea045457da22927649c8334f47bf0f1eb20ed68fb69",
+      "embedding_sha256": "c953f79e68ba55aa95f2d22d07c8af6c316d72ba99c96759056da4170472b5a3",
+      "latent_sha256": "06422d47bbb8843752b2e51eba29a5b53b757d43ec34d4b28865e12ebae1cf0b",
+      "encode_seconds": 1.8754307490003157,
+      "denoise_seconds": 32.38204080000014,
+      "decode_seconds": 10.439480992999961,
+      "batch_case_process_seconds": 167.32365833300037
+    },
+    {
+      "id": "T09",
+      "prompt": "robot",
+      "output_sha256": "54daf07c2a75633d5f3a93a6eb0dea452641a36c5749d33b3088758b00f4358a",
+      "embedding_sha256": "d0273d341f13370414c2393508168e92a860e751537e10e09a441d4d3ba6095a",
+      "latent_sha256": "433eb6002e96a50e9ce81dd267a51b08e7ba44d2276a1c953cc1b07306baa088",
+      "encode_seconds": 1.835665844000232,
+      "denoise_seconds": 32.375763389999975,
+      "decode_seconds": 10.340423599000133,
+      "batch_case_process_seconds": 164.31257314799996
+    },
+    {
+      "id": "T10",
+      "prompt": "red sports car",
+      "output_sha256": "ee9ef33e5d983cf533713887afb6cdee995bc674e6c295a0d588071181419cdb",
+      "embedding_sha256": "c5aa6ac15ce49a6ff1bce68817c67d43a96b8e08e8eb34c2f2ae2ba3ae1f067a",
+      "latent_sha256": "95788130df89fb4784dcac8d92e7fbf034363cbd7aa26906029e38be2872a8fc",
+      "encode_seconds": 1.7351660660001471,
+      "denoise_seconds": 32.31589617000009,
+      "decode_seconds": 10.350240739999663,
+      "batch_case_process_seconds": 170.33069796299924
+    }
+  ]
+}

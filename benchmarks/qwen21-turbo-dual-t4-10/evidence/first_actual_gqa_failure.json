@@ -1,0 +1,54 @@
+{
+  "stage": "original exact Transformer encoder GQA kernel after 750/750 loaded tensors",
+  "error": "No available kernel. Aborting execution.",
+  "exception_type": "RuntimeError",
+  "actual_query_shape": [
+    1,
+    32,
+    23,
+    128
+  ],
+  "actual_key_value_shape": [
+    1,
+    8,
+    23,
+    128
+  ],
+  "actual_gpu": {
+    "0": {
+      "name": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "free_bytes": 6810304512,
+      "total_bytes": 15636037632,
+      "allocated_bytes": 8667965440,
+      "reserved_bytes": 8686403584,
+      "peak_allocated_bytes": 8679743488,
+      "peak_reserved_bytes": 8686403584
+    },
+    "1": {
+      "name": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "free_bytes": 6594297856,
+      "total_bytes": 15636037632,
+      "allocated_bytes": 8875547648,
+      "reserved_bytes": 8914993152,
+      "peak_allocated_bytes": 8896519168,
+      "peak_reserved_bytes": 8914993152
+    }
+  },
+  "actual_host": {
+    "VmHWM": "18332360 kB",
+    "VmRSS": "1558504 kB",
+    "RssAnon": "969520 kB",
+    "RssFile": "562356 kB"
+  },
+  "official_weights_verified": true,
+  "actual_outputs": 0,
+  "correction": "force existing pinned Transformers repeat_kv branch only, exact group replication; validate actual efficient backend and bounded CPU FP32 reference, never dense generation."
+}
