@@ -1,0 +1,185 @@
+# Master image, editing, texture and world-model benchmark
+
+**Status: 29 December 2026, 14:05 IST evidence checkpoint.** A chronological start-to-end record of the benchmark work, with the exact original results and per-case details linked from this one master file. [Current shorter status index](BENCHMARK_STATUS.md). All images shown here are original model outputs or explicitly labeled conditioning inputs; all linked exhaustive case galleries preserve exact prompts, input bytes, output PNGs/videos/assets and per-case metadata. Historical transcript-only results, prepared notebooks, failed attempts, and recovered actual output bytes are separated. No count based solely on a running log. **Execution coverage is not task-quality accuracy.**
+
+## Executive scorecard: what is best for each task?
+
+| Task | Current best observed | Actual evidence and caveat |
+|---|---|---|
+| General 1024² text-to-image, matched 50 prompts | FLUX.2 Klein 9B (quality); DreamLite Mobile (shortest recorded inference timer of four comparable-family runs) | 9B 11 sole preferences vs DWD 4, Base 4, 30 ties, 1 no exact winner; exact typography 6/6. Mobile13.241s/image vs 9B21.456s. No universal winner, different precision/offload. DWD API timing differs. [Five-way 250-image gallery](consolidated-six-model/GENERATION_COMPARISON.md) |
+| Strict 512² general generation / reference editing across MOSS and FLUX.3 | FLUX.3 | 36 sole visual preferences vs MOSS3, ties9, no exact winner2 across all50; same exact prompt/input. [All 50 pairs](MODEL_COMPARISON.md) |
+| 512² general image and large text edits (four model variants) | FLUX.2 Klein 9B and 4B | 9B2 sole, 4B1, joint7; both 5/5 large text target and controls retained, DreamLite variants0/5. [All 10 pairs and four outputs](consolidated-six-model/GENERAL_EDIT_COMPARISON.md) |
+| Tiny scene-text editing in a fixed 20-case synthetic demo-art suite | FLUX.3 for balanced selective replacement/removal; 9B for replacements only | Standardized composite FLUX.3 85.5/100, 9B77.5, 4B56, MOSS18. 9B14/16 visual replacement vs FLUX.3 12/16, but 9B0/4 selective removals vs FLUX.3 4/4. DreamLite historical0 (not part of requested main post-edit recommendation). [All 20 exact cases](consolidated-six-model/TINY_TEXT_COMPARISON.md) |
+| Local bounded typography repair with a known box | PixText MeanFlow | Strict ROI OCR exact8/20 Teacher5/20; 14 matched GPU cases7/14 vs3/14, mean3.316s vs23.778s; no claim of cross-suite superiority. [All40 original edits](pixtext-20-matched/README.md) |
+| Local grayscale colorization | ColorMF L quality; Tiny speed | All4×20, L lowest mean ΔE00 12.608, 10 visual wins; Tiny0.771s CPU. Color accuracy depends on unknown real colors. [All80 outputs](colormf-20-matched/README.md) |
+| Mask-based remove/inpaint | Moebius | 20/20 generated, all improve inside-mask error, all blended composites preserve pixels outside expanded blurred mask. Not a guarantee on general scenes. [All20 sources, masks, raw and blended results](moebius-20/MOEBIUS_BENCHMARK_REPORT.md) |
+| Virtual garment try-on | FASHN VTON 1.5 (only specialist tested) | 20/20 produced; 0/20 strict combined garment+identity preservation, tops more promising. [All20 exact pairs](fashn-vton-20/README.md) |
+| Short camera-controlled generated video | LingBot for general image-conditioned short clips; WorldCam for bounded guide tracking | Both10/10 distinct, incomparable guide/task protocols, no real-time claim or universal winner. [LingBot](lingbot-world-v2-1.3b/README.md), [WorldCam](world-models-preflight/worldcam/T4_SHORT10_SCENE_CONTROL_COMPARISON.md) |
+| Robot replay | GE-Sim G01 only available tested official scenarios | 3/3 first25-action segments, 225 actual PNGs; no full-task success; G02 0/10. [Original views/videos](ge-sim-v2/G01_All_Three_Actual_Distinct_Replays.md) |
+| Albedo on supplied 3D geometry | Direct3D-V3 1.1 (only tested specialist) | 8/10 genuine original GLBs and 2048² textures, A04/A07 outstanding. No geometry generation tested. [All inputs, textures, failures](direct3d-v3-1.1-albedo/README.md) |
+
+**Recommendation for a product prototype:** evaluate the Apache-2.0 FLUX.2 Klein 4B pathway first for general generation/editing, specialist fixed-mask and color/text workflows independently, and only use models whose actual checkpoint/dependency terms permit the product. 9B and DreamLite weights have noncommercial terms; FLUX.3 uses its own gated license, not Apache. A benchmark win is not legal clearance. No model is judged universally best across incompatible task/dimension sets.
+
+## 1. Complete benchmark inventory (actual originals vs outstanding)
+
+All counts are per run/suite. Do **not** add rows that overlap (the 50 corrected MOSS/FLUX pairs reuse MOSS SFT cases; first 12 FLUX cases reused; 4B original 20 overlap expanded80; historical DreamLite cards not new GPU runs; 40/120 tiny-card original images already represented in variant rows). Inference boundaries, batch, device, resolution and steps differ; do not compute an unqualified global speed ranking.
+
+| Model / exact variant | Parameter scale / stack | Actual result & settings | Timing or quality | Source/evidence and remaining |
+|---|---|---|---|---|
+| GenFirst Variant A | 1.336B DiT, 1.54175B total with CLIP/VAE; 573 official EMA tensors | CPU12/12 + T4 GPU12/12, 384² seed42/10 steps/CFG4; CPU BF16 DiT/FP32 others; GPU FP16 DiT/FP32 others | CPU11 newer mean39.114s (S01 earlier188.473s); GPU warm1.627s/cold4.843s. Earlier 22 images transcript-only | [24 exact originals](historical-models/README.md); further 1024 or more steps only if source-supported; 38 additional prompts if comparable 50 desired |
+| SeFi 1B Turbo | advertised1B DiT, ~6.78GB complete encoder+VAE+transformer assets | CPU 1/12 exact retained, 1024² 4 steps CFG1 BF16 | 406.401s + load21.804s; recognizable but text/grid artifacts | [Original pilot](historical-models/README.md#sefi-image-1b-turbo-pilot); remaining11 native1024 tests on compatible accelerator |
+| SeFi 1B Base | 1B-class DiT, same ~6.78GB downloadable full stack | 0/12 retained; official weights loaded, no completed PNG at 50 steps | Prior partial run not success | [Status](historical-models/README.md); 12 native 1024/50/CFG4 |
+| SeFi 1B RL | No verified official 1B RL checkpoint | Not run | Official RL listed 5B, not 1B | [Official model zoo](https://github.com/jmliu206/SeFi-Image); no planned cases until exact release verified |
+| SeFi 5B RL | exact 4,972,626,176 DiT + 4,022,468,096 encoder +84,046,115 VAE =9.079B; ~19GB download | 0/50, two actual T01 trials, 1024² 50 steps CFG4; dual T4 FP16 and FP32 solver | Both nonfinite at step12, no VAE/output. Native BF16/FP32 required | [Exact failures](consolidated-six-model/sefi-5b-rl-dualt4-preflight/README.md); guarded FP32 split feasibility prepared but not run; all50 outstanding |
+| MOSS SFT | DiT5,082,308,608 + text backbone7,936,684,544 + VAE62,373,091; reference path adds vision456,010,480 + optional Edit-HQ247,726,080 (active total varies13.05–13.79B, advertised DiT alone misleading) | 50/50 (20 T2I+15 I2I+15 HQ text), 512² Q4 GGUF, Euler50 CFG3 seed42; extra20 tiny edits | CLI means130.69s T2I,96.60s I2I,306.16s HQ; full SFT173.11s | [Exact original 50+12 MOSS run](moss-image/MOSS_BENCHMARK_REPORT.md), [20 tiny](synthetic-card-tiny-text/README.md) |
+| MOSS Base | same backbone size, separate Base checkpoint | 12/35 optional run completed, 512² Q4 Euler50 CFG3 | 130.55s mean, 12 matched T2I | [Original Base images](moss-image/MOSS_BENCHMARK_REPORT.md); remaining23 optional cases |
+| MOSS community 4-step SFT | same 5.082B DiT, distilled GGUF Q4_0, separate community release | 0/35 fresh optional run; earlier CPU transcript 41 raw images reported, not recovered | Prior 18 matched average207.58s; scope historical only | [Pinned planned model and history](moss-image/MOSS_BENCHMARK_REPORT.md); remaining35 fresh supported tests |
+| MOSS Color / Depth community LoRA | same core plus separate adapter(s) | 0 actual model output each | prior component projection only | [MOSS manifest and planned adapters](moss-image/MOSS_BENCHMARK_REPORT.md); propose 10 matched color and10 depth control scenes, verify licenses |
+| FLUX.3 Image Klein | ~5.6B DiT + Qwen3-VL-4B + VAE ~10.2B core; with required 9B prompt upsampler ~19B total estimate | original mixed-mode50/50, strict corrected38 more actual (12 reused), plus20 tiny; INT8 DiT/encoder W4A8 upsampler, T4 512² Euler16 CFG1 seed42 | original graph modality means55–71s, distinct corrected38 graph61.660s / full65.739s; strict generation/edit best vs MOSS | [Original 50](flux3-image-klein/README.md), [strict 50](MODEL_COMPARISON.md), [tiny20](synthetic-card-tiny-text/README.md); test true native1024/4K and multi-ref robustness next |
+| FLUX.2 Klein 4B | ~4B DiT + Qwen3 4B + VAE (~8B stack) | 80/80 (50 generation1024², 10 general and20 tiny512²), T4 FP16 CPU offload,4 CFG1 | 25.863s generation, edits23.341/21.495/21.942s; standardized tiny56/100 | [All80](consolidated-six-model/flux2-klein-4b/README.md) |
+| FLUX.2 Klein 9B | ~9B DiT + 8B encoder + VAE (~17B stack) | 80/80 same suite; NF4 dual quantized FP16 compute4 CFG1 | 21.456s gen, 11.194s general mean,11.318s tiny native inference; composite77.5 | [All80](consolidated-six-model/flux2-klein-9b/README.md), [generation](consolidated-six-model/GENERATION_COMPARISON.md), [tiny20](consolidated-six-model/flux2-klein-9b/TINY_EDITING.md) |
+| Pruna DWD FLUX.2 Klein 4B Comfy | same 4B backbone+4B Qwen encoder, 1.102GB direct head, no VAE; 16.898GB exact file bytes | 50/50, 1024 seed42 4 CFG1, official Comfy FP16 compute BF16 stored weights, finite direct head/no VAE; native Diffusers BF16 not used | 28.236s submission-to-completion, warm27.438s; 4/6 exact typography | [50 originals & source](consolidated-six-model/pruna-dwd-klein-4b-comfy/README.md); 10+20 ref edits N/A |
+| DreamLite Mobile | UNet advertised0.39B plus Qwen3-VL encoder; mobile model not full stack0.39B | GPU60/60, 50 T2I1024²+10 edits512², FP32 offload4 steps; earlier CPU20 tiny | 13.241s gen,11.401/10.026s edit; tiny CPU 0/100 | [GPU60](consolidated-six-model/dreamlite-mobile/README.md), historical [CPU20](consolidated-six-model/TINY_TEXT_COMPARISON.md); excluded from requested main post-edit recommendation |
+| DreamLite Base | same advertised UNet class, full encoder stack separate | GPU60/60 same size, FP32 offload28 CFG3.5/image1.5; earlier CPU20 tiny | 71.301s gen,33.088/32.731s edit; historical tiny CPU0/100 | [GPU60](consolidated-six-model/dreamlite-base/README.md), [CPU cards](consolidated-six-model/TINY_TEXT_COMPARISON.md); no pending requested GPU tiny rerun |
+| ColorMF Tiny / S / B / L | advertised4M /22M /116M /406M active; actual loaded6.101M/33.716M/174.996M/511.431M incl training-only head | 20/20 each, native256 chroma restored size, CPU FP32 seed42 omega2 | CPU means0.771/1.795/2.149/2.921s; L lowest ΔE00 | [80 exact source/output comparisons](colormf-20-matched/README.md); historical lost L single not counted |
+| Moebius | 226,041,531 student +83,653,863 VAE =309,695,394 | 20/20, CPU FP32 512² seed42 CFG2 19 effective DDIM steps | fresh162.735s mean; masked MAE59.492→raw9.248 / composite8.908 | [Exact masks + raw and blended outputs](moebius-20/MOEBIUS_BENCHMARK_REPORT.md) |
+| PixText MeanFlow | 953,948,480 params pixel-space | 20/20 (6 CPU,14 T4), seed42 CFG3.3 native4 steps | CPU100.197s, GPU3.316s; strict OCR8/20 | [All20 paired cases](pixtext-20-matched/README.md) |
+| PixText Teacher | 951,979,840 params pixel-space | 20/20 (5 CPU,15 T4), same source/box/targets,25 steps | CPU696.691s, GPU23.632s; strict OCR5/20 | [All20 paired cases](pixtext-20-matched/README.md) |
+| FASHN VTON1.5 | main971,813,808 + parser64,006,866 + pose stack | 20/20, 7 CPU incl historical +13 T4 FP32;576×864 20 Euler CFG1.5 segmentation-free seed42 | six fresh CPU2288.091s, T4 mean187.733s; historical V01 1235.941s separately; strict0/20 | [All20 exact person/garment inputs](fashn-vton-20/README.md) |
+| LingBot-World-v2 1.3B Causal-Fast | advertised1.3B, actually1,709,502,016 DiT incl camera modules; shared umT5-XXL/VAE from14B release,18.729GB exact assets | 10/10 real silent MP4s,21 frames832×464 at16fps, seed42 | mean81.496s/clip,0.258 generated fps; playback ≠ throughput | [All10 sources/actions/video](lingbot-world-v2-1.3b/README.md); long horizon not tested |
+| WorldCam 1.3B | Wan2.1-1.3B class plus UMT5, VAE, camera stack | 10/10 genuine short scenarios, each 4 new tail frames from 65-frame analytic aligned source guide,832×480, seed42 CFG4 | mean306.136s/scenario, peak4.942GiB; 1 AR only | [All10 original new-tail frames/videos](world-models-preflight/worldcam/T4_SHORT10_SCENE_CONTROL_COMPARISON.md); native50-AR long horizon untested |
+| GE-Sim2.0 G01 | 2B class merged OmniPicker + UMT5, VAE | 3/3 available official bounded first25-action replays, 3 camera PNGs each frame;225 total | FP32 T4,4+4 steps,384×512. Two complete API cases avg355.650s; separate recovered third decode70.704s | [Exact source/action segments, original camera frames/videos](ge-sim-v2/G01_All_Three_Actual_Distinct_Replays.md); no full-task success |
+| GE-Sim2.0 G02 | native BF16 checkpoint/runtime | 0/10; 10 input geometry preflights only | hardware gate | [Complete G02 prepared fixtures](ge-sim-v2/README.md); 10 actual rollouts required |
+| Seoul World Model v1 | ~2B denoiser + Cosmos Reason1 7B text encoder + VAE and required safety models; total not 2B | 0/10; original GPU path unavailable | native H100/BF16 and gating | [Official pinned preflight](world-models-preflight/README.md); 10 actual scene-trajectory clips remaining |
+| FlashWorld | ~5B Wan base class, full checkpoint + required base stack55.138GB exact downloads | 0/10, two official hosted FP8 trials actual backend allocator failure; eight not submitted | no SPZ/PLY/video or generation time | [10 fixtures/preflight and exact failures](flashworld/README.md); ten actual scenes on supported BF16 hardware |
+| Direct3D-V3 1.1 albedo | native texture checkpoint + gated official DINOv3 encoder; full model parameters not asserted | 8/10 actual original mesh textures 2048², native1024 voxel grid FP16 SDPA 15 steps CFG2 shift2 seed42; original supplied geometry unchanged | seven single T4 mean995.483s; A01 dual denoise21m11+capture8.449s and separate restore3.276s+bake2.551s, not 2.551s total | [All ten inputs, eight actual textures](direct3d-v3-1.1-albedo/README.md), [A01 recovery](direct3d-v3-1.1-albedo/A01_Exact_Staged_Bake_Actual_Recovery.md); A04 plant/A07 fruit remain |
+| Direct3D-V3 1.1 geometry | distinct geometry model | not tested; albedo benchmark uses supplied meshes | no geometry output claim | independent 10-case geometry suite if requested, exact geometry assets/weights/terms |
+
+## 2. Start-to-end chronology and durable scope
+
+1. **27 Dec — CPU-first.** Local low-memory cloud CPU setup; GenFirst official training-format checkpoint required exact CRC-verified EMA extraction, not an invented 3.50GB model. GenFirst 12 retained images; Turbo one native1024 technical success; Base interrupted. Earlier user-provided historical conversation reported 22 GenFirst CPU, MOSS distilled 24 detailed+12 short prompts and other CPU editing/specialist images; original earlier archive bytes unavailable, so not added to verified current coverage. [Recovered genuine CPU/GPU originals and metadata](historical-models/README.md).
+2. **28 Dec — GenFirst GPU and MOSS.** Kaggle T4 GenFirst 12 actual original384² in 10 steps; CPU and GPU records kept separately. MOSS GGUF selected because the full original stack exceeded local memory, official stable-diffusion.cpp pinned release. SFT50 actual; optional Base12 actual, other optional variants paused. Full [MOSS source/outputs/manifest](moss-image/MOSS_BENCHMARK_REPORT.md).
+3. **28 Dec — FLUX.3.** Original 50 mixed-mode outputs across Colab/Kaggle; T4 required precision compatibility changes from official source, actual upsampling+generation timings preserved. User required exact same inputs and prompt, so corrected38 additional and retained first12 to create strictly matched50. [Original run](flux3-image-klein/README.md) and [corrected strict comparison](MODEL_COMPARISON.md).
+4. **28 Dec — small text.** 20 exact synthetic demo cards, 16 replacements and4 selective removals; no real ID or credential. Original FLUX.3/MOSS report historical rubric79.5/17.5; standardized expanded report85.5/18 is a distinct rubric, not altered measurements. 4B and9B actual and DreamLite CPU history added in clearly labeled sections. DreamLite not considered in main post-editing recommendation per later user instruction. [Two-model original](synthetic-card-tiny-text/README.md) and [standardized full evidence](consolidated-six-model/TINY_TEXT_COMPARISON.md).
+5. **28 Dec — full consolidated suite.** 4B80,9B80,Mobile60,Base60, total280 distinct actual GPU outputs, with 50 shared text-only prompts each and identical general edit inputs. DWD50 later recovered independently, bringing this suite to330 GPU originals. Historical DreamLite cards and original MOSS/FLUX3 separate. [Generation50](consolidated-six-model/GENERATION_COMPARISON.md), [General10](consolidated-six-model/GENERAL_EDIT_COMPARISON.md).
+6. **28–29 Dec — specialists.** CPU ColorMF4×20 and Moebius20 exact masks; PixText11 CPU preserved then 29 missing durable cases generated on Kaggle (older unretrieved Colab logs not counted), FASHN20 mixed CPU/T4. Each full report contains original inputs and outputs and task-specific criteria, not only successful cases.
+7. **28–29 Dec — world/video.** LingBot10 complete, WorldCam10 actual bounded short horizon after initial failed native attempt; GE G01 eventually decoded actual three official cases with full-temporal view-axis slicing, G02 preflight only. Seoul World Model and FlashWorld blocked; no fake output. [World-model preflight](world-models-preflight/README.md).
+8. **29 Dec — DWD and SeFi.** Official Pruna alternate Comfy workflow successfully ran exact FP16 head on T4, all50 saved and verified after browser reconnect, no restart or duplicate GPU inference. SeFi5B gate and original checkpoint succeeded, both FP16-related T01 attempts failed nonfinite at step12. No output. FP32 guard prepared only.
+9. **29 Dec — Direct3D albedo.** Exact official DINOv3 gate resolved, single-T4 completed7/10; OOM A01/A04/A07. Genuine A01 two-card denoise completed but native bake OOM; later exact checkpoint captured full RGB+surface arrays and separate fresh original native bake recovered A01. Eight actual originals, no comparison inflation. A04/A07 remaining as of this checkpoint.
+
+## 3. Representative original case comparisons (full reports show every case)
+
+### GenFirst and SeFi originals — prompt-only input
+Exact input: `lion`. GenFirst 384² seed42 10 steps CFG4; SeFi Turbo native1024² seed42 4 steps CFG1, not a normalized cross-model speed/quality test. [All12 CPU and 12 GPU images + SeFi pilot](historical-models/README.md).
+
+| GenFirst CPU | GenFirst T4 | SeFi Turbo CPU |
+|---|---|---|
+| ![CPU original](historical-models/genfirst/cpu/S01.png) | ![GPU original](historical-models/genfirst/gpu/S01.png) | ![Turbo original, artifacts](historical-models/sefi-turbo/S01.png) |
+
+### Matched MOSS / FLUX.3 prompt-only input
+Exact input: `lion`, 512² in GPU report, seed42. [All50 strict comparisons with source/actual outputs](MODEL_COMPARISON.md).
+
+| FLUX.3 | MOSS SFT | MOSS Base (first12 context only) |
+|---|---|---|
+| ![FLUX.3 original](flux3-image-klein/01/output.png) | ![MOSS SFT original](moss-image/outputs/sft_T01.png) | ![MOSS Base original](moss-image/outputs/base_T01.png) |
+
+### Matched generated T49 typography
+Exact prompt: A clean square infographic with three horizontal colored bars labeled exactly "ONE", "TWO", and "THREE". 1024² seed42; no source image. 9B exact; 4B and DWD "THRE", DreamLite layout/text incorrect. [All50 five-way originals](consolidated-six-model/GENERATION_COMPARISON.md).
+
+| 4B | 9B | DreamLite Mobile | DreamLite Base | DWD |
+|---|---|---|---|---|
+| ![4B](consolidated-six-model/flux2-klein-4b/outputs/T49.png) | ![9B](consolidated-six-model/flux2-klein-9b/outputs/T49.png) | ![Mobile](consolidated-six-model/dreamlite-mobile/outputs/T49.png) | ![Base](consolidated-six-model/dreamlite-base/outputs/T49.png) | ![DWD](consolidated-six-model/pruna-dwd-klein-4b-comfy/outputs/T49.png) |
+
+### General editing identical input
+I01, exact source PNG and exact prompt in [all10 case report](consolidated-six-model/GENERAL_EDIT_COMPARISON.md). No mask/post replacement.
+
+| Exact input | 4B | 9B | DreamLite Mobile | DreamLite Base |
+|---|---|---|---|---|
+| ![Input](consolidated-six-model/flux2-klein-4b/inputs/mug.png) | ![4B](consolidated-six-model/flux2-klein-4b/outputs/I01.png) | ![9B](consolidated-six-model/flux2-klein-9b/outputs/I01.png) | ![Mobile](consolidated-six-model/dreamlite-mobile/outputs/I01.png) | ![Base](consolidated-six-model/dreamlite-base/outputs/I01.png) |
+
+### Tiny text exact fictional demo-art card input E01
+[Every 20-case exact prompt, input, actual output and row score](consolidated-six-model/TINY_TEXT_COMPARISON.md). The input is synthetic non-identification artwork. The requested main head-to-head excludes DreamLite; historical CPU evidence remains linked separately.
+
+| Common input | FLUX.3 | FLUX.2 9B | FLUX.2 4B | MOSS HQ |
+|---|---|---|---|---|
+| ![Input](synthetic-card-tiny-text/inputs/E01.png) | ![FLUX.3](synthetic-card-tiny-text/flux/E01/output.png) | ![9B](consolidated-six-model/flux2-klein-9b/outputs/C01.png) | ![4B](consolidated-six-model/flux2-klein-4b/outputs/C01.png) | ![MOSS](synthetic-card-tiny-text/moss/E01/output.png) |
+
+### ColorMF: same grayscale input C01
+[All20 inputs × four actual outputs; known reference is evaluation-only](colormf-20-matched/README.md).
+
+| Gray input | Tiny | S | B | L |
+|---|---|---|---|---|
+| ![Input](colormf-20-matched/inputs/C01.png) | ![Tiny](colormf-20-matched/tiny/C01.png) | ![S](colormf-20-matched/s/C01.png) | ![B](colormf-20-matched/b/C01.png) | ![L](colormf-20-matched/l/C01.png) |
+
+### Moebius exact source and binary mask M01
+[All20 raw and composite results and exact masks](moebius-20/MOEBIUS_BENCHMARK_REPORT.md).
+
+| Source | Mask | Raw decoded | Composite |
+|---|---|---|---|
+| ![Source](moebius-20/cases/M01/source.png) | ![Mask](moebius-20/cases/M01/mask.png) | ![Raw](moebius-20/cases/M01/raw.png) | ![Composite](moebius-20/cases/M01/composite.png) |
+
+### PixText: exact box and replacement A7X-25→A7X-29
+[All20 cases including exact bbox and original inputs](pixtext-20-matched/README.md).
+
+| Input | MeanFlow | Teacher |
+|---|---|---|
+| ![Source](pixtext-20-matched/inputs/E01.png) | ![MeanFlow](pixtext-20-matched/meanflow/E01/output.png) | ![Teacher](pixtext-20-matched/teacher/E01/output.png) |
+
+### FASHN virtual try-on exact person and garment
+[All20 exact paired inputs, outputs, timing, visual verdict](fashn-vton-20/README.md). The model receives only images/categories, not the assessment descriptions.
+
+| Person source | Garment source | Actual try-on |
+|---|---|---|
+| ![Person](fashn-vton-20/fixtures/P01.png) | ![Garment](fashn-vton-20/fixtures/P02.png) | ![Actual](fashn-vton-20/results/V01/output.png) |
+
+### LingBot, WorldCam and GE replays
+LingBot exact input and generated frames W01 (contact sheet is a preview of decoded original silent MP4; [original video](lingbot-world-v2-1.3b/evidence/W01/original.mp4), [all10](lingbot-world-v2-1.3b/README.md)). WorldCam guide and actual generated tail WC01 (only four newly generated frames count; [all10](world-models-preflight/worldcam/T4_SHORT10_SCENE_CONTROL_COMPARISON.md)). GE G01 actual [three-view videos and recorded actions](ge-sim-v2/G01_All_Three_Actual_Distinct_Replays.md).
+
+| LingBot exact input | Actual decoded preview |
+|---|---|
+| ![Input](lingbot-world-v2-1.3b/fixtures/W01/input.jpg) | ![Actual preview](lingbot-world-v2-1.3b/evidence/W01/contact_sheet.jpg) |
+
+| WorldCam guide frame33 | Actual generated frame33 |
+|---|---|
+| ![Guide](world-models-preflight/worldcam/short10/WC01/guide_input_033.png) | ![Generated](world-models-preflight/worldcam/short10/WC01/new_generated_033.png) |
+
+GE G01 official exact conditioning (contact sheet of 3 initial scenes) and actual sampled multiview frames from demo000:
+
+| Original conditioning | Actual decoded output |
+|---|---|
+| ![Initial](ge-sim-v2/G01_exact_initial_input_contact.jpg) | ![Actual](ge-sim-v2/demo000_actual_3view_contact.jpg) |
+
+### Direct3D albedo recovered A01 ceramic mug
+Exact untextured mesh + color reference, original generated front/back and 2048 UV map; [all eight actual textured objects and two failed originals](direct3d-v3-1.1-albedo/README.md). This is texture generation, not generated geometry.
+
+| Exact input reference | Actual front | Actual back |
+|---|---|---|
+| ![Input](direct3d-v3-1.1-albedo/actual_recovery_A01/A01/input_reference.png) | ![Front](direct3d-v3-1.1-albedo/actual_recovery_A01/A01/model_front_albedo.png) | ![Back](direct3d-v3-1.1-albedo/actual_recovery_A01/A01/model_back_albedo.png) |
+
+[Actual 2048² albedo map](direct3d-v3-1.1-albedo/actual_recovery_A01/A01/model_albedo.png) · [Original textured GLB](direct3d-v3-1.1-albedo/actual_recovery_A01/A01/model_textured.glb) · [Exact input OBJ](direct3d-v3-1.1-albedo/actual_recovery_A01/A01/input_mesh.obj).
+
+## 4. Remaining models and tests — priority queue
+
+| Priority | Model / variant | Current actual | Missing cases / action | Reason and success gate |
+|---|---|---|---|---|
+| 1 | Direct3D albedo A04 plant and A07 fruit | 8/10 | 2 | Complete immutable exact post-denoise color capture with true dual T4, fresh model-free native bake, verify both original texture+GLB dimensions and source SHA before count. Previous single T4 OOM. Do not rerun eight successes. |
+| 2 | SeFi 5B RL | 0/50 | 50 | Native FP32 safe full-shape efficient SDPA preflight and split feasibility, or genuine BF16 GPU; first exact T01 finite successful PNG gate, then49. Both original previous T4 FP16 trials failed step12. No replacement checkpoint. |
+| 3 | MOSS Base optional / community 4-step / Color / Depth | Base12/35; distilled0/35; color0/depth0 | 23 +35 + proposed10+10 | Run same native settings and exact inputs; adapter-specific license and actual control path validation. Separate timings from original. |
+| 4 | SeFi 1B Base & Turbo | Base0/12; Turbo1/12 | 12 +11 | Native1024 under official BF16-compatible hardware; Base50 steps CFG4, Turbo4 CFG1. Diagnose corruption without reducing to untrained384. 1B RL no verified release; not a runnable queue item. |
+| 5 | GE-Sim G02 | 0/10 | 10 | Native BF16-compatible GPU, actual generated multi-view output from each verified official geometry fixture. G01 three available already complete; longer episode only distinct separately labeled test. |
+| 6 | Seoul World Model | 0/10 | 10 | Exact upstream required models, H100-class hardware, and authorized gated dependency; actual geometry/control videos, no guide input counted as output. |
+| 7 | FlashWorld | 0/10 | 10 | Native BF16 and memory-compatible hardware, exact original SPZ/PLY+rendered video. Hosted demo twice failed; no paid/gate bypass or repeated identical attempt. |
+| 8 | Direct3D geometry | 0 (not the albedo task) | 10 proposed | Explicit geometry-only benchmark if requested; independent topology/manifold/camera appearance criteria, official model and license. |
+| 9 | Qwen Image 2.1 | no actual outputs | 50 generation +10 general +20 tiny if supported | Earlier source/preflight reported ungated BF16 GPU≥24GiB and ~40GB RAM, not T4; reverify exact release/config before run. |
+| 10 | Ming-Image | no actual outputs | same proposed matched set | Earlier official reference example required 80GiB GPU; reverify release/source/license; no substitutes. |
+| 11 | Mage Flow | no actual outputs | pending official accessible checkpoint, then matched set | Earlier checkpoint unauthorized; require appropriate access. |
+| 12 | Krea 2 | no actual outputs | verify exact downloadable model and supported tasks first | Named for consideration only, no runnable official artifact confirmed in retained evidence. |
+| — | World Labs Marble/Atlas | not tested | not part of tested open-weight suite | Mentioned as comparison reference; don't assume available weights, price, or benchmark equivalence. |
+
+**Further work on completed models** (optional, not outstanding promised coverage): 50 same prompts at common native resolution where supported; a separate 1024×1024 quality panel and 512 edit panel, at least three seeds; cold vs warm wall and denoise-only timers, peak host/GPU memory and exact model component size. For generation count/color/order/layout, anatomy, exact words, print-quality glyphs and realistic products, independent reviewers and predefined rubric. For editing use ≥20 exact repeated reference PNGs with local target/collateral preservation and OCR, multilingual separate fixtures, selective removals separated; score all cases and record failed outputs rather than excluding. For Moebius and ColorMF broaden real licensed photo fixtures and masks while retaining clean reference only for evaluation; VTON include fit, logo, garment detail, identity and occlusions (avoid claiming strict success from an output existing). World video use controlled short and long trajectory tests, frame throughput vs playback, consistency and mesh/occlusion geometry with exact camera arrays. Direct3D assess texture seam/back consistency, UV coverage, preservation and GLB integrity, not just visual front appearance. First supported smoke then batch only; save originals and hashes before any GPU release or restart. Hardware, revision and precision always explicit.
+
+## 5. Reproducibility and limitations
+
+Each linked per-model report records exact official pinned model/source, original inputs and outputs, SHA256 and timing/diagnostic records, and reproducible notebook/source where available. Representative screenshots or contact sheets are labeled previews and not used in place of original images/videos. Historical archive coverage is incomplete for some pre-chat results; the recovered original GenFirst/SeFi gallery publishes verified bytes, while missing earlier archives remain transcript-only. No private credentials, original model weights or private storage references are included here. Official model/weight terms differ by component and adapter, including noncommercial terms; check exact upstream terms rather than equating open source code license with unrestricted model deployment. No paid compute or substituted model. T4×2 allocation does not automatically pool VRAM; dual execution specifically verified only on applicable exact component or block split experiments. One-seed subjective comparisons and approximate OCR/MAE are benchmark-specific, not universal model ratings.
+
+For complete navigation: [historical original gallery](historical-models/README.md), [MOSS/FLUX.3 all50](MODEL_COMPARISON.md), [shared generation50](consolidated-six-model/GENERATION_COMPARISON.md), [general edits10](consolidated-six-model/GENERAL_EDIT_COMPARISON.md), [tiny edits20](consolidated-six-model/TINY_TEXT_COMPARISON.md), [specialists and world status index](BENCHMARK_STATUS.md).

@@ -1,0 +1,14 @@
+{
+  "prompt": "lion",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "steps": 4,
+  "cfg": 1,
+  "hardware": "CPU BF16",
+  "generation_seconds": 406.401,
+  "load_seconds": 21.804,
+  "peak_rss_kib": 5802700,
+  "output_sha256": "5660420ece2812ee7c2e16eeeabc149eb9703d5d5b26b5d97ebcec5c8a8da2b3",
+  "visual": "Recognizable lion with pseudo-text/grid corruption; technical success only"
+}
