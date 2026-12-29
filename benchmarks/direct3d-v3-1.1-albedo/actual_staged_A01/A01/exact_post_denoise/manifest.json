@@ -1,0 +1,183 @@
+{
+  "arrays": {
+    "colors": {
+      "bytes": 62674448,
+      "dtype": "<f4",
+      "file_sha256": "d529fb1b21c048ddfb01a19a613bb92ba854555e07851d6deac8e4749ecb7e5a",
+      "raw_sha256": "fdd5b7953d81a1c0dbaad78a3e3a04bbeb76b618b3569f15c1ed92db421fb310",
+      "shape": [
+        5222860,
+        3
+      ]
+    },
+    "coords": {
+      "bytes": 125348768,
+      "dtype": "<i8",
+      "file_sha256": "4a034e4a75962bd572f6914ad641bf8856b7f18097399e8e6c1a1bfc43980617",
+      "raw_sha256": "2e4d9598717707326d55ff0af8ebc08ef5da9b267bf347d8077c751819c7e385",
+      "shape": [
+        5222860,
+        3
+      ]
+    },
+    "mesh_faces": {
+      "bytes": 73856,
+      "dtype": "<i8",
+      "file_sha256": "bb9ff6c8eb4b4949ce40a4e8c86fbb19fc661639d27dcb32895ce2e2429f3be7",
+      "raw_sha256": "283d93870b2724e5b65a84abe46a156cd63a7b77902d356060beb9a9d8ee5802",
+      "shape": [
+        3072,
+        3
+      ]
+    },
+    "mesh_vertex_normals": {
+      "bytes": 38528,
+      "dtype": "<f8",
+      "file_sha256": "eb8c7581e780f7dbf07ec26a76063fa3ca2fa66d752f25997d6267ec54027510",
+      "raw_sha256": "bc7dc1485a842e21ed422215efc83f8354a990711ba7feb4517df6bac87bd38d",
+      "shape": [
+        1600,
+        3
+      ]
+    },
+    "mesh_vertices": {
+      "bytes": 38528,
+      "dtype": "<f8",
+      "file_sha256": "8c746e5fe07ade85631a59b1984d1f531fa832e589f27bcc5e83c31a64702b1a",
+      "raw_sha256": "155a121c6c2449898cf12726da67a95c97ae1cbc5c99955c3f44d782c53ce377",
+      "shape": [
+        1600,
+        3
+      ]
+    },
+    "normal": {
+      "bytes": 36992,
+      "dtype": "<f4",
+      "file_sha256": "7ffc247e5c6ebe2303b48d416c8907b91aab65b4cca57f1e12eeec45f586d122",
+      "raw_sha256": "ae29000a41310e29101d7c88c981749356484fdfd3fdee294b5bf69b150e453e",
+      "shape": [
+        3072,
+        3
+      ]
+    },
+    "owners_normal": {
+      "bytes": 62674448,
+      "dtype": "<f4",
+      "file_sha256": "65b6403c5a207f87b864c5fbb6f1295b54f0eb0f8f80570e2c0c96846dc38b9c",
+      "raw_sha256": "85ef44f67c79d1d0456b4357853773d2e24a9111c8220a4d8f8a1fb6bcbd05a7",
+      "shape": [
+        5222860,
+        3
+      ]
+    },
+    "owners_point": {
+      "bytes": 62674448,
+      "dtype": "<f4",
+      "file_sha256": "be737a5407d9971c1d91ea97243433b6c0fcf8108c0481c9b921d316433bf97d",
+      "raw_sha256": "cda5518c066cadbb7ee66dbbac42337e98cdeb5aa70e4c0e9163378140906e6f",
+      "shape": [
+        5222860,
+        3
+      ]
+    },
+    "table_blocks": {
+      "bytes": 165726336,
+      "dtype": "<i4",
+      "file_sha256": "ca186e4db9897ce379383bf6fe22e057962d9328c6f03ddcf9f7f8f609c43539",
+      "raw_sha256": "6b1d544dabf01249d989fad82dd39ed357d39b3faa181bd623db4ffb7d949f33",
+      "shape": [
+        80921,
+        512
+      ]
+    },
+    "table_directory": {
+      "bytes": 8388736,
+      "dtype": "<i4",
+      "file_sha256": "b8b87b81fbfd26b2396e551342de94fdc3b316aaea524cc01649639ec236564a",
+      "raw_sha256": "157313a6089c8ce2741c78a87d2a93db3184965fbb573416775b3afc86fda00d",
+      "shape": [
+        2097152
+      ]
+    },
+    "tri": {
+      "bytes": 110720,
+      "dtype": "<f4",
+      "file_sha256": "d0456117af616612c4ef9cbe037a2062f0d6260038675e9d16b51b3bb1988e50",
+      "raw_sha256": "53f50c013c4b2094f11c2ba7c2fe4d34fbebfa5718eb6be3450d67dff1352f9d",
+      "shape": [
+        3072,
+        3,
+        3
+      ]
+    },
+    "xyz": {
+      "bytes": 19328,
+      "dtype": "<f4",
+      "file_sha256": "f3e19427cbcd6b07bb549a30fdd0145ee51ceb0c237a0d4f973a17c2e9b5aa3a",
+      "raw_sha256": "330e77f04530e047398e56fec8a66e589d126b7cc4f4176934226150850ac866",
+      "shape": [
+        1600,
+        3
+      ]
+    }
+  },
+  "format": "direct3d_exact_normalized_colors_and_surface_v1",
+  "metadata": {
+    "backend": "experimental_t4_fp16_sdpa_dual_layer_split",
+    "camera": {
+      "orthographic_scale": 2.44350004196167,
+      "position_y_up": [
+        5.886000156402588,
+        5.244999885559082,
+        8.326000213623047
+      ],
+      "target_y_up": [
+        0.27500003576278687,
+        0.7200000286102295,
+        -0.0
+      ]
+    },
+    "dino_sha256": "3e1d4d18b9bfa9f28fad8e9de6a783f1313532d3460efa4cd0b12521d81d1a4d",
+    "dual_telemetry": {
+      "cuda0_stage_ms": 27122.1328125,
+      "cuda1_stage_ms": 24276.517578125,
+      "current_allocated_bytes": [
+        3276706304,
+        2470341632
+      ],
+      "first_forward_complete": true,
+      "peak_allocated_bytes": [
+        9495773696,
+        6576801280
+      ],
+      "peak_reserved_bytes": [
+        13329498112,
+        11687428096
+      ]
+    },
+    "id": "A01",
+    "mesh_sha256": "e85bfdc6d973a86591ad4f77a7a3b1d30eb000b241a1cec3d70d9b5ef4afbe18",
+    "model_revision": "f0054d67677fdc33b627d7420092ea44764421fa",
+    "model_sha256": "eda525e125fe5af79297b2767462d0e17fc9af3489f24558ea490741614e5493",
+    "reference_sha256": "7caa159d33b1fe0b0da53a4c2ae7bfb4b2389de7b6b532060b2f2571ca9bd43c",
+    "resolution": 1024,
+    "settings": {
+      "cfg": 2.0,
+      "seed": 42,
+      "steps": 15,
+      "texture_size": 2048,
+      "time_shift": 2.0,
+      "voxel_grid": 1024
+    },
+    "source_pins": {
+      "pipeline.py": "897f21367d0993a75da3779282ccf56806262d53066a9a4ad043cdf1284ce037",
+      "schedulers/x0_prediction_sampler.py": "2809e41970ed449d137b30da6eb46abe058efd47d25783bf5b4c5e9bfe9eeddc",
+      "texture/bake.py": "9c16080f76b2e1f8426bb49a8aa6cdb6df863d006340706be2290e95d7f870d0",
+      "texture/surface.py": "4867db2a2e0e66635962814e46b5185ec963321a97af0c2aa70a2834f3d7fac1"
+    },
+    "source_revision": "9e5dbb7604f8e641735939c6b53a68f8d451c610",
+    "table_resolution": 1024,
+    "table_width": 128,
+    "task": "texture_only"
+  }
+}

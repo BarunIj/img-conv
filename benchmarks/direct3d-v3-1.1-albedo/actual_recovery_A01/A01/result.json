@@ -1,0 +1,55 @@
+{
+  "id": "A01",
+  "category": "ceramic mug",
+  "description": "blue mug red handle yellow rim",
+  "task": "albedo_texture_only",
+  "mesh_file": "A01/mesh.obj",
+  "mesh_sha256": "e85bfdc6d973a86591ad4f77a7a3b1d30eb000b241a1cec3d70d9b5ef4afbe18",
+  "reference_file": "A01/reference.png",
+  "reference_sha256": "7caa159d33b1fe0b0da53a4c2ae7bfb4b2389de7b6b532060b2f2571ca9bd43c",
+  "vertices": 1600,
+  "triangles": 3072,
+  "camera": {
+    "position_y_up": [
+      5.886000156402588,
+      5.244999885559082,
+      8.326000213623047
+    ],
+    "target_y_up": [
+      0.27500003576278687,
+      0.7200000286102295,
+      -0.0
+    ],
+    "orthographic_scale": 2.44350004196167
+  },
+  "seed": 42,
+  "texture_size": 2048,
+  "texture_grid": 1024,
+  "steps": 15,
+  "cfg": 2.0,
+  "time_shift": 2.0,
+  "provenance": "Synthetic Blender source geometry and matching colored render. Not model-generated; no person/trademark.",
+  "backend": "exact_saved_dual_albedo_colors_original_native_bake_only",
+  "model_revision": "f0054d67677fdc33b627d7420092ea44764421fa",
+  "source_denoise_manifest_sha256": "d1334b68313a07a3f5ec755a606d55e5f66022297aa5eb55466d9905aaaf6f3c",
+  "restore_seconds": 3.276230252000005,
+  "status": "generated",
+  "native_bake_seconds": 2.5510215420000577,
+  "faces": 3072,
+  "geometry_preserved": true,
+  "output_texture_size": [
+    2048,
+    2048
+  ],
+  "output_texture_rgb_std": 52.83483190183145,
+  "peak_cuda_allocated_bytes": 690284544,
+  "peak_cuda_reserved_bytes": 725614592,
+  "outputs": {
+    "model_albedo.png": "2d9f6b3b02569d49a1b4e335828933bc5da946065cf5f9971f8e2ca7caa23e6c",
+    "model_textured.glb": "b07e13b37f910adaa21db17dcd062793aceee9c93945cb8f22cdbcdadacaea86",
+    "model_front_albedo.png": "c75d2d73db98c8adf9bed847d6c57364a6402c25bcd5729c46545622315fc46a",
+    "model_back_albedo.png": "9226fc55e1ad4233a1abf6f1b2f1d5ee77fc0635aabcb05e5d7abd93069b2a09"
+  },
+  "original_denoise_reused": true,
+  "no_denoise_rerun": true
+}

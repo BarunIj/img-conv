@@ -1,0 +1,31 @@
+{
+  "depth": 22,
+  "split_index": 12,
+  "param_buffer_elements": [
+    776572416,
+    796276043
+  ],
+  "param_buffer_bytes": [
+    1553144832,
+    1592552086
+  ],
+  "cuda_visible_count": 2,
+  "gpu": [
+    {
+      "device": "cuda:0",
+      "name": "Tesla T4",
+      "free_total_bytes": [
+        13879803904,
+        15636037632
+      ]
+    },
+    {
+      "device": "cuda:1",
+      "name": "Tesla T4",
+      "free_total_bytes": [
+        13850443776,
+        15636037632
+      ]
+    }
+  ]
+}
