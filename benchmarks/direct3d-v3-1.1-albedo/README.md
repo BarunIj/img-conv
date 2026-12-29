@@ -1,52 +1,59 @@
-# Direct3D-V3 1.1 albedo benchmark: preflight blocked (0/10 model outputs)
+# Direct3D-V3 1.1 albedo benchmark — actual checkpoint (1/10)
 
-## Release verification
+**Status:** 1 genuine model output (A03), 1 actual inference failure (A01), 8 independent cases still pending/in progress at this checkpoint. This is not a 10/10 completion report. No generated geometry is claimed: each texture-only test receives the exact original untextured source mesh and matching color reference. [Prior preflight and first HTTP403 history](PREFLIGHT_GATE_HISTORY.md) are preserved.
 
-- Official [DreamTechAI repository](https://github.com/DreamTechAI/Direct3D-V3/tree/9e5dbb7604f8e641735939c6b53a68f8d451c610), [model release](https://huggingface.co/wushuang98/Direct3D-V3-1.1/tree/f0054d67677fdc33b627d7420092ea44764421fa), paper DOI `10.1145/3842524`, albedo released December 24, 2026.
-- All three geometry stages and optional albedo constitute 24.9 GB repository. Albedo-only actual checkpoint `texture_transformers_1024/model.safetensors` 6,291,460,884 bytes, SHA `eda525e125fe5af79297b2767462d0e17fc9af3489f24558ea490741614e5493`.
-- Required official gated [Meta DINOv3 ViT-H/16+](https://huggingface.co/facebook/dinov3-vith16plus-pretrain-lvd1689m) revision `c807c9eeea853df70aec4069e6f56b28ddc82acc`, model 3,362,432,800 bytes, SHA `3e1d4d18b9bfa9f28fad8e9de6a783f1313532d3460efa4cd0b12521d81d1a4d`. User must approve model access using the account associated with masked Kaggle secret `HF_Token`. No unofficial mirrored encoder used.
-- Native official demo: Python 3.12, Torch 2.14.1, CUDA 13.0, C++20, FlashAttention2, native BF16. MIT source/weights, gated DINOv3 separate license, nvdiffrast separate NVIDIA license. Texture-only skips Qwen and VecShape.
-- Official source accepts FP16 but calls `flash_attn.flash_attn_varlen_kvpacked_func`, `flash_attn.flash_attn_varlen_qkvpacked_func` and `flash_attn.flash_attn_qkvpacked_func` directly. No native Torch SDPA fallback. [Upstream FA2](https://github.com/Dao-AILab/flash-attention#nvidia-cuda-support) excludes Turing T4; its separately linked Turing implementation is not the pinned upstream dependency.
+## Verified original release and runtime
 
-## Cases (original synthetic inputs, not model results)
+- [Official pinned source](https://github.com/DreamTechAI/Direct3D-V3/tree/9e5dbb7604f8e641735939c6b53a68f8d451c610), [Direct3D V3 1.1 checkpoint](https://huggingface.co/wushuang98/Direct3D-V3-1.1/tree/f0054d67677fdc33b627d7420092ea44764421fa), [official required gated Meta DINOv3 encoder](https://huggingface.co/facebook/dinov3-vith16plus-pretrain-lvd1689m/tree/c807c9eeea853df70aec4069e6f56b28ddc82acc). User-approved official DINO gate now passed. Both exact checkpoints downloaded and SHA256 verified ([weight provenance](actual_checkpoint_A03_A01/weights_verified.json)). No mirror/stub/substitute.
+- Experimental T4 FP16 + source-scoped PyTorch SDPA adapter (three upstream packed attention calls, full-key softmax); not native BF16 or stock upstream T4 compatibility. [Adapter provenance](actual_checkpoint_A03_A01/adapter_provenance.json), [original numerical tests](test_t4_sdpa_adapter.py).
+- Actual CUDA0 Tesla T4 compute capability7.5, 14.562GiB VRAM; Torch2.11.0+cu130, CUDA13.0, Python3.13.16. Texture voxelization and nvdiffrast compiled successfully; original model loaded in 14.789s. The Kaggle accelerator setting is T4×2; this checkpoint used one device for inference and does not claim pooled VRAM/dual-card speedup. [Hardware](actual_checkpoint_A03_A01/hardware.json).
+- Same native model settings for every category: texture-only, voxel grid1024³, UV texture2048², 15 steps, CFG2, shift2, seed42. No resolution reduction.
 
-All inputs are generated assets built from geometric Blender primitives, RGBA512 reference rendering of the same exact untextured OBJ geometry. Camera and SHA per case in fixture manifest. Each planned texture test uses native 1024³ voxel grid, 2048² UV albedo, 15 steps, CFG2, shift2, seed42. Raw GLB, original baseColorTexture PNG, front/back unlit display renders, mesh alignment checks and timing are recorded by the notebook after inference succeeds. The reference mesh is **not** model-generated geometry.
+## Actual case A03 — wooden chair
 
-| Case | Category | Status |
+Reference: wooden seat/legs and blue back. Exact supplied 1,312-face mesh was preserved; actual model returned UV texture and baked GLB, and orthographic front/back diagnostic renders were made from the returned UV (these diagnostic images are unlit, whereas the input reference is shaded).
+
+| Exact color-reference input | Actual model-textured front | Actual model-textured back |
 |---|---|---|
-| A01 | Ceramic mug | Fixture verified; not inferred |
-| A02 | Sneaker | Fixture verified; not inferred |
-| A03 | Wooden chair | Experimental runtime gate failed before model load |
-| A04 | Potted plant | Fixture verified; not inferred |
-| A05 | Toy robot | Fixture verified; not inferred |
-| A06 | Toy vehicle | Fixture verified; not inferred |
-| A07 | Fruit | Fixture verified; not inferred |
-| A08 | Animal figurine | Fixture verified; not inferred |
-| A09 | Travel bag | Fixture verified; not inferred |
-| A10 | Stone sculpture | Fixture verified; not inferred |
+| ![Original reference](actual_checkpoint_A03_A01/A03/input_reference.png) | ![Actual front render](actual_checkpoint_A03_A01/A03/model_front_albedo.png) | ![Actual back render](actual_checkpoint_A03_A01/A03/model_back_albedo.png) |
 
-## Experimental T4 FP16 route
+**Actual UV map (2048², original PNG):**
 
-A source-scoped adapter replaces only the three packed self/cross-attention FlashAttention calls with equivalent noncausal zero-dropout Torch SDPA using full-key softmax and bounded query chunking. This is not an upstream-official T4 path. CPU dense-reference tests verify actual head shape 16×96 and packed/varlen layouts: maximum absolute difference FP32 1.073e-6, FP16 0.001108. Explicit unsupported arguments are rejected. GPU adapter and CUDA texture extension are not yet tested because initialization stopped at gate. No hidden resolution reduction or fallback texture. The albedo path lacks the geometry-only max-tokens setting.
+![Actual original UV texture](actual_checkpoint_A03_A01/A03/model_albedo.png)
 
-## Original fixture thumbnails
+- [Original supplied OBJ](actual_checkpoint_A03_A01/A03/input_mesh.obj) · [Actual original baked GLB](actual_checkpoint_A03_A01/A03/model_textured.glb) · [Full machine-readable result and source/output SHA256 values](actual_checkpoint_A03_A01/A03/result.json).
+- Real texture inference elapsed **508.401s**, all 15 denoise steps completed. Peak CUDA allocated 7.252GiB, reserved 10.966GiB; UV RGB standard deviation43.5368 (nonconstant). Geometry assertion verified exact source face positions and face count; no generated geometry claim.
+- Qualitative front/back preview: coherent blue back and wood-seat/leg color placement; back is a model result rather than input fill. This is one observed category, not a universal quality score.
 
-![Ten original synthetic input references, not model-generated outputs](original_fixture_contact_sheet.jpg)
+## Actual case A01 — ceramic mug (failed, no texture output)
 
-Exact fixture hashes, camera positions, triangle counts, and category descriptions: [fixture manifest](fixtures/cases.json). The original mesh and color-reference files are in the user-owned [private Kaggle dataset](https://www.kaggle.com/datasets/rejoansardardd/direct3d-albedo-10-original-input-fixtures). For recreation, run Blender 4.3.2 CPU with `blender -b -t 4 --python make_fixtures.py -- /absolute/path/to/fixtures`; render bytes can vary with software/hardware, so use the mounted original dataset for exact comparisons.
+| Exact input | Output |
+|---|---|
+| ![Original mug reference](actual_checkpoint_A03_A01/A01/input_reference.png) | **No model output.** Real CUDA OOM after 3/15 denoise steps at native sparse shape80920×1536. Attempted allocation950.00MiB; GPU0 had690.81MiB free, 10.59GiB allocated and3.17GiB reserved/unallocated. |
 
-## Reproduction sources
+[Original supplied OBJ](actual_checkpoint_A03_A01/A01/input_mesh.obj) · [Exact sanitized failure and source SHA](actual_checkpoint_A03_A01/A01/result.json). Reserved/unallocated memory may indicate fragmentation, but not proven. Failure retained; no fake texture or lower-resolution substitution.
 
-- [Official native BF16 10-case source](Direct3D_V3_1_1_Official_Albedo10_Native.ipynb). Requires a supported Ampere-or-newer GPU and exact documented toolchain.
-- [Experimental T4 FP16 one-case source](Direct3D_V3_1_1_Experimental_T4_Albedo_Smoke.ipynb). Verified numerical adapter ([source](t4_sdpa_adapter.py), [tests](test_t4_sdpa_adapter.py)); model inference not yet verified.
-- [Fixture generator](make_fixtures.py); [actual Kaggle gate failure evidence](Direct3D_Albedo_T4_Gate403_Actual_Evidence.zip).
+## Ten category status (incremental checkpoint)
 
-After authorization, attach the private exact fixture dataset, enable Internet and the masked `HF_Token` secret, select a supported GPU for the chosen notebook and use interactive Run All. Do not substitute other weights or change the voxel grid; keep the two hardware paths separately labeled.
+| ID | Category | Outcome |
+|---|---|---|
+| A01 | Ceramic mug | Actual inference OOM; no generated asset |
+| A02 | Sneaker | In progress; not yet counted |
+| A03 | Wooden chair | Actual PNG/GLB/both renders, geometry preserved |
+| A04 | Potted plant | Pending |
+| A05 | Toy robot | Pending |
+| A06 | Toy vehicle | Pending |
+| A07 | Fruit | Pending |
+| A08 | Animal figurine | Pending |
+| A09 | Travel bag | Pending |
+| A10 | Stone sculpture | Pending |
 
-## Real Kaggle run evidence
+![Ten original synthetic reference fixtures, not model outputs](original_fixture_contact_sheet.jpg)
 
-[Experimental smoke notebook](https://www.kaggle.com/code/rejoansardardd/direct3d-v3-1-1-experimental-t4-albedo-smoke/edit) interactive Run All, actual Tesla T4 sm75 14.562 GiB VRAM, Torch2.11.0+cu130 Python3.13.16. Private 10-fixture input verified at runtime. Authenticated official DINOv3 gate returned `GatedRepoError` HTTP403. No installation/build, checkpoint download, inference, or image/GLB result. GPU released after failure evidence verification. Failure ZIP SHA `7668217a3c7ca118c7203baafbe6f92c8ca2aa142920a54745a51b84f3f7ad84`.
+[Exact fixture manifest](fixtures/cases.json) · [Private original input Kaggle dataset](https://www.kaggle.com/datasets/rejoansardardd/direct3d-albedo-10-original-input-fixtures) · [Fixture generation source](make_fixtures.py).
 
-Native source backup SHA `4e1149627d5971e9d89583938afa423de252f300eb59eb2f1785ed7d1bdd5e04`; experimental source SHA `8b806d8088321bb532166ee913ae689a03f3bdb35885801c3ebad005121b95a6`; fixtures archive SHA `1db132bb8e5a409f7ed5d146ff720075b31ba544a7e1074dbac09c5418350e27`; fixture manifest SHA `51866927122f616a93a3d16a88452f83a4234e48158cf19b01794add7e9d41a5`.
+## Reproducibility and evidence
 
-The only appropriate next step is approval of official Meta checkpoint access, then one experimental smoke when Kaggle GPU becomes free. If compile or inference genuinely fails, retain diagnostic evidence. The full ten-case native benchmark remains unrun, not a completion claim.
+- [Native official Ampere+ BF16 route](Direct3D_V3_1_1_Official_Albedo10_Native.ipynb) not executed on this T4 run; stock source requires BF16/FlashAttention2 and exact toolchain. 
+- [Actual experimental smoke notebook](https://www.kaggle.com/code/rejoansardardd/direct3d-v3-1-1-experimental-t4-albedo-smoke/edit) · [Clean independent 10-case experimental T4 source](Direct3D_Albedo10_Independent_RunAll_v2.ipynb), handles errors per fixture while keeping exact model settings. Attach exact fixtures, official masked token, enable Internet, execute required cells. 
+- [Original archive status](actual_checkpoint_A03_A01/status.json). Durable actual A03+A01 archive SHA256 `12ef1e3faf7a6417519b011ef3c0d4a7eb868ab76298375918c4c406cca31ff4`; each original asset stored separately in this repository and verified Git blob identity against exact archive bytes. Prior [gate failure archive](Direct3D_Albedo_T4_Gate403_Actual_Evidence.zip) remains a historical reproduction record. 

@@ -1,0 +1,54 @@
+{
+  "id": "A03",
+  "category": "wooden chair",
+  "description": "wooden seat and legs blue back",
+  "task": "albedo_texture_only",
+  "mesh_file": "A03/mesh.obj",
+  "mesh_sha256": "a4c92580bb0aae4d775218239bb0f4ea7dec9dbbe53305d4b4041ff3d83969b9",
+  "reference_file": "A03/reference.png",
+  "reference_sha256": "acced37a863fe5867cc74b7c6d170900f3367e90b85f425890df171145778f2e",
+  "vertices": 1056,
+  "triangles": 1312,
+  "camera": {
+    "position_y_up": [
+      6.38599967956543,
+      6.229999542236328,
+      9.453499794006348
+    ],
+    "target_y_up": [
+      0.0,
+      1.0799999237060547,
+      -0.02250000834465027
+    ],
+    "orthographic_scale": 2.7809998989105225
+  },
+  "seed": 42,
+  "texture_size": 2048,
+  "texture_grid": 1024,
+  "steps": 15,
+  "cfg": 2.0,
+  "time_shift": 2.0,
+  "provenance": "Synthetic Blender source geometry and matching colored render. Not model-generated; no person/trademark.",
+  "backend": "experimental_t4_fp16_sdpa",
+  "model_revision": "f0054d67677fdc33b627d7420092ea44764421fa",
+  "pipeline_task": "texture_only; mesh geometry supplied by fixture",
+  "status": "generated",
+  "seconds": 508.4014377509999,
+  "faces": 1312,
+  "geometry_preserved": true,
+  "output_texture_size": [
+    2048,
+    2048
+  ],
+  "output_texture_rgb_std": 43.53682189366362,
+  "near_constant": false,
+  "peak_cuda_allocated_bytes": 7786645504,
+  "peak_cuda_reserved_bytes": 11775508480,
+  "outputs": {
+    "model_albedo.png": "cfa1eb6830c4b68cee6e1701c6bfd325b2c11d6efda4493b9a4ba62b59b441a1",
+    "model_textured.glb": "2edc0856236d0185f40d78dca75777cfa1978968128f2d23ca8247244ce3859b",
+    "model_front_albedo.png": "3597e9b1195a7e684a3937f79b9499abb833d3921aefd7316977a15f1e843f1c",
+    "model_back_albedo.png": "827985b2c6a28099b72170503215390db071d54bb75df51282a5e5b5b7f38bc0"
+  },
+  "render_note": "CPU orthographic unlit diagnostic previews of actual generated UV texture. Input reference has PBR shading; visual comparison only."
+}
