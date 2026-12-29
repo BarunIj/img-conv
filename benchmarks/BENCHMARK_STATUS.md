@@ -10,7 +10,7 @@ This index records **actual generated outputs** separately from fixture preparat
 |---|---:|---|---|
 | LingBot-World-V2 1.3B Causal-Fast | 10/10 | 21 frames per clip, 832×464; mean 81.50s, 0.258 generated FPS; not real-time | [Report](lingbot-world-v2-1.3b/README.md) |
 | WorldCam 1.3B | 10/10 | 4 new generated tail frames per case; mean 306.14s, 4.94 GiB peak allocated; bounded short horizon only | [Report](world-models-preflight/worldcam/T4_SHORT10_SCENE_CONTROL_COMPARISON.md) |
-| GE-Sim 2.0 | G01 3/3 available, G02 0/10 | Three distinct official 25-action bounded G01 replays, 225 genuine camera PNG frames (3 views per case); original FP32 VAE batch slicing fixed decode. G02 requires native BF16. | [All three replays](ge-sim-v2/G01_All_Three_Actual_Distinct_Replays.md) |
+| GE-Sim 2.0 | G01 3/3 available, G02 **4/10** | G01: 225 genuine camera PNGs. G02: four distinct 25-frame, three-view FP32 replays (300 native camera images and four combined videos); mean 1502.037s per case. Six remain. | [G01](ge-sim-v2/G01_All_Three_Actual_Distinct_Replays.md); [Four actual G02 scenarios](ge-sim-v2/g02-dual-t4-fp32-actual/README.md) |
 | Seoul World Model | 0/10 | Official H100/BF16 runtime and required gated Cosmos guardrail; no output | [Preflight](world-models-preflight/) |
 | FlashWorld | 0/10 | T4 incompatible with native requirements; two hosted FP8 attempts failed CUDA allocator; checkpoint license noncommercial | [Report](flashworld/README.md) |
 | Direct3D-V3 1.1 albedo | 10/10 actual originals | Seven original single-T4 textures; A01/A04/A07 recovered using exact dual-T4 denoise checkpoints and model-free native bake. Fresh A07 expandable allocator route passed prior OOM and original bake; all supplied geometry preserved. | [All original outputs](direct3d-v3-1.1-albedo/README.md), [Final tenth exact recovery](direct3d-v3-1.1-albedo/A07_Fresh_Expandable_Exact_Actual_Recovery_FINAL_10of10.md) |
@@ -26,7 +26,7 @@ This index records **actual generated outputs** separately from fixture preparat
 
 ## Image generation and editing
 
-- **MOSS Color / Depth controls:** [20/20 actual paired map and output report](moss-image/kaggle-actual-control20/README.md), ten per community adapter; original INT8 weights and native FP32 compute staged on T4×2. Color mean39.254s; Depth37.851s; paired qualitative preferences 3 Color/3 Depth/4 ties. Color maps are synthetic region IDs, not requested literal pigment. GE-Sim G02 experimental dual-T4 smoke in progress; no actual G02 output yet.
+- **MOSS Color / Depth controls:** [20/20 actual paired map and output report](moss-image/kaggle-actual-control20/README.md), ten per community adapter; original INT8 weights and native FP32 compute staged on T4×2. Color mean39.254s; Depth37.851s; paired qualitative preferences 3 Color/3 Depth/4 ties. Color maps are synthetic region IDs, not requested literal pigment. GE-Sim G02 completed four distinct official bounded replays with original weights and FP32 staged dual-T4 execution; previous FP16 failed nonfinite at step zero. [Four actual G02 scenarios](ge-sim-v2/g02-dual-t4-fp32-actual/README.md).
 
 - **Qwen Image 2.1 Turbo:** [10 actual matched original T2I images and six-model inline comparison](qwen21-turbo-dual-t4-10/README.md), experimental FP16 TE/DiT and FP32 VAE on two T4s, official original BF16 storage, 1024² eight steps CFG1 seed42. 6/10 strict full prompt matches, one partial, three fails; mean core 42.848s and isolated process wall 166.778s. Remaining40 not run; no editing claims.
 
