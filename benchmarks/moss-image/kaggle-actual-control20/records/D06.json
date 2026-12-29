@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "input_sha256": "eb3ae351f403d84d353ccbd5b6b7b2bd310859cffc57d0735429467e0407ffdb",
+  "output_sha256": "d76f9c8ab19900729bf736ccd81cc5dab949645f0614e4bd8a7e6d93479b9554",
+  "elapsed_seconds": 38.05132480499992,
+  "prompt": "One city bus beside a street tree, daytime street photography.",
+  "mode": "depth",
+  "graph_sha256": "925998fb4ad0c4edfafb165c1e946d7bade1911d6ddb5dfef6d768641f838103",
+  "conditioning_sha256": "284c53cce096c8281b56f5df5f8288549d204996078ce73736371518f3a7a6a2",
+  "physical_gpu": 0,
+  "precision": "FP32 compute / INT8 storage requested, native loader"
+}

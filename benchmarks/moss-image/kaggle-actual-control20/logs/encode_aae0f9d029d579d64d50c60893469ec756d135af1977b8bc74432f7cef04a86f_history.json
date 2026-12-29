@@ -1,0 +1,87 @@
+{
+  "prompt": [
+    3,
+    "4836c115-3ba5-4bd2-a07e-344a63d7fe63",
+    {
+      "3": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "qwen3.5_9b_int8_convrot.safetensors",
+          "type": "moss_image",
+          "device": "default"
+        }
+      },
+      "5": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "text": "Mountain lake with one mountain left and one right, open water below, natural landscape.",
+          "clip": [
+            "3",
+            0
+          ]
+        }
+      },
+      "6": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "text": "nsfw, worst quality, bad anatomy, watermark, jpeg artifact",
+          "clip": [
+            "3",
+            0
+          ]
+        }
+      },
+      "cache": {
+        "class_type": "MOSSCacheSave",
+        "inputs": {
+          "positive": [
+            "5",
+            0
+          ],
+          "negative": [
+            "6",
+            0
+          ],
+          "key": "aae0f9d029d579d64d50c60893469ec756d135af1977b8bc74432f7cef04a86f"
+        }
+      }
+    },
+    {
+      "client_id": "0739ce34-82aa-4382-b411-42a2b8fb82db",
+      "create_time": 1798573618126
+    },
+    [
+      "cache"
+    ]
+  ],
+  "outputs": {},
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "4836c115-3ba5-4bd2-a07e-344a63d7fe63",
+          "timestamp": 1798573618127
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [],
+          "prompt_id": "4836c115-3ba5-4bd2-a07e-344a63d7fe63",
+          "timestamp": 1798573618128
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "4836c115-3ba5-4bd2-a07e-344a63d7fe63",
+          "timestamp": 1798573624789
+        }
+      ]
+    ]
+  },
+  "meta": {}
+}

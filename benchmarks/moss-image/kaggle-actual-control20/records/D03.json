@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "input_sha256": "4c3851c98617d7f9251f9542577ff2414de529dfe09b262f51bcc8c02169ecea",
+  "output_sha256": "325ec32db6efe0a96da8c6596447158ed1d446886bd03bea3959bfd2bce04e2c",
+  "elapsed_seconds": 38.04996802799997,
+  "prompt": "Modern architecture with two tall glass towers, plaza in foreground, architectural photograph.",
+  "mode": "depth",
+  "graph_sha256": "a13faf0dd640064db0c6b45d20c0290c9c10224b4c4de2bbcad41cf9b1a88f11",
+  "conditioning_sha256": "6bc2204c7e2142cf4afba4b853beb70d90a4e9d2849e3838b6980de08688dbad",
+  "physical_gpu": 0,
+  "precision": "FP32 compute / INT8 storage requested, native loader"
+}

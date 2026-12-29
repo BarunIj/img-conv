@@ -1,0 +1,162 @@
+[
+  {
+    "mode": "color",
+    "id": "C01",
+    "prompt": "Two ceramic vases on a wooden shelf, tall vase left and round vase right, softly lit studio photo.",
+    "map_sha256": "0bce8c0d0c75ec822c98c9ddbfd50a4bc3e3ef5355371cbb37f4c5c4a5ada91b",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "mode": "color",
+    "id": "C02",
+    "prompt": "A red hot-air balloon above forested hills in a clear morning sky, landscape photograph.",
+    "map_sha256": "8dfbdaf5b7aa255546b7801d0f4217e0941f7deb7a62c2575172c52b0c70d514",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "mode": "color",
+    "id": "C03",
+    "prompt": "Modern architecture with two tall glass towers, plaza in foreground, architectural photograph.",
+    "map_sha256": "7a3fdc42ae389904934b2af15ac66e4f3baca791a90155a24fb0b25e98316c41",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "mode": "color",
+    "id": "C04",
+    "prompt": "A single apple and a pear on a plate, close-up food photograph.",
+    "map_sha256": "51adcc2df720b0a38c22ff5a1339fde4cf40277ae4a370cfa98f32d377025699",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "mode": "color",
+    "id": "C05",
+    "prompt": "Mountain lake with one mountain left and one right, open water below, natural landscape.",
+    "map_sha256": "21b5c4a0d4b3688a3bfbac8424fc91c7351cac5413dd39235e37f9ac784f4df7",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "mode": "color",
+    "id": "C06",
+    "prompt": "One city bus beside a street tree, daytime street photography.",
+    "map_sha256": "a19e6ca0578117d0b30922312584233be89057f9c8c663c5c1b8a3fec4cd82de",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "mode": "color",
+    "id": "C07",
+    "prompt": "A table lamp and a stack of books on a desk, cozy interior photo.",
+    "map_sha256": "d24c8f0113c1155764efc82b4129b5eeffdccbb2f764266589e2cfd0b01968bb",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "mode": "color",
+    "id": "C08",
+    "prompt": "A sailing boat with triangular sail on a calm sea, bright coastal photograph.",
+    "map_sha256": "a70b5e17120ab0567810b9b1d1fd7b301f5dd807e585b04dec99d0f163ecde69",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "mode": "color",
+    "id": "C09",
+    "prompt": "A colorful botanical arrangement of three large leaves rising from a planter, editorial photo.",
+    "map_sha256": "b66abcd29f093bea695e779dc38802ee3312a3b97a27cf2073eb3ad08b7f912d",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "mode": "color",
+    "id": "C10",
+    "prompt": "A simple still life showing a large cube at left, a sphere at right, and a long platform, studio photograph.",
+    "map_sha256": "8db085a0c515681bafa00af0572909d6cd3ef8c34002c42d2a49c7f76770a7ba",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "mode": "depth",
+    "id": "D01",
+    "prompt": "Two ceramic vases on a wooden shelf, tall vase left and round vase right, softly lit studio photo.",
+    "map_sha256": "3d08f53c1107e6a66176836801703c358abac24c61092d109082d0b89ea78776",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "mode": "depth",
+    "id": "D02",
+    "prompt": "A red hot-air balloon above forested hills in a clear morning sky, landscape photograph.",
+    "map_sha256": "9476e8bde3d167d5a4a2467db9eb238c3f5549d749b9b34a91829db31d449514",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "mode": "depth",
+    "id": "D03",
+    "prompt": "Modern architecture with two tall glass towers, plaza in foreground, architectural photograph.",
+    "map_sha256": "4c3851c98617d7f9251f9542577ff2414de529dfe09b262f51bcc8c02169ecea",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "mode": "depth",
+    "id": "D04",
+    "prompt": "A single apple and a pear on a plate, close-up food photograph.",
+    "map_sha256": "5c33dbe9cc857b1e779aa9437d881b67b02a0368a6511b1623fc1fc6e70dc0e8",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "mode": "depth",
+    "id": "D05",
+    "prompt": "Mountain lake with one mountain left and one right, open water below, natural landscape.",
+    "map_sha256": "ab6cd666bab82658ab3170c405b3ee5adcbce7cd77c6d6e4a2895720d957286b",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "mode": "depth",
+    "id": "D06",
+    "prompt": "One city bus beside a street tree, daytime street photography.",
+    "map_sha256": "eb3ae351f403d84d353ccbd5b6b7b2bd310859cffc57d0735429467e0407ffdb",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "mode": "depth",
+    "id": "D07",
+    "prompt": "A table lamp and a stack of books on a desk, cozy interior photo.",
+    "map_sha256": "9499f28fb397892b0afbaf305f1903bdd4da6ed880c1ada245d1b4b2b5bb4560",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "mode": "depth",
+    "id": "D08",
+    "prompt": "A sailing boat with triangular sail on a calm sea, bright coastal photograph.",
+    "map_sha256": "ac90861ef522ad34b09721a57ebcccf32167c9bca9e71c3f072d3dbdeff174e6",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "mode": "depth",
+    "id": "D09",
+    "prompt": "A colorful botanical arrangement of three large leaves rising from a planter, editorial photo.",
+    "map_sha256": "ef001fb264b5ec79a691282db1e4d00b0565297cbfc40195f69da7280392b418",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "mode": "depth",
+    "id": "D10",
+    "prompt": "A simple still life showing a large cube at left, a sphere at right, and a long platform, studio photograph.",
+    "map_sha256": "694f496339a3bb78651e737c5719efded62625215d0a567ce2666dc5832e13ef",
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "input_sha256": "ef001fb264b5ec79a691282db1e4d00b0565297cbfc40195f69da7280392b418",
+  "output_sha256": "e8e863d60d914766df78b10a0994a537142ada754ea38489ae42ec593a7569d1",
+  "elapsed_seconds": 38.056358213000294,
+  "prompt": "A colorful botanical arrangement of three large leaves rising from a planter, editorial photo.",
+  "mode": "depth",
+  "graph_sha256": "2970cca1e1b2d0545f4aa0215cb5cecac42d2e15e1946ffddd019e0bfc6683ee",
+  "conditioning_sha256": "ef4c05a8c00332be1b084b48d6d68d82e8cc19969dc39888eba1c7f58fc84ae8",
+  "physical_gpu": 0,
+  "precision": "FP32 compute / INT8 storage requested, native loader"
+}

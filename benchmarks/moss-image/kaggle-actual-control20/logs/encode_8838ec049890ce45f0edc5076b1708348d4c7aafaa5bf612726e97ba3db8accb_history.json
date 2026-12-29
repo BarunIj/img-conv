@@ -1,0 +1,87 @@
+{
+  "prompt": [
+    2,
+    "2d7db397-234f-4d40-8b0a-452e0000f2c5",
+    {
+      "3": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "qwen3.5_9b_int8_convrot.safetensors",
+          "type": "moss_image",
+          "device": "default"
+        }
+      },
+      "5": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "text": "A single apple and a pear on a plate, close-up food photograph.",
+          "clip": [
+            "3",
+            0
+          ]
+        }
+      },
+      "6": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "text": "nsfw, worst quality, bad anatomy, watermark, jpeg artifact",
+          "clip": [
+            "3",
+            0
+          ]
+        }
+      },
+      "cache": {
+        "class_type": "MOSSCacheSave",
+        "inputs": {
+          "positive": [
+            "5",
+            0
+          ],
+          "negative": [
+            "6",
+            0
+          ],
+          "key": "8838ec049890ce45f0edc5076b1708348d4c7aafaa5bf612726e97ba3db8accb"
+        }
+      }
+    },
+    {
+      "client_id": "94c5d052-cbfd-450f-a9de-997ad2c97ae8",
+      "create_time": 1798573609894
+    },
+    [
+      "cache"
+    ]
+  ],
+  "outputs": {},
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "2d7db397-234f-4d40-8b0a-452e0000f2c5",
+          "timestamp": 1798573609895
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [],
+          "prompt_id": "2d7db397-234f-4d40-8b0a-452e0000f2c5",
+          "timestamp": 1798573609896
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "2d7db397-234f-4d40-8b0a-452e0000f2c5",
+          "timestamp": 1798573616332
+        }
+      ]
+    ]
+  },
+  "meta": {}
+}

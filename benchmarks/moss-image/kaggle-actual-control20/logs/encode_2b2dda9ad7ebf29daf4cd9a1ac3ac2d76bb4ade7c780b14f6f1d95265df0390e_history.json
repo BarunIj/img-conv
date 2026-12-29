@@ -1,0 +1,87 @@
+{
+  "prompt": [
+    8,
+    "ee5b2888-e9eb-4604-bd2c-955fd0c87dd0",
+    {
+      "3": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "qwen3.5_9b_int8_convrot.safetensors",
+          "type": "moss_image",
+          "device": "default"
+        }
+      },
+      "5": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "text": "A simple still life showing a large cube at left, a sphere at right, and a long platform, studio photograph.",
+          "clip": [
+            "3",
+            0
+          ]
+        }
+      },
+      "6": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "text": "nsfw, worst quality, bad anatomy, watermark, jpeg artifact",
+          "clip": [
+            "3",
+            0
+          ]
+        }
+      },
+      "cache": {
+        "class_type": "MOSSCacheSave",
+        "inputs": {
+          "positive": [
+            "5",
+            0
+          ],
+          "negative": [
+            "6",
+            0
+          ],
+          "key": "2b2dda9ad7ebf29daf4cd9a1ac3ac2d76bb4ade7c780b14f6f1d95265df0390e"
+        }
+      }
+    },
+    {
+      "client_id": "770086af-45ec-43e2-bb25-3f1d52d61cde",
+      "create_time": 1798573659741
+    },
+    [
+      "cache"
+    ]
+  ],
+  "outputs": {},
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "ee5b2888-e9eb-4604-bd2c-955fd0c87dd0",
+          "timestamp": 1798573659743
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [],
+          "prompt_id": "ee5b2888-e9eb-4604-bd2c-955fd0c87dd0",
+          "timestamp": 1798573659743
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "ee5b2888-e9eb-4604-bd2c-955fd0c87dd0",
+          "timestamp": 1798573666451
+        }
+      ]
+    ]
+  },
+  "meta": {}
+}

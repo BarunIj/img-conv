@@ -1,0 +1,87 @@
+{
+  "prompt": [
+    6,
+    "cfc7c34e-c2e7-4a84-bf9b-936d21bf8a90",
+    {
+      "3": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "qwen3.5_9b_int8_convrot.safetensors",
+          "type": "moss_image",
+          "device": "default"
+        }
+      },
+      "5": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "text": "A sailing boat with triangular sail on a calm sea, bright coastal photograph.",
+          "clip": [
+            "3",
+            0
+          ]
+        }
+      },
+      "6": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "text": "nsfw, worst quality, bad anatomy, watermark, jpeg artifact",
+          "clip": [
+            "3",
+            0
+          ]
+        }
+      },
+      "cache": {
+        "class_type": "MOSSCacheSave",
+        "inputs": {
+          "positive": [
+            "5",
+            0
+          ],
+          "negative": [
+            "6",
+            0
+          ],
+          "key": "03bd4f39382a915c3ca54942ca5a7900f1998840cce15951201250921abe4785"
+        }
+      }
+    },
+    {
+      "client_id": "c500e6c8-09f1-4888-bd5a-62def27fdd5a",
+      "create_time": 1798573642948
+    },
+    [
+      "cache"
+    ]
+  ],
+  "outputs": {},
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "cfc7c34e-c2e7-4a84-bf9b-936d21bf8a90",
+          "timestamp": 1798573642950
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [],
+          "prompt_id": "cfc7c34e-c2e7-4a84-bf9b-936d21bf8a90",
+          "timestamp": 1798573642950
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "cfc7c34e-c2e7-4a84-bf9b-936d21bf8a90",
+          "timestamp": 1798573649386
+        }
+      ]
+    ]
+  },
+  "meta": {}
+}

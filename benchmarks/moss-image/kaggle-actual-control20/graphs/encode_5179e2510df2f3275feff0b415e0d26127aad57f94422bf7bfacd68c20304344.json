@@ -1,0 +1,44 @@
+{
+  "3": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3.5_9b_int8_convrot.safetensors",
+      "type": "moss_image",
+      "device": "default"
+    }
+  },
+  "5": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "A colorful botanical arrangement of three large leaves rising from a planter, editorial photo.",
+      "clip": [
+        "3",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "nsfw, worst quality, bad anatomy, watermark, jpeg artifact",
+      "clip": [
+        "3",
+        0
+      ]
+    }
+  },
+  "cache": {
+    "class_type": "MOSSCacheSave",
+    "inputs": {
+      "positive": [
+        "5",
+        0
+      ],
+      "negative": [
+        "6",
+        0
+      ],
+      "key": "5179e2510df2f3275feff0b415e0d26127aad57f94422bf7bfacd68c20304344"
+    }
+  }
+}

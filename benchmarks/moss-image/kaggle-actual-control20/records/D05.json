@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "input_sha256": "ab6cd666bab82658ab3170c405b3ee5adcbce7cd77c6d6e4a2895720d957286b",
+  "output_sha256": "372cac087021058e9f89b9671687b48f586976c194027f1e58c20c00a09f746a",
+  "elapsed_seconds": 38.044586665,
+  "prompt": "Mountain lake with one mountain left and one right, open water below, natural landscape.",
+  "mode": "depth",
+  "graph_sha256": "375d062ba0760884eada86e4c4152379ba90c1083fa9dd15240e0033ee1cc405",
+  "conditioning_sha256": "cc650430727cf74e2cfaac4bd6446fa8687388b62e876e0ee9b3e7d1da4cb0d2",
+  "physical_gpu": 0,
+  "precision": "FP32 compute / INT8 storage requested, native loader"
+}

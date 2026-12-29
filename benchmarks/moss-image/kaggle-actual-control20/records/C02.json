@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "input_sha256": "8dfbdaf5b7aa255546b7801d0f4217e0941f7deb7a62c2575172c52b0c70d514",
+  "output_sha256": "a70f27b753385ca858ef80e1ccdffe55030aec3fb6d95aaacd2dadc9402f06b0",
+  "elapsed_seconds": 34.05349915299985,
+  "prompt": "A red hot-air balloon above forested hills in a clear morning sky, landscape photograph.",
+  "mode": "color",
+  "graph_sha256": "f4403e0c9ace1bb0288481d912efa0b6944cf948c46886da95f986991866f9f6",
+  "conditioning_sha256": "0643b4841c97848bb04b62448eee8cea1444499c3cc75918aab5aa863f14ea75",
+  "physical_gpu": 0,
+  "precision": "FP32 compute / INT8 storage requested, native loader"
+}

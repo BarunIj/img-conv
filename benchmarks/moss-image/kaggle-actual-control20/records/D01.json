@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "input_sha256": "3d08f53c1107e6a66176836801703c358abac24c61092d109082d0b89ea78776",
+  "output_sha256": "06e9cdaea7728e5db9f23acca99df73b42935122012e42cbd24627b4473cffc5",
+  "elapsed_seconds": 36.052305798999896,
+  "prompt": "Two ceramic vases on a wooden shelf, tall vase left and round vase right, softly lit studio photo.",
+  "mode": "depth",
+  "graph_sha256": "d8442262694d1ab47ddb54e244484c72c1d7139f6df68b0c89e24caa0fc4a963",
+  "conditioning_sha256": "093ccfa019914352a27b0584fd1b84bc50f7b4c8cf22efcf1f6aedf8368a3a0a",
+  "physical_gpu": 0,
+  "precision": "FP32 compute / INT8 storage requested, native loader"
+}

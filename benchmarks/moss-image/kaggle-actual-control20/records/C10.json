@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "input_sha256": "8db085a0c515681bafa00af0572909d6cd3ef8c34002c42d2a49c7f76770a7ba",
+  "output_sha256": "f326ac9be0ff05a94733950e13473a567519eba678e369d747b688dbe434d718",
+  "elapsed_seconds": 38.04877876799992,
+  "prompt": "A simple still life showing a large cube at left, a sphere at right, and a long platform, studio photograph.",
+  "mode": "color",
+  "graph_sha256": "8a434940900fd059c3b289df65e741aab322c34ee9525b88a731d9b34c86570b",
+  "conditioning_sha256": "44f09d2bef3d930d1516f5023d7ce96383bc98c42c7a0ed6b0343cb2b181d1ad",
+  "physical_gpu": 0,
+  "precision": "FP32 compute / INT8 storage requested, native loader"
+}

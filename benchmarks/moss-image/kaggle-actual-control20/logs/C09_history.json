@@ -1,0 +1,246 @@
+{
+  "prompt": [
+    7,
+    "10e88d0b-785c-4cbf-81b7-cbbec224e470",
+    {
+      "1": {
+        "class_type": "UNETLoader",
+        "inputs": {
+          "unet_name": "moss_image_sft_int8_convrot.safetensors",
+          "weight_dtype": "default"
+        }
+      },
+      "4": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "flux2-vae_small.safetensors"
+        }
+      },
+      "49": {
+        "class_type": "LoraLoaderModelOnly",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "lora_name": "moss_image_color_depth_control.safetensors",
+          "strength_model": 1.0
+        }
+      },
+      "16": {
+        "class_type": "TemporalScoreRescaling",
+        "inputs": {
+          "model": [
+            "49",
+            0
+          ],
+          "tsr_k": 0.95,
+          "tsr_sigma": 1.0
+        }
+      },
+      "36": {
+        "class_type": "ModelSamplingAuraFlow",
+        "inputs": {
+          "model": [
+            "16",
+            0
+          ],
+          "shift": 5.0,
+          "sampling": "flow"
+        }
+      },
+      "2": {
+        "class_type": "SkipLayerGuidanceDiTSimple",
+        "inputs": {
+          "model": [
+            "36",
+            0
+          ],
+          "double_layers": "",
+          "single_layers": "24",
+          "start_percent": 0.0,
+          "end_percent": 1.0
+        }
+      },
+      "55": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "moss_color_C09.png"
+        }
+      },
+      "53": {
+        "class_type": "MOSSImageControl",
+        "inputs": {
+          "positive": [
+            "cache",
+            0
+          ],
+          "negative": [
+            "cache",
+            1
+          ],
+          "vae": [
+            "4",
+            0
+          ],
+          "strength": 1.0,
+          "start_percent": 0.0,
+          "end_percent": 0.6,
+          "color_map": [
+            "55",
+            0
+          ]
+        }
+      },
+      "54": {
+        "class_type": "EmptyLatentImage",
+        "inputs": {
+          "width": 512,
+          "height": 512,
+          "batch_size": 1
+        }
+      },
+      "21": {
+        "class_type": "SamplerER_SDE",
+        "inputs": {
+          "solver_type": "ER-SDE",
+          "max_stage": 3,
+          "eta": 1.0,
+          "s_noise": 1.05
+        }
+      },
+      "22": {
+        "class_type": "BasicScheduler",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "scheduler": "simple",
+          "steps": 25,
+          "denoise": 1.0
+        }
+      },
+      "20": {
+        "class_type": "SamplerCustom",
+        "inputs": {
+          "model": [
+            "2",
+            0
+          ],
+          "positive": [
+            "53",
+            0
+          ],
+          "negative": [
+            "53",
+            1
+          ],
+          "sampler": [
+            "21",
+            0
+          ],
+          "sigmas": [
+            "22",
+            0
+          ],
+          "latent_image": [
+            "54",
+            0
+          ],
+          "add_noise": true,
+          "noise_seed": 42,
+          "cfg": 3.0
+        }
+      },
+      "9": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "20",
+            0
+          ],
+          "vae": [
+            "4",
+            0
+          ]
+        }
+      },
+      "85": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "9",
+            0
+          ],
+          "filename_prefix": "moss_color_C09"
+        }
+      },
+      "cache": {
+        "class_type": "MOSSCacheLoad",
+        "inputs": {
+          "key": "5179e2510df2f3275feff0b415e0d26127aad57f94422bf7bfacd68c20304344"
+        }
+      }
+    },
+    {
+      "client_id": "cd6366ad-da2b-439e-9974-b1d61cb0f735",
+      "create_time": 1798574016682
+    },
+    [
+      "85"
+    ]
+  ],
+  "outputs": {
+    "85": {
+      "images": [
+        {
+          "filename": "moss_color_C09_00001_.png",
+          "subfolder": "",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 512,
+            "height": 512
+          }
+        }
+      ]
+    }
+  },
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "10e88d0b-785c-4cbf-81b7-cbbec224e470",
+          "timestamp": 1798574016683
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [],
+          "prompt_id": "10e88d0b-785c-4cbf-81b7-cbbec224e470",
+          "timestamp": 1798574016685
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "10e88d0b-785c-4cbf-81b7-cbbec224e470",
+          "timestamp": 1798574053583
+        }
+      ]
+    ]
+  },
+  "meta": {
+    "85": {
+      "node_id": "85",
+      "display_node": "85",
+      "parent_node": null,
+      "real_node_id": "85"
+    }
+  }
+}

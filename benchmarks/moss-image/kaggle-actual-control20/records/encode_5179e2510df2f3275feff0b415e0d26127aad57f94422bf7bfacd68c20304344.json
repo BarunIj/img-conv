@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "elapsed_seconds": 8.021025092999935,
+  "cache_sha256": "ef4c05a8c00332be1b084b48d6d68d82e8cc19969dc39888eba1c7f58fc84ae8",
+  "prompt": "A colorful botanical arrangement of three large leaves rising from a planter, editorial photo.",
+  "physical_gpu": 1,
+  "schema": {
+    "positive": [
+      [
+        {
+          "shape": [
+            1,
+            27,
+            4096
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "pooled_output": null,
+          "attention_mask": {
+            "shape": [
+              1,
+              27
+            ],
+            "dtype": "torch.int64"
+          }
+        }
+      ]
+    ],
+    "negative": [
+      [
+        {
+          "shape": [
+            1,
+            23,
+            4096
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "pooled_output": null,
+          "attention_mask": {
+            "shape": [
+              1,
+              23
+            ],
+            "dtype": "torch.int64"
+          }
+        }
+      ]
+    ]
+  }
+}

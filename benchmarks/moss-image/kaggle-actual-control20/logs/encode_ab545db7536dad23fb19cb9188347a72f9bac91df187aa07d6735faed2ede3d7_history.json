@@ -1,0 +1,87 @@
+{
+  "prompt": [
+    5,
+    "2a04e350-4f03-4e53-9cab-b20d922268f4",
+    {
+      "3": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "qwen3.5_9b_int8_convrot.safetensors",
+          "type": "moss_image",
+          "device": "default"
+        }
+      },
+      "5": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "text": "A table lamp and a stack of books on a desk, cozy interior photo.",
+          "clip": [
+            "3",
+            0
+          ]
+        }
+      },
+      "6": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "text": "nsfw, worst quality, bad anatomy, watermark, jpeg artifact",
+          "clip": [
+            "3",
+            0
+          ]
+        }
+      },
+      "cache": {
+        "class_type": "MOSSCacheSave",
+        "inputs": {
+          "positive": [
+            "5",
+            0
+          ],
+          "negative": [
+            "6",
+            0
+          ],
+          "key": "ab545db7536dad23fb19cb9188347a72f9bac91df187aa07d6735faed2ede3d7"
+        }
+      }
+    },
+    {
+      "client_id": "5f2fe4c9-39c1-4cad-9ddc-26a35f769a71",
+      "create_time": 1798573634636
+    },
+    [
+      "cache"
+    ]
+  ],
+  "outputs": {},
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "2a04e350-4f03-4e53-9cab-b20d922268f4",
+          "timestamp": 1798573634636
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [],
+          "prompt_id": "2a04e350-4f03-4e53-9cab-b20d922268f4",
+          "timestamp": 1798573634637
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "2a04e350-4f03-4e53-9cab-b20d922268f4",
+          "timestamp": 1798573641101
+        }
+      ]
+    ]
+  },
+  "meta": {}
+}

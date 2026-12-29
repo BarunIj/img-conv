@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "input_sha256": "d24c8f0113c1155764efc82b4129b5eeffdccbb2f764266589e2cfd0b01968bb",
+  "output_sha256": "0a0386a03296a171a08237a48fa1edfe1b22f9909619feec8623308a3544c8f1",
+  "elapsed_seconds": 38.04485756999998,
+  "prompt": "A table lamp and a stack of books on a desk, cozy interior photo.",
+  "mode": "color",
+  "graph_sha256": "f43a4d817cc4ed2dd5355ee1fcc89d23d0e45f4465b22790396305fae5da7124",
+  "conditioning_sha256": "f0233b14830e82bf8a22ed0cbbed8595bad380af6519dc14287d18f0e1a33626",
+  "physical_gpu": 0,
+  "precision": "FP32 compute / INT8 storage requested, native loader"
+}

@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "elapsed_seconds": 8.020202000999916,
+  "cache_sha256": "284c53cce096c8281b56f5df5f8288549d204996078ce73736371518f3a7a6a2",
+  "prompt": "One city bus beside a street tree, daytime street photography.",
+  "physical_gpu": 1,
+  "schema": {
+    "positive": [
+      [
+        {
+          "shape": [
+            1,
+            22,
+            4096
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "pooled_output": null,
+          "attention_mask": {
+            "shape": [
+              1,
+              22
+            ],
+            "dtype": "torch.int64"
+          }
+        }
+      ]
+    ],
+    "negative": [
+      [
+        {
+          "shape": [
+            1,
+            23,
+            4096
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "pooled_output": null,
+          "attention_mask": {
+            "shape": [
+              1,
+              23
+            ],
+            "dtype": "torch.int64"
+          }
+        }
+      ]
+    ]
+  }
+}

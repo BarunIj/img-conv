@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "input_sha256": "51adcc2df720b0a38c22ff5a1339fde4cf40277ae4a370cfa98f32d377025699",
+  "output_sha256": "881bdb8c211752fca9045e69041f44a895a79a8fd1e105c7deb6e8c8469d5a15",
+  "elapsed_seconds": 38.05077736399994,
+  "prompt": "A single apple and a pear on a plate, close-up food photograph.",
+  "mode": "color",
+  "graph_sha256": "14dbbe059b70a46c7f99be88117a4969eea661a74860f012456da89d6abde1d5",
+  "conditioning_sha256": "718d82f7fbde4f3e601b9f05da261118603f8dbcaa753d95850371997081582b",
+  "physical_gpu": 0,
+  "precision": "FP32 compute / INT8 storage requested, native loader"
+}

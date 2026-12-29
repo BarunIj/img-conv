@@ -1,0 +1,87 @@
+{
+  "prompt": [
+    0,
+    "4065c3e1-e6d3-4018-8421-0c956b49f217",
+    {
+      "3": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "qwen3.5_9b_int8_convrot.safetensors",
+          "type": "moss_image",
+          "device": "default"
+        }
+      },
+      "5": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "text": "Two ceramic vases on a wooden shelf, tall vase left and round vase right, softly lit studio photo.",
+          "clip": [
+            "3",
+            0
+          ]
+        }
+      },
+      "6": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "text": "nsfw, worst quality, bad anatomy, watermark, jpeg artifact",
+          "clip": [
+            "3",
+            0
+          ]
+        }
+      },
+      "cache": {
+        "class_type": "MOSSCacheSave",
+        "inputs": {
+          "positive": [
+            "5",
+            0
+          ],
+          "negative": [
+            "6",
+            0
+          ],
+          "key": "381ae685864f33f68de082a5211c86339634b56c97863d3b3a7e99bc56cdf5d2"
+        }
+      }
+    },
+    {
+      "client_id": "2eada5b3-4164-4b1b-b7d4-5e7747837b45",
+      "create_time": 1798573194752
+    },
+    [
+      "cache"
+    ]
+  ],
+  "outputs": {},
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "4065c3e1-e6d3-4018-8421-0c956b49f217",
+          "timestamp": 1798573194753
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [],
+          "prompt_id": "4065c3e1-e6d3-4018-8421-0c956b49f217",
+          "timestamp": 1798573194753
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "4065c3e1-e6d3-4018-8421-0c956b49f217",
+          "timestamp": 1798573202359
+        }
+      ]
+    ]
+  },
+  "meta": {}
+}

@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "elapsed_seconds": 10.027158496000084,
+  "cache_sha256": "6bc2204c7e2142cf4afba4b853beb70d90a4e9d2849e3838b6980de08688dbad",
+  "prompt": "Modern architecture with two tall glass towers, plaza in foreground, architectural photograph.",
+  "physical_gpu": 1,
+  "schema": {
+    "positive": [
+      [
+        {
+          "shape": [
+            1,
+            25,
+            4096
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "pooled_output": null,
+          "attention_mask": {
+            "shape": [
+              1,
+              25
+            ],
+            "dtype": "torch.int64"
+          }
+        }
+      ]
+    ],
+    "negative": [
+      [
+        {
+          "shape": [
+            1,
+            23,
+            4096
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "pooled_output": null,
+          "attention_mask": {
+            "shape": [
+              1,
+              23
+            ],
+            "dtype": "torch.int64"
+          }
+        }
+      ]
+    ]
+  }
+}

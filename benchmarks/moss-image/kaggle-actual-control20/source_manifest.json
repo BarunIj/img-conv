@@ -1,0 +1,20 @@
+{
+  "revision": "a6fc95bccfbbf964e828a0005449045b0551ffa0",
+  "source_notebooks": [
+    [
+      "color",
+      "MOSS_Color_Control10_Colab.ipynb",
+      "2f36702733f05b3103062a4499c1af032cd422c91667033d869b918807c8f726"
+    ],
+    [
+      "depth",
+      "MOSS_Depth_Control10_Colab.ipynb",
+      "16fcd9096b592903f949276031c90020d6bc97977650ab47600ae346c7ada1b3"
+    ]
+  ],
+  "case_count": 20,
+  "complete_before_batch": [
+    "C01",
+    "D01"
+  ]
+}

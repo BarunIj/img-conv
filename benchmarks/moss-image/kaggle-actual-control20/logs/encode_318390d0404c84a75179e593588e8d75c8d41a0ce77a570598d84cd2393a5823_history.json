@@ -1,0 +1,87 @@
+{
+  "prompt": [
+    1,
+    "026ea2e4-c5a6-4d7b-9466-9f5129246c56",
+    {
+      "3": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "qwen3.5_9b_int8_convrot.safetensors",
+          "type": "moss_image",
+          "device": "default"
+        }
+      },
+      "5": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "text": "Modern architecture with two tall glass towers, plaza in foreground, architectural photograph.",
+          "clip": [
+            "3",
+            0
+          ]
+        }
+      },
+      "6": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "text": "nsfw, worst quality, bad anatomy, watermark, jpeg artifact",
+          "clip": [
+            "3",
+            0
+          ]
+        }
+      },
+      "cache": {
+        "class_type": "MOSSCacheSave",
+        "inputs": {
+          "positive": [
+            "5",
+            0
+          ],
+          "negative": [
+            "6",
+            0
+          ],
+          "key": "318390d0404c84a75179e593588e8d75c8d41a0ce77a570598d84cd2393a5823"
+        }
+      }
+    },
+    {
+      "client_id": "6f444ec8-f8ac-4b1c-9993-a977af6fbf75",
+      "create_time": 1798573599719
+    },
+    [
+      "cache"
+    ]
+  ],
+  "outputs": {},
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "026ea2e4-c5a6-4d7b-9466-9f5129246c56",
+          "timestamp": 1798573599720
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [],
+          "prompt_id": "026ea2e4-c5a6-4d7b-9466-9f5129246c56",
+          "timestamp": 1798573599721
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "026ea2e4-c5a6-4d7b-9466-9f5129246c56",
+          "timestamp": 1798573607190
+        }
+      ]
+    ]
+  },
+  "meta": {}
+}

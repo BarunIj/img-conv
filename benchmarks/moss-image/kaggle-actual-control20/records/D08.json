@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "input_sha256": "ac90861ef522ad34b09721a57ebcccf32167c9bca9e71c3f072d3dbdeff174e6",
+  "output_sha256": "a751a8060fcd281ae31f48bbc15c2915dabeb268a54c971ef08db851b5bc3cdc",
+  "elapsed_seconds": 38.04639694100024,
+  "prompt": "A sailing boat with triangular sail on a calm sea, bright coastal photograph.",
+  "mode": "depth",
+  "graph_sha256": "0e02f86f766eb21f018d9975e09232400e9523b14930a53a38dd129141bac01d",
+  "conditioning_sha256": "1acb2324e618c0123a3bd5585bf00fea2f74bd716353bc902cfc5125a213c3ef",
+  "physical_gpu": 0,
+  "precision": "FP32 compute / INT8 storage requested, native loader"
+}

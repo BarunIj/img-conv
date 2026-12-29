@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "elapsed_seconds": 8.022763976000078,
+  "cache_sha256": "cc650430727cf74e2cfaac4bd6446fa8687388b62e876e0ee9b3e7d1da4cb0d2",
+  "prompt": "Mountain lake with one mountain left and one right, open water below, natural landscape.",
+  "physical_gpu": 1,
+  "schema": {
+    "positive": [
+      [
+        {
+          "shape": [
+            1,
+            27,
+            4096
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "pooled_output": null,
+          "attention_mask": {
+            "shape": [
+              1,
+              27
+            ],
+            "dtype": "torch.int64"
+          }
+        }
+      ]
+    ],
+    "negative": [
+      [
+        {
+          "shape": [
+            1,
+            23,
+            4096
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "pooled_output": null,
+          "attention_mask": {
+            "shape": [
+              1,
+              23
+            ],
+            "dtype": "torch.int64"
+          }
+        }
+      ]
+    ]
+  }
+}

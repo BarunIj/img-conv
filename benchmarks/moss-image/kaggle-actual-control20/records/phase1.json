@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "elapsed_seconds": 10.020520267999927,
+  "cache_sha256": "093ccfa019914352a27b0584fd1b84bc50f7b4c8cf22efcf1f6aedf8368a3a0a",
+  "encoder": [
+    "text_encoders/qwen3.5_9b_int8_convrot.safetensors",
+    9748121532,
+    "32e3787472f708fa5f83624acbf5ef23f7fc89c439e05065ea57cfe5a97f025a"
+  ],
+  "physical_gpu": 1
+}

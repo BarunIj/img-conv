@@ -1,0 +1,49 @@
+{
+  "sha256": "44f09d2bef3d930d1516f5023d7ce96383bc98c42c7a0ed6b0343cb2b181d1ad",
+  "schema": {
+    "positive": [
+      [
+        {
+          "shape": [
+            1,
+            34,
+            4096
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "pooled_output": null,
+          "attention_mask": {
+            "shape": [
+              1,
+              34
+            ],
+            "dtype": "torch.int64"
+          }
+        }
+      ]
+    ],
+    "negative": [
+      [
+        {
+          "shape": [
+            1,
+            23,
+            4096
+          ],
+          "dtype": "torch.float32"
+        },
+        {
+          "pooled_output": null,
+          "attention_mask": {
+            "shape": [
+              1,
+              23
+            ],
+            "dtype": "torch.int64"
+          }
+        }
+      ]
+    ]
+  }
+}

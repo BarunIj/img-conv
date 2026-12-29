@@ -1,0 +1,35 @@
+{
+  "comfy_rev": "cf82f2ac9899a04303c1b7cdbbfb17e5c74d0733",
+  "hf_rev": "2929efe3cdd506c0a430bcfca70a9a8d805cc095",
+  "weights": [
+    [
+      "diffusion_models/moss_image_sft_int8_convrot.safetensors",
+      5413698958,
+      "b4d1475bc7eeffd7b809e82ea13a1fba1fb85c4e18365af3813722faa5c0fe4f"
+    ],
+    [
+      "text_encoders/qwen3.5_9b_int8_convrot.safetensors",
+      9748121532,
+      "32e3787472f708fa5f83624acbf5ef23f7fc89c439e05065ea57cfe5a97f025a"
+    ],
+    [
+      "vae/flux2-vae_small.safetensors",
+      249521340,
+      "d8d52ba036475f5fb07c8b435e176d3d97ebfa82f0d1a1c317f9cc1e25bd013b"
+    ],
+    [
+      "loras/moss_image_color_depth_control.safetensors",
+      313063368,
+      "e5c0c3efd05e4269207a39de6005798f14c90c6687c89c54eaffe4b76c43a763"
+    ]
+  ],
+  "gpu": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "host_available": 29640843264,
+  "phase1": "GPU1 encoder INT8 storage, FP32 native patcher math",
+  "phase2": "GPU0 DiT INT8 storage FP32 compute, VAE FP32"
+}
