@@ -1,0 +1,54 @@
+{
+  "id": "A10",
+  "category": "stone sculpture",
+  "description": "teal loop gray base gold inlay sphere",
+  "task": "albedo_texture_only",
+  "mesh_file": "A10/mesh.obj",
+  "mesh_sha256": "4913b9e83d92355de23470950f4d3fff54de5efe509f4e43b6848b05a142fe30",
+  "reference_file": "A10/reference.png",
+  "reference_sha256": "bb6b05175e8b6c3744028bf00ec6b0d0feadcc02ddd7e45b2f7371c477c3c185",
+  "vertices": 1654,
+  "triangles": 2364,
+  "camera": {
+    "position_y_up": [
+      4.960000038146973,
+      4.800000190734863,
+      7.360000133514404
+    ],
+    "target_y_up": [
+      0.0,
+      0.800000011920929,
+      -0.0
+    ],
+    "orthographic_scale": 2.1600000858306885
+  },
+  "seed": 42,
+  "texture_size": 2048,
+  "texture_grid": 1024,
+  "steps": 15,
+  "cfg": 2.0,
+  "time_shift": 2.0,
+  "provenance": "Synthetic Blender source geometry and matching colored render. Not model-generated; no person/trademark.",
+  "backend": "experimental_t4_fp16_sdpa",
+  "model_revision": "f0054d67677fdc33b627d7420092ea44764421fa",
+  "pipeline_task": "texture_only; mesh geometry supplied by fixture",
+  "status": "generated",
+  "seconds": 1134.7102472440001,
+  "faces": 2364,
+  "geometry_preserved": true,
+  "output_texture_size": [
+    2048,
+    2048
+  ],
+  "output_texture_rgb_std": 38.515127933880585,
+  "near_constant": false,
+  "peak_cuda_allocated_bytes": 11258182144,
+  "peak_cuda_reserved_bytes": 15305015296,
+  "outputs": {
+    "model_albedo.png": "0fb315888547f61bae686bedfd4e53fab87cf43e5e8736767eff991be963d837",
+    "model_textured.glb": "123ccbbd18e5039be92dfeadf56537cb38557c081ccf03e5f499ed5f7bdf5bee",
+    "model_front_albedo.png": "9571fe8e9a9756eaf99e304777082dd2c1f238e4c0b337c08f9a7295a1646142",
+    "model_back_albedo.png": "adcebc17145a0c58fb6831ceea3dcb4a9c41fdf8ff513b97b91d86c228dfc7ec"
+  },
+  "render_note": "CPU orthographic unlit diagnostic previews of actual generated UV texture. Input reference has PBR shading; visual comparison only."
+}

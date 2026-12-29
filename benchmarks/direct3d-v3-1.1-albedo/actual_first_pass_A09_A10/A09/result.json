@@ -1,0 +1,54 @@
+{
+  "id": "A09",
+  "category": "travel bag",
+  "description": "green bag brown pocket gold zipper",
+  "task": "albedo_texture_only",
+  "mesh_file": "A09/mesh.obj",
+  "mesh_sha256": "8adc06c6ece535515742de40a2dc87d21633616c2b3d95be25b517c1503e0015",
+  "reference_file": "A09/reference.png",
+  "reference_sha256": "baf093d399c8d6c138343967961783604a2e0d43996698d5e5e2668a1a250cc2",
+  "vertices": 1468,
+  "triangles": 2092,
+  "camera": {
+    "position_y_up": [
+      4.603499412536621,
+      4.59499979019165,
+      6.895999431610107
+    ],
+    "target_y_up": [
+      0.0,
+      0.8825000524520874,
+      0.06499999761581421
+    ],
+    "orthographic_scale": 2.0047497749328613
+  },
+  "seed": 42,
+  "texture_size": 2048,
+  "texture_grid": 1024,
+  "steps": 15,
+  "cfg": 2.0,
+  "time_shift": 2.0,
+  "provenance": "Synthetic Blender source geometry and matching colored render. Not model-generated; no person/trademark.",
+  "backend": "experimental_t4_fp16_sdpa",
+  "model_revision": "f0054d67677fdc33b627d7420092ea44764421fa",
+  "pipeline_task": "texture_only; mesh geometry supplied by fixture",
+  "status": "generated",
+  "seconds": 1020.7107715680004,
+  "faces": 2092,
+  "geometry_preserved": true,
+  "output_texture_size": [
+    2048,
+    2048
+  ],
+  "output_texture_rgb_std": 48.088138514945776,
+  "near_constant": false,
+  "peak_cuda_allocated_bytes": 11913121792,
+  "peak_cuda_reserved_bytes": 15460204544,
+  "outputs": {
+    "model_albedo.png": "6d5fbfa9dfb7590a0894c33f0c87835c2b09b63f9e6782cc9feccc542dee98db",
+    "model_textured.glb": "e42ed216d17e4fa08cee647fb629b64e1ef9259d79befd187f77fc1484842f9a",
+    "model_front_albedo.png": "63decb307c7f81ff5c8de52ff546b16593d6c24192644f0a64eeac9b1a5b0479",
+    "model_back_albedo.png": "b6477cc505b1a20efaf8f20b9d26a86603a8116fcb43a2de5c21a526ccb596b7"
+  },
+  "render_note": "CPU orthographic unlit diagnostic previews of actual generated UV texture. Input reference has PBR shading; visual comparison only."
+}

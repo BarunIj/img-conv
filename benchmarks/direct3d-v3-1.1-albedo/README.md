@@ -1,6 +1,6 @@
-# Direct3D-V3 1.1 albedo benchmark — actual checkpoint (5/10)
+# Direct3D-V3 1.1 albedo benchmark — completed first pass (7/10 actual textures)
 
-**Status:** 5 genuine model outputs (A02, A03, A05, A06, A08), 3 actual inference failures (A01, A04, A07), 2 independent cases still pending/in progress at this checkpoint. This is not a 10/10 completion report. No generated geometry is claimed: each texture-only test receives the exact original untextured source mesh and matching color reference. [Prior preflight and first HTTP403 history](PREFLIGHT_GATE_HISTORY.md) are preserved.
+**First pass complete:** all ten categories actually attempted: 7 genuine model outputs (A02, A03, A05, A06, A08, A09, A10), 3 genuine inference OOMs (A01, A04, A07). This is 7/10 generated, not 10/10. First-pass GPU session stopped after original archive verification. No generated geometry is claimed: each texture-only test receives the exact original untextured source mesh and matching color reference. [Prior preflight and first HTTP403 history](PREFLIGHT_GATE_HISTORY.md) are preserved.
 
 ## Verified original release and runtime
 
@@ -95,7 +95,45 @@ Exact simple synthetic blue toe, red heel, white sole reference and matching sup
 - Genuine **533.918s**, full15/15 steps, native2048² UV and baked GLB, exact source geometry passed on 4,412 faces. Peak allocated7.213GiB/reserved10.939GiB; UV RGB std59.7769. Coherent orange coat, dark legs and eyes, light muzzle and tail markings in the original model views. 
 - [Original source OBJ](actual_checkpoint_A07_A08/A08/input_mesh.obj) · [Actual original baked GLB](actual_checkpoint_A07_A08/A08/model_textured.glb) · [Exact result and source/output hashes](actual_checkpoint_A07_A08/A08/result.json).
 
-## Ten category status (incremental checkpoint)
+## Actual case A09 — travel bag
+
+| Exact color-reference input | Actual model-textured front | Actual model-textured back |
+|---|---|---|
+| ![Original bag reference](actual_first_pass_A09_A10/A09/input_reference.png) | ![Actual bag front](actual_first_pass_A09_A10/A09/model_front_albedo.png) | ![Actual bag back](actual_first_pass_A09_A10/A09/model_back_albedo.png) |
+
+![Original model UV texture](actual_first_pass_A09_A10/A09/model_albedo.png)
+
+- Genuine **1020.711s**, full15/15 steps, native2048² UV and baked GLB, exact source geometry passed on 2,092 faces. Peak allocated11.095GiB/reserved14.399GiB; UV RGB std48.0881. Coherent green bag, brown pocket, gold trim and dark handle/straps, consistent green model back.
+- [Original supplied OBJ](actual_first_pass_A09_A10/A09/input_mesh.obj) · [Actual original baked GLB](actual_first_pass_A09_A10/A09/model_textured.glb) · [Exact result and source/output hashes](actual_first_pass_A09_A10/A09/result.json).
+
+## Actual case A10 — stone sculpture
+
+| Exact color-reference input | Actual model-textured front | Actual model-textured back |
+|---|---|---|
+| ![Original sculpture reference](actual_first_pass_A09_A10/A10/input_reference.png) | ![Actual sculpture front](actual_first_pass_A09_A10/A10/model_front_albedo.png) | ![Actual sculpture back](actual_first_pass_A09_A10/A10/model_back_albedo.png) |
+
+![Original model UV texture](actual_first_pass_A09_A10/A10/model_albedo.png)
+
+- Genuine **1134.710s**, full15/15 steps, native2048² UV and baked GLB, exact source geometry passed on 2,364 faces. Peak allocated10.485GiB/reserved14.253GiB; RGB std38.5151. Cyan circular stone sculpture and lower form, gold inner sphere and gray plinth coherently preserved through both views.
+- [Original supplied OBJ](actual_first_pass_A09_A10/A10/input_mesh.obj) · [Actual original baked GLB](actual_first_pass_A09_A10/A10/model_textured.glb) · [Exact result and source/output hashes](actual_first_pass_A09_A10/A10/result.json).
+
+## First-pass measured comparison
+
+| ID | Category | Seconds (actual) | Outcome |
+|---|---|---:|---|
+| A01 | Ceramic mug | — | CUDA OOM, no UV/GLB |
+| A02 | Sneaker | 1815.050 | Genuine albedo |
+| A03 | Chair | 508.401 | Genuine albedo |
+| A04 | Potted plant | — | CUDA OOM, no UV/GLB |
+| A05 | Robot | 811.711 | Genuine albedo |
+| A06 | Vehicle | 1143.878 | Genuine albedo |
+| A07 | Fruit | — | CUDA OOM, no UV/GLB |
+| A08 | Animal figurine | 533.918 | Genuine albedo |
+| A09 | Bag | 1020.711 | Genuine albedo |
+| A10 | Stone sculpture | 1134.710 | Genuine albedo |
+
+**7 successes mean 995.483s (~16m35s), range508.401–1815.050s.** The seven actual generated textures were all native2048² and nonconstant; all exact supplied mesh faces/positions preserved. All 20 original input hashes plus 28 generated-file hashes were reverified. Failed cases retained their real error, input, and no fabricated image. The fixture complexity/native sparse count contributes to memory pressure; this is not a universal quality or performance claim. 
+## Ten category status (first pass complete)
 
 | ID | Category | Outcome |
 |---|---|---|
@@ -107,8 +145,8 @@ Exact simple synthetic blue toe, red heel, white sole reference and matching sup
 | A06 | Toy vehicle | Actual PNG/GLB/both renders, geometry preserved |
 | A07 | Fruit | Actual inference OOM; no generated asset |
 | A08 | Animal figurine | Actual PNG/GLB/both renders, geometry preserved |
-| A09 | Travel bag | In progress; not yet counted |
-| A10 | Stone sculpture | Pending |
+| A09 | Travel bag | Actual PNG/GLB/both renders, geometry preserved |
+| A10 | Stone sculpture | Actual PNG/GLB/both renders, geometry preserved |
 
 ![Ten original synthetic reference fixtures, not model outputs](original_fixture_contact_sheet.jpg)
 
@@ -125,3 +163,5 @@ Exact simple synthetic blue toe, red heel, white sole reference and matching sup
 **Third checkpoint:** all A01–A06 exact input/output hashes verified. Six outcomes (four genuine originals and two actual OOMs). Cumulative archive SHA256 `06f3fac9e5428d067265f2578c663b0026bb39382cd0daa428e978bef7081fca`. A07 onward continue independently.
 
 **Fourth checkpoint:** all original A01–A08 input and output hashes verified. Eight outcomes (five genuine originals, three actual OOMs). Cumulative archive SHA256 `92cf62be65bac2038042c5ed2a3f47ace4c74b95ee9af8b1064e24feb14183a4`. A09/A10 still pending/in progress.
+
+**Final first-pass archive:** 33,568,580 bytes, SHA256 `38b209e218031160045083746fbe29c68b75a6c4bf8badf9d2be2d86a3334144`. [Final runtime status](actual_first_pass_A09_A10/status.json). [Executed first-pass complete notebook](Direct3D_Albedo_Live_FirstPass_Completed.ipynb), SHA256 `654aa2673ac0221e4a1fa49bd8e8ee49ac0743eb9b9d7ba05ea0d23546fe22d1`. Fresh A01-only dual T4 layer-split experiment is a separate attempt, not counted here.

@@ -1,0 +1,37 @@
+{
+  "status": "partial_or_blocked",
+  "backend": "experimental_t4_fp16_sdpa",
+  "case_plan": [
+    "A02",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A10"
+  ],
+  "model_repo": "wushuang98/Direct3D-V3-1.1",
+  "model_revision": "f0054d67677fdc33b627d7420092ea44764421fa",
+  "encoder_repo": "facebook/dinov3-vith16plus-pretrain-lvd1689m",
+  "encoder_revision": "c807c9eeea853df70aec4069e6f56b28ddc82acc",
+  "source_revision": "9e5dbb7604f8e641735939c6b53a68f8d451c610",
+  "settings": {
+    "seed": 42,
+    "texture_size": 2048,
+    "steps": 15,
+    "cfg": 2.0,
+    "time_shift": 2.0,
+    "voxel_grid": 1024
+  },
+  "completed": [
+    "A03",
+    "A02",
+    "A05",
+    "A06",
+    "A08",
+    "A09",
+    "A10"
+  ],
+  "requested": 10
+}
