@@ -1,0 +1,18 @@
+{
+  "status": "actual_latents_generated",
+  "shape": [
+    3,
+    16,
+    7,
+    48,
+    64
+  ],
+  "dtype": "torch.float32",
+  "sha256": "62953fe480ea1c0ce3a414da6f1520b87a1deb01153f582d98df23418a00c1d1",
+  "inference_seconds": 1378.386658128,
+  "sigma_data": 1.0,
+  "gpu0_peak_gib": 11.110876083374023,
+  "gpu1_peak_gib": 1.187295913696289,
+  "steps": 20,
+  "official_scope": "scheduler latent result; not yet decoded"
+}

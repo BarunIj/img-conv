@@ -1,0 +1,77 @@
+{
+  "id": "G02-07",
+  "task": "pourwater",
+  "episode": "ep000005",
+  "relative_path": "pourwater/ep000005",
+  "input_files": [
+    {
+      "path": "pourwater/ep000005/calibration.json",
+      "remote_path": "inputs/agibot/pourwater/ep000005/calibration.json",
+      "sha256": "97bb29bbc0e87e873e9a4b275ac391a1ac5842aa1ff4270a82e638704062a36b",
+      "bytes": 3778
+    },
+    {
+      "path": "pourwater/ep000005/metadata.json",
+      "remote_path": "inputs/agibot/pourwater/ep000005/metadata.json",
+      "sha256": "25e5e5f8c7beee683b454d985007cf5cd20d5e7aab18793eb734693580eea606",
+      "bytes": 489
+    },
+    {
+      "path": "pourwater/ep000005/observations/hand_left.png",
+      "remote_path": "inputs/agibot/pourwater/ep000005/observations/hand_left.png",
+      "sha256": "f583470e2a39ea606a175740447340911d156f39f52d954ab3c80c250094e3cb",
+      "bytes": 291257
+    },
+    {
+      "path": "pourwater/ep000005/observations/hand_right.png",
+      "remote_path": "inputs/agibot/pourwater/ep000005/observations/hand_right.png",
+      "sha256": "4d0ef39aa1e9a44837a8e16d8ce2abe97d3a0b6c3f121b84b47704761a19d6a0",
+      "bytes": 274473
+    },
+    {
+      "path": "pourwater/ep000005/observations/top_head.png",
+      "remote_path": "inputs/agibot/pourwater/ep000005/observations/top_head.png",
+      "sha256": "b17d600b351408dd4bed8411d96b46e642fa23836671087cb1bc0bfb343c3b67",
+      "bytes": 223845
+    },
+    {
+      "path": "pourwater/ep000005/trajectory.parquet",
+      "remote_path": "inputs/agibot/pourwater/ep000005/trajectory.parquet",
+      "sha256": "d59c6187b16f4ec5bff192fe6aa4015045c045c4a1ea2f53dc2776dfa73bf479",
+      "bytes": 2118555
+    },
+    {
+      "path": "pourwater/schema.json",
+      "remote_path": "inputs/agibot/pourwater/schema.json",
+      "sha256": "bc1324bed0254ea74c1176070441715110efab807264bb352878ec66a454d93a",
+      "bytes": 20384
+    },
+    {
+      "path": "pourwater/task.json",
+      "remote_path": "inputs/agibot/pourwater/task.json",
+      "sha256": "6a05c5828f669991235bef363ca32e5131504e893c21baaafb2681f8187fe8ac",
+      "bytes": 20645
+    },
+    {
+      "path": "schema.json",
+      "remote_path": "inputs/agibot/schema.json",
+      "sha256": "78d55a1cbe17601b8adb48bb876de655f938045dae8958961bee833d7092161c",
+      "bytes": 248
+    }
+  ],
+  "ground_truth": {
+    "remote_path": "data/agibot/pourwater/ep000005.tar",
+    "sha256": "94c1e79d9f3990d41ba0c9800914749d8282ee745c748c35bda1dcefcac4b76c",
+    "bytes": 793702400,
+    "downloaded": false,
+    "scope": "Optional held separate; never model input"
+  },
+  "recorded_frames": 3569,
+  "fps": 30.0,
+  "duration_seconds": 118.96666666666667,
+  "inference_steps": 20,
+  "chunk_size": 25,
+  "n_previous": 4,
+  "seed": 42,
+  "status": "verified_input_not_inferred"
+}

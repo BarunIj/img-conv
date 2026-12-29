@@ -1,5 +1,5 @@
 {
-  "status": "complete_fp32_bounded_first_chunk_not_full_episode",
+  "status": "complete_fp32_four_distinct_bounded_first_chunks_not_full_episodes",
   "mode": "G02_T4_EXPERIMENTAL_FP32_CORRECTION",
   "model_repo": "agibot-world/Genie-Envisioner-Sim-v2.0",
   "model_revision": "65bce46a20966507be85e4d33359e5cc3c7d7751",
@@ -15,6 +15,36 @@
       "phase2_total_seconds": 78.95628983699999,
       "denoise_elapsed_includes_encode": 1379.8501915389998,
       "decode_seconds": 63.05966488399963
+    },
+    {
+      "case": "G02-04",
+      "status": "actual_bounded_first_chunk_unreviewed",
+      "frames_per_camera": 25,
+      "actual_images": 75,
+      "phase1_total_seconds": 1425.1049427440003,
+      "phase2_total_seconds": 79.08672280300016,
+      "denoise_elapsed_includes_encode": 1381.9703840719994,
+      "decode_seconds": 63.245868914999846
+    },
+    {
+      "case": "G02-07",
+      "status": "actual_bounded_first_chunk_unreviewed",
+      "frames_per_camera": 25,
+      "actual_images": 75,
+      "phase1_total_seconds": 1421.4574896679997,
+      "phase2_total_seconds": 78.94466774600005,
+      "denoise_elapsed_includes_encode": 1378.5762213140006,
+      "decode_seconds": 63.337427911000304
+    },
+    {
+      "case": "G02-09",
+      "status": "actual_bounded_first_chunk_unreviewed",
+      "frames_per_camera": 25,
+      "actual_images": 75,
+      "phase1_total_seconds": 1421.210083422,
+      "phase2_total_seconds": 79.7184344999996,
+      "denoise_elapsed_includes_encode": 1378.386658128,
+      "decode_seconds": 63.522022096999535
     }
   ]
 }
