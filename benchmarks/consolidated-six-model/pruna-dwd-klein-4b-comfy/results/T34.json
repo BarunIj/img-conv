@@ -1,0 +1,68 @@
+{
+  "id": "T34",
+  "prompt": "A hand-drawn monochrome pencil sketch of a Victorian streetlamp beside a park bench",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "5595808e66b0cb93d19f5a50ee8ac844db143200a00a1a8eee2cddb2b43252d4",
+  "baseline_result_git_blob": "e4d70ed08f1b6fca3af21922ab42d666eac0f9d0",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T34.png",
+  "output_sha256": "c153650422c000a5450937f85a2d83ebdbfa27438596e5fa37e62ef43dc31add",
+  "output_bytes": 1877183,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 44.062756306333206,
+  "seconds_submit_to_completion": 27.050552074999814,
+  "audit_events": [
+    {
+      "timestamp": 1798514421.5538235,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514421.5552716,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514421.5774548,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 5.21540641784668e-06,
+      "max": 0.9999999403953552,
+      "std": 0.1727968156337738
+    }
+  ],
+  "history_prompt_id": "3f53f44c-b617-4395-b3c6-a4094f790fad"
+}

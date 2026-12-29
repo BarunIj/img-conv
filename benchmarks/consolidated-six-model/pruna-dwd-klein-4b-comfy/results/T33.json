@@ -1,0 +1,68 @@
+{
+  "id": "T33",
+  "prompt": "A claymation-style miniature cafe kitchen with a steaming kettle, cups and shelves",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "7ecc1c97bc549279e356de045ba6063effb736d773e38901211ed9574b6fc957",
+  "baseline_result_git_blob": "203f7081f9a3e509ff7935d075e83e3f7327c6f6",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T33.png",
+  "output_sha256": "45c66586147da4bd40e40bef871e967816c1b0e0303987ec0516d86004fb1ad0",
+  "output_bytes": 1318426,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 250,
+  "rgb_std": 76.81375894023381,
+  "seconds_submit_to_completion": 27.05139210199991,
+  "audit_events": [
+    {
+      "timestamp": 1798514392.9323356,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514392.933889,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514392.9509373,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.980424702167511,
+      "std": 0.30122828483581543
+    }
+  ],
+  "history_prompt_id": "bfa9cab8-4083-4161-83f7-69a0495219fc"
+}

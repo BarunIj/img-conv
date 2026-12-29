@@ -1,0 +1,68 @@
+{
+  "id": "T19",
+  "prompt": "A poster with the exact title \"NIGHT GARDEN\" and subtitle \"OPEN SATURDAY\"",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "84e0976180badc4b7e29c708de41ab276a3a276dc19daca5fcaf87ef3eb8a68a",
+  "baseline_result_git_blob": "c5a4b8375c714319e5e1f4098ddefd4a5115a626",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T19.png",
+  "output_sha256": "66457b45276ed7a9b4b5d3f4965bc3f614b77698a83ba43ff578e52529370311",
+  "output_bytes": 560074,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 105.01236548121757,
+  "seconds_submit_to_completion": 27.059686042000067,
+  "audit_events": [
+    {
+      "timestamp": 1798513994.7723482,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798513994.7738903,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798513994.796353,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.4126303493976593
+    }
+  ],
+  "history_prompt_id": "9df3b72c-9b30-4008-acf0-d38de8722546"
+}

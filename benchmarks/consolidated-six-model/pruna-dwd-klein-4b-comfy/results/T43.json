@@ -1,0 +1,68 @@
+{
+  "id": "T43",
+  "prompt": "A night photograph of a busy city crossing with wet pavement and neon reflections",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "e5d6758b0824d44b1fedb3c10ac154783b8f47b88888ebb7e63aef9944370fd0",
+  "baseline_result_git_blob": "5ec3e62d3b7f832e2fe3144ad8b249c013ec6407",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T43.png",
+  "output_sha256": "1c710cb02bbcbc49cb13c86ef010824ff080e0f95806a414d146e6297806ea6b",
+  "output_bytes": 2013958,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 69.91063693452176,
+  "seconds_submit_to_completion": 27.186431002999825,
+  "audit_events": [
+    {
+      "timestamp": 1798514682.5699825,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514682.5714345,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514682.588666,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.27425211668014526
+    }
+  ],
+  "history_prompt_id": "8820f1db-fccc-4354-a307-7cfb80b4133d"
+}

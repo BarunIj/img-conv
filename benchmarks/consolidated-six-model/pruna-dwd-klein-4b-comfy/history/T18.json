@@ -1,0 +1,283 @@
+{
+  "prompt": [
+    17,
+    "f3045a71-dd0b-49ee-9761-b88dd4f38432",
+    {
+      "1": {
+        "class_type": "UNETLoader",
+        "inputs": {
+          "unet_name": "flux-2-klein-4b.safetensors",
+          "weight_dtype": "default"
+        }
+      },
+      "2": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "qwen_3_4b.safetensors",
+          "type": "flux2",
+          "device": "default"
+        }
+      },
+      "3": {
+        "class_type": "PrunaLoadDWDHead",
+        "inputs": {
+          "dwd_name": "p_flux_2_klein_4b_dwd_comfyui_bf16.safetensors",
+          "model": [
+            "1",
+            0
+          ]
+        }
+      },
+      "4": {
+        "class_type": "PrimitiveInt",
+        "inputs": {
+          "value": 1024
+        },
+        "_meta": {
+          "title": "Width (multiple of 16)"
+        }
+      },
+      "5": {
+        "class_type": "PrimitiveInt",
+        "inputs": {
+          "value": 1024
+        },
+        "_meta": {
+          "title": "Height (multiple of 16)"
+        }
+      },
+      "6": {
+        "class_type": "EmptyFlux2LatentImage",
+        "inputs": {
+          "width": [
+            "4",
+            0
+          ],
+          "height": [
+            "5",
+            0
+          ],
+          "batch_size": 1
+        }
+      },
+      "7": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "text": "A watercolor painting of a rainy old city alley with umbrellas",
+          "clip": [
+            "2",
+            0
+          ]
+        },
+        "_meta": {
+          "title": "Prompt"
+        }
+      },
+      "8": {
+        "class_type": "BasicGuider",
+        "inputs": {
+          "model": [
+            "16",
+            0
+          ],
+          "conditioning": [
+            "7",
+            0
+          ]
+        },
+        "_meta": {
+          "title": "Basic Guider (cfg 1)"
+        }
+      },
+      "9": {
+        "class_type": "RandomNoise",
+        "inputs": {
+          "noise_seed": 42
+        }
+      },
+      "10": {
+        "class_type": "KSamplerSelect",
+        "inputs": {
+          "sampler_name": "euler"
+        }
+      },
+      "11": {
+        "class_type": "Flux2Scheduler",
+        "inputs": {
+          "steps": 4,
+          "width": [
+            "4",
+            0
+          ],
+          "height": [
+            "5",
+            0
+          ]
+        },
+        "_meta": {
+          "title": "Flux2Scheduler (4 steps)"
+        }
+      },
+      "12": {
+        "class_type": "SplitSigmas",
+        "inputs": {
+          "step": 3,
+          "sigmas": [
+            "11",
+            0
+          ]
+        },
+        "_meta": {
+          "title": "SplitSigmas (step = steps - 1)"
+        }
+      },
+      "13": {
+        "class_type": "SamplerCustomAdvanced",
+        "inputs": {
+          "noise": [
+            "9",
+            0
+          ],
+          "guider": [
+            "8",
+            0
+          ],
+          "sampler": [
+            "10",
+            0
+          ],
+          "sigmas": [
+            "12",
+            0
+          ],
+          "latent_image": [
+            "6",
+            0
+          ]
+        },
+        "_meta": {
+          "title": "Steps 1-3"
+        }
+      },
+      "14": {
+        "class_type": "PrunaDWDDecode",
+        "inputs": {
+          "guider": [
+            "8",
+            0
+          ],
+          "latent": [
+            "13",
+            0
+          ],
+          "sigmas": [
+            "12",
+            1
+          ]
+        },
+        "_meta": {
+          "title": "DWD Decode (step 4, pixels, no VAE)"
+        }
+      },
+      "15": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "filename_prefix": "T18",
+          "images": [
+            "17",
+            0
+          ]
+        }
+      },
+      "16": {
+        "class_type": "BenchmarkDWDModelAudit",
+        "inputs": {
+          "model": [
+            "3",
+            0
+          ]
+        }
+      },
+      "17": {
+        "class_type": "BenchmarkDWDImageAudit",
+        "inputs": {
+          "image": [
+            "14",
+            0
+          ]
+        }
+      }
+    },
+    {
+      "client_id": "1d50f9cd-a53c-418d-993d-273ef03abadf",
+      "create_time": 1798513947778
+    },
+    [
+      "15"
+    ]
+  ],
+  "outputs": {
+    "15": {
+      "images": [
+        {
+          "filename": "T18_00001_.png",
+          "subfolder": "",
+          "type": "output",
+          "metadata": {
+            "kind": "image",
+            "width": 1024,
+            "height": 1024
+          }
+        }
+      ]
+    }
+  },
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "f3045a71-dd0b-49ee-9761-b88dd4f38432",
+          "timestamp": 1798513947780
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "9",
+            "10",
+            "11",
+            "12",
+            "16"
+          ],
+          "prompt_id": "f3045a71-dd0b-49ee-9761-b88dd4f38432",
+          "timestamp": 1798513947783
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "f3045a71-dd0b-49ee-9761-b88dd4f38432",
+          "timestamp": 1798513966940
+        }
+      ]
+    ]
+  },
+  "meta": {
+    "15": {
+      "node_id": "15",
+      "display_node": "15",
+      "parent_node": null,
+      "real_node_id": "15"
+    }
+  }
+}

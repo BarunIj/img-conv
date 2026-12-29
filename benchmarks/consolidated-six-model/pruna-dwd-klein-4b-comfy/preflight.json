@@ -1,0 +1,12 @@
+{
+  "gpu": "Tesla T4",
+  "gpu_total": 15636037632,
+  "gpu_available": 15526068224,
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "native_bf16": false,
+  "fp16_sdpa_smoke": true,
+  "host_ram_available": 31488278528,
+  "free_disk": 2682527555584,
+  "exact_weights_bytes": 16897885416
+}

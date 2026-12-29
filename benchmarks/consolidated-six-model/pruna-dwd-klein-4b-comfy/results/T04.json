@@ -1,0 +1,69 @@
+{
+  "id": "T04",
+  "prompt": "lion fighting tiger",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "prior_prompt_id": "S04",
+  "baseline_output_sha256": "2a4819c5ac04e874c7ba1add834cce54887f2f46086c922afaf75f932be81bae",
+  "baseline_result_git_blob": "c72ac7c314596cece28b9dc7147dc9917772f199",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T04.png",
+  "output_sha256": "6230e51bb6be040d67e471d08b4e9db44db9609e6c2a785f693d78e31ccbd8fb",
+  "output_bytes": 1980148,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 57.45833726235575,
+  "seconds_submit_to_completion": 29.063341036999986,
+  "audit_events": [
+    {
+      "timestamp": 1798513569.9313986,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798513569.932896,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798513569.9556623,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.22532784938812256
+    }
+  ],
+  "history_prompt_id": "8129ac55-5419-4bd7-8754-6cf5cd41f3c3"
+}

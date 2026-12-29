@@ -1,0 +1,68 @@
+{
+  "id": "T47",
+  "prompt": "A chalkboard menu with the exact three words \"TEA\", \"COFFEE\", and \"JUICE\", neatly arranged in one column",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "8868e8e612ac71f0c03395f8e06775f72d267be9551093f53f289a5d871d5d1b",
+  "baseline_result_git_blob": "6c641bf71395a559acd08ff819c8ffb4446c4682",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T47.png",
+  "output_sha256": "d4688335a5110fc1c6902a6a7ef9d4ca49e8d6a73dce4056c4b9749437a1e49b",
+  "output_bytes": 1700216,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 42.39173013812263,
+  "seconds_submit_to_completion": 27.13349720300016,
+  "audit_events": [
+    {
+      "timestamp": 1798514799.9556267,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514799.9571357,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514799.9800699,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.16624468564987183
+    }
+  ],
+  "history_prompt_id": "e01044c5-4969-4723-bfeb-e6921c2ea640"
+}

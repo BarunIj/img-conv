@@ -1,0 +1,68 @@
+{
+  "id": "T21",
+  "prompt": "A wildlife photograph of a kingfisher perched on a mossy branch over still water, crisp blue and orange plumage",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "7095166f43f5d76b89323c8086bd32ea504aac4c22c89362be4f5ad47f53fe8c",
+  "baseline_result_git_blob": "294ab0dac8af4c6cac2816313813f708982244b2",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T21.png",
+  "output_sha256": "a01fb2ed54c4bbad76f6b6d7a91eaf6273d74084462905eed3896dd8edee927c",
+  "output_bytes": 1618000,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 48.10244211887646,
+  "seconds_submit_to_completion": 27.04959761200007,
+  "audit_events": [
+    {
+      "timestamp": 1798514051.0928626,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514051.0943437,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514051.111764,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.18865583837032318
+    }
+  ],
+  "history_prompt_id": "94d59e07-77c8-4807-8b7b-e24e9b233d6e"
+}

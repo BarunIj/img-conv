@@ -1,0 +1,68 @@
+{
+  "id": "T27",
+  "prompt": "A child-sized blue bicycle leaning against a brick wall, with a yellow flower basket on its handlebars",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "a6b8ffb0e6e85c7bed1d0e830c283ccc0e8adda7e7d1a356ef38379b149cedcb",
+  "baseline_result_git_blob": "7dda67ea201cc099d343e6fe7ad6d9e3622809ab",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T27.png",
+  "output_sha256": "fc8785ae768032e6cd77510bce8183f8b3d1d4a12fd34df3146de752c378b587",
+  "output_bytes": 1866090,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 57.0341588768534,
+  "seconds_submit_to_completion": 27.048915373,
+  "audit_events": [
+    {
+      "timestamp": 1798514221.220683,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514221.2221785,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514221.2400908,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.22379595041275024
+    }
+  ],
+  "history_prompt_id": "bc54a6f2-e2fe-4809-ae94-f5bde9fb5ece"
+}

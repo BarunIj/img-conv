@@ -1,0 +1,68 @@
+{
+  "id": "T39",
+  "prompt": "A professional food photograph of a steaming bowl of vegetable ramen with chopsticks and an egg",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "1d46fd74150bd3e2173ca098f19d9f20d58dfceccaa1c3a7a5b6353869499e7c",
+  "baseline_result_git_blob": "71abc874fb92cb2f85ad141c164e739a660053b1",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T39.png",
+  "output_sha256": "999fdca55234bb6d64f614acdf0ff457c8db4adbb20667ecdf3a93d32ad7363f",
+  "output_bytes": 1353866,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 70.79706874198673,
+  "seconds_submit_to_completion": 27.056599903999995,
+  "audit_events": [
+    {
+      "timestamp": 1798514566.2591293,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514566.260597,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514566.2778788,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.2776375412940979
+    }
+  ],
+  "history_prompt_id": "cd0874fe-73d2-461f-aacd-ec1a21715d11"
+}

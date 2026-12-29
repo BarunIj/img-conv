@@ -1,0 +1,68 @@
+{
+  "id": "T42",
+  "prompt": "An underwater coral reef with a sea turtle, colorful fish and shafts of sunlight",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "0625777a04a919f7bd40a8bed3fe44f5dcd9cd28e0ff73f8d6acf09c47708ba3",
+  "baseline_result_git_blob": "f5a252c6b5cffddcdc761c8dd751123edb83fa6d",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T42.png",
+  "output_sha256": "8272add9354f2f5ad7dafa70306464f0f5ca8f0149258a2267ff24adf6564e26",
+  "output_bytes": 1710516,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 75.83472811034548,
+  "seconds_submit_to_completion": 27.10186353799986,
+  "audit_events": [
+    {
+      "timestamp": 1798514653.3960414,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514653.3975415,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514653.421421,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.29755619168281555
+    }
+  ],
+  "history_prompt_id": "5421a21f-ac29-4f80-9fd8-3ba653e57795"
+}

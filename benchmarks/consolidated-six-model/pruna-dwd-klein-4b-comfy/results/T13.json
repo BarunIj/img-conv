@@ -1,0 +1,68 @@
+{
+  "id": "T13",
+  "prompt": "Portrait photograph of a woman with curly hair wearing a green jacket in soft window light",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "f160f50d779f7da041cb4ccfb2160898e90ad0fb2477b4bd542024f64af1e178",
+  "baseline_result_git_blob": "edad171a6f619c53a4db90e66f95f7f13bc9a125",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T13.png",
+  "output_sha256": "35905d25d3e58042fbd239f11438808a8ec36ee986b7a87dafc4c6d57c41a2a5",
+  "output_bytes": 1574797,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 71.45862775603503,
+  "seconds_submit_to_completion": 27.349756231000015,
+  "audit_events": [
+    {
+      "timestamp": 1798513826.7388432,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798513826.7403224,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798513826.7580118,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.28022801876068115
+    }
+  ],
+  "history_prompt_id": "27f93986-c3b9-449a-8a2b-88cee9262977"
+}

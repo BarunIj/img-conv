@@ -1,0 +1,68 @@
+{
+  "id": "T46",
+  "prompt": "A simple coffee shop window sign reading exactly \"OPEN TODAY\", black letters on a white sign",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "9373eba800f5f926e13467ede0f26f123a2c198b06020968154b7b47713ae430",
+  "baseline_result_git_blob": "0d8cc5bcf4af766eda68b019de5ab224a172ee8b",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T46.png",
+  "output_sha256": "30b72be9da582e5d90f320394882897f29918290f6be78a6d3d6b68f3f5d7c39",
+  "output_bytes": 1436645,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 85.97349424950988,
+  "seconds_submit_to_completion": 27.12872330899995,
+  "audit_events": [
+    {
+      "timestamp": 1798514770.6422267,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514770.6438396,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514770.6669776,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.33715957403182983
+    }
+  ],
+  "history_prompt_id": "bee4a4ed-be32-45d1-93a7-fd26d6848dc6"
+}

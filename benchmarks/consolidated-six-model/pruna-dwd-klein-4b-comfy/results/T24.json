@@ -1,0 +1,68 @@
+{
+  "id": "T24",
+  "prompt": "Three yellow rubber ducks floating in a row on a clear pond, exactly three ducks",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "97895a63ddc4c20cd205f454dadc67f2e48d812adb7661fb22bea9a89f840124",
+  "baseline_result_git_blob": "041b916432485f888afb5122c04b7b63f645a997",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T24.png",
+  "output_sha256": "e63aa68af79ff36fd18803f3e60ee843764667c963dc8f5d069256a66801808c",
+  "output_bytes": 1361376,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 64.46827485081353,
+  "seconds_submit_to_completion": 27.049890431999984,
+  "audit_events": [
+    {
+      "timestamp": 1798514135.8622737,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514135.8638132,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514135.8871324,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.2530023157596588
+    }
+  ],
+  "history_prompt_id": "33fe69bc-546c-495e-a1bf-90ec6d5d5733"
+}

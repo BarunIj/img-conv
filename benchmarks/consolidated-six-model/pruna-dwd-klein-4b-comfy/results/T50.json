@@ -1,0 +1,68 @@
+{
+  "id": "T50",
+  "prompt": "A photorealistic pair of hands arranging colorful origami paper cranes on a wooden craft table",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "0d92895dec8c85360d0daeb018270ccb5b4eaa34d7698c8c59cb895921bc4517",
+  "baseline_result_git_blob": "5cf392dd0d317d724c32ad53bc2652505c6086e4",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T50.png",
+  "output_sha256": "82e08b7e3b74c2b2f9f529c7820765f8de0c2ef87674a18c222d3ff328d4898d",
+  "output_bytes": 1373800,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 66.73160449167943,
+  "seconds_submit_to_completion": 27.321330983000053,
+  "audit_events": [
+    {
+      "timestamp": 1798514888.080709,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514888.0822945,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514888.1002705,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.26170626282691956
+    }
+  ],
+  "history_prompt_id": "c66b7ab0-5e1b-4a92-ae5c-0ee4c1c251bb"
+}

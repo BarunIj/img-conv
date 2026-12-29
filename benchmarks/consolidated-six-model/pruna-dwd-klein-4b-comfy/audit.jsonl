@@ -1,0 +1,151 @@
+{"timestamp": 1798513459.2862923, "stage": "model_loaded", "unet_inference_dtype": "torch.float16", "head_storage_dtype": "torch.bfloat16", "head_manual_cast": true}
+{"timestamp": 1798513478.1774607, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798513478.1819785, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798513478.2818925, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.2465391308069229}
+{"timestamp": 1798513509.7639837, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798513509.765535, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798513509.7893658, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.24570141732692719}
+{"timestamp": 1798513540.047719, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798513540.049279, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798513540.0668862, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.21705715358257294}
+{"timestamp": 1798513569.9313986, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798513569.932896, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798513569.9556623, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.22532784938812256}
+{"timestamp": 1798513599.7820785, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798513599.7835767, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798513599.8013628, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.2472868412733078}
+{"timestamp": 1798513629.1433246, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798513629.1447861, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798513629.1619673, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.2693426012992859}
+{"timestamp": 1798513657.8809054, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798513657.8823576, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798513657.9046636, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.2591058015823364}
+{"timestamp": 1798513686.3129573, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798513686.3144464, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798513686.3316, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.2457752674818039}
+{"timestamp": 1798513714.7414954, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798513714.7430563, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798513714.760638, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.14974652230739594}
+{"timestamp": 1798513743.1760175, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798513743.1774747, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798513743.194558, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.2816968858242035}
+{"timestamp": 1798513771.1570547, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798513771.158536, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798513771.1756794, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.2564990222454071}
+{"timestamp": 1798513798.910719, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798513798.912244, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798513798.9296536, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.21749445796012878}
+{"timestamp": 1798513826.7388432, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798513826.7403224, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798513826.7580118, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.28022801876068115}
+{"timestamp": 1798513854.646792, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798513854.6482546, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798513854.6653786, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.29217925667762756}
+{"timestamp": 1798513882.6406002, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798513882.642091, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798513882.6605973, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.2233685553073883}
+{"timestamp": 1798513910.4439757, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798513910.4456387, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798513910.4635599, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.2471810132265091}
+{"timestamp": 1798513938.5126393, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798513938.5140774, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798513938.5318136, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.1900523602962494}
+{"timestamp": 1798513966.6851764, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798513966.6866515, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798513966.7089794, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.2397216111421585}
+{"timestamp": 1798513994.7723482, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798513994.7738903, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798513994.796353, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.4126303493976593}
+{"timestamp": 1798514022.8122888, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514022.8137689, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514022.8313856, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.25997546315193176}
+{"timestamp": 1798514051.0928626, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514051.0943437, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514051.111764, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.18865583837032318}
+{"timestamp": 1798514079.3382692, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514079.3397777, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514079.357056, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.01983317732810974, "max": 0.9999999403953552, "std": 0.19137686491012573}
+{"timestamp": 1798514107.4178488, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514107.4194722, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514107.4373014, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.2400260865688324}
+{"timestamp": 1798514135.8622737, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514135.8638132, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514135.8871324, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.2530023157596588}
+{"timestamp": 1798514164.2619112, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514164.2633498, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514164.281236, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.28816738724708557}
+{"timestamp": 1798514192.519716, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514192.5212326, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514192.5383608, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.28871577978134155}
+{"timestamp": 1798514221.220683, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514221.2221785, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514221.2400908, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.22379595041275024}
+{"timestamp": 1798514249.639597, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514249.6411114, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514249.6585429, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.21576054394245148}
+{"timestamp": 1798514278.1844263, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514278.1859484, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514278.2039, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.2635382115840912}
+{"timestamp": 1798514306.8525472, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514306.8540676, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514306.8716052, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.2224723845720291}
+{"timestamp": 1798514335.6697674, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514335.6712456, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514335.6899128, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.1966966837644577}
+{"timestamp": 1798514364.1603394, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514364.1618752, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514364.1845133, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.24770382046699524}
+{"timestamp": 1798514392.9323356, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514392.933889, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514392.9509373, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.980424702167511, "std": 0.30122828483581543}
+{"timestamp": 1798514421.5538235, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514421.5552716, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514421.5774548, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 5.21540641784668e-06, "max": 0.9999999403953552, "std": 0.1727968156337738}
+{"timestamp": 1798514450.4753604, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514450.476931, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514450.4994357, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.15461823344230652}
+{"timestamp": 1798514479.3542535, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514479.3558235, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514479.3732984, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.27110755443573}
+{"timestamp": 1798514508.1388311, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514508.1403198, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514508.1579502, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.2787480354309082}
+{"timestamp": 1798514537.1769953, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514537.1784377, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514537.195932, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.17849963903427124}
+{"timestamp": 1798514566.2591293, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514566.260597, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514566.2778788, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.2776375412940979}
+{"timestamp": 1798514595.0819688, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514595.0834365, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514595.1011975, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.2678298354148865}
+{"timestamp": 1798514624.1143987, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514624.115962, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514624.1340241, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.30888280272483826}
+{"timestamp": 1798514653.3960414, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514653.3975415, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514653.421421, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.29755619168281555}
+{"timestamp": 1798514682.5699825, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514682.5714345, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514682.588666, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.27425211668014526}
+{"timestamp": 1798514711.9780836, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514711.979563, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514711.9972286, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.27540212869644165}
+{"timestamp": 1798514741.275033, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514741.276509, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514741.2938867, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.4545879065990448}
+{"timestamp": 1798514770.6422267, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514770.6438396, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514770.6669776, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.33715957403182983}
+{"timestamp": 1798514799.9556267, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514799.9571357, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514799.9800699, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.16624468564987183}
+{"timestamp": 1798514829.4446874, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514829.4461372, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514829.469543, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.1817127913236618}
+{"timestamp": 1798514858.796421, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514858.7982337, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514858.8177254, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.33123111724853516}
+{"timestamp": 1798514888.080709, "stage": "head_input", "dtype": "torch.float16", "device": "cuda:0", "shape": [1, 4096, 3072], "finite": true}
+{"timestamp": 1798514888.0822945, "stage": "head_output", "dtype": "torch.float16", "shape": [1, 4096, 768], "finite": true}
+{"timestamp": 1798514888.1002705, "stage": "image", "dtype": "torch.float32", "shape": [1, 1024, 1024, 3], "finite": true, "min": 0.0, "max": 0.9999999403953552, "std": 0.26170626282691956}

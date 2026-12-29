@@ -1,0 +1,68 @@
+{
+  "id": "T44",
+  "prompt": "A vibrant comic-book illustration of two friendly robots playing chess on a wooden table",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "7f3563277ce0122964846a5c34648a67b8bb7c909ead5fe2abe4796768c580b7",
+  "baseline_result_git_blob": "687e7cd0857c8aa3a07aa34e4034bc84de80d870",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T44.png",
+  "output_sha256": "4fb00e51b83e1565f00313205635e19fdaefa9b11b94d837f36322b5e7925a7e",
+  "output_bytes": 2044869,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 70.20176203460446,
+  "seconds_submit_to_completion": 27.0534079869999,
+  "audit_events": [
+    {
+      "timestamp": 1798514711.9780836,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514711.979563,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514711.9972286,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.27540212869644165
+    }
+  ],
+  "history_prompt_id": "983bf4ca-25c4-4cc1-8d50-0df8eb5e8abb"
+}

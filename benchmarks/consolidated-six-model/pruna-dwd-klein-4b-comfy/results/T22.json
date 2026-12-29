@@ -1,0 +1,68 @@
+{
+  "id": "T22",
+  "prompt": "A macro photograph of a dew-covered spiderweb between lavender stems, soft dawn light",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "9cfe718207397f23de01b27d856935519135b994295437efdaf0bf6ef9319f88",
+  "baseline_result_git_blob": "a4753e67221ab5494cb818a6c90942cc2b8706cb",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T22.png",
+  "output_sha256": "c4d0abb43d6fcbe46a7043d321ce17fc3c03536bcf4a500eaed3a4ef9dd57a26",
+  "output_bytes": 1635618,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 5,
+  "rgb_max": 254,
+  "rgb_std": 48.79020611297809,
+  "seconds_submit_to_completion": 27.05436789999999,
+  "audit_events": [
+    {
+      "timestamp": 1798514079.3382692,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514079.3397777,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514079.357056,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.01983317732810974,
+      "max": 0.9999999403953552,
+      "std": 0.19137686491012573
+    }
+  ],
+  "history_prompt_id": "c3cbfe91-9c0e-4fc3-811d-cf2bb7b828bb"
+}

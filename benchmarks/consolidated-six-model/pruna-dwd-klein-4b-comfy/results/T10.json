@@ -1,0 +1,69 @@
+{
+  "id": "T10",
+  "prompt": "red sports car",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "prior_prompt_id": "S10",
+  "baseline_output_sha256": "91131b1e3bc6c8d093a2c844ed936aaad57970e1fd5c6eb015db788b2c969a97",
+  "baseline_result_git_blob": "a02e7b87f87e2f11faa327b13e0abf03d971cd9d",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T10.png",
+  "output_sha256": "fd06c36c40c984d41efd7c5e9574ef29169b1cb96fc70ceb583d119ddc7a956b",
+  "output_bytes": 1635208,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 71.80637787982309,
+  "seconds_submit_to_completion": 27.399451616999954,
+  "audit_events": [
+    {
+      "timestamp": 1798513743.1760175,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798513743.1774747,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798513743.194558,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.2816968858242035
+    }
+  ],
+  "history_prompt_id": "3a099166-22f1-4d2b-a478-7361fa8ecdd6"
+}

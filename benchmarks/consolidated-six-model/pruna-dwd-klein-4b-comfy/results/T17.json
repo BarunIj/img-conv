@@ -1,0 +1,68 @@
+{
+  "id": "T17",
+  "prompt": "A white porcelain teapot and two cups on a blue linen cloth",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "a3ec5e2626e31540e314dde6bd5a753239720c34fa2d6e486b01279dbfcafd0f",
+  "baseline_result_git_blob": "007683b8245ac964d67070d85dea7f762fa5867a",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T17.png",
+  "output_sha256": "6cc4d3379bf59adbca93acac40f801528dd925908eb57a2d97c8c2a45c68b562",
+  "output_bytes": 1369628,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 48.464134911712755,
+  "seconds_submit_to_completion": 27.06534455999997,
+  "audit_events": [
+    {
+      "timestamp": 1798513938.5126393,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798513938.5140774,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798513938.5318136,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.1900523602962494
+    }
+  ],
+  "history_prompt_id": "bb8cb6c1-3bf7-407c-b21e-3416e7751650"
+}

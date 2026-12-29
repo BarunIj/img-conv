@@ -1,0 +1,69 @@
+{
+  "id": "T07",
+  "prompt": "coffee shop",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "prior_prompt_id": "S07",
+  "baseline_output_sha256": "c04bcae077e60d0b86695f9ea4fa1a211a51559854258008fb095ef6a7fc73a0",
+  "baseline_result_git_blob": "b89a5aad860a13ebc274bc89995c71ca5118be45",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T07.png",
+  "output_sha256": "14cdb70147e2cddb761a9321129b1161eee7d2d026c88902aeeb0051a5b90fdc",
+  "output_bytes": 1881796,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 66.0644795678387,
+  "seconds_submit_to_completion": 28.05046220199995,
+  "audit_events": [
+    {
+      "timestamp": 1798513657.8809054,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798513657.8823576,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798513657.9046636,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.2591058015823364
+    }
+  ],
+  "history_prompt_id": "66d68261-1db9-4497-a4c0-90e490765a41"
+}

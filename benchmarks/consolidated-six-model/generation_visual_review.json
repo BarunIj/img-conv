@@ -1,0 +1,261 @@
+{
+  "models": [
+    "FLUX2 4B",
+    "FLUX2 9B",
+    "DreamLite Mobile",
+    "DreamLite Base",
+    "DWD"
+  ],
+  "cases": [
+    {
+      "id": "T01",
+      "preference": "Tie",
+      "reason": "All five recognizable; FLUX variants and DWD natural field portraits, DreamLite close-ups."
+    },
+    {
+      "id": "T02",
+      "preference": "Tie",
+      "reason": "All depict plausible tigers; DWD and 4B full walking subjects, other portraits."
+    },
+    {
+      "id": "T03",
+      "preference": "Tie",
+      "reason": "Both species clearly present in all five; DWD and FLUX show two full bodies."
+    },
+    {
+      "id": "T04",
+      "preference": "FLUX2 9B",
+      "reason": "The two animals are actively grappling with dynamic dust and believable staging; DWD also shows contact."
+    },
+    {
+      "id": "T05",
+      "preference": "DWD",
+      "reason": "Clear lion centered between two trains on station platform; coherent symmetry and setting."
+    },
+    {
+      "id": "T06",
+      "preference": "Tie",
+      "reason": "All mountain landscapes credible, DWD's snow-capped peak and FLUX's ridges equally valid."
+    },
+    {
+      "id": "T07",
+      "preference": "Tie",
+      "reason": "DWD and both FLUX models show coherent café interiors; DreamLite signage contains invented text."
+    },
+    {
+      "id": "T08",
+      "preference": "Tie",
+      "reason": "All city streets recognizable; DWD and FLUX have convincing urban depth."
+    },
+    {
+      "id": "T09",
+      "preference": "FLUX2 9B",
+      "reason": "Full-body robot has detailed articulated armor and cohesive cinematic setting."
+    },
+    {
+      "id": "T10",
+      "preference": "Tie",
+      "reason": "All show a convincing red sports car; composition varies, no additional requirement."
+    },
+    {
+      "id": "T11",
+      "preference": "Tie",
+      "reason": "All show exactly two elephants; DWD and FLUX have full-body compositions."
+    },
+    {
+      "id": "T12",
+      "preference": "Tie",
+      "reason": "All dragons plausible within fictional styles; DWD and both FLUX show winged dragons, DreamLite Base eastern dragon."
+    },
+    {
+      "id": "T13",
+      "preference": "Tie",
+      "reason": "All show curly hair, green jacket and window illumination, DWD softly lit and believable."
+    },
+    {
+      "id": "T14",
+      "preference": "FLUX2 9B",
+      "reason": "An unmistakable circular brass magnetic compass and antique map on desk; 4B/DWD foreground looks like drafting dividers."
+    },
+    {
+      "id": "T15",
+      "preference": "DWD",
+      "reason": "Twin gracefully curved wooden staircases, full bookshelf context and natural window light."
+    },
+    {
+      "id": "T16",
+      "preference": "Tie",
+      "reason": "All show two astronauts, rocky lunar surface and pale planet; orientations vary."
+    },
+    {
+      "id": "T17",
+      "preference": "FLUX2 9B",
+      "reason": "Two plain porcelain cups and teapot on blue linen; DWD also meets count, but one cup behind other."
+    },
+    {
+      "id": "T18",
+      "preference": "Tie",
+      "reason": "All approximate watercolor, rain, alley and umbrellas; DWD has convincing pavement reflections."
+    },
+    {
+      "id": "T19",
+      "preference": "FLUX2 9B",
+      "reason": "Both exact requested lines, no stray text; DWD has extra 'O D U Y' band despite correct title/subtitle."
+    },
+    {
+      "id": "T20",
+      "preference": "Tie",
+      "reason": "Both FLUX and DWD show a busy market with distinct fruits; DreamLite also depicts fruit stands."
+    },
+    {
+      "id": "T21",
+      "preference": "Tie",
+      "reason": "All show blue/orange kingfishers over water with mossy branches; DWD feather detail credible."
+    },
+    {
+      "id": "T22",
+      "preference": "DWD",
+      "reason": "Strong dewdrop-highlighted web centered between lavender with dawn backlighting."
+    },
+    {
+      "id": "T23",
+      "preference": "FLUX2 9B",
+      "reason": "Full body and long ringed tail visible; DWD animal tail and rear detail less clear, DreamLite more like common leopard."
+    },
+    {
+      "id": "T24",
+      "preference": "Tie",
+      "reason": "All exactly three yellow ducks on a clear pond; DWD clear reflections."
+    },
+    {
+      "id": "T25",
+      "preference": "Tie",
+      "reason": "All satisfy red apple left, green pear right, white table, blue wall."
+    },
+    {
+      "id": "T26",
+      "preference": "No exact winner",
+      "reason": "None stacks five blocks in requested bottom-to-top red, blue, yellow, green, orange order; DWD is reversed/mixed."
+    },
+    {
+      "id": "T27",
+      "preference": "DreamLite Base",
+      "reason": "Single yellow handlebar basket, child-sized blue bicycle and brick wall; DWD also correct but larger bicycle."
+    },
+    {
+      "id": "T28",
+      "preference": "FLUX2 9B",
+      "reason": "Clean clear half-filled glass beside a single orange cross-section on slate; DWD comparable but water level higher."
+    },
+    {
+      "id": "T29",
+      "preference": "Tie",
+      "reason": "DWD, 9B and Base have single loaf/bowl/napkin; 4B has a duplicate bowl and Mobile extra bread."
+    },
+    {
+      "id": "T30",
+      "preference": "Tie",
+      "reason": "All red bridge and cherry blossoms in watercolor; koi clearest in 4B/9B/DWD."
+    },
+    {
+      "id": "T31",
+      "preference": "DreamLite Base",
+      "reason": "Detailed glass greenhouse visibly filled with plants with sweeping desert dunes."
+    },
+    {
+      "id": "T32",
+      "preference": "FLUX2 9B",
+      "reason": "Distinct isometric pixel-art station, locomotive, benches and clock tower; DWD more 3D rendered and train is passenger car."
+    },
+    {
+      "id": "T33",
+      "preference": "Tie",
+      "reason": "4B/9B/DWD show convincing clay miniature kitchen, shelves, steam; Mobile/Base also miniature."
+    },
+    {
+      "id": "T34",
+      "preference": "Tie",
+      "reason": "All feature monochrome pencil-like lamp and bench; DWD close to hand-drawn graphite."
+    },
+    {
+      "id": "T35",
+      "preference": "DreamLite Base",
+      "reason": "Most dramatic crashing waves, storm atmosphere and brush-like visual texture."
+    },
+    {
+      "id": "T36",
+      "preference": "DWD",
+      "reason": "Simple friendly green robot visibly grips red balloon string; flat cream background and uncluttered silhouette."
+    },
+    {
+      "id": "T37",
+      "preference": "FLUX2 9B",
+      "reason": "Centered unobstructed readable watch face, dark leather and strong product framing; DWD softer contrast."
+    },
+    {
+      "id": "T38",
+      "preference": "Tie",
+      "reason": "All meet navy-and-white sneaker on gray background, DWD plausible product photo."
+    },
+    {
+      "id": "T39",
+      "preference": "Tie",
+      "reason": "DWD and both FLUX images show steam, noodles, vegetables, chopsticks and egg; DreamLite less visible steam."
+    },
+    {
+      "id": "T40",
+      "preference": "Tie",
+      "reason": "4B/9B/DWD show a cozy red armchair, lamp, rainy window and approximately three-book stack; count uncertain at reduced review scale."
+    },
+    {
+      "id": "T41",
+      "preference": "Tie",
+      "reason": "All depict silhouetted caravans with dunes and sunset; DWD and 9B particularly strong shadows."
+    },
+    {
+      "id": "T42",
+      "preference": "Tie",
+      "reason": "All show turtle, coral, fish and sunlight; Mobile stronger colorful fish, DWD cinematic depth."
+    },
+    {
+      "id": "T43",
+      "preference": "Tie",
+      "reason": "All wet neon city crossings plausible; 4B has pedestrians clearly, 9B/DWD more traffic."
+    },
+    {
+      "id": "T44",
+      "preference": "DreamLite Base",
+      "reason": "Two robots at chessboard without distracting nonsense headline, vibrant comic-like style."
+    },
+    {
+      "id": "T45",
+      "preference": "FLUX2 9B",
+      "reason": "Exact requested headline and single subtitle, clean editorial hierarchy; DWD also correct but shadowed duplicated-looking strokes."
+    },
+    {
+      "id": "T46",
+      "preference": "Tie",
+      "reason": "Both FLUX versions and DWD exactly OPEN TODAY; DreamLite misspells or repeats."
+    },
+    {
+      "id": "T47",
+      "preference": "Tie",
+      "reason": "Both FLUX versions and DWD have exactly TEA, COFFEE, JUICE in one column; DreamLite extra/malformed words."
+    },
+    {
+      "id": "T48",
+      "preference": "Tie",
+      "reason": "Both FLUX versions and DWD have exact GREEN HOUSE and one fern; DreamLite misspells."
+    },
+    {
+      "id": "T49",
+      "preference": "FLUX2 9B",
+      "reason": "Exactly ONE, TWO, THREE; 4B and DWD both end 'THRE', DreamLite incorrect labels/count."
+    },
+    {
+      "id": "T50",
+      "preference": "Tie",
+      "reason": "4B, 9B, DWD and Base show two plausible hands placing cranes; Mobile composition includes additional hands."
+    }
+  ]
+}

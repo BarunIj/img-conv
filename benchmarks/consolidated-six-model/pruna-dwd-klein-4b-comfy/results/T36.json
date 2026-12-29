@@ -1,0 +1,68 @@
+{
+  "id": "T36",
+  "prompt": "A flat vector illustration of a friendly green robot holding a red balloon, plain cream background",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "85f13c702f80820e317cd3ccc34d4e98146276e72c50de77ab2e6b83749d43ac",
+  "baseline_result_git_blob": "632fff4e210f3ee782eefac9cab31417b988a40b",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T36.png",
+  "output_sha256": "e7deb1db3e2c0ae9a8b0d90e1943498ad47b10daaade51ed3dd5e53125fe5b2d",
+  "output_bytes": 630947,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 68.98141836203052,
+  "seconds_submit_to_completion": 27.05141986600006,
+  "audit_events": [
+    {
+      "timestamp": 1798514479.3542535,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514479.3558235,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514479.3732984,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.27110755443573
+    }
+  ],
+  "history_prompt_id": "e74b95ab-4135-4c1d-8bb7-730860e8783f"
+}

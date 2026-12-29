@@ -1,0 +1,69 @@
+{
+  "id": "T05",
+  "prompt": "lion at train station",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "prior_prompt_id": "S05",
+  "baseline_output_sha256": "2faa7f3efd1787af04be8dc92882ca5e919de80d1fe2226670f3da8ed9e75e35",
+  "baseline_result_git_blob": "2ba65bf841a65e6fdca5e1326eaf8bd29dd803b8",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T05.png",
+  "output_sha256": "0cfc3d276717061e51c018192dce7c164c54a45e7a3d758e2320c87ee0963522",
+  "output_bytes": 1871525,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 63.05599453573257,
+  "seconds_submit_to_completion": 30.05818737200002,
+  "audit_events": [
+    {
+      "timestamp": 1798513599.7820785,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798513599.7835767,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798513599.8013628,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.2472868412733078
+    }
+  ],
+  "history_prompt_id": "0b3e6a04-e2d7-4887-b1aa-2cbbd7471fc2"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "T30",
+  "prompt": "A watercolor illustration of a peaceful Japanese garden with a red bridge, koi pond and cherry blossoms",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "4da1f13bd88b73e29e42c40c390eca6ebcc7aca2e23d5f0a7dd981813979697b",
+  "baseline_result_git_blob": "1d4e57d06ad616003f2290e00b9ca343004d45d2",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T30.png",
+  "output_sha256": "0a004c659376b46a9d4fce1ec3be060802bff8d4354a3698b62f686d775f47eb",
+  "output_bytes": 2079758,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 56.729782629117615,
+  "seconds_submit_to_completion": 27.061658032999958,
+  "audit_events": [
+    {
+      "timestamp": 1798514306.8525472,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514306.8540676,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514306.8716052,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.2224723845720291
+    }
+  ],
+  "history_prompt_id": "35dabade-6c88-450b-b5de-53911b9f1d87"
+}

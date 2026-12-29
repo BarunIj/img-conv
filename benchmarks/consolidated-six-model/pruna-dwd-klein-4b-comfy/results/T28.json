@@ -1,0 +1,68 @@
+{
+  "id": "T28",
+  "prompt": "A transparent glass filled halfway with water beside a bright orange slice on a dark slate surface",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "5c744e6ba5a03a3ec1284b10f77a6b08132d49b99dfd4c3a69a94ab7233a96d1",
+  "baseline_result_git_blob": "ed4eb9bc81221f9417eba0b908714323d9575e5f",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T28.png",
+  "output_sha256": "b8790077765578bbee5628c6089d3436afbec10af4f12965ea6c9259abb2db6d",
+  "output_bytes": 1346396,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 55.00340641455445,
+  "seconds_submit_to_completion": 27.05961933499998,
+  "audit_events": [
+    {
+      "timestamp": 1798514249.639597,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514249.6411114,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514249.6585429,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.21576054394245148
+    }
+  ],
+  "history_prompt_id": "ef310332-d72a-4d9e-b5fe-cd8dd7bcef5c"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "T41",
+  "prompt": "A cinematic desert scene of a camel caravan silhouetted under a sunset, distant dunes",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "19a4b89052367f139821c61e0c2c322cfa053d8737055ffbfa7835cf7096848a",
+  "baseline_result_git_blob": "fafa37537986e45e37c25a46aabb2e337b2dcf65",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T41.png",
+  "output_sha256": "2239724efb06ca2c459ea3d964f8009500672e54f08b2ae51f4faf3b67912f57",
+  "output_bytes": 1316428,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 78.76502660377261,
+  "seconds_submit_to_completion": 27.05319753400022,
+  "audit_events": [
+    {
+      "timestamp": 1798514624.1143987,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514624.115962,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514624.1340241,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.30888280272483826
+    }
+  ],
+  "history_prompt_id": "3a4582bd-5903-41de-b539-66b8ee90a736"
+}

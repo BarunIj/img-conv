@@ -1,0 +1,68 @@
+{
+  "id": "T38",
+  "prompt": "A stylish sneaker in navy blue and white on a neutral gray studio backdrop",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "9e9bec29b9d2bc2213450d010c9ba25ff4d224bf276fb4e901888b4169204327",
+  "baseline_result_git_blob": "774f2f0b84a818f40796dc6cccbf7776ad30b008",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T38.png",
+  "output_sha256": "8dd389377ec84e61933ad0149ce427f79e54b1099be0819dde92121caad777dd",
+  "output_bytes": 1237159,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 45.51776547265401,
+  "seconds_submit_to_completion": 27.06059779500015,
+  "audit_events": [
+    {
+      "timestamp": 1798514537.1769953,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514537.1784377,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514537.195932,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.17849963903427124
+    }
+  ],
+  "history_prompt_id": "768cce78-0da2-4ac9-b401-8a563c8c7c4e"
+}

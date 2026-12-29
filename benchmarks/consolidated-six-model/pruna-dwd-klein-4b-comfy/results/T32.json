@@ -1,0 +1,68 @@
+{
+  "id": "T32",
+  "prompt": "An isometric pixel-art train station with a blue locomotive, tiny benches and a clock tower",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "1b77f5277059f572588172bacaca57c46f85c1e6dfefcc721b851203c08b9770",
+  "baseline_result_git_blob": "92a9b0c0cc84d5e361e995740ef64e0699ac75bc",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T32.png",
+  "output_sha256": "bc64c2e31fa9f28a5b5ab7fb2cc5aa9a08ffa175276ec1f79ed966fe12e8c620",
+  "output_bytes": 1329103,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 63.16370000686173,
+  "seconds_submit_to_completion": 27.064630574000148,
+  "audit_events": [
+    {
+      "timestamp": 1798514364.1603394,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514364.1618752,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514364.1845133,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.24770382046699524
+    }
+  ],
+  "history_prompt_id": "d32e7401-6eb8-44c3-8865-21d4dafcf68a"
+}

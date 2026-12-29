@@ -1,0 +1,68 @@
+{
+  "id": "T25",
+  "prompt": "A red apple on the left of a green pear, both on a plain white table against a blue wall",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "35cba6625d11efed65718f93274a3fb9935891edfc8641c859dbbfbb15426878",
+  "baseline_result_git_blob": "0193b4ad8bb88815b9daadd10eca2d827fb7bed6",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T25.png",
+  "output_sha256": "be928f3ef90ac9ea44dcf85030c0edaf07d8eebbdea4009332c34da58ee49717",
+  "output_bytes": 1305652,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 73.47409407785264,
+  "seconds_submit_to_completion": 27.05839919699997,
+  "audit_events": [
+    {
+      "timestamp": 1798514164.2619112,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514164.2633498,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514164.281236,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.28816738724708557
+    }
+  ],
+  "history_prompt_id": "62596f1b-4bde-4291-8a8f-42d75f44d541"
+}

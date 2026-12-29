@@ -1,0 +1,68 @@
+{
+  "id": "T48",
+  "prompt": "A minimal botanical poster with the exact title \"GREEN HOUSE\" above a single illustrated fern",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "42f715f6689256e664a46ac3f2968a5ad8a18551f39d4269d57a67943bed888c",
+  "baseline_result_git_blob": "ab8df762f65b78f4a4d9bbc8e92fd504e50cb755",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T48.png",
+  "output_sha256": "8ad152322da0cc881f4df276cb01d0f0ef1b97c8c9d1a0832bf5efa81aa25494",
+  "output_bytes": 321797,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 46.1819514793343,
+  "seconds_submit_to_completion": 27.05268920000003,
+  "audit_events": [
+    {
+      "timestamp": 1798514829.4446874,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514829.4461372,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514829.469543,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.1817127913236618
+    }
+  ],
+  "history_prompt_id": "13764a35-13f4-4de5-8707-07431a5d3b91"
+}

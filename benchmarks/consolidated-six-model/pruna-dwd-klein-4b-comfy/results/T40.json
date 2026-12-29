@@ -1,0 +1,68 @@
+{
+  "id": "T40",
+  "prompt": "A cozy reading nook with a red armchair, a floor lamp and three stacked books under rainy window light",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "1abd305cc438cbaabb6c04aa47fc5c64593481715d40606d75f117a2dcf3d428",
+  "baseline_result_git_blob": "6631e36a7d6d477891150b9b19bf1fba8e230ad1",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T40.png",
+  "output_sha256": "8467ef62588e3290223c506031e6869fb9094dfe40dd44e99394b4d127b5fe56",
+  "output_bytes": 1638239,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 68.29640325026713,
+  "seconds_submit_to_completion": 27.051751189000015,
+  "audit_events": [
+    {
+      "timestamp": 1798514595.0819688,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514595.0834365,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514595.1011975,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.2678298354148865
+    }
+  ],
+  "history_prompt_id": "37bc50b8-24e5-4cb3-a3cf-39b57301ac30"
+}

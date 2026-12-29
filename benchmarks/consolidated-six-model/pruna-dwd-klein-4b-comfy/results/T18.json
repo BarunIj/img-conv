@@ -1,0 +1,68 @@
+{
+  "id": "T18",
+  "prompt": "A watercolor painting of a rainy old city alley with umbrellas",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "55a6e397b04821c7d7ac31521d66a220d66ee50123c42b4e879e6e8231b7e3aa",
+  "baseline_result_git_blob": "d81619f7f802da68a8b36db04c5d409a037c006e",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T18.png",
+  "output_sha256": "c7f67b5e84b64e680ea6b0998ce6745d422746f52d9c421be05e87bea6bd6e76",
+  "output_bytes": 2153942,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 61.12894245831377,
+  "seconds_submit_to_completion": 27.05021852499999,
+  "audit_events": [
+    {
+      "timestamp": 1798513966.6851764,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798513966.6866515,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798513966.7089794,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.2397216111421585
+    }
+  ],
+  "history_prompt_id": "f3045a71-dd0b-49ee-9761-b88dd4f38432"
+}

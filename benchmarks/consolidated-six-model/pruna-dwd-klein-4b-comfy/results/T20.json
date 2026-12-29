@@ -1,0 +1,68 @@
+{
+  "id": "T20",
+  "prompt": "A colorful tropical fruit market with pineapples, mangoes and baskets of oranges",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "05ae749a7652d40684e532d72cbae4bca4fac4421bc978ef1d6773aa6b081455",
+  "baseline_result_git_blob": "0f39ff2d0856d4399a00706a469d7e71c424e601",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T20.png",
+  "output_sha256": "e9d6fa65314dfa55b3441bff86d4339299b2db93224c32f22b30b4af2fbe6b3b",
+  "output_bytes": 1991413,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 66.25225637481724,
+  "seconds_submit_to_completion": 27.05554694500006,
+  "audit_events": [
+    {
+      "timestamp": 1798514022.8122888,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514022.8137689,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514022.8313856,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.25997546315193176
+    }
+  ],
+  "history_prompt_id": "0f504858-0e73-487b-a1b1-e604db068817"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "T29",
+  "prompt": "A still-life photograph of a loaf of bread, a ceramic bowl of strawberries and a folded linen napkin",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "e0c5606c5b1e39c4975e4729db9da61f82f10aa23f31b8482782254e019244f8",
+  "baseline_result_git_blob": "82f7d97b4a72d4f6b02e5af3e48a237ee6bf0099",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T29.png",
+  "output_sha256": "a1764bfcae3e5cc8cc1220bcec342b8fe5691ddcd3b5ad2b95273ec97fcb69fc",
+  "output_bytes": 1595380,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 67.20102276536855,
+  "seconds_submit_to_completion": 27.052761019999934,
+  "audit_events": [
+    {
+      "timestamp": 1798514278.1844263,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514278.1859484,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514278.2039,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.2635382115840912
+    }
+  ],
+  "history_prompt_id": "cebd7d16-622b-4f36-8ebe-f5166597c334"
+}

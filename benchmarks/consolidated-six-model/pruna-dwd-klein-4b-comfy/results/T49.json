@@ -1,0 +1,68 @@
+{
+  "id": "T49",
+  "prompt": "A clean square infographic with three horizontal colored bars labeled exactly \"ONE\", \"TWO\", and \"THREE\"",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "dd58a52d54fe051588796fe834ec84660dc7fdf8514739592e7e7a779d869b3f",
+  "baseline_result_git_blob": "a63145b7353feae5ae6d8ea3e99514d00e5384a1",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T49.png",
+  "output_sha256": "aefd9245906f036946a77b230e9fb42d9a8e0295ff7a28a2c978a74f61c408c8",
+  "output_bytes": 586740,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 84.23492086118503,
+  "seconds_submit_to_completion": 27.071427528999948,
+  "audit_events": [
+    {
+      "timestamp": 1798514858.796421,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514858.7982337,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514858.8177254,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.33123111724853516
+    }
+  ],
+  "history_prompt_id": "29cd034b-f8ee-4f20-9f68-1d042662e511"
+}

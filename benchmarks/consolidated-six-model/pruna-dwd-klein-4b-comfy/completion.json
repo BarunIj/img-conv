@@ -1,0 +1,7 @@
+{
+  "actual_outputs": 50,
+  "all_complete": true,
+  "latency_mean_seconds": 28.235622954699995,
+  "scope": "text-to-image only",
+  "no_vae": true
+}

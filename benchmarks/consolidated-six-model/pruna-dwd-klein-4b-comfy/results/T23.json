@@ -1,0 +1,68 @@
+{
+  "id": "T23",
+  "prompt": "A snow leopard crossing a rocky mountain ridge during light snowfall, full body visible",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "81a1d5f4ea798815d09def07c507b346a6e0ebd9981b0deff5bfb2f54da0ea3e",
+  "baseline_result_git_blob": "87f20c8a844885dfb2cf7295f9e158b4d6df3099",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T23.png",
+  "output_sha256": "8ef700a0c6942100b5a0459a6359f95aa2e08ab6530fa3b61eacb3706fe202f3",
+  "output_bytes": 1651520,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 61.2072788158188,
+  "seconds_submit_to_completion": 27.056233751000036,
+  "audit_events": [
+    {
+      "timestamp": 1798514107.4178488,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514107.4194722,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514107.4373014,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.2400260865688324
+    }
+  ],
+  "history_prompt_id": "cba6d941-eb2f-4033-bef5-39720b5d3f6e"
+}

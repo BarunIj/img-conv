@@ -1,0 +1,68 @@
+{
+  "id": "T45",
+  "prompt": "An editorial poster with the exact large title \"SUMMER STUDIO\" and smaller line \"DRAW EVERY DAY\"",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "beefca6754a43865e4fc224a4f3dd9934b2ce1c386054029fc6c93135343d35f",
+  "baseline_result_git_blob": "d7f6c715dd19d0d3debf3313a8b87600d3ab8876",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T45.png",
+  "output_sha256": "d279b2040efb9b436743b7d5dc7f9b1c6229f093e1f4a3f3ac5ddedc94e5b64b",
+  "output_bytes": 304172,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 115.50145241340866,
+  "seconds_submit_to_completion": 27.05320142200003,
+  "audit_events": [
+    {
+      "timestamp": 1798514741.275033,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514741.276509,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514741.2938867,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.4545879065990448
+    }
+  ],
+  "history_prompt_id": "2796b287-8bb8-4cc5-9180-40c85e2bf3b3"
+}

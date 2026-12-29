@@ -1,0 +1,68 @@
+{
+  "id": "T31",
+  "prompt": "A wide-angle architectural photograph of a futuristic glass greenhouse set among desert dunes",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "4342f32ac213786ae27755f99a914b69e03d6d4a9ca7c6c83172482a314c2420",
+  "baseline_result_git_blob": "8800f94f15442b4c5e50eac9db266800498243c9",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T31.png",
+  "output_sha256": "581a2d97f4e1f32cf52269a911cec0e5637d270020a2cac3f38f7a914a35a860",
+  "output_bytes": 1474701,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 50.158095538127924,
+  "seconds_submit_to_completion": 27.05485866799995,
+  "audit_events": [
+    {
+      "timestamp": 1798514335.6697674,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514335.6712456,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514335.6899128,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.1966966837644577
+    }
+  ],
+  "history_prompt_id": "9736bd78-5810-4b6f-a5ef-29c3ad504e4c"
+}

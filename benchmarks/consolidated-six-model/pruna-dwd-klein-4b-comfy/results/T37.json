@@ -1,0 +1,68 @@
+{
+  "id": "T37",
+  "prompt": "A close-up product photograph of a mechanical wristwatch on dark leather, readable simple clock face",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "dfcb081467aa2a2bd8e127d2db6428778842af11326b8e40a2aa84d582ff218f",
+  "baseline_result_git_blob": "f6bcd2429d661933e52ead9241cd1378a3ced174",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T37.png",
+  "output_sha256": "fcef58fe18dea54549b5460a39a30a84ff2b919d3b6f326764cb5914f1f7cad2",
+  "output_bytes": 1413493,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 71.07731573739221,
+  "seconds_submit_to_completion": 27.05229478299998,
+  "audit_events": [
+    {
+      "timestamp": 1798514508.1388311,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514508.1403198,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798514508.1579502,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.2787480354309082
+    }
+  ],
+  "history_prompt_id": "6598990b-9b7c-4d75-b851-f412d006ee29"
+}

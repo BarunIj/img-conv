@@ -1,0 +1,68 @@
+{
+  "id": "T16",
+  "prompt": "A cinematic shot of two astronauts walking on a rocky moon beneath a pale planet",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "baseline_output_sha256": "9a99e5778f8fdfc6af725cb48f1f741a3b7d36020b510a3e08cc2c948ca7161d",
+  "baseline_result_git_blob": "82eb3c4b9dab1d720a22a064b209cbaf251c3859",
+  "model": "PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy",
+  "model_revision": "60af9b031a3240049f3d9fc280db451893696ebd",
+  "comfy_revision": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "status": "generated",
+  "steps": 4,
+  "cfg": 1,
+  "dtype": "FP16 model compute, BF16 tail storage, FP32 Oklab decode",
+  "output": "outputs/T16.png",
+  "output_sha256": "6b6b702109ef3306560b5c8c663c8b5937418c5a0d8752c35ebb1983b5542c51",
+  "output_bytes": 1563361,
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_min": 0,
+  "rgb_max": 254,
+  "rgb_std": 63.03041554957657,
+  "seconds_submit_to_completion": 27.05057199800001,
+  "audit_events": [
+    {
+      "timestamp": 1798513910.4439757,
+      "stage": "head_input",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "shape": [
+        1,
+        4096,
+        3072
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798513910.4456387,
+      "stage": "head_output",
+      "dtype": "torch.float16",
+      "shape": [
+        1,
+        4096,
+        768
+      ],
+      "finite": true
+    },
+    {
+      "timestamp": 1798513910.4635599,
+      "stage": "image",
+      "dtype": "torch.float32",
+      "shape": [
+        1,
+        1024,
+        1024,
+        3
+      ],
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9999999403953552,
+      "std": 0.2471810132265091
+    }
+  ],
+  "history_prompt_id": "7b1c0a4b-ba2d-4436-b67c-67d8a5bcc372"
+}
