@@ -1,0 +1,81 @@
+[
+  {
+    "id": "T01",
+    "task": "text_to_image",
+    "prompt": "lion",
+    "seed": 42,
+    "width": 1024,
+    "height": 1024,
+    "model": "SeFi-Image/SeFi-Image-5B-RL",
+    "model_revision": "4e1fbe9162c68f434aa505fcd1395902c798be72",
+    "config_fingerprint": {
+      "repo": "SeFi-Image/SeFi-Image-5B-RL",
+      "revision": "4e1fbe9162c68f434aa505fcd1395902c798be72",
+      "source_revision": "f5d85ef656b974a25f2e45fce4a17a3eeeea7eef",
+      "precision_path": "Experimental SeFi original weights, FP16 DiT GPU0 + FP16 Qwen SDPA GPU1 + FP32 VAE GPU1, exact pinned source patches + FP32 CFG/Euler accumulation; original FP16 noise unchanged",
+      "steps": 50,
+      "guidance_scale": 4.0,
+      "torch": "2.11.0+cu130",
+      "diffusers": "0.43.0",
+      "transformers": "5.27.1",
+      "gpu": "Tesla T4"
+    },
+    "status": "failed",
+    "error_type": "AssertionError",
+    "error": "Nonfinite DiT unconditioned output at step 12",
+    "actual_execution_phases": {
+      "text_encoder": {
+        "device": "cuda:1",
+        "calls": 2,
+        "seconds_synchronized": 0.9809837610000613,
+        "observed_output_dtypes": [
+          [
+            "torch.float16",
+            "torch.int64"
+          ]
+        ],
+        "observed_output_shapes": [
+          [
+            [
+              1,
+              1024,
+              7680
+            ],
+            [
+              1,
+              1024,
+              4
+            ]
+          ]
+        ]
+      },
+      "dit": {
+        "device": "cuda:0",
+        "calls": 24,
+        "seconds_synchronized": 71.42614689999982,
+        "observed_output_dtypes": [
+          [
+            "torch.float16"
+          ]
+        ],
+        "observed_output_shapes": [
+          [
+            [
+              1,
+              4096,
+              144
+            ]
+          ]
+        ]
+      }
+    },
+    "peak_cuda_allocated_bytes_by_gpu": [
+      10785231360,
+      8715009024
+    ],
+    "peak_cuda_reserved_bytes_by_gpu": [
+      11664359424,
+      8776581120
+    ]
+  }
+]

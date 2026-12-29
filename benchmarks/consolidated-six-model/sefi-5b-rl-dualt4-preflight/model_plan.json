@@ -1,0 +1,29 @@
+{
+  "slug": "SeFi_5B_RL_T4x2_Generation50",
+  "title": "SeFi-Image 5B RL — experimental dual T4 FP16 exact 50",
+  "repo": "SeFi-Image/SeFi-Image-5B-RL",
+  "revision": "4e1fbe9162c68f434aa505fcd1395902c798be72",
+  "source_revision": "f5d85ef656b974a25f2e45fce4a17a3eeeea7eef",
+  "family": "sefi",
+  "variant": "5B-RL",
+  "editing": false,
+  "gated": true,
+  "preflight_file": "sefi_config.yaml",
+  "license": "CC-BY-NC-4.0 research-only",
+  "diffusers_version": "0.41.0",
+  "transformers_version": "4.57.3",
+  "pip": [
+    "diffusers==0.41.0",
+    "transformers==4.57.3",
+    "accelerate",
+    "safetensors",
+    "omegaconf",
+    "sentencepiece"
+  ],
+  "min_vram_gib": 13,
+  "native_bf16_required": false,
+  "docs": [
+    "https://huggingface.co/SeFi-Image/SeFi-Image-5B-RL",
+    "https://github.com/jmliu206/SeFi-Image/tree/f5d85ef656b974a25f2e45fce4a17a3eeeea7eef"
+  ]
+}

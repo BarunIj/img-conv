@@ -1,0 +1,40 @@
+# SeFi-Image 5B RL — actual dual Tesla T4 compatibility trials (failed; 0/50)
+
+**No successful images.** This report is separate from the completed generation benchmark and must not be ranked as a successful model. Both trials used exact canonical T01 `lion`, seed 42, 1024×1024, 50 steps, CFG 4.0, shift alpha 0.3, delta-t 0.1. Remaining 49 cases were not started. No paid runtime, replacement checkpoint, quantization, reduced step count or forced output. GPU released.
+
+## Reproduction and official provenance
+
+- [Official gated checkpoint](https://huggingface.co/SeFi-Image/SeFi-Image-5B-RL), revision `4e1fbe9162c68f434aa505fcd1395902c798be72`. Authorized gated access succeeded. 35/35 files downloaded, about 19.0 GB; LFS SHA-256 checked against author metadata before inference. Full per-file size/hash records: [run_metadata.json](run_metadata.json).
+- [Pinned official source](https://github.com/jmliu206/SeFi-Image/tree/f5d85ef656b974a25f2e45fce4a17a3eeeea7eef), revision `f5d85ef656b974a25f2e45fce4a17a3eeeea7eef`. Original source changes strictly limited to experimental precision/placement and checks. [Source patch](source_patch.diff), [source hashes](source_patches.json), [FP32 solver repair](fp32_solver_repair.diff), [executed notebook](SeFi_5B_RL_DualT4_ActualFailedSmoke.ipynb).
+- Torch 2.11.0+cu130, Diffusers 0.43.0, Transformers 5.27.1, TorchAO unused. Initial attempted Diffusers 0.41.0 and Transformers 4.57.3 conflicted (disjoint hub dependency ranges); actual successful setup used 0.43.0 and 5.27.1. The pinned official inference README uses unpinned diffusers/transformers installation. No alternate session results used.
+- Exact source text-only [50 canonical cases](canonical_cases.json), [completion record](completion.json).
+
+## Actual two-card hardware and component placement
+
+| GPU | Device | Native BF16 | Parameters loaded | After load, nvidia-smi |
+|---|---|---|---:|---:|
+| 0 | Tesla T4, cc 7.5, 15,636,037,632 bytes CUDA total | No | 4,972,626,176 DiT FP16 | 9,757 MiB |
+| 1 | Tesla T4, cc 7.5, 15,636,037,632 bytes CUDA total | No | 4,022,468,096 Qwen FP16 + 84,046,115 VAE FP32 | 8,205 MiB |
+
+Both GPU devices passed representative FP16 SDPA and cross-device transport preflight. Load took 119.256 s. Actual inference used sequential component parallelism, not pooled memory, mirrored copies, or simultaneous independent images. In both failures GPU1 encoded two prompts and GPU0 ran 24 denoiser forwards; the VAE remained loaded but did **not** execute.
+
+| Trial | GPU1 text encoder | GPU0 denoiser | GPU0/GPU1 peak allocated bytes | Peak reserved bytes | Failure evidence |
+|---|---:|---:|---|---|---|
+| Original FP16 | 2 calls, 0.989840 s | 24 calls, 74.009727 s | 10,779,595,264 / 8,715,009,024 | 11,666,456,576 / 8,776,581,120 | [Nonfinite denoising at step 12](failed_smoke_fp16_T01.json) |
+| FP32 CFG/Euler accumulation retry | 2 calls, 0.980984 s | 24 calls, 71.426147 s | 10,785,231,360 / 8,715,009,024 | 11,664,359,424 / 8,776,581,120 | [Nonfinite DiT unconditioned output at step 12](results/T01.json) |
+
+GPU1 text output shapes [1,1024,7680] (FP16) and [1,1024,4] (int64). GPU0 DiT output [1,4096,144] (FP16). Durations are synchronized component times, **not complete image timings**.
+
+The precision-only retry widened CFG and Euler accumulation to FP32 while preserving the original FP16 initial sample and all original weights, and explicitly checked the raw conditioned/unconditioned predictions. The retry failed inside the FP16 DiT output, **before** solver accumulation. This demonstrates widening solver arithmetic alone is insufficient. No third trial was run. No PNG exists.
+
+## Distinct FP32 denoiser route: offline feasibility only, not tested
+
+Official source supports FP32 in its runner, but its eager loader expects one device. Full denoiser FP32 parameter bytes: 19,890,504,704 (18.52 GiB), over either single T4. Dual T4 aggregate physical memory does not transparently pool. A genuinely different experiment would be explicit **block model parallelism**, not another FP16 solver patch.
+
+1. Stage and independently hash the original unchanged author checkpoint. Encode all exact prompts (plus the blank CFG condition at identical batching) using the same official text tower; prefer FP32 text tower on CPU to avoid single-T4 capacity overrun. A full 4B text tower uses ~16.1 GB FP32 after visual branch removal; the original full weight files are 8.88GB. Do not retain both the full text tower and FP32 denoiser in host RAM simultaneously. Use low-memory loading, preflight actual `MemAvailable` and demand ≥26 GiB free before FP32 text load, abort if insufficient. Persist embedding tensors with prompt/seed/revision/shape/SHA and dispose of encoder. At [1,1024,7680] FP32 per embedding, 51 tensors require ~1.60GB on disk; metadata/IDs extra. Never replace the encoder or reuse a previous variant's embeddings.
+2. Construct the exact upstream DiT from its author config using meta initialization, classify parameters by block from actual named tensor counts, explicitly verify the exact checkpoint key/shape set and assign original BF16 tensors converted exactly to FP32, one shard/tensor at a time directly to intended device. No full eager CPU FP32 state_dict duplicate. Check all nonpersistent buffers are initialized correctly; do not use random placeholders. Reject if any tensors are missing, unexpected, or meta after assignment. Determine split using actual bytes, not guessed block counts; require each T4 resident parameter bytes ≤10.5GB, leaving ≥4.5GB nominal headroom minus context.
+3. Source contract: [Flux2SEFITransformer2DModel.forward](https://github.com/jmliu206/SeFi-Image/blob/f5d85ef656b974a25f2e45fce4a17a3eeeea7eef/sefi/modeling/flux2_sefi_transformer.py#L136-L251) computes dual timestep embeddings and image/text modulation; initial projections, position IDs and all six double blocks on cuda:0; concatenate text/image, run prefix of single blocks on cuda:0; transfer activation [1,5120,3328] FP32 (~68.2 MB), single-stream modulation and RoPE pair to cuda:1 exactly once per forward; run suffix of single blocks and final norm/proj on cuda:1; return [1,4096,144] (~2.36 MB) FP32 to cuda:0 for native scheduler. Transfer all tensor-valued args recursively (including nested tuples), preserve int IDs, no dtype reduction/no clamping. Source signature-driven modulation keywords and every original block stay unchanged. Disallow training/LoRA extra path in this inference-only compatibility experiment. Measure actual per-card allocations/reservations and synchronize each phase.
+4. Critical unknown: FP32 SDPA at real combined sequence 5120, 26 heads, head dim 128. One math-attention score tensor alone consumes 2.73 GB (26×5120²×4), and softmax/intermediates may exceed per-card free memory. Before gated downloads or model load, require actual both-T4 FP32 efficient SDP kernel preflight at full shape and assert finite, output parity against tiny reference. Disable unsupported flash kernel, **do not permit unbounded math fallback**. Abort if no memory-efficient native kernel; the earlier FP16 preflight does not validate FP32. Preserve 4GiB+ runtime headroom and record hardware capability. CPU decode with exact FP32 VAE is a possible bounded separate phase if final GPU memory is insufficient, with actual timing reported.
+5. Only after resource gates and exact fp32 checkpoint assignment pass, one real native T01 smoke: seed42 with official FP32-noise path, 1024×1024, 50 steps CFG4, alpha/delta preserved, every velocity/latent finite and exact output PNG. Note FP32 initial noise generation can differ numerically from FP16 even with same seed; use separate configuration fingerprint. No fallback other than explicit abort. Actual platform CPU memory and full-shape FP32 SDP availability were **not measured**; this remains a source-feasible engineering candidate, not a runnable validated configuration. Native Ampere-or-newer BF16 GPU remains the least intrusive supported route.
+
+This is an offline investigation only. No additional GPU allocated; 0/50 remains authoritative.

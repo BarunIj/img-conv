@@ -1,0 +1,30 @@
+--- official_fp16_generate_batch
++++ fp32_cfg_euler_generate_batch
+@@ -60,6 +60,7 @@
+         generator=generator,
+     )
+ 
++    latents = latents.float()  # retain same sampled Gaussian, only widen solver arithmetic
+     u_base_unit = torch.linspace(
+         0.0,
+         1.0,
+@@ -144,6 +145,8 @@
+             img_ids=latent_ids,
+         )
+ 
++        assert bool(pred_cond.isfinite().all()), f"Nonfinite DiT conditioned output at step {step+1}"
++        pred_cond = pred_cond.float()
+         if not guidance_active:
+             velocity = pred_cond
+         elif self.autoguidance_enabled:
+@@ -171,8 +174,9 @@
+                 txt_ids=neg_text_ids,
+                 img_ids=latent_ids,
+             )
++            assert bool(pred_uncond.isfinite().all()), f"Nonfinite DiT unconditioned output at step {step+1}"
+             velocity = _combine_guided_velocity(
+-                pred_uncond,
++                pred_uncond.float(),
+                 pred_cond,
+                 guidance_scale,
+             )

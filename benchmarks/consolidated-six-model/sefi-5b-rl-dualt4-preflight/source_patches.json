@@ -1,0 +1,17 @@
+[
+  {
+    "file": "sefi/runner.py",
+    "original_sha256": "544647f9a9539c18654469f2c8ba0d6b253b932c8622d7762692d4061b9c664b",
+    "patched_sha256": "49d45413dd30731e9b4369e31349913513c690a12e5b26e489d726b7589cf0b6"
+  },
+  {
+    "file": "sefi/builder.py",
+    "original_sha256": "a9d27372d3d4414609586c7c5d89126fb05a323dde65a7591331b14a64e53bf8",
+    "patched_sha256": "49da077fa7228473c4c1a384e20c6c786f6c8e867ee3e59ae764f79caffa416c"
+  },
+  {
+    "file": "sefi/modeling/qwen3vl_text_encoder.py",
+    "original_sha256": "0384627d6403e17ac4e4545707dd6bba5c1abf581e58ca5214be59299e2492c8",
+    "patched_sha256": "eb69d8c2ea6359f26fc7eb31b219ad8e42950156ef2baf3e66eb2c9736fd003f"
+  }
+]
