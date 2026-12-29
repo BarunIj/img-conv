@@ -1,0 +1,54 @@
+{
+  "id": "A08",
+  "category": "animal figurine",
+  "description": "orange fox cream muzzle dark paws",
+  "task": "albedo_texture_only",
+  "mesh_file": "A08/mesh.obj",
+  "mesh_sha256": "c431edeef5d16667652e8a481d4013d27bc8db28c6e5b7a4ff921e98e041be01",
+  "reference_file": "A08/reference.png",
+  "reference_sha256": "82827e2543c0279825087b99c5881c2ac61cf2ac2a7c513068c0550a158e63e6",
+  "vertices": 3087,
+  "triangles": 4412,
+  "camera": {
+    "position_y_up": [
+      7.457265377044678,
+      6.8139238357543945,
+      10.812834739685059
+    ],
+    "target_y_up": [
+      0.0,
+      0.800000011920929,
+      -0.2527849078178406
+    ],
+    "orthographic_scale": 3.247519016265869
+  },
+  "seed": 42,
+  "texture_size": 2048,
+  "texture_grid": 1024,
+  "steps": 15,
+  "cfg": 2.0,
+  "time_shift": 2.0,
+  "provenance": "Synthetic Blender source geometry and matching colored render. Not model-generated; no person/trademark.",
+  "backend": "experimental_t4_fp16_sdpa",
+  "model_revision": "f0054d67677fdc33b627d7420092ea44764421fa",
+  "pipeline_task": "texture_only; mesh geometry supplied by fixture",
+  "status": "generated",
+  "seconds": 533.9179490289998,
+  "faces": 4412,
+  "geometry_preserved": true,
+  "output_texture_size": [
+    2048,
+    2048
+  ],
+  "output_texture_rgb_std": 59.77686791912238,
+  "near_constant": false,
+  "peak_cuda_allocated_bytes": 7744840704,
+  "peak_cuda_reserved_bytes": 11744051200,
+  "outputs": {
+    "model_albedo.png": "adbe0cb3eb87ef2e94f50dd1c0a94cff870e1823bde7a35849b87e5a3561ce53",
+    "model_textured.glb": "ca2432b976943ed7101cc567b645038abf281d303c943183b449c841bbe983bf",
+    "model_front_albedo.png": "fb6bba8aeaa07d931725f464106f4989500d2dfdcbabd442f1eed84f66de7562",
+    "model_back_albedo.png": "06d8313eba62bfae0949838bbfba62174f5ad676ed33cd366b7b1b7b63385d1b"
+  },
+  "render_note": "CPU orthographic unlit diagnostic previews of actual generated UV texture. Input reference has PBR shading; visual comparison only."
+}

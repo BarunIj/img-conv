@@ -1,6 +1,6 @@
-# Direct3D-V3 1.1 albedo benchmark — actual checkpoint (4/10)
+# Direct3D-V3 1.1 albedo benchmark — actual checkpoint (5/10)
 
-**Status:** 4 genuine model outputs (A02, A03, A05, A06), 2 actual inference failures (A01, A04), 4 independent cases still pending/in progress at this checkpoint. This is not a 10/10 completion report. No generated geometry is claimed: each texture-only test receives the exact original untextured source mesh and matching color reference. [Prior preflight and first HTTP403 history](PREFLIGHT_GATE_HISTORY.md) are preserved.
+**Status:** 5 genuine model outputs (A02, A03, A05, A06, A08), 3 actual inference failures (A01, A04, A07), 2 independent cases still pending/in progress at this checkpoint. This is not a 10/10 completion report. No generated geometry is claimed: each texture-only test receives the exact original untextured source mesh and matching color reference. [Prior preflight and first HTTP403 history](PREFLIGHT_GATE_HISTORY.md) are preserved.
 
 ## Verified original release and runtime
 
@@ -76,6 +76,25 @@ Exact simple synthetic blue toe, red heel, white sole reference and matching sup
 - Genuine **1143.878s**, full15/15 steps, native2048² UV and baked GLB, exact geometry passed on 2,868 faces. Peak allocated10.241GiB/reserved14.344GiB; RGB std59.2437. Correct red chassis, blue cabin, dark wheels with light hubs and two light front-headlights; coherent unseen rear color placement. Diagnostic renders are unlit; original color reference is shaded.
 - [Original source OBJ](actual_checkpoint_A05_A06/A06/input_mesh.obj) · [Actual original baked GLB](actual_checkpoint_A05_A06/A06/model_textured.glb) · [Exact result and input/output hashes](actual_checkpoint_A05_A06/A06/result.json).
 
+## Actual case A07 — fruit (failed, no texture output)
+
+| Exact input | Output |
+|---|---|
+| ![Original fruit reference](actual_checkpoint_A07_A08/A07/input_reference.png) | **No model texture.** Real CUDA OOM before first denoise step (0/15) at native sparse shape104,268×1,536. Tried 2.00MiB allocation; 2.81MiB free,13.16GiB allocated,1.27GiB reserved/unallocated, total14.56GiB. |
+
+[Original supplied OBJ](actual_checkpoint_A07_A08/A07/input_mesh.obj) · [Exact sanitized failure and original source hashes](actual_checkpoint_A07_A08/A07/result.json). No lower-resolution or substitute result.
+
+## Actual case A08 — animal figurine
+
+| Exact color-reference input | Actual model-textured front | Actual model-textured back |
+|---|---|---|
+| ![Original animal figurine](actual_checkpoint_A07_A08/A08/input_reference.png) | ![Actual figurine front](actual_checkpoint_A07_A08/A08/model_front_albedo.png) | ![Actual figurine back](actual_checkpoint_A07_A08/A08/model_back_albedo.png) |
+
+![Original model UV texture](actual_checkpoint_A07_A08/A08/model_albedo.png)
+
+- Genuine **533.918s**, full15/15 steps, native2048² UV and baked GLB, exact source geometry passed on 4,412 faces. Peak allocated7.213GiB/reserved10.939GiB; UV RGB std59.7769. Coherent orange coat, dark legs and eyes, light muzzle and tail markings in the original model views. 
+- [Original source OBJ](actual_checkpoint_A07_A08/A08/input_mesh.obj) · [Actual original baked GLB](actual_checkpoint_A07_A08/A08/model_textured.glb) · [Exact result and source/output hashes](actual_checkpoint_A07_A08/A08/result.json).
+
 ## Ten category status (incremental checkpoint)
 
 | ID | Category | Outcome |
@@ -86,9 +105,9 @@ Exact simple synthetic blue toe, red heel, white sole reference and matching sup
 | A04 | Potted plant | Actual inference OOM; no generated asset |
 | A05 | Toy robot | Actual PNG/GLB/both renders, geometry preserved |
 | A06 | Toy vehicle | Actual PNG/GLB/both renders, geometry preserved |
-| A07 | Fruit | In progress; not yet counted |
-| A08 | Animal figurine | Pending |
-| A09 | Travel bag | Pending |
+| A07 | Fruit | Actual inference OOM; no generated asset |
+| A08 | Animal figurine | Actual PNG/GLB/both renders, geometry preserved |
+| A09 | Travel bag | In progress; not yet counted |
 | A10 | Stone sculpture | Pending |
 
 ![Ten original synthetic reference fixtures, not model outputs](original_fixture_contact_sheet.jpg)
@@ -104,3 +123,5 @@ Exact simple synthetic blue toe, red heel, white sole reference and matching sup
 **Second checkpoint:** all exact A01–A04 original input/output hashes verified; cumulative evidence ZIP SHA256 `7771c7b2f8802d225a2f8e4ea50cee7d65d49ec298bcbcca5f5deca0d6f2de41`. A05 onward continue independently on same original runtime.
 
 **Third checkpoint:** all A01–A06 exact input/output hashes verified. Six outcomes (four genuine originals and two actual OOMs). Cumulative archive SHA256 `06f3fac9e5428d067265f2578c663b0026bb39382cd0daa428e978bef7081fca`. A07 onward continue independently.
+
+**Fourth checkpoint:** all original A01–A08 input and output hashes verified. Eight outcomes (five genuine originals, three actual OOMs). Cumulative archive SHA256 `92cf62be65bac2038042c5ed2a3f47ace4c74b95ee9af8b1064e24feb14183a4`. A09/A10 still pending/in progress.
