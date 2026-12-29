@@ -1,4 +1,4 @@
-# Direct3D-V3 1.1 — final ninth genuine albedo recovery (A04), A07 remains blocked
+# Direct3D-V3 1.1 — historical ninth genuine albedo recovery (A04), prior A07 OOM
 
 **9/10 distinct real texture outputs.** This is not 10/10. A04 recovered the exact potted-plant case with the original model-generated colors on two T4 cards, persisted all 12 arrays before rasterization, then used a separate model-free native UV bake. A07 remained a genuine CUDA OOM during denoising; no output is claimed. First-pass and A01 recovery history are preserved in [README](README.md).
 
@@ -47,3 +47,6 @@ The attempted GPU0 allocation was 1.19GiB; 662.81MiB free of 14.56GiB, 10.92GiB 
 - [A04-only native bake source](Direct3D_A04_Actual_Exact_Native_Bake_Only_RunAll_AUTHORIZED.ipynb); [executed actual A04 recovery notebook](Direct3D_A04_Actual_Native_BakeOnly_Success_Executed.ipynb), SHA256 `784f1fb6a1af2b856d475cef0ae0ca32048a269c50a8dae6e60594f300272677`.
 - Separate **unexecuted** [A07-only stock official native A100 manual Colab notebook](Direct3D_A07_Only_Official_Native_A100_Colab_Manual_UNEXECUTED.ipynb), SHA256 `fe61644733b681d82a6db3778518e3f4cd1e1d511a3645bd1d8ca45a5d1df41b`. The public copy removes the private file-access link from Markdown only; executable cells are identical to the privately delivered notebook. Upload canonical fixture ZIP, enable masked HF_Token, manually choose A100 only if available. This route is native BF16 + original FlashAttention2 (unlike prior experimental T4 FP16 SDPA), guards documented Python3.12/Torch2.14.1/CUDA13.0, ≥34GiB free device and ≥20GiB available host RAM, verifies exact weights/source and no fallback. No GPU started for A07 continuation and no performance/result claimed.
 - All nine genuine originals and sole failure are documented; the actual A04/A07 denoise session and the actual successful model-free bake session both stopped after durable backups. Final observed free Kaggle quota 24:22/30 hours used (5h38 remaining at that display).
+
+
+**Later verified result:** A07 ultimately succeeded through a materially distinct fresh T4 expandable allocation route and exact model-free native bake. This is a historical prior-failure checkpoint, not the current state. [Final actual 10/10 recovery](A07_Fresh_Expandable_Exact_Actual_Recovery_FINAL_10of10.md).

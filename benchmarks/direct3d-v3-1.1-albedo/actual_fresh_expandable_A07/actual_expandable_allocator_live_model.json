@@ -1,0 +1,26 @@
+[
+  {
+    "device": 0,
+    "active_segment_count": 2,
+    "expandable_segments": 2,
+    "active_bytes": 1553160192,
+    "free_total_bytes": [
+      13951107072,
+      15636037632
+    ],
+    "allocated_bytes": 1553160192,
+    "reserved_bytes": 1574961152
+  },
+  {
+    "device": 1,
+    "active_segment_count": 2,
+    "expandable_segments": 2,
+    "active_bytes": 1592573952,
+    "free_total_bytes": [
+      13930135552,
+      15636037632
+    ],
+    "allocated_bytes": 1592573952,
+    "reserved_bytes": 1595932672
+  }
+]

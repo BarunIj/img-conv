@@ -1,0 +1,92 @@
+{
+  "id": "A07",
+  "category": "fruit",
+  "description": "red apple green leaf",
+  "task": "albedo_texture_only",
+  "mesh_file": "A07/mesh.obj",
+  "mesh_sha256": "4200e5f0a6ca837dd750a615cd6f766be6c90306b14bc5d3bb43713fdffc44f0",
+  "reference_file": "A07/reference.png",
+  "reference_sha256": "2e3badd2aad7951fcb63ecb4dd3ef45dcf37d0b033306c577e0a48e8b2c445a0",
+  "vertices": 1144,
+  "triangles": 2268,
+  "camera": {
+    "position_y_up": [
+      4.495787143707275,
+      4.370761871337891,
+      6.671168327331543
+    ],
+    "target_y_up": [
+      8.940696716308594e-08,
+      0.7451270818710327,
+      -8.940696716308594e-08
+    ],
+    "orthographic_scale": 1.9578428268432617
+  },
+  "seed": 42,
+  "texture_size": 2048,
+  "texture_grid": 1024,
+  "steps": 15,
+  "cfg": 2.0,
+  "time_shift": 2.0,
+  "provenance": "Synthetic Blender source geometry and matching colored render. Not model-generated; no person/trademark.",
+  "backend": "experimental_t4_fp16_sdpa_dual_layer_split_fresh_expandable_exact_capture_only",
+  "model_revision": "f0054d67677fdc33b627d7420092ea44764421fa",
+  "pipeline_task": "texture_only; source geometry supplied; no baked output in this notebook",
+  "status": "actual_post_denoise_captured_no_bake",
+  "capture_seconds": 2068.256164054,
+  "manifest_sha256": "4164cdcf1baf00c2bccb4dfb30d36faa66354a3a0eb9ec1cf455a403d551fb1b",
+  "actual_color_sha256": "bc18f484c5c9ee0c80a91f98a5c3389bf1ab0ae0b045837b4ce01bedca73e397",
+  "original_bake_not_called": true,
+  "dual_gpu_telemetry": {
+    "first_forward_complete": true,
+    "cuda0_stage_ms": 34333.73828125,
+    "cuda1_stage_ms": 41467.140625,
+    "current_allocated_bytes": [
+      3677006336,
+      2652080640
+    ],
+    "peak_allocated_bytes": [
+      11688145408,
+      7937234944
+    ],
+    "peak_reserved_bytes": [
+      12784238592,
+      9072279552
+    ]
+  },
+  "per_gpu_peak_allocated_bytes": [
+    13610013184,
+    7937235968
+  ],
+  "per_gpu_peak_reserved_bytes": [
+    14692646912,
+    9072279552
+  ],
+  "allocator_final_live_summary": [
+    {
+      "device": 0,
+      "active_segment_count": 2,
+      "expandable_segments": 2,
+      "active_bytes": 1562767360,
+      "free_total_bytes": [
+        799866880,
+        15636037632
+      ],
+      "allocated_bytes": 1562767360,
+      "reserved_bytes": 14692646912
+    },
+    {
+      "device": 1,
+      "active_segment_count": 2,
+      "expandable_segments": 2,
+      "active_bytes": 1602148352,
+      "free_total_bytes": [
+        6424428544,
+        15636037632
+      ],
+      "allocated_bytes": 1602148352,
+      "reserved_bytes": 9072279552
+    }
+  ],
+  "fresh_expandable_allocator_preflight_sha256": "b4ba769c15d037e0f1f7fb6a027aaf940d579fd0d105e60e07e416a198ef40c7"
+}

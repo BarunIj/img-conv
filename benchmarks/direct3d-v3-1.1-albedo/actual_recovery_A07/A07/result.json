@@ -1,0 +1,55 @@
+{
+  "id": "A07",
+  "category": "fruit",
+  "description": "red apple green leaf",
+  "task": "albedo_texture_only",
+  "mesh_file": "A07/mesh.obj",
+  "mesh_sha256": "4200e5f0a6ca837dd750a615cd6f766be6c90306b14bc5d3bb43713fdffc44f0",
+  "reference_file": "A07/reference.png",
+  "reference_sha256": "2e3badd2aad7951fcb63ecb4dd3ef45dcf37d0b033306c577e0a48e8b2c445a0",
+  "vertices": 1144,
+  "triangles": 2268,
+  "camera": {
+    "position_y_up": [
+      4.495787143707275,
+      4.370761871337891,
+      6.671168327331543
+    ],
+    "target_y_up": [
+      8.940696716308594e-08,
+      0.7451270818710327,
+      -8.940696716308594e-08
+    ],
+    "orthographic_scale": 1.9578428268432617
+  },
+  "seed": 42,
+  "texture_size": 2048,
+  "texture_grid": 1024,
+  "steps": 15,
+  "cfg": 2.0,
+  "time_shift": 2.0,
+  "provenance": "Synthetic Blender source geometry and matching colored render. Not model-generated; no person/trademark.",
+  "backend": "exact_saved_dual_albedo_colors_original_native_bake_only",
+  "model_revision": "f0054d67677fdc33b627d7420092ea44764421fa",
+  "source_denoise_manifest_sha256": "4164cdcf1baf00c2bccb4dfb30d36faa66354a3a0eb9ec1cf455a403d551fb1b",
+  "restore_seconds": 4.128101564000076,
+  "status": "generated",
+  "native_bake_seconds": 2.5488219620000336,
+  "faces": 2268,
+  "geometry_preserved": true,
+  "output_texture_size": [
+    2048,
+    2048
+  ],
+  "output_texture_rgb_std": 53.453589297986944,
+  "peak_cuda_allocated_bytes": 833102336,
+  "peak_cuda_reserved_bytes": 864026624,
+  "outputs": {
+    "model_albedo.png": "c98bd139189db786b136bdda2b9617c4220a9022181eee5e561b8fcbef1d8387",
+    "model_textured.glb": "23ed108d00445d6d7320d99d65e8c4ef93025055234f779773adb1536f4862f9",
+    "model_front_albedo.png": "72f87374d4b2cc7dcec731f2bc1d290b339e4b142f73aabdaf216c8ea70552d8",
+    "model_back_albedo.png": "88008c112b5c7f84d725d54253f29c4ae22c7e286b13565f11e243317bd92b5f"
+  },
+  "original_denoise_reused": true,
+  "no_denoise_rerun": true
+}

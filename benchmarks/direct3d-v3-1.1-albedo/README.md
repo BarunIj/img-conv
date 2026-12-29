@@ -1,6 +1,6 @@
-# Direct3D-V3 1.1 albedo benchmark — 9/10 verified actual textures after A01 and A04 recovery
+# Direct3D-V3 1.1 albedo benchmark — FINAL 10/10 verified actual textures
 
-**Current result:** 9 genuine textured GLBs and UV maps (A01–A06, A08–A10); A07 remains blocked after a real dual-T4 OOM. A01 and A04 were recovered by exact original generated color persistence and fresh model-free native bake; [A04 final actual recovery and A07 failure](A04_Exact_Staged_Bake_Actual_Recovery_A07_OOM.md). This is not 10/10.
+**Current result: 10/10 genuine textured GLBs and original 2048² UV maps (A01–A10), each from actual model-produced colors, no substitutes.** A01, A04 and A07 recovered after genuine prior OOMs by exact color persistence and fresh model-free native bake. A07 succeeded on the materially distinct fresh-only native expandable T4 allocator route, identical original parameters. [Final A07 recovery proof](A07_Fresh_Expandable_Exact_Actual_Recovery_FINAL_10of10.md). Both final GPU sessions stopped.
 
 **First pass complete:** all ten categories actually attempted: 7 genuine model outputs (A02, A03, A05, A06, A08, A09, A10), 3 genuine inference OOMs (A01, A04, A07). This is 7/10 generated, not 10/10. First-pass GPU session stopped after original archive verification. No generated geometry is claimed: each texture-only test receives the exact original untextured source mesh and matching color reference. [Prior preflight and first HTTP403 history](PREFLIGHT_GATE_HISTORY.md) are preserved.
 
@@ -192,7 +192,7 @@ Exact simple synthetic blue toe, red heel, white sole reference and matching sup
 
 Actual recovered output evidence ZIP SHA256 `b427d7cc6d6cd5fcfb6754cce605b6e7ba12abff2ee15df78bc0a0597cc4c1a3` 5,057,297 bytes. [Actual staged run notebook](Direct3D_A01_Staged_Actual_PostDenoiseSaved_HostRAMGuard.ipynb) and [actual successful bake-only executed notebook](Direct3D_A01_Actual_Native_BakeOnly_Success_Executed.ipynb). [Pinned staged helper](Direct3D_Exact_Staged_Native_Bake.py) and [offline array hash/roundtrip tests](test_direct3d_staged_bake_roundtrip.py). 
 
-Historical checkpoint: 8/10 actual original textures after A01. A04 has since recovered; A07 remains a genuine OOM. See final update below.
+Historical checkpoint: 8/10 actual original textures after A01. A04 and A07 have since recovered; prior OOMs retained.
 
 
 ## Final A04 recovery — ninth genuine texture
@@ -203,4 +203,32 @@ Historical checkpoint: 8/10 actual original textures after A01. A04 has since re
 
 ![Actual original A04 UV texture, 2048²](actual_recovery_A04/A04/model_albedo.png)
 
-[Original mesh](actual_recovery_A04/A04/input_mesh.obj) · [Actual textured GLB](actual_recovery_A04/A04/model_textured.glb) · [Exact result](actual_recovery_A04/A04/result.json). A04 actual dual T4 denoise 15/15 32:05, capture1970.149s, 12 exact arrays persisted. Original native fresh model-free restore3.980s, bake2.765s not end-to-end; exact 5,712 faces and native2048² UV. No denoise rerun, no substitution. Coherent soft green plants/terracotta pot both views. A07 actual dual GPU OOM at 2/15, no texture. [Full final A04/A07 result, exact hashes, original telemetry and native A100 manual continuation](A04_Exact_Staged_Bake_Actual_Recovery_A07_OOM.md). Final status 9/10 actual textures; T4 GPU OFF.
+[Original mesh](actual_recovery_A04/A04/input_mesh.obj) · [Actual textured GLB](actual_recovery_A04/A04/model_textured.glb) · [Exact result](actual_recovery_A04/A04/result.json). A04 actual dual T4 denoise 15/15 32:05, capture1970.149s, 12 exact arrays persisted. Original native fresh model-free restore3.980s, bake2.765s not end-to-end; exact 5,712 faces and native2048² UV. No denoise rerun, no substitution. Coherent soft green plants/terracotta pot both views. A07 actual dual GPU OOM at 2/15, no texture. [Full final A04/A07 result, exact hashes, original telemetry and native A100 manual continuation](A04_Exact_Staged_Bake_Actual_Recovery_A07_OOM.md). Historical status 9/10 actual textures after A04; A07 subsequently recovered, see below. T4 GPU OFF.
+
+
+## Final A07 recovery — tenth genuine texture (10/10)
+
+| Exact A07 input | Actual model-textured front | Actual model-textured back |
+|---|---|---|
+| ![Original red apple reference](actual_recovery_A07/A07/input_reference.png) | ![Actual A07 front](actual_recovery_A07/A07/model_front_albedo.png) | ![Actual A07 back](actual_recovery_A07/A07/model_back_albedo.png) |
+
+![Actual original A07 UV map, 2048²](actual_recovery_A07/A07/model_albedo.png)
+
+[Original supplied OBJ](actual_recovery_A07/A07/input_mesh.obj) · [Actual original baked GLB](actual_recovery_A07/A07/model_textured.glb) · [Exact result and verified output hashes](actual_recovery_A07/A07/result.json). A07 fresh-only exact dual T4 native expandable allocator proof passed on both cards; genuine 15/15 denoise in 33:41, capture2068.256s; 6,821,288×3 actual normalized float32 color values and all12 Surface arrays verified. Fresh original model-free native bake restored4.128s and baked2.549s (not end-to-end inference), 2,268 exact source faces/positions preserved. Vivid red fruit, green leaf and olive/brown stem coherent through both views. [Full final A07 fresh allocator recovery, exact telemetry, arrays, originals and notebooks](A07_Fresh_Expandable_Exact_Actual_Recovery_FINAL_10of10.md). No completed-case rerun or substitute. Both GPU sessions explicitly stopped; final free quota 25:26/30h used.
+
+## Final verified category status
+
+| ID | Category | Outcome |
+|---|---|---|
+| A01 | Ceramic mug | Genuine original recovered texture, GLB and previews |
+| A02 | Sneaker | Genuine original texture, GLB and previews |
+| A03 | Wooden chair | Genuine original texture, GLB and previews |
+| A04 | Potted plant | Genuine original recovered texture, GLB and previews |
+| A05 | Toy robot | Genuine original texture, GLB and previews |
+| A06 | Toy vehicle | Genuine original texture, GLB and previews |
+| A07 | Fruit | Genuine original recovered texture, GLB and previews |
+| A08 | Animal figurine | Genuine original texture, GLB and previews |
+| A09 | Travel bag | Genuine original texture, GLB and previews |
+| A10 | Stone sculpture | Genuine original texture, GLB and previews |
+
+**10/10 actual originals; all are native 2048² albedo on supplied, geometry-preserved source meshes.** First-pass and later actual failed attempts remain preserved above; these are ten distinct successes after recovery, not ten first-pass successes or a generated-geometry benchmark.

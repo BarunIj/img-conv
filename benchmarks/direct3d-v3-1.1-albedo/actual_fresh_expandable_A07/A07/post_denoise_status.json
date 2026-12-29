@@ -1,0 +1,6 @@
+{
+  "capture_seconds": 11.191443830000026,
+  "exact_color_sha256": "bc18f484c5c9ee0c80a91f98a5c3389bf1ab0ae0b045837b4ce01bedca73e397",
+  "manifest_sha256": "4164cdcf1baf00c2bccb4dfb30d36faa66354a3a0eb9ec1cf455a403d551fb1b",
+  "status": "actual_colors_persisted_before_bake"
+}
