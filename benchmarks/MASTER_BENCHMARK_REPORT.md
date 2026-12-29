@@ -213,6 +213,19 @@ The maintainer explicitly reserved the following six jobs for their own testing.
 | FlashWorld | 10 | 0 |
 | Seoul World Model v1 | 10 | 0 |
 
+### Revised Kaggle staged-subprocess plan (2026-12-29 22:48 IST)
+
+The maintainer supplied a two-phase loader proposal. Source inspection confirmed the useful separation principle, but not its claimed memory/speed guarantees: Turing T4 has no native BF16, SeFi's previous actual FP16 DiT failed, Qwen Turbo's original encoder is a single 17.5GB file, MOSS excludes FP16 transformer computation, and GE-Sim G02 hardcodes BF16 with the optional kernels already disabled. All four are specifically labeled new guarded experiments, not original generated outputs. Finish the single running A07 case first, then test in this order on the sole Kaggle slot; no parallel competing GPU sessions. First smoke and actual measured memory/speed determine whether the remaining cases fit available quota. Never rerun completed cases or delete unrelated cache/datasets.
+
+| Priority | Exact source-verified staged approach |
+|---|---|
+| SeFi 5B RL | [Native FP32 two-process smoke](consolidated-six-model/sefi-5b-rl-fp32-two-process/) — original FP32 text encoder split, exact prompt/blank embeddings saved, process exit, original 19.89GB FP32 split DiT, original FP32 VAE; guarded actual full-shape efficient-only attention. |
+| Qwen Image 2.1 Turbo | [Experimental FP16 dual-T4 exact T01](additional-models-preflight/Qwen_Image21_Turbo_DualT4_Staged_PREFLIGHT.md) — lazy/strict direct original tensors split by real blocks, exact prompt masks/embeds, phase2 original eight-step latent inference, separate original FP32 VAE decode; no dense denoiser attention fallback. |
+| MOSS Color/Depth | [Staged native INT8 FP32 compute C01/D01](moss-image/kaggle-staged/) — official ConvRot encoder GPU1 with full exact conditioning tuple saved, subprocess exit, native original INT8 DiT and control adapters FP32 computation on GPU0, same maps and settings. |
+| GE-Sim G02 | [Experimental FP16 DiT, FP32 VAE dual-T4 smoke](ge-sim-v2/G02_Dual_T4_Source_Verified_Experimental_Plan.md) — exact official FPS tensor, original 25-frame three-view latent API and FP32 camera-view sliced VAE; no text tower required, no claimed native BF16. |
+
+All four notebooks compile and source guards were inspected. At this checkpoint, GPU inference for them remains unverified (0 actual outputs for each new staged route). Krea partner INT8 T4 smoke requires maintainer Community License/AUP confirmation; do not bypass gate or consume quota before approval.
+
 ### Latest Direct3D albedo output — recovered A04 potted plant
 
 | Same original reference | Actual model-textured front | Actual model-textured back |
