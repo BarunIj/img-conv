@@ -1,0 +1,7 @@
+{
+  "prior_failure_sha256": "5cb08b0855bec9dfad094506c1cead2c6d6451f0b862b9754b6a8358b61f10cb",
+  "prior_phase1_sha256": "8a192b882ff1f8ee02749c511c73717975d0b673383d0a2c56febef36bbb955b",
+  "new_phase1_sha256": "90ac81421b6d8bb26dbfae229936224f78b89af71ba3c9732b4716a1c281db86",
+  "original_FP32_VAE_source_sha256": "9586a0fc0d1f5f5e31d8d58c00d25272f5ef128f85280c5948d953a93863e94a",
+  "scope": "Original BF16 checkpoint cast to FP32 exactly; original FP32 VAE unchanged; original geometry conditioning FP32 as explicit source dtype; no source patch or model substitution. Small test CPU dense reference only; GPU full shapes efficient SDPA only."
+}

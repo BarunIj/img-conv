@@ -1,0 +1,20 @@
+{
+  "status": "complete_fp32_bounded_first_chunk_not_full_episode",
+  "mode": "G02_T4_EXPERIMENTAL_FP32_CORRECTION",
+  "model_repo": "agibot-world/Genie-Envisioner-Sim-v2.0",
+  "model_revision": "65bce46a20966507be85e4d33359e5cc3c7d7751",
+  "source_revision": "508c60f1a737a54ad2aaa974e63489c7f0c1b1a2",
+  "dataset_revision": "f1eb3cb313b6631c57b74dee22688b5380a4acea",
+  "results": [
+    {
+      "case": "G02-01",
+      "status": "actual_bounded_first_chunk_unreviewed",
+      "frames_per_camera": 25,
+      "actual_images": 75,
+      "phase1_total_seconds": 1423.670268788,
+      "phase2_total_seconds": 78.95628983699999,
+      "denoise_elapsed_includes_encode": 1379.8501915389998,
+      "decode_seconds": 63.05966488399963
+    }
+  ]
+}

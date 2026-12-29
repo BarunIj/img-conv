@@ -1,0 +1,38 @@
+{
+  "checkpoints/gesim_community_v2.0.1_g01op_distill_2B/scheduler/scheduler_config.json": {
+    "bytes": 586,
+    "sha256": null,
+    "git_blob_sha1": "07252bf4440ba0b5a9661c09e1491a4639cbe676",
+    "verified_sha256": "7b2bc908263c1d074dad95779ca3840c1dc232b668ef6c872971a48cec26e10a"
+  },
+  "checkpoints/gesim_community_v2.0.1_g01op_distill_2B/vae/config.json": {
+    "bytes": 779,
+    "sha256": null,
+    "git_blob_sha1": "e95123c8beeed6bf09b5ca478fd8a159c37e2fa0",
+    "verified_sha256": "2fd4d39e7fa6b374584162a6eda5a88fbc66eea54e8490d7c0ef3353d438f97b"
+  },
+  "checkpoints/gesim_community_v2.0.1_g01op_distill_2B/vae/diffusion_pytorch_model.safetensors": {
+    "bytes": 507591892,
+    "sha256": "d6e524b3fffede1787a74e81b30976dce5400c4439ba64222168e607ed19e793",
+    "git_blob_sha1": "af13d1f7b1bc28a9f1e9cd85cac5da951aead1b3",
+    "verified_sha256": "d6e524b3fffede1787a74e81b30976dce5400c4439ba64222168e607ed19e793"
+  },
+  "checkpoints/gesim_community_v2.0.1_g02_2B/config.json": {
+    "bytes": 1234,
+    "sha256": null,
+    "git_blob_sha1": "f3a0475b872525e0cbf037d49077dd6898bae752",
+    "verified_sha256": "c6a6da7d200e20b5a61fa44e3782e825970286a8c53c87769ab9f69843f4893a"
+  },
+  "checkpoints/gesim_community_v2.0.1_g02_2B/model.safetensors": {
+    "bytes": 3938231616,
+    "sha256": "4efe8d38c813132f367b3129e87036e3ce37dd23e2b6c466a21bb924608b7ec6",
+    "git_blob_sha1": "62047048b04b7e004326a743843a846de9111bc8",
+    "verified_sha256": "4efe8d38c813132f367b3129e87036e3ce37dd23e2b6c466a21bb924608b7ec6"
+  },
+  "checkpoints/gesim_community_v2.0.1_g02_2B/prompt_embeds.pt": {
+    "bytes": 1050195,
+    "sha256": "78ed210764af0804685d3926272835b93c70d66cfe09b625c7e573cd253d33a8",
+    "git_blob_sha1": "ae5274c0742ffcbd24da81a923caad04ab82de60",
+    "verified_sha256": "78ed210764af0804685d3926272835b93c70d66cfe09b625c7e573cd253d33a8"
+  }
+}
