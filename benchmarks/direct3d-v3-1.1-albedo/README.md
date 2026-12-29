@@ -1,6 +1,6 @@
-# Direct3D-V3 1.1 albedo benchmark — 8/10 verified actual textures after A01 recovery
+# Direct3D-V3 1.1 albedo benchmark — 9/10 verified actual textures after A01 and A04 recovery
 
-**Current result:** 8 genuine textured GLBs and UV maps (A01, A02, A03, A05, A06, A08, A09, A10); A04/A07 remain. A01 was recovered by exact original generated color persistence and a fresh model-free native bake; see the actual original output below. This is not 10/10.
+**Current result:** 9 genuine textured GLBs and UV maps (A01–A06, A08–A10); A07 remains blocked after a real dual-T4 OOM. A01 and A04 were recovered by exact original generated color persistence and fresh model-free native bake; [A04 final actual recovery and A07 failure](A04_Exact_Staged_Bake_Actual_Recovery_A07_OOM.md). This is not 10/10.
 
 **First pass complete:** all ten categories actually attempted: 7 genuine model outputs (A02, A03, A05, A06, A08, A09, A10), 3 genuine inference OOMs (A01, A04, A07). This is 7/10 generated, not 10/10. First-pass GPU session stopped after original archive verification. No generated geometry is claimed: each texture-only test receives the exact original untextured source mesh and matching color reference. [Prior preflight and first HTTP403 history](PREFLIGHT_GATE_HISTORY.md) are preserved.
 
@@ -152,12 +152,12 @@ Exact simple synthetic blue toe, red heel, white sole reference and matching sup
 
 ![Ten original synthetic reference fixtures, not model outputs](original_fixture_contact_sheet.jpg)
 
-[Exact fixture manifest](fixtures/cases.json) · [Private original input Kaggle dataset](https://www.kaggle.com/datasets/rejoansardardd/direct3d-albedo-10-original-input-fixtures) · [Fixture generation source](make_fixtures.py).
+[Exact fixture manifest](fixtures/cases.json) · Private original input dataset (owner’s Kaggle account; URL omitted) · [Fixture generation source](make_fixtures.py).
 
 ## Reproducibility and evidence
 
 - [Native official Ampere+ BF16 route](Direct3D_V3_1_1_Official_Albedo10_Native.ipynb) not executed on this T4 run; stock source requires BF16/FlashAttention2 and exact toolchain. 
-- [Actual experimental smoke notebook](https://www.kaggle.com/code/rejoansardardd/direct3d-v3-1-1-experimental-t4-albedo-smoke/edit) · [Clean independent 10-case experimental T4 source](Direct3D_Albedo10_Independent_RunAll_v2.ipynb), handles errors per fixture while keeping exact model settings. Attach exact fixtures, official masked token, enable Internet, execute required cells. 
+- Actual experimental Kaggle smoke notebook (owner’s draft; URL omitted) · [Clean independent 10-case experimental T4 source](Direct3D_Albedo10_Independent_RunAll_v2.ipynb), handles errors per fixture while keeping exact model settings. Attach exact fixtures, official masked token, enable Internet, execute required cells. 
 - [Original archive status](actual_checkpoint_A03_A01/status.json). Durable actual A03+A01 archive SHA256 `12ef1e3faf7a6417519b011ef3c0d4a7eb868ab76298375918c4c406cca31ff4`; each original asset stored separately in this repository and verified Git blob identity against exact archive bytes. Prior [gate failure archive](Direct3D_Albedo_T4_Gate403_Actual_Evidence.zip) remains a historical reproduction record. 
 
 **Second checkpoint:** all exact A01–A04 original input/output hashes verified; cumulative evidence ZIP SHA256 `7771c7b2f8802d225a2f8e4ea50cee7d65d49ec298bcbcca5f5deca0d6f2de41`. A05 onward continue independently on same original runtime.
@@ -186,10 +186,21 @@ Exact simple synthetic blue toe, red heel, white sole reference and matching sup
 
 - Native original denoise settings: 1024³ grid, 2048² intended texture, 15 steps, seed42, CFG2, shift2; exact original official checkpoint/encoder and source SHA. Actual 15/15 denoise display **21:11**, real sparse shape80,920×1,536. The first forward actual CUDA events measured GPU0 27.122s + GPU1 24.277s sequential. Exact dual parameter map remains 22 blocks split12/10, 1,553,144,832 B/1,592,552,086 B original FP16 tensors.
 - After denoise, capture actual 5,222,860×3 float32 normalized RGB plus 11 Surface/geometry arrays (12 total), actual capture+roundtrip validation8.449s. RGB min0.0561523, max0.989258, std0.195567. Every actual array file/raw SHA, dtype and shape independently verified. Exact [manifest](actual_staged_A01/A01/exact_post_denoise/manifest.json) SHA256 `d1334b68313a07a3f5ec755a606d55e5f66022297aa5eb55466d9905aaaf6f3c`, original RGB raw SHA256 `fdd5b7953d81a1c0dbaad78a3e3a04bbeb76b618b3569f15c1ed92db421fb310`; [real capture status](actual_staged_A01/A01/post_denoise_status.json).
-- Host RAM safety guard stopped in model-heavy process before bake. [Actual staged result](actual_staged_A01/A01/result.json) with exact failure `Insufficient host RAM for exact transformer offload`, not an inference/texture output claim. Original full captured array ZIP SHA256 `488ce3daea3a0d44c5d5a8809adaa0e16726047713f9db7e04027005c7981d3b` 81,970,477 bytes, retained in private [actual saved input dataset](https://www.kaggle.com/datasets/rejoansardardd/direct3d-a01-actual-exact-post-denoise-12-arrays).
+- Host RAM safety guard stopped in model-heavy process before bake. [Actual staged result](actual_staged_A01/A01/result.json) with exact failure `Insufficient host RAM for exact transformer offload`, not an inference/texture output claim. Original full captured array ZIP SHA256 `488ce3daea3a0d44c5d5a8809adaa0e16726047713f9db7e04027005c7981d3b` 81,970,477 bytes, retained in private actual saved input dataset (owner’s private Kaggle account; URL omitted).
 - Fresh original native bake-only process independently revalidated all exact saved arrays and original source geometry, no model initialization/weight download, no new denoising/color prediction. Restore **3.276s**, native bake **2.551s** (NOT full model inference). Original 3,072 faces/positions preserved, generated 2048² UV texture nonconstant RGB std52.8348. Peak CUDA allocated690,284,544 B, reserved725,614,592 B, vastly below prior combined denoise/raster failure. Genuine four output SHA values and source bytes reverified. 
 - Visual: coherent blue mug and reddish handle in both views, small red artifact inside mug visible from backside. Source geometry is supplied, not generated.
 
 Actual recovered output evidence ZIP SHA256 `b427d7cc6d6cd5fcfb6754cce605b6e7ba12abff2ee15df78bc0a0597cc4c1a3` 5,057,297 bytes. [Actual staged run notebook](Direct3D_A01_Staged_Actual_PostDenoiseSaved_HostRAMGuard.ipynb) and [actual successful bake-only executed notebook](Direct3D_A01_Actual_Native_BakeOnly_Success_Executed.ipynb). [Pinned staged helper](Direct3D_Exact_Staged_Native_Bake.py) and [offline array hash/roundtrip tests](test_direct3d_staged_bake_roundtrip.py). 
 
-Status now 8/10 actual original textures; remaining A04/A07 are being evaluated individually through an independent original dual denoise capture and model-free native bake approach. No claim those remaining cases have succeeded.
+Historical checkpoint: 8/10 actual original textures after A01. A04 has since recovered; A07 remains a genuine OOM. See final update below.
+
+
+## Final A04 recovery — ninth genuine texture
+
+| Exact A04 input | Actual front | Actual back |
+|---|---|---|
+| ![Original potted-plant reference](actual_recovery_A04/A04/input_reference.png) | ![Actual A04 front](actual_recovery_A04/A04/model_front_albedo.png) | ![Actual A04 back](actual_recovery_A04/A04/model_back_albedo.png) |
+
+![Actual original A04 UV texture, 2048²](actual_recovery_A04/A04/model_albedo.png)
+
+[Original mesh](actual_recovery_A04/A04/input_mesh.obj) · [Actual textured GLB](actual_recovery_A04/A04/model_textured.glb) · [Exact result](actual_recovery_A04/A04/result.json). A04 actual dual T4 denoise 15/15 32:05, capture1970.149s, 12 exact arrays persisted. Original native fresh model-free restore3.980s, bake2.765s not end-to-end; exact 5,712 faces and native2048² UV. No denoise rerun, no substitution. Coherent soft green plants/terracotta pot both views. A07 actual dual GPU OOM at 2/15, no texture. [Full final A04/A07 result, exact hashes, original telemetry and native A100 manual continuation](A04_Exact_Staged_Bake_Actual_Recovery_A07_OOM.md). Final status 9/10 actual textures; T4 GPU OFF.

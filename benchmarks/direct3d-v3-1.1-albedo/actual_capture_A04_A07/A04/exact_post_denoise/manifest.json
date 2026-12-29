@@ -1,0 +1,183 @@
+{
+  "arrays": {
+    "colors": {
+      "bytes": 79738400,
+      "dtype": "<f4",
+      "file_sha256": "c03fa07815b2f85daccae1bd2c6b37e39cf81f2f25c8fbae93fbe220acbdea21",
+      "raw_sha256": "60f571f3daa46b5659e0548984dbde0a1496f7aaa9488f8e365c936677ebac11",
+      "shape": [
+        6644856,
+        3
+      ]
+    },
+    "coords": {
+      "bytes": 159476672,
+      "dtype": "<i8",
+      "file_sha256": "635fa53795d89f5b59f01e30426d360661fabfa023e151cbfc9c71e4eb27f989",
+      "raw_sha256": "1741b569651cf4dc73601a5d9680bde7de356c4be16cc3a7d8112cc2c60af5dc",
+      "shape": [
+        6644856,
+        3
+      ]
+    },
+    "mesh_faces": {
+      "bytes": 137216,
+      "dtype": "<i8",
+      "file_sha256": "402bd3de467d2231cfdddaa1101c6c84414c5853e001dc083aabe795fe216408",
+      "raw_sha256": "1a31fa47c928c9263f6d9e9341888c7f7b11ee7d396ccc80d41b34b4224c447a",
+      "shape": [
+        5712,
+        3
+      ]
+    },
+    "mesh_vertex_normals": {
+      "bytes": 70928,
+      "dtype": "<f8",
+      "file_sha256": "dcdc8b1b493f95b4507f85eea6f75e871ba569b2ff4652b5d01d2ca0b6598ed5",
+      "raw_sha256": "1c99e85f2b3111dd9daa9e250f41e2fd9b3e6f44400d6877a53a1b3cf3b4bfb9",
+      "shape": [
+        2950,
+        3
+      ]
+    },
+    "mesh_vertices": {
+      "bytes": 70928,
+      "dtype": "<f8",
+      "file_sha256": "1347c6886c512714418d6caadce48b531572e84dc4f036391d74d07a6efbc987",
+      "raw_sha256": "b0067b6cb722b76a316f320d3bd92e0a9360cd336e769ba70a665457f95a35f9",
+      "shape": [
+        2950,
+        3
+      ]
+    },
+    "normal": {
+      "bytes": 68672,
+      "dtype": "<f4",
+      "file_sha256": "5041b11666e1be2138d37358f1f14c6af32addd022693d814e4dec523707370f",
+      "raw_sha256": "bb19be680315c737a0fb36a7ab042b71dad92151cf5674f09408fed874917c66",
+      "shape": [
+        5712,
+        3
+      ]
+    },
+    "owners_normal": {
+      "bytes": 79738400,
+      "dtype": "<f4",
+      "file_sha256": "e50f5554fbc109adea8e96aec7f15b34fe269cc70b2d84953b6617d7a68b156c",
+      "raw_sha256": "8fd31169361a03cd26d9d6919095bfcef59c6e4aa170df76bcb52553d8d73900",
+      "shape": [
+        6644856,
+        3
+      ]
+    },
+    "owners_point": {
+      "bytes": 79738400,
+      "dtype": "<f4",
+      "file_sha256": "12479f2c7130e343b26d19f434a27eff68bc9d10aba8c8923da130f9d5d3241c",
+      "raw_sha256": "bae69ba5f22c78cf855e98cd954aefc9134b4948604abd97c023bc9a07af04a5",
+      "shape": [
+        6644856,
+        3
+      ]
+    },
+    "table_blocks": {
+      "bytes": 203403392,
+      "dtype": "<i4",
+      "file_sha256": "0711e2b23a7af2b01d272d7b6078d351816b01412a5df11194d7b7fe27961922",
+      "raw_sha256": "06df12474aee1366c02c5b534eec320050b053192ce3944392c86ff9f89d145b",
+      "shape": [
+        99318,
+        512
+      ]
+    },
+    "table_directory": {
+      "bytes": 8388736,
+      "dtype": "<i4",
+      "file_sha256": "08be23755e6d2fe85ee90955a3c92050a9e80a7dd84f257a1f28530125fb48ed",
+      "raw_sha256": "682b6c2feeb0a9c98d82c851d1ea25021dfe97bc41c9333269aad1885fa740be",
+      "shape": [
+        2097152
+      ]
+    },
+    "tri": {
+      "bytes": 205760,
+      "dtype": "<f4",
+      "file_sha256": "115c63ef8fc7fff774f7cb40c5a73213f48dc3d9beafd4c99b05e0ae1ddcfc3a",
+      "raw_sha256": "4c024a2e0daabb8f7cfe0607af289dcdb7378e8faabab25f86c6e316e6822652",
+      "shape": [
+        5712,
+        3,
+        3
+      ]
+    },
+    "xyz": {
+      "bytes": 35528,
+      "dtype": "<f4",
+      "file_sha256": "c5c977f3fe253e4b8eaf7d4018ede7d3488f169ca272064513a7137558ca2559",
+      "raw_sha256": "e84166e14706be4f4b3f109ce059295e4dc06587ac23735c3c8a5ee602c78795",
+      "shape": [
+        2950,
+        3
+      ]
+    }
+  },
+  "format": "direct3d_exact_normalized_colors_and_surface_v1",
+  "metadata": {
+    "backend": "experimental_t4_fp16_sdpa_dual_layer_split",
+    "camera": {
+      "orthographic_scale": 2.2140002250671387,
+      "position_y_up": [
+        5.085007667541504,
+        4.9800004959106445,
+        7.54561710357666
+      ],
+      "target_y_up": [
+        0.0010073184967041016,
+        0.8799999952316284,
+        0.0016169548034667969
+      ]
+    },
+    "dino_sha256": "3e1d4d18b9bfa9f28fad8e9de6a783f1313532d3460efa4cd0b12521d81d1a4d",
+    "dual_telemetry": {
+      "cuda0_stage_ms": 32868.0625,
+      "cuda1_stage_ms": 40284.7265625,
+      "current_allocated_bytes": [
+        3637558784,
+        2637619200
+      ],
+      "first_forward_complete": true,
+      "peak_allocated_bytes": [
+        11268977152,
+        7673510400
+      ],
+      "peak_reserved_bytes": [
+        14967373824,
+        13918797824
+      ]
+    },
+    "id": "A04",
+    "mesh_sha256": "8d0f54b0ad208bf02346772887b881e19c2359c1ead3ece3b8bf217b775d9abc",
+    "model_revision": "f0054d67677fdc33b627d7420092ea44764421fa",
+    "model_sha256": "eda525e125fe5af79297b2767462d0e17fc9af3489f24558ea490741614e5493",
+    "reference_sha256": "743eb1cfc39e79879bb733e2d7293c27f3c16a31dcefed40d3707c5a13ca0e72",
+    "resolution": 1024,
+    "settings": {
+      "cfg": 2.0,
+      "seed": 42,
+      "steps": 15,
+      "texture_size": 2048,
+      "time_shift": 2.0,
+      "voxel_grid": 1024
+    },
+    "source_pins": {
+      "pipeline.py": "897f21367d0993a75da3779282ccf56806262d53066a9a4ad043cdf1284ce037",
+      "schedulers/x0_prediction_sampler.py": "2809e41970ed449d137b30da6eb46abe058efd47d25783bf5b4c5e9bfe9eeddc",
+      "texture/bake.py": "9c16080f76b2e1f8426bb49a8aa6cdb6df863d006340706be2290e95d7f870d0",
+      "texture/surface.py": "4867db2a2e0e66635962814e46b5185ec963321a97af0c2aa70a2834f3d7fac1"
+    },
+    "source_revision": "9e5dbb7604f8e641735939c6b53a68f8d451c610",
+    "table_resolution": 1024,
+    "table_width": 128,
+    "task": "texture_only"
+  }
+}

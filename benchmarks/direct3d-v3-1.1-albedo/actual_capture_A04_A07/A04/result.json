@@ -1,0 +1,65 @@
+{
+  "id": "A04",
+  "category": "potted plant",
+  "description": "terracotta pot green leaves",
+  "task": "albedo_texture_only",
+  "mesh_file": "A04/mesh.obj",
+  "mesh_sha256": "8d0f54b0ad208bf02346772887b881e19c2359c1ead3ece3b8bf217b775d9abc",
+  "reference_file": "A04/reference.png",
+  "reference_sha256": "743eb1cfc39e79879bb733e2d7293c27f3c16a31dcefed40d3707c5a13ca0e72",
+  "vertices": 2950,
+  "triangles": 5712,
+  "camera": {
+    "position_y_up": [
+      5.085007667541504,
+      4.9800004959106445,
+      7.54561710357666
+    ],
+    "target_y_up": [
+      0.0010073184967041016,
+      0.8799999952316284,
+      0.0016169548034667969
+    ],
+    "orthographic_scale": 2.2140002250671387
+  },
+  "seed": 42,
+  "texture_size": 2048,
+  "texture_grid": 1024,
+  "steps": 15,
+  "cfg": 2.0,
+  "time_shift": 2.0,
+  "provenance": "Synthetic Blender source geometry and matching colored render. Not model-generated; no person/trademark.",
+  "backend": "experimental_t4_fp16_sdpa_dual_layer_split_exact_capture_only",
+  "model_revision": "f0054d67677fdc33b627d7420092ea44764421fa",
+  "pipeline_task": "texture_only; source geometry supplied; no baked output in this notebook",
+  "status": "actual_post_denoise_captured_no_bake",
+  "capture_seconds": 1970.1491477079999,
+  "manifest_sha256": "cf67febba600960b06ec1c043e762b0a28c7ee987949d1960fbd7f1db238dc2d",
+  "actual_color_sha256": "60f571f3daa46b5659e0548984dbde0a1496f7aaa9488f8e365c936677ebac11",
+  "original_bake_not_called": true,
+  "dual_gpu_telemetry": {
+    "first_forward_complete": true,
+    "cuda0_stage_ms": 32868.0625,
+    "cuda1_stage_ms": 40284.7265625,
+    "current_allocated_bytes": [
+      3637558784,
+      2637619200
+    ],
+    "peak_allocated_bytes": [
+      11268977152,
+      7673510400
+    ],
+    "peak_reserved_bytes": [
+      14967373824,
+      13918797824
+    ]
+  },
+  "per_gpu_peak_allocated_bytes": [
+    13099723264,
+    7673510400
+  ],
+  "per_gpu_peak_reserved_bytes": [
+    15435038720,
+    13918797824
+  ]
+}

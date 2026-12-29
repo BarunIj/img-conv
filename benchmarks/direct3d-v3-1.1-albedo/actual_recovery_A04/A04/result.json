@@ -1,0 +1,55 @@
+{
+  "id": "A04",
+  "category": "potted plant",
+  "description": "terracotta pot green leaves",
+  "task": "albedo_texture_only",
+  "mesh_file": "A04/mesh.obj",
+  "mesh_sha256": "8d0f54b0ad208bf02346772887b881e19c2359c1ead3ece3b8bf217b775d9abc",
+  "reference_file": "A04/reference.png",
+  "reference_sha256": "743eb1cfc39e79879bb733e2d7293c27f3c16a31dcefed40d3707c5a13ca0e72",
+  "vertices": 2950,
+  "triangles": 5712,
+  "camera": {
+    "position_y_up": [
+      5.085007667541504,
+      4.9800004959106445,
+      7.54561710357666
+    ],
+    "target_y_up": [
+      0.0010073184967041016,
+      0.8799999952316284,
+      0.0016169548034667969
+    ],
+    "orthographic_scale": 2.2140002250671387
+  },
+  "seed": 42,
+  "texture_size": 2048,
+  "texture_grid": 1024,
+  "steps": 15,
+  "cfg": 2.0,
+  "time_shift": 2.0,
+  "provenance": "Synthetic Blender source geometry and matching colored render. Not model-generated; no person/trademark.",
+  "backend": "exact_saved_dual_albedo_colors_original_native_bake_only",
+  "model_revision": "f0054d67677fdc33b627d7420092ea44764421fa",
+  "source_denoise_manifest_sha256": "cf67febba600960b06ec1c043e762b0a28c7ee987949d1960fbd7f1db238dc2d",
+  "restore_seconds": 3.980175125999949,
+  "status": "generated",
+  "native_bake_seconds": 2.7649155990000054,
+  "faces": 5712,
+  "geometry_preserved": true,
+  "output_texture_size": [
+    2048,
+    2048
+  ],
+  "output_texture_rgb_std": 44.82807819237148,
+  "peak_cuda_allocated_bytes": 812333056,
+  "peak_cuda_reserved_bytes": 849346560,
+  "outputs": {
+    "model_albedo.png": "a7dae2261de49e516ace7f01af60f42b420d97d86d64797c8729c435c45709f7",
+    "model_textured.glb": "75a3349ddae6c8b167cb7cc4a130f4dfe7049aaa34f4e1cc2625b7165816fbde",
+    "model_front_albedo.png": "79db1c87f86122b36627f660ba1c3071ea12541077c192772110a4adabfd574c",
+    "model_back_albedo.png": "de0e0d63c07e5302eaee27e494f6999c6cdb5ffa28db920b88cd205bea28b9e8"
+  },
+  "original_denoise_reused": true,
+  "no_denoise_rerun": true
+}
