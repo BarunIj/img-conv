@@ -1,6 +1,6 @@
-# Direct3D-V3 1.1 albedo benchmark — actual checkpoint (2/10)
+# Direct3D-V3 1.1 albedo benchmark — actual checkpoint (4/10)
 
-**Status:** 2 genuine model outputs (A02, A03), 2 actual inference failures (A01, A04), 6 independent cases still pending/in progress at this checkpoint. This is not a 10/10 completion report. No generated geometry is claimed: each texture-only test receives the exact original untextured source mesh and matching color reference. [Prior preflight and first HTTP403 history](PREFLIGHT_GATE_HISTORY.md) are preserved.
+**Status:** 4 genuine model outputs (A02, A03, A05, A06), 2 actual inference failures (A01, A04), 4 independent cases still pending/in progress at this checkpoint. This is not a 10/10 completion report. No generated geometry is claimed: each texture-only test receives the exact original untextured source mesh and matching color reference. [Prior preflight and first HTTP403 history](PREFLIGHT_GATE_HISTORY.md) are preserved.
 
 ## Verified original release and runtime
 
@@ -54,6 +54,28 @@ Exact simple synthetic blue toe, red heel, white sole reference and matching sup
 
 [Original supplied OBJ](actual_checkpoint_A02_A04/A04/input_mesh.obj) · [Exact sanitized failure and source hashes](actual_checkpoint_A02_A04/A04/result.json). No replacement, resolution reduction, or generation claim.
 
+## Actual case A05 — toy robot
+
+| Exact color-reference input | Actual model-textured front | Actual model-textured back |
+|---|---|---|
+| ![Original robot reference](actual_checkpoint_A05_A06/A05/input_reference.png) | ![Actual robot front](actual_checkpoint_A05_A06/A05/model_front_albedo.png) | ![Actual robot back](actual_checkpoint_A05_A06/A05/model_back_albedo.png) |
+
+![Original model UV texture](actual_checkpoint_A05_A06/A05/model_albedo.png)
+
+- Genuine **811.711s**, full15/15 steps, native2048² UV and baked GLB, exact geometry passed on 3,740 faces. Peak allocated8.416GiB/reserved12.052GiB; RGB std57.9957. Visually coherent yellow head, blue torso, red arms, gray hands and legs, dark shoes, white chest and black eyes; same color regions continue across unseen back.
+- [Original source OBJ](actual_checkpoint_A05_A06/A05/input_mesh.obj) · [Actual original baked GLB](actual_checkpoint_A05_A06/A05/model_textured.glb) · [Exact result and input/output hashes](actual_checkpoint_A05_A06/A05/result.json).
+
+## Actual case A06 — toy vehicle
+
+| Exact color-reference input | Actual model-textured front | Actual model-textured back |
+|---|---|---|
+| ![Original vehicle reference](actual_checkpoint_A05_A06/A06/input_reference.png) | ![Actual vehicle front](actual_checkpoint_A05_A06/A06/model_front_albedo.png) | ![Actual vehicle back](actual_checkpoint_A05_A06/A06/model_back_albedo.png) |
+
+![Original model UV texture](actual_checkpoint_A05_A06/A06/model_albedo.png)
+
+- Genuine **1143.878s**, full15/15 steps, native2048² UV and baked GLB, exact geometry passed on 2,868 faces. Peak allocated10.241GiB/reserved14.344GiB; RGB std59.2437. Correct red chassis, blue cabin, dark wheels with light hubs and two light front-headlights; coherent unseen rear color placement. Diagnostic renders are unlit; original color reference is shaded.
+- [Original source OBJ](actual_checkpoint_A05_A06/A06/input_mesh.obj) · [Actual original baked GLB](actual_checkpoint_A05_A06/A06/model_textured.glb) · [Exact result and input/output hashes](actual_checkpoint_A05_A06/A06/result.json).
+
 ## Ten category status (incremental checkpoint)
 
 | ID | Category | Outcome |
@@ -62,9 +84,9 @@ Exact simple synthetic blue toe, red heel, white sole reference and matching sup
 | A02 | Sneaker | Actual PNG/GLB/both renders, geometry preserved |
 | A03 | Wooden chair | Actual PNG/GLB/both renders, geometry preserved |
 | A04 | Potted plant | Actual inference OOM; no generated asset |
-| A05 | Toy robot | In progress; not yet counted |
-| A06 | Toy vehicle | Pending |
-| A07 | Fruit | Pending |
+| A05 | Toy robot | Actual PNG/GLB/both renders, geometry preserved |
+| A06 | Toy vehicle | Actual PNG/GLB/both renders, geometry preserved |
+| A07 | Fruit | In progress; not yet counted |
 | A08 | Animal figurine | Pending |
 | A09 | Travel bag | Pending |
 | A10 | Stone sculpture | Pending |
@@ -80,3 +102,5 @@ Exact simple synthetic blue toe, red heel, white sole reference and matching sup
 - [Original archive status](actual_checkpoint_A03_A01/status.json). Durable actual A03+A01 archive SHA256 `12ef1e3faf7a6417519b011ef3c0d4a7eb868ab76298375918c4c406cca31ff4`; each original asset stored separately in this repository and verified Git blob identity against exact archive bytes. Prior [gate failure archive](Direct3D_Albedo_T4_Gate403_Actual_Evidence.zip) remains a historical reproduction record. 
 
 **Second checkpoint:** all exact A01–A04 original input/output hashes verified; cumulative evidence ZIP SHA256 `7771c7b2f8802d225a2f8e4ea50cee7d65d49ec298bcbcca5f5deca0d6f2de41`. A05 onward continue independently on same original runtime.
+
+**Third checkpoint:** all A01–A06 exact input/output hashes verified. Six outcomes (four genuine originals and two actual OOMs). Cumulative archive SHA256 `06f3fac9e5428d067265f2578c663b0026bb39382cd0daa428e978bef7081fca`. A07 onward continue independently.

@@ -1,0 +1,54 @@
+{
+  "id": "A05",
+  "category": "toy robot",
+  "description": "blue body yellow head red arms",
+  "task": "albedo_texture_only",
+  "mesh_file": "A05/mesh.obj",
+  "mesh_sha256": "c0661e322970fd4b0b7db5df44c92128de4ab4de9edb9ace938953bd99003268",
+  "reference_file": "A05/reference.png",
+  "reference_sha256": "44f6df6820b839a3c88c1c67805ef173a3053df48c0a6ca2506fea89ad47ffd2",
+  "vertices": 2624,
+  "triangles": 3740,
+  "camera": {
+    "position_y_up": [
+      5.765999794006348,
+      5.630000114440918,
+      8.576000213623047
+    ],
+    "target_y_up": [
+      0.0,
+      0.9799999594688416,
+      0.019999995827674866
+    ],
+    "orthographic_scale": 2.510999917984009
+  },
+  "seed": 42,
+  "texture_size": 2048,
+  "texture_grid": 1024,
+  "steps": 15,
+  "cfg": 2.0,
+  "time_shift": 2.0,
+  "provenance": "Synthetic Blender source geometry and matching colored render. Not model-generated; no person/trademark.",
+  "backend": "experimental_t4_fp16_sdpa",
+  "model_revision": "f0054d67677fdc33b627d7420092ea44764421fa",
+  "pipeline_task": "texture_only; mesh geometry supplied by fixture",
+  "status": "generated",
+  "seconds": 811.7111833210001,
+  "faces": 3740,
+  "geometry_preserved": true,
+  "output_texture_size": [
+    2048,
+    2048
+  ],
+  "output_texture_rgb_std": 57.99572949211158,
+  "near_constant": false,
+  "peak_cuda_allocated_bytes": 9037107200,
+  "peak_cuda_reserved_bytes": 12939427840,
+  "outputs": {
+    "model_albedo.png": "ec7dd506d6134ddae668007a65811793bc75bedabead2a26a70bfe3286d30223",
+    "model_textured.glb": "562179a86664ccd234449cee9c84bb5b0bf120c9757dad83b20e5919b0a694a7",
+    "model_front_albedo.png": "e1d108fcc41aa37ef58b9c4fd2cb7c5a8e70ee0d51060ad07c31e6936c60523b",
+    "model_back_albedo.png": "acd48e517801e9efb35743b8ca7c8c964d355bf6da8f2aff35eb4e507e7ef9b5"
+  },
+  "render_note": "CPU orthographic unlit diagnostic previews of actual generated UV texture. Input reference has PBR shading; visual comparison only."
+}

@@ -1,0 +1,54 @@
+{
+  "id": "A06",
+  "category": "toy vehicle",
+  "description": "red car blue cabin black tires",
+  "task": "albedo_texture_only",
+  "mesh_file": "A06/mesh.obj",
+  "mesh_sha256": "fc5571faf924dd4dfb8a3f3937c6f478990a25ed90154cf0c878ae582572678c",
+  "reference_file": "A06/reference.png",
+  "reference_sha256": "54944ace781f60f9a14fc85426c9aecca22f428974540921ae43e8d3bb1b74da",
+  "vertices": 2511,
+  "triangles": 2868,
+  "camera": {
+    "position_y_up": [
+      6.8354997634887695,
+      6.057499885559082,
+      10.145499229431152
+    ],
+    "target_y_up": [
+      0.0,
+      0.5449999570846558,
+      0.0024999380111694336
+    ],
+    "orthographic_scale": 2.976749897003174
+  },
+  "seed": 42,
+  "texture_size": 2048,
+  "texture_grid": 1024,
+  "steps": 15,
+  "cfg": 2.0,
+  "time_shift": 2.0,
+  "provenance": "Synthetic Blender source geometry and matching colored render. Not model-generated; no person/trademark.",
+  "backend": "experimental_t4_fp16_sdpa",
+  "model_revision": "f0054d67677fdc33b627d7420092ea44764421fa",
+  "pipeline_task": "texture_only; mesh geometry supplied by fixture",
+  "status": "generated",
+  "seconds": 1143.8775728809997,
+  "faces": 2868,
+  "geometry_preserved": true,
+  "output_texture_size": [
+    2048,
+    2048
+  ],
+  "output_texture_rgb_std": 59.24368485833815,
+  "near_constant": false,
+  "peak_cuda_allocated_bytes": 10995864576,
+  "peak_cuda_reserved_bytes": 15401484288,
+  "outputs": {
+    "model_albedo.png": "4dceffcc0b70dbd98a03d166418c0fb1261a522f0bdb859af0e443e81463982e",
+    "model_textured.glb": "f98f52a871cf633a7e700782be259dc61ff7cabb915c74bcde43929ba4e02068",
+    "model_front_albedo.png": "40af957b3fb34d91e7a0558a6a3f72cb979e7f74788d89aa4e430b705f56052d",
+    "model_back_albedo.png": "2be48352416fe9146a671c99e850a7b7afefeb9d66f10eeef49b4f99db7f4fce"
+  },
+  "render_note": "CPU orthographic unlit diagnostic previews of actual generated UV texture. Input reference has PBR shading; visual comparison only."
+}
