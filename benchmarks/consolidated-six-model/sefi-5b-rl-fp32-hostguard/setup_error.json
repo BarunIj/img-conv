@@ -1,0 +1,6 @@
+{
+  "status": "blocked",
+  "stage": "fp32_staged_weight_or_model_load",
+  "type": "AssertionError",
+  "error": "Host RAM guard failed before exact FP32 text tower."
+}

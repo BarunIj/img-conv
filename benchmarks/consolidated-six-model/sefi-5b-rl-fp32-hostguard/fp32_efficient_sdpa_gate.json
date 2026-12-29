@@ -1,0 +1,30 @@
+[
+  {
+    "gpu": 0,
+    "seconds": 0.9370137240000247,
+    "peak_allocated_bytes": 397148160,
+    "peak_reserved_bytes": 404750336,
+    "backend": "EFFICIENT_ATTENTION only",
+    "shape": [
+      1,
+      26,
+      5120,
+      128
+    ],
+    "reference_max_abs": 1.825392246246338e-07
+  },
+  {
+    "gpu": 1,
+    "seconds": 0.19310955299999932,
+    "peak_allocated_bytes": 397148160,
+    "peak_reserved_bytes": 404750336,
+    "backend": "EFFICIENT_ATTENTION only",
+    "shape": [
+      1,
+      26,
+      5120,
+      128
+    ],
+    "reference_max_abs": 1.825392246246338e-07
+  }
+]

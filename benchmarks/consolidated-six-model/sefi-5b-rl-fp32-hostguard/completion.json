@@ -1,0 +1,7 @@
+{
+  "expected_cases": 50,
+  "verified_outputs": 0,
+  "all_complete": false,
+  "stage": "post_download_host_guard",
+  "no_model_inference": true
+}

@@ -1,0 +1,130 @@
+diff --git a/sefi/modeling/flux2_sefi_transformer.py b/sefi/modeling/flux2_sefi_transformer.py
+index 4ea52e3..26efa63 100644
+--- a/sefi/modeling/flux2_sefi_transformer.py
++++ b/sefi/modeling/flux2_sefi_transformer.py
+@@ -144,6 +144,11 @@ class Flux2SEFITransformer2DModel(nn.Module):
+         joint_attention_kwargs: dict[str, Any] | None = None,
+     ) -> Tensor:
+         model_device = hidden_states.device
++        assert model_device==torch.device("cuda:0") and self._split_cut>0
++        assert hidden_states.dtype==torch.float32
++        import time
++        torch.cuda.synchronize(model_device)
++        phase_start = time.perf_counter()
+         model_dtype = next(self.backbone.parameters()).dtype
+ 
+         hidden_states = hidden_states.to(device=model_device, dtype=model_dtype)
+@@ -217,7 +222,29 @@ class Flux2SEFITransformer2DModel(nn.Module):
+         hidden_states = torch.cat([encoder_hidden_states, hidden_states], dim=1)
+ 
+         # 4) Single-stream transformer blocks.
+-        for block in self.backbone.single_transformer_blocks:
++        for block_idx, block in enumerate(self.backbone.single_transformer_blocks):
++            if block_idx==self._split_cut:
++                assert hidden_states.device==torch.device("cuda:0") and bool(hidden_states.isfinite().all())
++                torch.cuda.synchronize("cuda:0")
++                self._split_trace["cuda:0"]["seconds"]+=time.perf_counter()-phase_start
++                self._split_trace["cuda:0"]["calls"]+=1
++                def move(v):
++                    if isinstance(v,torch.Tensor):return v.to("cuda:1")
++                    if isinstance(v,tuple):return tuple(move(x) for x in v)
++                    if isinstance(v,list):return [move(x) for x in v]
++                    if isinstance(v,dict):return {k:move(x) for k,x in v.items()}
++                    return v
++                transfer_start=time.perf_counter()
++                hidden_states=move(hidden_states)
++                single_stream_block_mod=move(single_stream_block_mod)
++                concat_rotary_emb=move(concat_rotary_emb)
++                temb=move(temb)
++                joint_attention_kwargs=move(joint_attention_kwargs)
++                torch.cuda.synchronize("cuda:1")
++                self._split_trace["transfer_seconds"]+=time.perf_counter()-transfer_start
++                phase_start=time.perf_counter()
++                assert hidden_states.device==torch.device("cuda:1")
++            assert hidden_states.device==next(block.parameters()).device
+             if torch.is_grad_enabled() and self.backbone.gradient_checkpointing:
+                 hidden_states = self.backbone._gradient_checkpointing_func(
+                     block,
+@@ -244,4 +271,12 @@ class Flux2SEFITransformer2DModel(nn.Module):
+         if USE_PEFT_BACKEND:
+             unscale_lora_layers(self.backbone, lora_scale)
+ 
++        assert model_pred.device==torch.device("cuda:1") and model_pred.dtype==torch.float32 and bool(model_pred.isfinite().all()), "Nonfinite FP32 DiT output"
++        torch.cuda.synchronize("cuda:1")
++        self._split_trace["cuda:1"]["seconds"]+=time.perf_counter()-phase_start
++        self._split_trace["cuda:1"]["calls"]+=1
++        transfer_start=time.perf_counter()
++        model_pred=model_pred.to(model_device)
++        torch.cuda.synchronize(model_device)
++        self._split_trace["transfer_seconds"]+=time.perf_counter()-transfer_start
+         return model_pred
+diff --git a/sefi/modeling/qwen3vl_text_encoder.py b/sefi/modeling/qwen3vl_text_encoder.py
+index 6ca9ffe..b1fb4cc 100644
+--- a/sefi/modeling/qwen3vl_text_encoder.py
++++ b/sefi/modeling/qwen3vl_text_encoder.py
+@@ -61,6 +61,8 @@ class Qwen3VLTextEncoder(nn.Module):
+             torch_dtype=torch_dtype,
+             local_files_only=True,
+             device_map="cpu",
++            low_cpu_mem_usage=True,
++            attn_implementation="sdpa",
+         )
+ 
+         # Keep only text tower to save memory.
+diff --git a/sefi/runner.py b/sefi/runner.py
+index a0ec132..371644e 100644
+--- a/sefi/runner.py
++++ b/sefi/runner.py
+@@ -294,7 +294,7 @@ class SEFIInferenceRunner:
+ 
+         self.config = config
+         self.device = torch.device(device)
+-        self.component_dtype = _resolve_weight_dtype(config)
++        self.component_dtype = _resolve_weight_dtype(config, override=inference_dtype)
+         self.weight_dtype = _resolve_weight_dtype(config, override=inference_dtype)
+         self.transformer_checkpoint_path = ""
+         self.adapter_path = ""
+@@ -320,18 +320,12 @@ class SEFIInferenceRunner:
+         self.guidance_interval_enabled = self.guidance_interval_sigma_lo is not None
+ 
+         components = build_components(config, component_dtype=self.component_dtype)
+-        self.transformer = components.transformer.to(
+-            device=self.device,
+-            dtype=self.weight_dtype,
+-        ).eval()
++        self.transformer = components.transformer.eval()  # explicit immutable FP32 block placement already completed
+         self.text_encoder = components.text_encoder.to(
+             device=self.device,
+             dtype=self.component_dtype,
+         ).eval()
+-        self.texture_codec = components.texture_codec.to(
+-            device=self.device,
+-            dtype=self.component_dtype,
+-        ).eval()
++        self.texture_codec = components.texture_codec.to(device="cpu", dtype=torch.float32).eval()
+         self.noise_scheduler = components.noise_scheduler
+         self.pipeline_cls = components.pipeline_cls
+         self.semantic_channels = int(components.semantic_channels)
+@@ -370,7 +364,7 @@ class SEFIInferenceRunner:
+                 param.requires_grad = False
+ 
+         if checkpoint_path:
+-            self.load_checkpoint(checkpoint_path)
++            assert str(checkpoint_path)==STAGED_CHECKPOINT  # strict exact checkpoint already assigned per tensor
+ 
+         if transformer_checkpoint_path:
+             self.load_checkpoint(
+@@ -872,10 +866,12 @@ class SEFIInferenceRunner:
+             lat_sem = lat_sem + dt_sem * vel_sem
+             lat_tex = lat_tex + dt_tex * vel_tex
+             latents = torch.cat([lat_sem, lat_tex], dim=1)
++            assert latents.dtype==torch.float32 and bool(latents.isfinite().all()), f"Nonfinite FP32 solver latent, step {step+1}"
+ 
+         texture_latents = latents[:, self.semantic_channels :]
+         decoded = self.texture_codec.decode_texture(
+-            texture_latents.to(dtype=self.component_dtype),
++            texture_latents.to(device="cpu",dtype=torch.float32),
+             pipeline_cls=self.pipeline_cls,
+         )
++        assert decoded.dtype==torch.float32 and bool(decoded.isfinite().all()), "Nonfinite FP32 VAE decode"
+         return self.image_processor.postprocess(decoded, output_type="pil")
