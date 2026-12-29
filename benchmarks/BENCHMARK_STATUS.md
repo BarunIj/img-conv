@@ -1,4 +1,4 @@
-# Benchmark status — 29 December 2026 (IST; updated 00:56)
+# Benchmark status — 29 December 2026 (IST; updated 01:37)
 
 This index records **actual generated outputs** separately from fixture preparation, smoke failures, and hardware/access gates. Original output images, matched input fixtures, prompts, timings, model revisions, and notebooks are stored in the linked reports. No generated frames from conditioning are counted as new results.
 
@@ -25,6 +25,8 @@ This index records **actual generated outputs** separately from fixture preparat
 | FASHN VTON 1.5 | 20/20 | 7 CPU + 13 T4; 0/20 strict combined visual pass, tops better than bottoms/full body | [Report](fashn-vton-20/README.md) |
 
 ## Image generation and editing
+
+- **MOSS Color / Depth controls:** [20/20 actual paired map and output report](moss-image/kaggle-actual-control20/README.md), ten per community adapter; original INT8 weights and native FP32 compute staged on T4×2. Color mean39.254s; Depth37.851s; paired qualitative preferences 3 Color/3 Depth/4 ties. Color maps are synthetic region IDs, not requested literal pigment. GE-Sim G02 experimental dual-T4 smoke in progress; no actual G02 output yet.
 
 - **Qwen Image 2.1 Turbo:** [10 actual matched original T2I images and six-model inline comparison](qwen21-turbo-dual-t4-10/README.md), experimental FP16 TE/DiT and FP32 VAE on two T4s, official original BF16 storage, 1024² eight steps CFG1 seed42. 6/10 strict full prompt matches, one partial, three fails; mean core 42.848s and isolated process wall 166.778s. Remaining40 not run; no editing claims.
 
