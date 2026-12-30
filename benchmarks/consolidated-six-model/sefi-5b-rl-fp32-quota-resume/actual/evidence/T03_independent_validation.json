@@ -1,0 +1,126 @@
+{
+  "case": "T03",
+  "archive": {
+    "cumulative_sha256": "b9f7b2f6fe19212310702c59c3ed68b4595eb7acf27f60186e39e1c2e5ac26b0",
+    "bytes": 474994435,
+    "members": 52,
+    "crc_verified": true,
+    "prior_cumulative_sha256": "4429851fa1ce85acc6b97f10e623fe1cb625fdff0237cb0d724af5ed48193da6",
+    "prior_T01_T02_png_result_byte_identical": true,
+    "original_pair_sha256": "9968cd8e246ce983af8c8f00a9e9fd8b1204b040b45507f055d67012c00d70d3",
+    "private_full_archive": true
+  },
+  "actual_generated": 3,
+  "expected": 50,
+  "new_generated": 2,
+  "failed": 0,
+  "new_mean_seconds": 1541.0777585785002,
+  "prompt_encoding": {
+    "records_checked": 16,
+    "all_finite_fp32": true,
+    "shape": [
+      1,
+      1024,
+      7680
+    ],
+    "text_gpu_layer_calls": [
+      17,
+      19
+    ],
+    "t03_prompt_encode_seconds": 2.2274656150000283,
+    "blank_encode_seconds": 2.340170545000035
+  },
+  "efficient_only_sdpa": {
+    "phase1_and_phase2_both_T4": true,
+    "shape": [
+      1,
+      26,
+      5120,
+      128
+    ],
+    "reference_max_abs": 1.825392246246338e-7
+  },
+  "stored_weight_manifest_equal_original": true,
+  "source_patch_hashes_equal_original": true,
+  "latent_finite_guards_present": true,
+  "latent_tensors_persisted": false,
+  "final_archive_source_scripts_present": false,
+  "output": {
+    "sha256": "eb2a7b4bd9fefc060809364309139b30055990eaeb197a406dbabf2e2f1d6816",
+    "bytes": 2030020,
+    "git_blob": "1e980dd5fabab1d50a8fc9a59ff918ae44620c86",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "rgb_std": 51.55245956645887
+  },
+  "visual_review": {
+    "sefi_prompt_fidelity": "full",
+    "preference": "tie (SeFi, FLUX.2 Klein 4B, Pruna DWD)",
+    "observation": "Two clear distinct animals: maned lion left and striped tiger right; detailed portraits and natural-looking faces. Qwen only tiger; 9B lion face has tiger-like stripes; DreamLite both recognizable but stylized/texture artifacts. FLUX2 4B and DWD equally convincing full-bodied pairs."
+  },
+  "comparator_originals_verified": [
+    {
+      "path": "benchmarks/qwen21-turbo-dual-t4-10/outputs/T03.png",
+      "git_blob": "6071d2ba3063f54757a47f82331ea6ca64b14239",
+      "sha256": "ebd72f8e5482949db1baf19422ee51fe2e762eee807a6f47cacaeaeea2b11c28",
+      "bytes": 2325979,
+      "prompt": "lion and tiger",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T03.png",
+      "git_blob": "b30fb28241bf5c13162aac0a1b1885448298029f",
+      "sha256": "5b308f23cb14cff65bb856da533f2c02d6c95e00d5dea2cdc553ce3a4fa48d16",
+      "bytes": 2102282,
+      "prompt": "lion and tiger",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/flux2-klein-9b/outputs/T03.png",
+      "git_blob": "1853bfc8968b6e6424883131be2c6ef615dad879",
+      "sha256": "06a941437f98ccb76dae73f68b26e4ff5a3207fc5bb0ba87757a4c30f7697eba",
+      "bytes": 2153041,
+      "prompt": "lion and tiger",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/dreamlite-mobile/outputs/T03.png",
+      "git_blob": "c315b401099e5ad62cc11939bc67b12987881734",
+      "sha256": "1c040e70b4119b6ec24bdfb9aed81b6ee6109e5969c618195c550eb91cd34165",
+      "bytes": 1700001,
+      "prompt": "lion and tiger",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/dreamlite-base/outputs/T03.png",
+      "git_blob": "38ab52bb91e7e726b0c6996c1c25f41a0752b395",
+      "sha256": "1b5ee44b854d0dad91289110cbfab57a3329802920949f14ade65161e655a34e",
+      "bytes": 1616517,
+      "prompt": "lion and tiger",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/pruna-dwd-klein-4b-comfy/outputs/T03.png",
+      "git_blob": "7c1361edfe3f0ca48952cf2004ad2d896337be4f",
+      "sha256": "474a5da7fc83e29370ad73fa03252fc8ac602dd7bf3a75f024eb3b918b3ca1ef",
+      "bytes": 2080215,
+      "prompt": "lion and tiger",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "notes": "Scope is two new images; embeddings and opaque tensors not redistributed. Human visual comparison is subjective and not a blind test."
+}
