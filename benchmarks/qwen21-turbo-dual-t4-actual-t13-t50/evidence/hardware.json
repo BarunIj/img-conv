@@ -1,0 +1,7 @@
+{
+  "gpus": "0, Tesla T4, 15360, 14912, 0, 0, 7.5\n1, Tesla T4, 15360, 14912, 0, 0, 7.5",
+  "host_available_bytes": 32168677376,
+  "disk_free_bytes": 2683794194432,
+  "checkpoint_filesystem": "overlay",
+  "python": "3.13.16"
+}

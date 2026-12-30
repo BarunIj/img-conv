@@ -1,0 +1,4081 @@
+{
+  "actual_weight_checks": {
+    "dit": {
+      "actual_parameter_counts": {
+        "cuda:0/torch.float16": 3625459712,
+        "cuda:1/torch.float16": 3489665024
+      },
+      "gpu": {
+        "0": {
+          "allocated_bytes": 7259447808,
+          "capability": [
+            7,
+            5
+          ],
+          "free_bytes": 8213299200,
+          "name": "Tesla T4",
+          "peak_allocated_bytes": 7271899648,
+          "peak_reserved_bytes": 7283408896,
+          "reserved_bytes": 7283408896,
+          "total_bytes": 15636037632
+        },
+        "1": {
+          "allocated_bytes": 6979338240,
+          "capability": [
+            7,
+            5
+          ],
+          "free_bytes": 8502706176,
+          "name": "Tesla T4",
+          "peak_allocated_bytes": 7000309760,
+          "peak_reserved_bytes": 7006584832,
+          "reserved_bytes": 7006584832,
+          "total_bytes": 15636037632
+        }
+      },
+      "host": {
+        "RssAnon": "747588 kB",
+        "RssFile": "502528 kB",
+        "VmHWM": "10939068 kB",
+        "VmRSS": "1276740 kB"
+      },
+      "projection_reference": {
+        "actual_dtype": "FP16",
+        "exact_cast_match": true,
+        "key": "transformer_blocks.0.attn.to_q.weight",
+        "max_abs_error": 0.0002970695495605469,
+        "relative_rms_error": 0.0002625107008498162,
+        "shape": [
+          64,
+          4096
+        ],
+        "storage_dtype": "BF16"
+      }
+    },
+    "text_encoder": {
+      "actual_parameter_counts": {
+        "cuda:0/torch.float16": 4329355760,
+        "cuda:1/torch.float16": 4437767936
+      },
+      "gpu": {
+        "0": {
+          "allocated_bytes": 8667291648,
+          "capability": [
+            7,
+            5
+          ],
+          "free_bytes": 6810304512,
+          "name": "Tesla T4",
+          "peak_allocated_bytes": 8679743488,
+          "peak_reserved_bytes": 8686403584,
+          "reserved_bytes": 8686403584,
+          "total_bytes": 15636037632
+        },
+        "1": {
+          "allocated_bytes": 8875547648,
+          "capability": [
+            7,
+            5
+          ],
+          "free_bytes": 6594297856,
+          "name": "Tesla T4",
+          "peak_allocated_bytes": 8896519168,
+          "peak_reserved_bytes": 8914993152,
+          "reserved_bytes": 8914993152,
+          "total_bytes": 15636037632
+        }
+      },
+      "host": {
+        "RssAnon": "763612 kB",
+        "RssFile": "510728 kB",
+        "VmHWM": "12299156 kB",
+        "VmRSS": "1300968 kB"
+      },
+      "projection_reference": {
+        "actual_dtype": "FP16",
+        "exact_cast_match": true,
+        "key": "model.language_model.layers.0.self_attn.q_proj.weight",
+        "max_abs_error": 0.0001823902130126953,
+        "relative_rms_error": 0.0002957755350507796,
+        "shape": [
+          64,
+          4096
+        ],
+        "storage_dtype": "BF16"
+      }
+    }
+  },
+  "completion": {
+    "actual_outputs": 1,
+    "complete": true,
+    "output_sha256": "7f93fb1665d10aa067372e88673b8e846b759d2b1a9c1f7ef7b36f7aa4d7c5ec",
+    "phase1_original_embeddings": true,
+    "phase2_original_latents": true
+  },
+  "gqa_calls": [
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:0",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:0",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:0",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:0",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:0",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:0",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:0",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:0",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:0",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:0",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:0",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:0",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:0",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:1",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:1",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:1",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:1",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:1",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:1",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:1",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:1",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:1",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:1",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:1",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:1",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:1",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:1",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:1",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:1",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:1",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:1",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:1",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:1",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:1",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:1",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    },
+    {
+      "backend": "EFFICIENT_ATTENTION only",
+      "causal": true,
+      "device": "cuda:1",
+      "k": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ]
+    }
+  ],
+  "gqa_reference": [
+    {
+      "device": "cuda:0",
+      "max_abs_error": 0.0001105964183807373,
+      "pre_repeat_kv": [
+        1,
+        8,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "relative_rms_error": 0.00020643675816245377,
+      "repeated_kv": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "source_repeat_exact": true
+    },
+    {
+      "device": "cuda:1",
+      "max_abs_error": 0.0014653205871582031,
+      "pre_repeat_kv": [
+        1,
+        8,
+        40,
+        128
+      ],
+      "q": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "relative_rms_error": 0.00023329998657573014,
+      "repeated_kv": [
+        1,
+        32,
+        40,
+        128
+      ],
+      "source_repeat_exact": true
+    }
+  ],
+  "output": {
+    "actual_vae_attention": [
+      {
+        "actual_input_shape": [
+          1,
+          1152,
+          1,
+          64,
+          64
+        ],
+        "backend": "SDPBackend.EFFICIENT_ATTENTION",
+        "dtype": "torch.float32",
+        "score_bytes": 67108864
+      }
+    ],
+    "cfg": 1.0,
+    "decode_seconds": 12.769247621000432,
+    "diffusers_revision": "c15a6b0ebf732d8e2aa43784943769f1b8b14670",
+    "gpu": {
+      "0": {
+        "allocated_bytes": 1368808448,
+        "capability": [
+          7,
+          5
+        ],
+        "free_bytes": 139264000,
+        "name": "Tesla T4",
+        "peak_allocated_bytes": 14228814848,
+        "peak_reserved_bytes": 15365832704,
+        "reserved_bytes": 15365832704,
+        "total_bytes": 15636037632
+      },
+      "1": {
+        "allocated_bytes": 0,
+        "capability": [
+          7,
+          5
+        ],
+        "free_bytes": 15526068224,
+        "name": "Tesla T4",
+        "peak_allocated_bytes": 0,
+        "peak_reserved_bytes": 0,
+        "reserved_bytes": 0,
+        "total_bytes": 15636037632
+      }
+    },
+    "height": 1024,
+    "host": {
+      "RssAnon": "938108 kB",
+      "RssFile": "599588 kB",
+      "VmHWM": "1792856 kB",
+      "VmRSS": "1562272 kB"
+    },
+    "id": "T37",
+    "latent_sha256": "18519aee66689d64c788ee60db3b302928b466603fec19d2df26815e691cab73",
+    "model": "Qwen/Qwen-Image-2.1-Turbo",
+    "output_bytes": 1509605,
+    "output_mode": "RGBA",
+    "output_rgb_std": 80.58244715020929,
+    "output_sha256": "7f93fb1665d10aa067372e88673b8e846b759d2b1a9c1f7ef7b36f7aa4d7c5ec",
+    "phase_seconds": 16.500103275000583,
+    "precision": "experimental FP16 text/DiT, FP32 VAE, not native BF16",
+    "prompt": "A close-up product photograph of a mechanical wristwatch on dark leather, readable simple clock face",
+    "revision": "fc13ba1986fcb905854dc8de2f52eee395f49b5b",
+    "sample_sigmas": [
+      1.0,
+      0.978453,
+      0.95418,
+      0.926626,
+      0.89508,
+      0.845148,
+      0.704534,
+      0.414568
+    ],
+    "seed": 42,
+    "steps": 8,
+    "weight_manifest_sha256": "1966fe524f60f0039a32462e18951ffe9d4e3debf96b55644c9580426b21992c",
+    "width": 1024
+  },
+  "phase1": {
+    "all_image_pad_mask_false": true,
+    "attention_mask": null,
+    "bytes": 213186,
+    "embedding_dtype": "torch.float16",
+    "embedding_sha256": "c4e2cf1c327d4d79002c12c49eec3f96d2dbd030e7d389d7305e1709985a5d5a",
+    "embedding_shape": [
+      1,
+      26,
+      4096
+    ],
+    "encode_seconds": 1.9690537250007765,
+    "gpu": {
+      "0": {
+        "allocated_bytes": 8667505152,
+        "capability": [
+          7,
+          5
+        ],
+        "free_bytes": 6797721600,
+        "name": "Tesla T4",
+        "peak_allocated_bytes": 8694456832,
+        "peak_reserved_bytes": 8698986496,
+        "reserved_bytes": 8698986496,
+        "total_bytes": 15636037632
+      },
+      "1": {
+        "allocated_bytes": 8884067328,
+        "capability": [
+          7,
+          5
+        ],
+        "free_bytes": 6567034880,
+        "name": "Tesla T4",
+        "peak_allocated_bytes": 8898670080,
+        "peak_reserved_bytes": 8929673216,
+        "reserved_bytes": 8929673216,
+        "total_bytes": 15636037632
+      }
+    },
+    "host": {
+      "RssAnon": "971872 kB",
+      "RssFile": "522440 kB",
+      "VmHWM": "12299156 kB",
+      "VmRSS": "1520940 kB"
+    },
+    "layer_outputs": [
+      {
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "layer": 0,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "layer": 1,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "layer": 2,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "layer": 3,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "layer": 4,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "layer": 5,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "layer": 6,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "layer": 7,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "layer": 8,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "layer": 9,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "layer": 10,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "layer": 11,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "layer": 12,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "layer": 13,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "layer": 14,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "layer": 15,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "layer": 16,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "layer": 17,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "layer": 18,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "layer": 19,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "layer": 20,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "layer": 21,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "layer": 22,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "layer": 23,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "layer": 24,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "layer": 25,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "layer": 26,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "layer": 27,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "layer": 28,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "layer": 29,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "layer": 30,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "layer": 31,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "layer": 32,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "layer": 33,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "layer": 34,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      },
+      {
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "layer": 35,
+        "shape": [
+          1,
+          40,
+          4096
+        ]
+      }
+    ],
+    "model": "Qwen/Qwen-Image-2.1-Turbo",
+    "phase_seconds": 68.27975320099995,
+    "prompt": "A close-up product photograph of a mechanical wristwatch on dark leather, readable simple clock face",
+    "revision": "fc13ba1986fcb905854dc8de2f52eee395f49b5b",
+    "split_layer": 13,
+    "weight_manifest_sha256": "1966fe524f60f0039a32462e18951ffe9d4e3debf96b55644c9580426b21992c"
+  },
+  "phase2": {
+    "block_outputs": [
+      {
+        "block": 0,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 1,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 2,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 3,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 4,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 5,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 6,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 7,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 8,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 9,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 10,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 11,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 12,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 13,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 14,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 15,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 16,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 17,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 18,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 19,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 20,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 21,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 22,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 23,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 24,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 25,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 26,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 27,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 28,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 29,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 30,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 31,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4122,
+          4096
+        ]
+      },
+      {
+        "block": 0,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 1,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 2,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 3,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 4,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 5,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 6,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 7,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 8,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 9,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 10,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 11,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 12,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 13,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 14,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 15,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 16,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 17,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 18,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 19,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 20,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 21,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 22,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 23,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 24,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 25,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 26,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 27,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 28,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 29,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 30,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 31,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 0,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 1,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 2,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 3,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 4,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 5,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 6,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 7,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 8,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 9,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 10,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 11,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 12,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 13,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 14,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 15,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 16,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 17,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 18,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 19,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 20,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 21,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 22,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 23,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 24,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 25,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 26,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 27,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 28,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 29,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 30,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 31,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 0,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 1,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 2,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 3,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 4,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 5,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 6,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 7,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 8,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 9,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 10,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 11,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 12,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 13,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 14,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 15,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 16,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 17,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 18,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 19,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 20,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 21,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 22,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 23,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 24,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 25,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 26,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 27,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 28,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 29,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 30,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 31,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 0,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 1,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 2,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 3,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 4,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 5,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 6,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 7,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 8,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 9,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 10,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 11,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 12,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 13,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 14,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 15,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 16,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 17,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 18,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 19,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 20,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 21,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 22,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 23,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 24,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 25,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 26,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 27,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 28,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 29,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 30,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 31,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 0,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 1,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 2,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 3,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 4,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 5,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 6,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 7,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 8,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 9,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 10,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 11,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 12,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 13,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 14,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 15,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 16,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 17,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 18,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 19,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 20,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 21,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 22,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 23,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 24,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 25,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 26,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 27,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 28,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 29,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 30,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 31,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 0,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 1,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 2,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 3,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 4,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 5,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 6,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 7,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 8,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 9,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 10,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 11,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 12,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 13,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 14,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 15,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 16,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 17,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 18,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 19,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 20,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 21,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 22,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 23,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 24,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 25,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 26,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 27,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 28,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 29,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 30,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 31,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 0,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 1,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 2,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 3,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 4,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 5,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 6,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 7,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 8,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 9,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 10,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 11,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 12,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 13,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 14,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 15,
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 16,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 17,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 18,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 19,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 20,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 21,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 22,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 23,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 24,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 25,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 26,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 27,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 28,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 29,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 30,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      },
+      {
+        "block": 31,
+        "device": "cuda:1",
+        "dtype": "torch.float16",
+        "shape": [
+          1,
+          4096,
+          4096
+        ]
+      }
+    ],
+    "cfg": 1.0,
+    "embedding_sha256": "c4e2cf1c327d4d79002c12c49eec3f96d2dbd030e7d389d7305e1709985a5d5a",
+    "gpu": {
+      "0": {
+        "allocated_bytes": 7264691712,
+        "capability": [
+          7,
+          5
+        ],
+        "free_bytes": 7491878912,
+        "name": "Tesla T4",
+        "peak_allocated_bytes": 7881993728,
+        "peak_reserved_bytes": 8004829184,
+        "reserved_bytes": 8004829184,
+        "total_bytes": 15636037632
+      },
+      "1": {
+        "allocated_bytes": 6987857920,
+        "capability": [
+          7,
+          5
+        ],
+        "free_bytes": 7789674496,
+        "name": "Tesla T4",
+        "peak_allocated_bytes": 7570900480,
+        "peak_reserved_bytes": 7707033600,
+        "reserved_bytes": 7707033600,
+        "total_bytes": 15636037632
+      }
+    },
+    "height": 1024,
+    "host": {
+      "RssAnon": "1094512 kB",
+      "RssFile": "519348 kB",
+      "VmHWM": "10939068 kB",
+      "VmRSS": "1640488 kB"
+    },
+    "latent_dtype": "torch.float16",
+    "latent_sha256": "18519aee66689d64c788ee60db3b302928b466603fec19d2df26815e691cab73",
+    "model": "Qwen/Qwen-Image-2.1-Turbo",
+    "phase_seconds": 86.44974764200015,
+    "pipeline_latent_seconds": 33.45517809199919,
+    "prompt": "A close-up product photograph of a mechanical wristwatch on dark leather, readable simple clock face",
+    "revision": "fc13ba1986fcb905854dc8de2f52eee395f49b5b",
+    "sample_sigmas": [
+      1.0,
+      0.978453,
+      0.95418,
+      0.926626,
+      0.89508,
+      0.845148,
+      0.704534,
+      0.414568
+    ],
+    "scheduler_steps": [
+      {
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "finite": true,
+        "shape": [
+          1,
+          4096,
+          64
+        ],
+        "step": 0
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "finite": true,
+        "shape": [
+          1,
+          4096,
+          64
+        ],
+        "step": 1
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "finite": true,
+        "shape": [
+          1,
+          4096,
+          64
+        ],
+        "step": 2
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "finite": true,
+        "shape": [
+          1,
+          4096,
+          64
+        ],
+        "step": 3
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "finite": true,
+        "shape": [
+          1,
+          4096,
+          64
+        ],
+        "step": 4
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "finite": true,
+        "shape": [
+          1,
+          4096,
+          64
+        ],
+        "step": 5
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "finite": true,
+        "shape": [
+          1,
+          4096,
+          64
+        ],
+        "step": 6
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.float16",
+        "finite": true,
+        "shape": [
+          1,
+          4096,
+          64
+        ],
+        "step": 7
+      }
+    ],
+    "seed": 42,
+    "split_block": 16,
+    "steps": 8,
+    "weight_manifest_sha256": "1966fe524f60f0039a32462e18951ffe9d4e3debf96b55644c9580426b21992c",
+    "width": 1024
+  },
+  "process_wall": {
+    "1": 79.09465521199945,
+    "2": 97.30912946499939,
+    "3": 30.40427693499987
+  },
+  "scheduler_callbacks": [
+    {
+      "device": "cuda:0",
+      "dtype": "torch.float16",
+      "finite": true,
+      "shape": [
+        1,
+        4096,
+        64
+      ],
+      "step": 0
+    },
+    {
+      "device": "cuda:0",
+      "dtype": "torch.float16",
+      "finite": true,
+      "shape": [
+        1,
+        4096,
+        64
+      ],
+      "step": 1
+    },
+    {
+      "device": "cuda:0",
+      "dtype": "torch.float16",
+      "finite": true,
+      "shape": [
+        1,
+        4096,
+        64
+      ],
+      "step": 2
+    },
+    {
+      "device": "cuda:0",
+      "dtype": "torch.float16",
+      "finite": true,
+      "shape": [
+        1,
+        4096,
+        64
+      ],
+      "step": 3
+    },
+    {
+      "device": "cuda:0",
+      "dtype": "torch.float16",
+      "finite": true,
+      "shape": [
+        1,
+        4096,
+        64
+      ],
+      "step": 4
+    },
+    {
+      "device": "cuda:0",
+      "dtype": "torch.float16",
+      "finite": true,
+      "shape": [
+        1,
+        4096,
+        64
+      ],
+      "step": 5
+    },
+    {
+      "device": "cuda:0",
+      "dtype": "torch.float16",
+      "finite": true,
+      "shape": [
+        1,
+        4096,
+        64
+      ],
+      "step": 6
+    },
+    {
+      "device": "cuda:0",
+      "dtype": "torch.float16",
+      "finite": true,
+      "shape": [
+        1,
+        4096,
+        64
+      ],
+      "step": 7
+    }
+  ]
+}
