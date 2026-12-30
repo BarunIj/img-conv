@@ -61,3 +61,8 @@ SeFi original SHA-256 `256e25fc3580938632e988dda0ae79b6ca8cdce33e145898efb73a776
 ## Resume discipline
 
 Preserve every completed image and result byte-for-byte, verify the prior pair before resumption, admit only missing cases with budget guard, and archive each exact original. Complete source/evidence and an executed notebook are maintained privately during the ongoing session. This report is updated only after an actual output passes independent validation and visual review.
+
+
+## Why the exact FP32 T4 route is slow (T02 measured)
+
+1536.010 seconds total: CUDA0 block execution 534.408s, CUDA1 931.592s, cross-card transfer 0.740s, and remaining solver/CPU VAE/synchronization/other 69.270s combined (not separately measured). DiT compute accounts for 95.44%, transfer only 0.048%. The original 50 serial scheduler steps each execute separate positive and negative CFG forwards (100 actual calls per GPU). The split cut4 balances resident weights (~10.009/9.881GB), not time; rebalancing a synchronous model-parallel chain cannot remove the summed compute work, and risks exceeding available activation memory. Turing T4 has no native BF16 or TF32; prior FP16 attempt failed nonfinite at step12. Keep this successful exact FP32 cohort unchanged. Native BF16 on A100 with at least 28GiB free GPU memory is the preferred separate future precision cohort (existing guarded [notebook](../../../colab-ready/sefi-5b-rl-native-bf16-continuation/README.md)); the L4 cannot satisfy that notebook's current 28GiB guard. A100 timing remains unmeasured, no speedup promised. Guidance batching/overlap are untested candidates requiring independent full-shape parity and memory validation, not changes to a live benchmark. Do not repeat completed cases. 
