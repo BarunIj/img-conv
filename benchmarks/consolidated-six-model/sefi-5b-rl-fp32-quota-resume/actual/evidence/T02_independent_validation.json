@@ -1,0 +1,195 @@
+{
+  "case": "T02",
+  "archive": {
+    "cumulative_sha256": "4429851fa1ce85acc6b97f10e623fe1cb625fdff0237cb0d724af5ed48193da6",
+    "bytes": 472967140,
+    "members": 50,
+    "crc_verified": true,
+    "original_prior_T01_archive_sha256": "5beabf30ac9b409dcd01ba8a12272b2e1e2d4f567a2d3aa03d73aa86606614bc",
+    "prior_png_and_result_byte_identical": true,
+    "original_pair_sha256": "78e159dc73b54a68306d6dd2b9ef085ed1caf10cbf8b06f275d06a25822120ae",
+    "private_full_archive": true
+  },
+  "actual_generated": 2,
+  "expected": 50,
+  "new_generated": 1,
+  "failed": 0,
+  "prompt_encoding": {
+    "records_checked": 16,
+    "all_finite_fp32": true,
+    "shape": [
+      1,
+      1024,
+      7680
+    ],
+    "text_gpu_layer_calls": [
+      17,
+      19
+    ],
+    "t02_prompt_encode_seconds": 6.526931586999979,
+    "blank_encode_seconds": 2.340170545000035
+  },
+  "efficient_only_sdpa": {
+    "phase1_and_phase2_both_T4": true,
+    "shape": [
+      1,
+      26,
+      5120,
+      128
+    ],
+    "reference_max_abs": 1.825392246246338e-7
+  },
+  "stored_weight_manifest_equal_original": true,
+  "source_patch_hashes_equal_original": true,
+  "latent_finite_guards_present": true,
+  "latent_tensors_persisted": false,
+  "final_archive_source_scripts_present": false,
+  "output": {
+    "sha256": "256e25fc3580938632e988dda0ae79b6ca8cdce33e145898efb73a776228fd3a",
+    "bytes": 1869686,
+    "git_blob": "eb20d09ef8cad3b241644ca4b8a6de3024aedd45",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "rgb_std": 48.0016384811588
+  },
+  "visual_review": {
+    "sefi_prompt_fidelity": "full",
+    "preference": "tie",
+    "observation": "Coherent photorealistic tiger portrait, nuanced orange/white fur and black stripes, centered eyes, plausible muzzle and whiskers, defocused forest backdrop. No obvious grid/pseudo-text corruption."
+  },
+  "comparator_originals_verified": [
+    {
+      "path": "benchmarks/qwen21-turbo-dual-t4-10/outputs/T01.png",
+      "git_blob": "dad5957728408dd61809b3fe4183f683700f86ad",
+      "sha256": "bbc64eeabc6f7fc8d1a0af53a8013eb9fe8190abe9d5f98457d23849f02dfe60",
+      "bytes": 2292813,
+      "prompt": "lion",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/qwen21-turbo-dual-t4-10/outputs/T02.png",
+      "git_blob": "3e8fd7d10c6cc8679870a789e6cfa5413fee6534",
+      "sha256": "1c1cdc1e0c02d1319535745dfb0f4a8820938090aadee6bb10145b0e38a500c4",
+      "bytes": 2236809,
+      "prompt": "tiger",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T01.png",
+      "git_blob": "b59c9ae210451ceee021a0e92d97b7c0eca5bd9b",
+      "sha256": "ce46d9701ff3cef9471e5dfeaf51d98b1775267751d6775cc59c7424041563ac",
+      "bytes": 2005142,
+      "prompt": "lion",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T02.png",
+      "git_blob": "6fcc88142b1a4b2a38dd4a89dadb564d718f7fc8",
+      "sha256": "fc32dadbd1d0329320ea7664637ee8e641c468ae514b4c1ea4c703ac12cc0f33",
+      "bytes": 1913596,
+      "prompt": "tiger",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/flux2-klein-9b/outputs/T01.png",
+      "git_blob": "e4b26fa84189b3da468e22723d12b601d5f1cf68",
+      "sha256": "a7dc36719a4556704568aa0dbbab2f97af0f6b0122ce37d44bbc2cb38594521d",
+      "bytes": 2019547,
+      "prompt": "lion",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/flux2-klein-9b/outputs/T02.png",
+      "git_blob": "a87c57c48f81e30872775de7f87e75f3e24a7f2c",
+      "sha256": "7bc6d3dc663e16a7aee07868d59756df5c379980198904ddc15c2383db07f4dc",
+      "bytes": 2000551,
+      "prompt": "tiger",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/dreamlite-mobile/outputs/T01.png",
+      "git_blob": "f1c6fb1606ef9538375e222aa3a3e6b521081be3",
+      "sha256": "ad7230a82cf2db900259fe7e842e04c9186cf7d9654d1de0c6e217ae406e0095",
+      "bytes": 1605599,
+      "prompt": "lion",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/dreamlite-mobile/outputs/T02.png",
+      "git_blob": "2f0d233637b14ef34a06f1bc8870e0c6c3f85b7d",
+      "sha256": "9253f2818c481c5c6751c1f16e0fd81745e3cadc1c6106f8a816cc4ae288a2fe",
+      "bytes": 1748122,
+      "prompt": "tiger",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/dreamlite-base/outputs/T01.png",
+      "git_blob": "0ab73bd237312203719f48295016e4cebbac2993",
+      "sha256": "f8ca6eac0e3c369f2f5beb075b5ad097ef40d238a88602a949441c740cc957cc",
+      "bytes": 1422638,
+      "prompt": "lion",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/dreamlite-base/outputs/T02.png",
+      "git_blob": "aa0cb4bc48281754a2543d0f8bc09d0a1b2b6bb4",
+      "sha256": "b053cd14d0f1e3279cf621b6cae35d12799dba3e70e7996360bd4b6b9da721be",
+      "bytes": 1416638,
+      "prompt": "tiger",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/pruna-dwd-klein-4b-comfy/outputs/T01.png",
+      "git_blob": "981afb30182185bfe8d90ecd3c7bd20ed2f89359",
+      "sha256": "e9b57de704c8974e6799eb0d5fb762cf26c1a4cd885077acd96f3342bb6deec4",
+      "bytes": 2005447,
+      "prompt": "lion",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/pruna-dwd-klein-4b-comfy/outputs/T02.png",
+      "git_blob": "53fe49bc90d805fb2913643fe169165a852a9b31",
+      "sha256": "51007292d4f76d6b17a48cbe02f81298befa52dd7a24b97ae83c3fe24d59ea7c",
+      "bytes": 1866071,
+      "prompt": "tiger",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/sefi-5b-rl-fp32-two-process-actual/outputs/T01.png",
+      "git_blob": "5df316d4460e983d36a57c83d7c9e72caafb2a9b",
+      "sha256": "d57909ef4e1f2e73b3426ef83a1c48966e83f49f8169a6b3013a89ef02fd1ccd",
+      "bytes": 1790307,
+      "prompt": "lion",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "notes": "Scope is one new image; embeddings and opaque tensors not redistributed; intermediate archive lacks final source scripts, so source parity checked against recorded hashes and the immutable previous report. Human visual comparison is subjective and not a blind test."
+}

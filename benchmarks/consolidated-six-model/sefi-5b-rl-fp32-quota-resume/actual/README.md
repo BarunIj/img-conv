@@ -1,0 +1,63 @@
+# SeFi-Image 5B RL — matched FP32 dual-T4 continuation (actual progress)
+
+**2/50 actual original images verified (T01 immutable + T02 new); 48 not yet generated.** At this checkpoint the live continuation has started T03; it is not counted. No synthetic replacement, reduction in steps, or duplicate T01 generation. The previous [T01 actual report](../../sefi-5b-rl-fp32-two-process-actual/README.md) and [prepared quota-guarded notebook](../README.md) retain their historical scope. This page records verified incremental results only.
+
+## Exact configuration and scope
+
+- [Official gated checkpoint](https://huggingface.co/SeFi-Image/SeFi-Image-5B-RL), immutable revision `4e1fbe9162c68f434aa505fcd1395902c798be72`; [author source revision](https://github.com/jmliu206/SeFi-Image/tree/f5d85ef656b974a25f2e45fce4a17a3eeeea7eef). Original BF16-stored model expanded to FP32: separate FP32 Qwen text phase distributed across two Tesla T4s, then split FP32 DiT with efficient-only SDPA, CPU FP32 VAE. No native BF16 claim. T4 (SM7.5) lacks native BF16 support. The two GPUs have separate 15,360 MiB each; they are not treated as one pooled GPU. Exact split cut 4, original weight ledger and source patch hashes verified.
+- T2I, exact original canonical prompts, **seed 42, 1024×1024 RGB, 50 original scheduler steps, CFG4.0, timestep shift alpha0.3 and delta-t0.1**. Torch 2.11.0+cu130, Diffusers 0.43.0, Transformers 5.27.1. No reference image required.
+- At launch, 9h46m actual quota remaining; guarded budget 576 minutes, 35 minutes per admitted case, 20 + 20 minute reserves, up to 15 new cases, T02–T16. This is an admission cap, not a guarantee of successful output. The 16 original text embeddings (15 planned positives + blank) are precomputed, not 16 output images. No concurrent GPU workload; original T01 was restored and skipped.
+- Current verified aggregate SHA-256 `4429851fa1ce85acc6b97f10e623fe1cb625fdff0237cb0d724af5ed48193da6` (472,967,140 bytes, 50 members). CRC verified. Both prior T01 original PNG and exact result bytes match the original 60,492,260-byte archive SHA `5beabf30ac9b409dcd01ba8a12272b2e1e2d4f567a2d3aa03d73aa86606614bc`. Full aggregate and embeddings are preserved privately; no model weights, raw conditioning tensors or credentials redistributed. The intermediate archive does not contain final phase scripts; original recorded source hashes and prior immutable source were checked.
+
+## Actual measurements
+
+| ID | Exact prompt | Result | Inference seconds (50 steps and CPU VAE, precomputed text) | DiT calls CUDA0 / CUDA1 | Visual fidelity | Comparative preference |
+|---|---|---|---:|---:|---|---|
+| T01 (previous session, unchanged) | lion | 1024² RGB | 1595.864 | 100 / 100 | Full | Tie |
+| T02 (new) | tiger | 1024² RGB | **1536.010** | 100 / 100 | Full | Tie |
+
+T02 actual DiT GPU0 time 534.408s, GPU1 time 931.592s, transfer 0.740s, peak allocated 11,548,224,000 / 11,326,477,312 bytes, peak reserved 12,087,984,128 / 11,746,148,352 bytes. Actual text phase executes 17 / 19 decoder layers on respective T4s; positive Tiger encoding 6.527s, blank 2.340s. Both GPUs in both phases passed full-shape FP32 efficient SDPA parity ([1,26,5120,128], max abs difference 1.825392246e−7). Validation checks 16 prompt/blank safetensors exact hash, shape [1,1024,7680], finite FP32; original latent finite guards run in the model but latent tensors are not persisted, so no fabricated offline latent test. The actual call telemetry confirms model parallelism, not two copies or 2× speed.
+
+T02 is ~25m36s inference, not including prior dependency, weight loading, precomputed text or export. The previous T01 was ~26m36s from a separate session. Do not treat two samples as a stable throughput estimate or equate different model timing boundaries, official steps, precision and hardware. At this rate 48 further images are roughly 20.5h of inference alone, more than available quota. T03–T50 remain unverified at this checkpoint.
+
+## Exact matched original images and per-case judgments
+
+All six existing comparator original PNGs per case were freshly fetched from GitHub, inspected and SHA-256 recomputed against their actual records; exact prompt, seed and 1024² dimensions matched. The SeFi T01 and T02 outputs are original bytes. The output comparison is a non-blind subjective review, literal prompt fidelity first, then coherent anatomy and composition. Results below are not a leaderboard over unfinished tests. Model-specific settings remain linked; DreamLite generation history is included here only, not an editing score.
+
+### T01 — lion (locked prior output)
+
+**SeFi fidelity full. Preference: tie.** SeFi has a realistic close-up, warm natural mane and clear eyes; Qwen also gives a convincing close portrait; FLUX.2 4B/9B and DWD provide different believable natural field portraits. Both DreamLite images are recognizable lions but have more stylized fur/eye/muzzle edges. The prompt does not specify framing; no sole winner among the strong faithful outputs.
+
+| SeFi 5B RL | Qwen Turbo | FLUX.2 Klein 4B | FLUX.2 Klein 9B |
+| :---: | :---: | :---: | :---: |
+| ![SeFi 5B RL T01](../../sefi-5b-rl-fp32-two-process-actual/outputs/T01.png) | ![Qwen Turbo T01](../../../qwen21-turbo-dual-t4-10/outputs/T01.png) | ![FLUX.2 Klein 4B T01](../../flux2-klein-4b/outputs/T01.png) | ![FLUX.2 Klein 9B T01](../../flux2-klein-9b/outputs/T01.png) |
+| [Actual record](../../sefi-5b-rl-fp32-two-process-actual/results/T01.json) | [Actual record](../../../qwen21-turbo-dual-t4-10/results/T01.json) | [Actual record](../../flux2-klein-4b/results/T01.json) | [Actual record](../../flux2-klein-9b/results/T01.json) |
+
+| DreamLite Mobile | DreamLite Base | Pruna DWD |
+| :---: | :---: | :---: |
+| ![DreamLite Mobile T01](../../dreamlite-mobile/outputs/T01.png) | ![DreamLite Base T01](../../dreamlite-base/outputs/T01.png) | ![Pruna DWD T01](../../pruna-dwd-klein-4b-comfy/outputs/T01.png) |
+| [Actual record](../../dreamlite-mobile/results/T01.json) | [Actual record](../../dreamlite-base/results/T01.json) | [Actual record](../../pruna-dwd-klein-4b-comfy/results/T01.json) |
+
+
+SeFi original SHA-256 `d57909ef4e1f2e73b3426ef83a1c48966e83f49f8169a6b3013a89ef02fd1ccd`. Prior T01 unchanged.
+
+### T02 — tiger (new)
+
+**SeFi fidelity full. Preference: tie.** SeFi shows a highly coherent tiger portrait with clear eyes, natural muzzle, individual whiskers, textured orange/white fur and black stripes against a defocused forest background. Qwen and FLUX.2 9B similarly make clear detailed portraits; FLUX.2 4B and DWD give convincing wider walking compositions. Both DreamLite tigers satisfy the species request but have more visible patchy edges/fur and mouth artifacts. Because framing is unspecified, no sole winner among SeFi/Qwen/FLUX/DWD; SeFi is competitive on this simple prompt, not shown superior generally.
+
+| SeFi 5B RL | Qwen Turbo | FLUX.2 Klein 4B | FLUX.2 Klein 9B |
+| :---: | :---: | :---: | :---: |
+| ![SeFi 5B RL T02](./outputs/T02.png) | ![Qwen Turbo T02](../../../qwen21-turbo-dual-t4-10/outputs/T02.png) | ![FLUX.2 Klein 4B T02](../../flux2-klein-4b/outputs/T02.png) | ![FLUX.2 Klein 9B T02](../../flux2-klein-9b/outputs/T02.png) |
+| [Actual record](./results/T02.json) | [Actual record](../../../qwen21-turbo-dual-t4-10/results/T02.json) | [Actual record](../../flux2-klein-4b/results/T02.json) | [Actual record](../../flux2-klein-9b/results/T02.json) |
+
+| DreamLite Mobile | DreamLite Base | Pruna DWD |
+| :---: | :---: | :---: |
+| ![DreamLite Mobile T02](../../dreamlite-mobile/outputs/T02.png) | ![DreamLite Base T02](../../dreamlite-base/outputs/T02.png) | ![Pruna DWD T02](../../pruna-dwd-klein-4b-comfy/outputs/T02.png) |
+| [Actual record](../../dreamlite-mobile/results/T02.json) | [Actual record](../../dreamlite-base/results/T02.json) | [Actual record](../../pruna-dwd-klein-4b-comfy/results/T02.json) |
+
+
+SeFi original SHA-256 `256e25fc3580938632e988dda0ae79b6ca8cdce33e145898efb73a776228fd3a` (1,869,686 bytes, RGB 1024×1024). Original image and [exact T02 result record](results/T02.json), plus [independent evidence and matched original hashes](evidence/T02_independent_validation.json). Both old and new literal one-word tests pass; 2/2 only, no whole-model score. Existing [full six-model 50-prompt review](../../../qwen21-turbo-dual-t4-actual-t13-t50/README.md) is not overwritten.
+
+## Resume discipline
+
+Preserve every completed image and result byte-for-byte, verify the prior pair before resumption, admit only missing cases with budget guard, and archive each exact original. Complete source/evidence and an executed notebook are maintained privately during the ongoing session. This report is updated only after an actual output passes independent validation and visual review.
