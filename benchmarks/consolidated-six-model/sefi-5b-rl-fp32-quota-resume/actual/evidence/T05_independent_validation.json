@@ -1,0 +1,126 @@
+{
+  "case": "T05",
+  "archive": {
+    "cumulative_sha256": "557f20ddc552ecc290bc3ba1c0a8f857ea89ef5fbc872b64a552514204114bcf",
+    "bytes": 478138966,
+    "members": 56,
+    "crc_verified": true,
+    "prior_cumulative_sha256": "123aac9642d4766b06500c745e8b422cd2e2729cc2e176e0efb6af373b373a1f",
+    "prior_T01_T04_png_result_byte_identical": true,
+    "original_pair_sha256": "7586ca9697c131c66166eca9a27d6996b7813e69f16290ad3a71e7c0626b2311",
+    "private_full_archive": true
+  },
+  "actual_generated": 5,
+  "expected": 50,
+  "new_generated": 4,
+  "failed": 0,
+  "new_mean_seconds": 1542.90106686825,
+  "prompt_encoding": {
+    "records_checked": 16,
+    "all_finite_fp32": true,
+    "shape": [
+      1,
+      1024,
+      7680
+    ],
+    "text_gpu_layer_calls": [
+      17,
+      19
+    ],
+    "t05_prompt_encode_seconds": 2.241712863000032,
+    "blank_encode_seconds": 2.340170545000035
+  },
+  "efficient_only_sdpa": {
+    "phase1_and_phase2_both_T4": true,
+    "shape": [
+      1,
+      26,
+      5120,
+      128
+    ],
+    "reference_max_abs": 1.825392246246338e-7
+  },
+  "stored_weight_manifest_equal_original": true,
+  "source_patch_hashes_equal_original": true,
+  "latent_finite_guards_present": true,
+  "latent_tensors_persisted": false,
+  "final_archive_source_scripts_present": false,
+  "output": {
+    "sha256": "3aa5b8cafe5e3d53db3a66bc2e547efe747f618bf2d214ce20a7a4f751f9eb1b",
+    "bytes": 1343144,
+    "git_blob": "26d534125e02e41a62e383e0da57df3ee8001545",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "rgb_std": 62.63948079507266
+  },
+  "visual_review": {
+    "sefi_prompt_fidelity": "full",
+    "preference": "Tie (SeFi and Pruna DWD; FLUX.2 4B/9B also full)",
+    "observation": "Standing lion in clear station setting, train, rails, platform roof, distant travelers. Cohesive realistic image. DWD strong symmetric trains/platform and lion; FLUX 4B/9B similarly literal but signs prominent with distorted text; DreamLite settings recognizable with more stylized animal; Qwen omits station."
+  },
+  "comparator_originals_verified": [
+    {
+      "path": "benchmarks/qwen21-turbo-dual-t4-10/outputs/T05.png",
+      "git_blob": "11ac910a0e662ef7c6060ef7bdabd879cde55cb0",
+      "sha256": "7f153413c78b534e54aff11fd701a0de40892def39ce3c16a5b24963dbd06166",
+      "bytes": 2100437,
+      "prompt": "lion at train station",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T05.png",
+      "git_blob": "397cc07ee6ff85980a1f54ec50a81d2ddb75578e",
+      "sha256": "2faa7f3efd1787af04be8dc92882ca5e919de80d1fe2226670f3da8ed9e75e35",
+      "bytes": 1798927,
+      "prompt": "lion at train station",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/flux2-klein-9b/outputs/T05.png",
+      "git_blob": "f168e0bd5549f6b262c17500de0385d2313d7049",
+      "sha256": "130233da4e5a59bde56eb9e113b8106449ce8e5dd6048694993a5af215bc478b",
+      "bytes": 1856152,
+      "prompt": "lion at train station",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/dreamlite-mobile/outputs/T05.png",
+      "git_blob": "5f67ab5568b7163bcf655657f2a3f49a27f2cab5",
+      "sha256": "8f625ae1360f858f250d10dcc0cdda535cbab476b52912f9693b4c4b269a5fcb",
+      "bytes": 1512424,
+      "prompt": "lion at train station",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/dreamlite-base/outputs/T05.png",
+      "git_blob": "90e6cc948c1e31e1b2d83c1e9607f5a74a61a985",
+      "sha256": "13120a1a854cfc3f66d573a4f380819b1cda4e18797e755c70de9e9f283530e7",
+      "bytes": 1163509,
+      "prompt": "lion at train station",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/pruna-dwd-klein-4b-comfy/outputs/T05.png",
+      "git_blob": "eded990fd5207efc8968287634d82085d0b6e815",
+      "sha256": "0cfc3d276717061e51c018192dce7c164c54a45e7a3d758e2320c87ee0963522",
+      "bytes": 1871525,
+      "prompt": "lion at train station",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "notes": "Scope is four new images; embeddings and opaque tensors not redistributed. Human visual comparison is subjective and not a blind test."
+}
