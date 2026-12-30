@@ -1,0 +1,77 @@
+{
+  "id": "G02-05",
+  "task": "pickfruit",
+  "episode": "ep000028",
+  "relative_path": "pickfruit/ep000028",
+  "input_files": [
+    {
+      "path": "pickfruit/ep000028/calibration.json",
+      "remote_path": "inputs/agibot/pickfruit/ep000028/calibration.json",
+      "sha256": "449b7341c3154aeff9d6d0e9f513b3a41c15b231402c0f42d3da7ff721ccc3a8",
+      "bytes": 3770
+    },
+    {
+      "path": "pickfruit/ep000028/metadata.json",
+      "remote_path": "inputs/agibot/pickfruit/ep000028/metadata.json",
+      "sha256": "c77a5de349cb7982ff81fb92ece8aa5288b8c3e1708dc6abe98144d7850c3bc5",
+      "bytes": 490
+    },
+    {
+      "path": "pickfruit/ep000028/observations/hand_left.png",
+      "remote_path": "inputs/agibot/pickfruit/ep000028/observations/hand_left.png",
+      "sha256": "020d91e61e7611738d2cecb8a9183a47ea378eec21ee1fd3db8c5777be6994e5",
+      "bytes": 369118
+    },
+    {
+      "path": "pickfruit/ep000028/observations/hand_right.png",
+      "remote_path": "inputs/agibot/pickfruit/ep000028/observations/hand_right.png",
+      "sha256": "669656eaa8d8b9b29fb87669f3222a262fc610dbd20bc1452dff2cbb8bc1fba1",
+      "bytes": 321364
+    },
+    {
+      "path": "pickfruit/ep000028/observations/top_head.png",
+      "remote_path": "inputs/agibot/pickfruit/ep000028/observations/top_head.png",
+      "sha256": "fe6bf8cf76209977d46eddc7581568feb5384852f54205049c39168b8f80d8b9",
+      "bytes": 232713
+    },
+    {
+      "path": "pickfruit/ep000028/trajectory.parquet",
+      "remote_path": "inputs/agibot/pickfruit/ep000028/trajectory.parquet",
+      "sha256": "aaa30029dfdb19840de264f4539641dcf43ed2ab91afb0cc64ee8e99be909be1",
+      "bytes": 2183579
+    },
+    {
+      "path": "pickfruit/schema.json",
+      "remote_path": "inputs/agibot/pickfruit/schema.json",
+      "sha256": "bc1324bed0254ea74c1176070441715110efab807264bb352878ec66a454d93a",
+      "bytes": 20384
+    },
+    {
+      "path": "pickfruit/task.json",
+      "remote_path": "inputs/agibot/pickfruit/task.json",
+      "sha256": "de3afdb9065ff6eeb7882d01202b862f031c653aa6c056989db89104ebd16ef5",
+      "bytes": 20645
+    },
+    {
+      "path": "schema.json",
+      "remote_path": "inputs/agibot/schema.json",
+      "sha256": "78d55a1cbe17601b8adb48bb876de655f938045dae8958961bee833d7092161c",
+      "bytes": 248
+    }
+  ],
+  "ground_truth": {
+    "remote_path": "data/agibot/pickfruit/ep000028.tar",
+    "sha256": "9087c7ec2eb96d5a5c52a44d16da912854bb9933e5c0113c99bf6754b5d8ac24",
+    "bytes": 966717440,
+    "downloaded": false,
+    "scope": "Optional held separate; never model input"
+  },
+  "recorded_frames": 3529,
+  "fps": 30.0,
+  "duration_seconds": 117.63333333333334,
+  "inference_steps": 20,
+  "chunk_size": 25,
+  "n_previous": 4,
+  "seed": 42,
+  "status": "verified_input_not_inferred"
+}
