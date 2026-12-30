@@ -1,0 +1,9 @@
+{
+  "cuda0_free": 15526068224,
+  "cuda0_total": 15636037632,
+  "cuda1_free": 15526068224,
+  "cuda1_total": 15636037632,
+  "strict_fp32_dit_weight_bytes": 7876329472,
+  "reserve_activation_bytes": 5368709120,
+  "admitted_remaining_quota_minutes": 73.86222628751668
+}

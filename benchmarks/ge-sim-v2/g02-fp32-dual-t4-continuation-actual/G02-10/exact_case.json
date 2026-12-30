@@ -1,0 +1,77 @@
+{
+  "id": "G02-10",
+  "task": "pulldrawer",
+  "episode": "ep000032",
+  "relative_path": "pulldrawer/ep000032",
+  "input_files": [
+    {
+      "path": "pulldrawer/ep000032/calibration.json",
+      "remote_path": "inputs/agibot/pulldrawer/ep000032/calibration.json",
+      "sha256": "449b7341c3154aeff9d6d0e9f513b3a41c15b231402c0f42d3da7ff721ccc3a8",
+      "bytes": 3770
+    },
+    {
+      "path": "pulldrawer/ep000032/metadata.json",
+      "remote_path": "inputs/agibot/pulldrawer/ep000032/metadata.json",
+      "sha256": "5100a4a107cc1c9c5dc4ce95ee4f777e916ff40d22bb28c3d6f3c41a25c3a429",
+      "bytes": 491
+    },
+    {
+      "path": "pulldrawer/ep000032/observations/hand_left.png",
+      "remote_path": "inputs/agibot/pulldrawer/ep000032/observations/hand_left.png",
+      "sha256": "d30608447fcbdfa5b24e54fd9d87eb7dc26a30e02d64e0af969a7d318ca731b5",
+      "bytes": 350854
+    },
+    {
+      "path": "pulldrawer/ep000032/observations/hand_right.png",
+      "remote_path": "inputs/agibot/pulldrawer/ep000032/observations/hand_right.png",
+      "sha256": "94416c64cc61dd2a6b8dbac70a4d7c8f32967324dc1542ff06c13b3dd6cf17f6",
+      "bytes": 360923
+    },
+    {
+      "path": "pulldrawer/ep000032/observations/top_head.png",
+      "remote_path": "inputs/agibot/pulldrawer/ep000032/observations/top_head.png",
+      "sha256": "192b2c066efa604cfdadb26551bf0943dd3198eee54347f510b80079041a2d12",
+      "bytes": 234544
+    },
+    {
+      "path": "pulldrawer/ep000032/trajectory.parquet",
+      "remote_path": "inputs/agibot/pulldrawer/ep000032/trajectory.parquet",
+      "sha256": "f598c66e7335f9e70362fff51d4a0ef229ff9ea75f481580d1c521f9bf6981e6",
+      "bytes": 2010903
+    },
+    {
+      "path": "pulldrawer/schema.json",
+      "remote_path": "inputs/agibot/pulldrawer/schema.json",
+      "sha256": "bc1324bed0254ea74c1176070441715110efab807264bb352878ec66a454d93a",
+      "bytes": 20384
+    },
+    {
+      "path": "pulldrawer/task.json",
+      "remote_path": "inputs/agibot/pulldrawer/task.json",
+      "sha256": "df111bf6c7323153b2276a004f1d758e483040e885e6d07619741c00544456d5",
+      "bytes": 20646
+    },
+    {
+      "path": "schema.json",
+      "remote_path": "inputs/agibot/schema.json",
+      "sha256": "78d55a1cbe17601b8adb48bb876de655f938045dae8958961bee833d7092161c",
+      "bytes": 248
+    }
+  ],
+  "ground_truth": {
+    "remote_path": "data/agibot/pulldrawer/ep000032.tar",
+    "sha256": "aa16ee57eb0ce43c18a3eacdcd47dc342ac874a3f34a1f2e29fcb6ec937dfb80",
+    "bytes": 911247360,
+    "downloaded": false,
+    "scope": "Optional held separate; never model input"
+  },
+  "recorded_frames": 3507,
+  "fps": 30.0,
+  "duration_seconds": 116.9,
+  "inference_steps": 20,
+  "chunk_size": 25,
+  "n_previous": 4,
+  "seed": 42,
+  "status": "verified_input_not_inferred"
+}

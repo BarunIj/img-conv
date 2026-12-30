@@ -1,6 +1,6 @@
 # GE-Sim G02 — exact FP32 dual-T4 continuation actual results
 
-**In progress: 5/6 new actual cases completed (9/10 canonical overall), 375 new original RGB images and five new silent clips.** Earlier four are separately verified, no reruns. One remaining continuation case is not yet counted.
+**Complete: 6/6 new actual cases completed, 10/10 canonical overall. 450 new original RGB images and six new silent clips; earlier verified four contribute 300 RGB images and four clips, for 750 images across ten distinct bounded first-chunk scenarios.** No prior case rerun, no remaining case.
 
 [Earlier four actual cases](../g02-dual-t4-fp32-actual/README.md) G02-01/04/07/09 are excluded from this continuation and preserved byte-identically in their independent original archive. Prior four archive SHA-256 `903c0904de3886766005722f4df7f45aa6d0c0c4d92f370d870b76f45475381c`; prior model error FP16 step-0 nonfinite remains documented. Full scope: exact official recorded-action bounded 25-frame ×3 cameras, 512×384 per camera, 30fps, 20 native scheduler steps, seed42, CFG1, original packaged FPS prompt embedding, original source weights and cameras/actions/calibration, FP32 expansion of BF16 DiT on CUDA0 and exact FP32 VAE native whole-view slicing CUDA1. No native BF16 claim, no source model replacement, no robot control, full-episode success, or closed-loop score. 
 - Pinned official [source](https://github.com/AgibotTech/GE-Sim-V2/tree/508c60f1a737a54ad2aaa974e63489c7f0c1b1a2), [model](https://huggingface.co/agibot-world/Genie-Envisioner-Sim-v2.0/tree/65bce46a20966507be85e4d33359e5cc3c7d7751), [dataset](https://huggingface.co/datasets/WorldOracle/worldoracle-validation/tree/f1eb3cb313b6631c57b74dee22688b5380a4acea). Exact prior successful scripts SHA-256 90ac81421b6d8bb26dbfae229936224f78b89af71ba3c9732b4716a1c281db86 and 9586a0fc0d1f5f5e31d8d58c00d25272f5ef128f85280c5948d953a93863e94a. 
@@ -18,8 +18,10 @@
 | G02-05 | pickfruit / ep000028 | 75 | 1497.381 | 63.651 | 1625.424 |
 | G02-06 | pickfruit / ep000040 | 75 | 1498.370 | 63.470 | 1627.374 |
 | G02-08 | pourwater / ep000020 | 75 | 1496.902 | 63.902 | 1624.543 |
+| G02-10 | pulldrawer / ep000032 | 75 | 1494.088 | 63.513 | 1620.878 |
+| **Mean (six)** | **6/6 actual** | **450 total** | **1496.225** | **63.609** | **1626.286 (~27.105 min)** |
 
-All five new are actual bounded replays, not full recorded episodes (3,519, 3,711, 3,529, 3,577, 3,826 source frames respectively). G02-10 pending at this checkpoint. Prior four actual plus five new = 9/10 canonical cases, 675 original RGB frames total. Mean new five-case total phase time 1627.367 s (27.123 min).
+All six new are actual bounded replays, not full recorded episodes (3,519, 3,711, 3,529, 3,577, 3,826, 3,507 source frames respectively). Prior four actual plus six new = 10/10 canonical cases, 750 original RGB frames and ten short silent clips total. Mean new six-case total phase time 1626.286 s (27.105 min), sum of phase times 9757.714 s (2h42m38s). The separate earlier four-case runtime mean was 1502.037 s (~25.03 min); different session, keep timing groups separate.
 
 ### G02-02 — hang towel, ep000019
 
@@ -75,3 +77,38 @@ Original conditioning and actual generated overhead frames cropped identically x
 - 101 verified manifest records, 9 exact original inputs SHA, all20 finite scheduler steps, 75 native RGB JPEGs. Raw uint8 SHA `cab012c5a0ef193069643f0349add8eb3960e4320b7aed64aaa2cb6a6ef79798`; silent actual 25-frame 1536×384/30fps MP4 independently probed, SHA `81137a991cfee5bd89d1000a5d6c436351ec849f390fd825ca33257ad84b55da`. JPEG/raw MAE0.961 mean,1.083 max (lossy correspondence check, not prediction accuracy).
 - Phase1 1543.627s, phase2 80.916s, total1624.543s (~27.076 min); encode+denoise1496.902s, decode63.902s; peak CUDA0 11.111 GiB / CUDA1 VAE4.210 GiB.
 - [Independent verification](G02-08/independent_verification.json), [original input checksums](G02-08/exact_case.json), [output manifest](G02-08/actual_output_manifest.json), [finite denoise records](G02-08/denoise_progress.json), [VAE decode](G02-08/decode_stage.json), [SDPA probe](G02-08/sdpa_probe.json), [actual result](G02-08/result.json). Original action (25×52 FP32) and state (25×208 FP32) arrays independently matched the archived source trajectory; binary arrays retained privately (exact SHA/size in public manifest), not uploaded to GitHub. Crop derivative CC BY-NC-SA as attributed above; full actual originals private.
+
+### G02-10 — pull drawer, ep000032
+
+![Task-only crop of exact original conditioning and actual generated overhead frames 0 and 24](G02-10/task_only_diagnostic_preview.png)
+
+Original conditioning and actual generated overhead frames cropped identically x86..434,y91..336 (normalized 512×384); excludes incidental lab personnel. Green lower drawer is already open at frame0, with green object and yellow knob visible. Left gripper advances near red/blue knobs and drawer lip, right gripper remains near upper drawer; wrist perspectives shift. No clear completed pull in bounded 0.833s prediction. Ground truth not evaluated.
+
+- Independent exact original individual archive CRC/SHA 39,009,945 bytes, SHA-256 `12c61555b7b26b4134be381ac1c8b57366b3f1a8797c9bf754a3c6b2d8ea7692`. Final cumulative has all six individual ZIPs verified byte-identical.
+- 101 checked manifest records, 9 exact original source inputs SHA, all20 finite scheduler steps, 75 native RGB JPEGs. Raw uint8 SHA `367123420916fb5e9df5389ca31877505b6d37539ddb6e801293fefb90d0fce1`; actual silent 25-frame 1536×384/30fps MP4 independently probed, SHA `1ca86b4527c4f68c4c6d117fd46e74507c74b452ea4a490c7904d9fc224a43e6`. JPEG/raw MAE1.152 mean, 1.278 max (lossy JPEG correspondence, not prediction accuracy).
+- Phase1 1540.870s, phase2 80.008s, total1620.878s (~27.015 min); encode+denoise1494.088s, decode63.513s; peaks CUDA0 11.111 GiB / CUDA1 VAE4.210 GiB.
+- [Independent verification](G02-10/independent_verification.json), [original input checksums](G02-10/exact_case.json), [actual output manifest](G02-10/actual_output_manifest.json), [finite denoise records](G02-10/denoise_progress.json), [VAE decode](G02-10/decode_stage.json), [SDPA probe](G02-10/sdpa_probe.json), [actual result](G02-10/result.json). Original action (25×52 FP32) and state (25×208 FP32) arrays independently matched exact archived source trajectory. Binary arrays stay in private evidence only for this case; exact hashes and dimensions retained in public manifest/metadata. Task crop derivative under CC BY-NC-SA and source attribution above, not a raw output.
+
+## Final complete 10/10 coverage and independent evidence
+
+| Canonical case | Exact task | Episode | Actual images | Report/session |
+|---|---|---|---:|---|
+| G02-01 | hangtowel | ep000018 | 75 | Earlier four, unchanged |
+| G02-02 | hangtowel | ep000019 | 75 | This continuation |
+| G02-03 | hangtowel | ep000020 | 75 | This continuation |
+| G02-04 | pickfruit | ep000014 | 75 | Earlier four, unchanged |
+| G02-05 | pickfruit | ep000028 | 75 | This continuation |
+| G02-06 | pickfruit | ep000040 | 75 | This continuation |
+| G02-07 | pourwater | ep000005 | 75 | Earlier four, unchanged |
+| G02-08 | pourwater | ep000020 | 75 | This continuation |
+| G02-09 | pulldrawer | ep000026 | 75 | Earlier four, unchanged |
+| G02-10 | pulldrawer | ep000032 | 75 | This continuation |
+| **Total** | **4 task categories, 10 distinct original cases** | | **750** | **10 silent clips, each 25×3 views** |
+
+Repeated episode label ep000020 is distinguished by full task path and canonical ID; no duplicated generation counted. All earlier 4 raw-array/aggregate fingerprints reverified; exact final 6/6 cumulative archive SHA-256 `5aa8bd4e65a6fe5304381203d9f6126c325c4697efd17c7ee339c1fc26f20140`, 236,593,389 bytes, CRC clean. Every final individual case ZIP byte-identical to incremental artifacts, both actual child scripts byte-identical to earlier successful source, exact final executed notebook SHA-256 `f0104c05c092d5624e85f1bea15d6b6b640689c6a52b29f0f7fdeea10ea199eb`, all ten cells' source unchanged from published future-only notebook except two explicitly authorized settings (RUN_AUTHORIZED=True and QUOTA_AVAILABLE_MINUTES=220). Auth/remaining quota guard, source and hardware checks passed; final actual status and zero remaining IDs preserved in [final runtime status](status.json). No fabricated or missing completion counted.
+
+Independent continuation totals: 606 checked manifest records (101×6), 54 exact per-case source input SHA verifications, 120 finite denoising callback records, 450 RGB JPEGs and 6 independently probed silent clips; all six original raw frame arrays and latent arrays had exact SHA/shape/dtype and finite FP32 latent data; exact recorded action/state arrays matched each original parquet. Prior-four totals remain separate 395 checked manifest, 36 exact per-case source input SHA, 80 finite scheduler callbacks, 300 RGB frames, four silent clips. Overall 1001 manifest, 90 exact per-case source entries (not unique file count), 200 finite callbacks, 750 native RGB frames, 10 distinct 0.833-second videos. Earlier failed FP16 attempt with nonfinite first callback remains separate, not counted as output. The exact native BF16 manual notebook was not used.
+
+Performance: six continuation average Phase1 1545.644 s, Phase2 80.642 s, total 1626.286 s/case (~27.105 min), encode+denoise 1496.225 s, VAE only 63.609 s. Peaks across all six: 11.111 GiB CUDA0 DiT, 4.210 GiB CUDA1 exact VAE. Earlier four tested separate session mean1502.037 s/case (25.034 min); avoid pooling as a matched latency claim. Continuation tested in sole dual-T4 session, final Accelerator None / Draft Session OFF / no active global sessions verified; Kaggle quota 35h14m of45h used (9h46m remaining), before later jobs. No paid GPU.
+
+**Interpretation:** Ten actual first-chunk replays completed, not ten full robotic tasks. Every clip is only 25 frames at 30fps (~0.833s), action-conditioned recorded replay; no physical robot control, closed-loop policy, full episode success, real-time claim or quantitative WorldOracle evaluation. Visual crops are qualitative diagnostics; image metrics above verify lossily encoded JPEG corresponds to stored raw model array, not accuracy against ground truth. Original raw images/video/arrays preserved privately; no incidental personnel or original full video republished. Binary action/state files for G02-08/10 are omitted in public report and retained unchanged in the private original archive; checked exact SHA/size/shape included above.

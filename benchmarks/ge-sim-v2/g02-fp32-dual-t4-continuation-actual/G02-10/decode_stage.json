@@ -1,0 +1,13 @@
+{
+  "status": "actual_native_view_sliced_decode",
+  "seconds": 63.51265809100005,
+  "peak_cuda1_gib": 4.210280895233154,
+  "raw_output_sha256": "367123420916fb5e9df5389ca31877505b6d37539ddb6e801293fefb90d0fce1",
+  "frames_per_camera": 25,
+  "cameras": [
+    "top_head",
+    "hand_left",
+    "hand_right"
+  ],
+  "images_checked": 75
+}

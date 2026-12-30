@@ -1,0 +1,83 @@
+{
+  "status": "complete_fp32_remaining_six_bounded_first_chunks_not_full_episodes",
+  "mode": "G02_T4_EXPERIMENTAL_FP32_REMAINING_SIX",
+  "model_repo": "agibot-world/Genie-Envisioner-Sim-v2.0",
+  "model_revision": "65bce46a20966507be85e4d33359e5cc3c7d7751",
+  "source_revision": "508c60f1a737a54ad2aaa974e63489c7f0c1b1a2",
+  "dataset_revision": "f1eb3cb313b6631c57b74dee22688b5380a4acea",
+  "results": [
+    {
+      "case": "G02-02",
+      "track": "G02_T4_EXPERIMENTAL_FP32_REMAINING_SIX_V1",
+      "status": "actual_bounded_first_chunk_unreviewed",
+      "frames_per_camera": 25,
+      "actual_images": 75,
+      "phase1_total_seconds": 1559.985231431,
+      "phase2_total_seconds": 80.54395775000012,
+      "denoise_elapsed_includes_encode": 1498.004683313,
+      "decode_seconds": 63.54340715199987,
+      "archive_sha256": "83566b00ae12bfbf272e0fbe29fef74bf91941dc504d88df35ec13859ac93b1d"
+    },
+    {
+      "case": "G02-03",
+      "track": "G02_T4_EXPERIMENTAL_FP32_REMAINING_SIX_V1",
+      "status": "actual_bounded_first_chunk_unreviewed",
+      "frames_per_camera": 25,
+      "actual_images": 75,
+      "phase1_total_seconds": 1538.543903656,
+      "phase2_total_seconds": 80.421110409,
+      "denoise_elapsed_includes_encode": 1492.604424173,
+      "decode_seconds": 63.57814162099976,
+      "archive_sha256": "eb8c3ea3e6a81ba062fa16689cecaf24153930684f431663b2b26825f31ba992"
+    },
+    {
+      "case": "G02-05",
+      "track": "G02_T4_EXPERIMENTAL_FP32_REMAINING_SIX_V1",
+      "status": "actual_bounded_first_chunk_unreviewed",
+      "frames_per_camera": 25,
+      "actual_images": 75,
+      "phase1_total_seconds": 1543.8438073189996,
+      "phase2_total_seconds": 81.58056884800044,
+      "denoise_elapsed_includes_encode": 1497.381365873,
+      "decode_seconds": 63.65102968700012,
+      "archive_sha256": "fff5f1afe17f4f90f178a507fe34e232c7c11140e627a091906d7c89c648d6a5"
+    },
+    {
+      "case": "G02-06",
+      "track": "G02_T4_EXPERIMENTAL_FP32_REMAINING_SIX_V1",
+      "status": "actual_bounded_first_chunk_unreviewed",
+      "frames_per_camera": 25,
+      "actual_images": 75,
+      "phase1_total_seconds": 1546.9930885610001,
+      "phase2_total_seconds": 80.38117009300004,
+      "denoise_elapsed_includes_encode": 1498.3703367299995,
+      "decode_seconds": 63.469716855000115,
+      "archive_sha256": "504778eb8846acf941ccd2960d946f5378964a17db643c56a872e6be9e13bf5c"
+    },
+    {
+      "case": "G02-08",
+      "track": "G02_T4_EXPERIMENTAL_FP32_REMAINING_SIX_V1",
+      "status": "actual_bounded_first_chunk_unreviewed",
+      "frames_per_camera": 25,
+      "actual_images": 75,
+      "phase1_total_seconds": 1543.6269327140008,
+      "phase2_total_seconds": 80.91648591500052,
+      "denoise_elapsed_includes_encode": 1496.9020844389997,
+      "decode_seconds": 63.90163459799987,
+      "archive_sha256": "13dd2f85c20cb9bc29d3794252faffb17f51458d95a3d42dd715af5f36306ed9"
+    },
+    {
+      "case": "G02-10",
+      "track": "G02_T4_EXPERIMENTAL_FP32_REMAINING_SIX_V1",
+      "status": "actual_bounded_first_chunk_unreviewed",
+      "frames_per_camera": 25,
+      "actual_images": 75,
+      "phase1_total_seconds": 1540.869614673,
+      "phase2_total_seconds": 80.00825677899957,
+      "denoise_elapsed_includes_encode": 1494.0880545580003,
+      "decode_seconds": 63.51265809100005,
+      "archive_sha256": "12c61555b7b26b4134be381ac1c8b57366b3f1a8797c9bf754a3c6b2d8ea7692"
+    }
+  ],
+  "remaining": []
+}
