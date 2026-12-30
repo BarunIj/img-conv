@@ -1,0 +1,126 @@
+{
+  "case": "T07",
+  "archive": {
+    "cumulative_sha256": "d301bd59276474a8f94f61d55f65b806aba382d9c4ef84f4f5c09bac0df2cfea",
+    "bytes": 481370878,
+    "members": 60,
+    "crc_verified": true,
+    "prior_cumulative_sha256": "e98785217fb68eba4d75af3468515c466137b25b9d3d887e92c4997816c09215",
+    "prior_T01_T06_png_result_byte_identical": true,
+    "original_pair_sha256": "137fdfd4212e62b3bf13e581b6efb105347764763eccec84da090da21fbfbb34",
+    "private_full_archive": true
+  },
+  "actual_generated": 7,
+  "expected": 50,
+  "new_generated": 6,
+  "failed": 0,
+  "new_mean_seconds": 1543.2467463020002,
+  "prompt_encoding": {
+    "records_checked": 16,
+    "all_finite_fp32": true,
+    "shape": [
+      1,
+      1024,
+      7680
+    ],
+    "text_gpu_layer_calls": [
+      17,
+      19
+    ],
+    "t07_prompt_encode_seconds": 2.269267169999978,
+    "blank_encode_seconds": 2.340170545000035
+  },
+  "efficient_only_sdpa": {
+    "phase1_and_phase2_both_T4": true,
+    "shape": [
+      1,
+      26,
+      5120,
+      128
+    ],
+    "reference_max_abs": 1.825392246246338e-7
+  },
+  "stored_weight_manifest_equal_original": true,
+  "source_patch_hashes_equal_original": true,
+  "latent_finite_guards_present": true,
+  "latent_tensors_persisted": false,
+  "final_archive_source_scripts_present": false,
+  "output": {
+    "sha256": "68bfc322e8d2e960bd2ae57a2c841af24b096ad2f6d570710395c0a30115fcde",
+    "bytes": 1388884,
+    "git_blob": "d83923ba875746ee02b450b808a676fb1a92d4ac",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "rgb_std": 62.47212372922248
+  },
+  "visual_review": {
+    "sefi_prompt_fidelity": "full",
+    "preference": "Tie (FLUX.2 Klein 4B, FLUX.2 Klein 9B, Pruna DWD)",
+    "observation": "SeFi creates a clear minimalist coffee shop with wooden counter, espresso machine, grinders, cup shelves and tables; large malformed COFEROFE wall lettering is a salient quality defect, not a target-text failure since no exact sign was requested. FLUX/DWD more convincing populated, wider shop scenes. Qwen close-up coffee cup omits clear shop environment. DreamLite counter scenes recognizable but malformed signs prominent."
+  },
+  "comparator_originals_verified": [
+    {
+      "path": "benchmarks/qwen21-turbo-dual-t4-10/outputs/T07.png",
+      "git_blob": "87c87d430a1542af19619eaaf3b4a0e6d41e5fda",
+      "sha256": "2e2c49f9b65b3db108094d5f1a8e35168dd821fd984a6d0a3960a1bebc818c9d",
+      "bytes": 1291076,
+      "prompt": "coffee shop",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T07.png",
+      "git_blob": "7195dbd5b072871e6c57780365fe995cad419b4a",
+      "sha256": "c04bcae077e60d0b86695f9ea4fa1a211a51559854258008fb095ef6a7fc73a0",
+      "bytes": 1760325,
+      "prompt": "coffee shop",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/flux2-klein-9b/outputs/T07.png",
+      "git_blob": "255f0941a8428e352722392d0a0f1b6d966737b1",
+      "sha256": "b6a6a4c66e1d243e0ef3c64f4097403c22e7a19108ab880862ccde4f31584439",
+      "bytes": 1717496,
+      "prompt": "coffee shop",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/dreamlite-mobile/outputs/T07.png",
+      "git_blob": "7e33c0b0b20029e84e9f76ad42286d438a0abeeb",
+      "sha256": "fa038dd275d4c1c57adfb8ade8d1bfc01e2ed7eb741f99053b870c5ba30707ea",
+      "bytes": 1277476,
+      "prompt": "coffee shop",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/dreamlite-base/outputs/T07.png",
+      "git_blob": "37425d41202826debe892514ebea58ed80d3e7e0",
+      "sha256": "c094ef2d6bd6be52d9c2546cfb185919a56982248dbce2d8213529689333c3d6",
+      "bytes": 1110656,
+      "prompt": "coffee shop",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/pruna-dwd-klein-4b-comfy/outputs/T07.png",
+      "git_blob": "d6b71a2b8550af923b9fda2b26ddf50bd3becbe6",
+      "sha256": "14cdb70147e2cddb761a9321129b1161eee7d2d026c88902aeeb0051a5b90fdc",
+      "bytes": 1881796,
+      "prompt": "coffee shop",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "notes": "Scope is six new images; embeddings and opaque tensors not redistributed. Human visual comparison is subjective and not a blind test."
+}
