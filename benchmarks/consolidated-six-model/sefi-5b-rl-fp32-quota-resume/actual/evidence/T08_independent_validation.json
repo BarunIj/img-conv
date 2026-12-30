@@ -1,0 +1,126 @@
+{
+  "case": "T08",
+  "archive": {
+    "cumulative_sha256": "a8198e69be095259d5069f01db3f23add30b58d5b49ab8b2b8515237bb2c8eff",
+    "bytes": 483059023,
+    "members": 62,
+    "crc_verified": true,
+    "prior_cumulative_sha256": "d301bd59276474a8f94f61d55f65b806aba382d9c4ef84f4f5c09bac0df2cfea",
+    "prior_T01_T07_png_result_byte_identical": true,
+    "original_pair_sha256": "d5f2174f921c1f7c534c8dddca1b0a73ce46d02aae89dd3e9819cda8e8de20bc",
+    "private_full_archive": true
+  },
+  "actual_generated": 8,
+  "expected": 50,
+  "new_generated": 7,
+  "failed": 0,
+  "new_mean_seconds": 1543.1299401567144,
+  "prompt_encoding": {
+    "records_checked": 16,
+    "all_finite_fp32": true,
+    "shape": [
+      1,
+      1024,
+      7680
+    ],
+    "text_gpu_layer_calls": [
+      17,
+      19
+    ],
+    "t08_prompt_encode_seconds": 2.274376502999985,
+    "blank_encode_seconds": 2.340170545000035
+  },
+  "efficient_only_sdpa": {
+    "phase1_and_phase2_both_T4": true,
+    "shape": [
+      1,
+      26,
+      5120,
+      128
+    ],
+    "reference_max_abs": 1.825392246246338e-7
+  },
+  "stored_weight_manifest_equal_original": true,
+  "source_patch_hashes_equal_original": true,
+  "latent_finite_guards_present": true,
+  "latent_tensors_persisted": false,
+  "final_archive_source_scripts_present": false,
+  "output": {
+    "sha256": "174128f81ac3d4ad137d3f81b773dabac587a5f794a582e33acc7615e71fefd4",
+    "bytes": 1687962,
+    "git_blob": "e925807a1bc61f8bf40b95743558a60517bc2785",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "rgb_std": 63.11533000108212
+  },
+  "visual_review": {
+    "sefi_prompt_fidelity": "full",
+    "preference": "Tie",
+    "observation": "SeFi depicts a coherent downtown street, detailed tall brick and stone façades, sidewalks with pedestrians and cars, believable road perspective. FLUX and DWD show similarly plausible traffic and street compositions, Qwen wide tree-lined city road, DreamLite painterly streets. The generic prompt does not constrain traffic, skyline or style."
+  },
+  "comparator_originals_verified": [
+    {
+      "path": "benchmarks/qwen21-turbo-dual-t4-10/outputs/T08.png",
+      "git_blob": "9c8bfe22487cd9c096fc30a8538d23a35f1418f0",
+      "sha256": "a3c6297daec6ac7582387ea045457da22927649c8334f47bf0f1eb20ed68fb69",
+      "bytes": 1760530,
+      "prompt": "city street",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T08.png",
+      "git_blob": "792a1f0824c4d423b12e691f303739c4adeb002f",
+      "sha256": "6df067271151c2dfed57562b7529200c6f5ddfad54a274e84291dcee9e3fa4c5",
+      "bytes": 2065391,
+      "prompt": "city street",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/flux2-klein-9b/outputs/T08.png",
+      "git_blob": "e7ebb04afee0b470ceea7c93b676c43a348cbd0c",
+      "sha256": "faff3d83356219d336a0dcae30dce52207add0c5743e22b97e1d2cef68d81b10",
+      "bytes": 2241233,
+      "prompt": "city street",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/dreamlite-mobile/outputs/T08.png",
+      "git_blob": "26dc2f0e2b2efe3df0838831ba65a98a2157aa4a",
+      "sha256": "5f26b122c2aff64a878aa51ce8653cfb2753fd8f309a50abcd19a1024511e4f5",
+      "bytes": 1727506,
+      "prompt": "city street",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/dreamlite-base/outputs/T08.png",
+      "git_blob": "743b00f1d8ad0e615a1c5f9cef975f8b75b80f49",
+      "sha256": "6804208df5908eb4c813e69f96e579bc6e51578a7badb8be07e53fb1842f1455",
+      "bytes": 1295435,
+      "prompt": "city street",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/pruna-dwd-klein-4b-comfy/outputs/T08.png",
+      "git_blob": "83c70110e0dd41c6cfe5b3a0e9505f759208993f",
+      "sha256": "c476736064980e26c2552bbd9b49266b68934e1f4d6e1a9179443f90110d2c9c",
+      "bytes": 1985047,
+      "prompt": "city street",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "notes": "Scope is seven new images; embeddings and opaque tensors not redistributed. Human visual comparison is subjective and not a blind test."
+}
