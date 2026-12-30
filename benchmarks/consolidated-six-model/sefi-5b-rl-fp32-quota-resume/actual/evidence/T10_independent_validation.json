@@ -1,0 +1,126 @@
+{
+  "case": "T10",
+  "archive": {
+    "cumulative_sha256": "6191031357da60fe3d28e92f337f193c9a18aaa36688b95e6e13d45f5bb7f290",
+    "bytes": 485732989,
+    "members": 66,
+    "crc_verified": true,
+    "prior_cumulative_sha256": "abcb6838db53f945a22698c26e3ea57ac96edd6ef9bb1132c681cdb10b201330",
+    "prior_T01_T09_png_result_byte_identical": true,
+    "original_pair_sha256": "6f45930f9c8d8dcab48c5362c5c20a625ae4440d7ba6ab587f1d65fa706ea5e9",
+    "private_full_archive": true
+  },
+  "actual_generated": 10,
+  "expected": 50,
+  "new_generated": 9,
+  "failed": 0,
+  "new_mean_seconds": 1543.6009045501114,
+  "prompt_encoding": {
+    "records_checked": 16,
+    "all_finite_fp32": true,
+    "shape": [
+      1,
+      1024,
+      7680
+    ],
+    "text_gpu_layer_calls": [
+      17,
+      19
+    ],
+    "blank_encode_seconds": 2.340170545000035,
+    "t10_prompt_encode_seconds": 2.3015226109999958
+  },
+  "efficient_only_sdpa": {
+    "phase1_and_phase2_both_T4": true,
+    "shape": [
+      1,
+      26,
+      5120,
+      128
+    ],
+    "reference_max_abs": 1.825392246246338e-7
+  },
+  "stored_weight_manifest_equal_original": true,
+  "source_patch_hashes_equal_original": true,
+  "latent_finite_guards_present": true,
+  "latent_tensors_persisted": false,
+  "final_archive_source_scripts_present": false,
+  "output": {
+    "sha256": "44ade7c0b4acb28360f4b308748e8414acd82b0723f6e2b3ab7dc9fe304fb91c",
+    "bytes": 1291403,
+    "git_blob": "d8ab435cd0c568148356fc78f2f84d03db7ed127",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "rgb_std": 71.95906070533978
+  },
+  "visual_review": {
+    "sefi_prompt_fidelity": "full",
+    "preference": "Tie",
+    "observation": "SeFi produces a credible red sports coupe with coherent body panels, wheels, sunlit reflections and shadow. Qwen, FLUX.2 4B/9B, DWD also provide plausible automotive photos, though FLUX.2 9B adds a malformed shop sign. DreamLite both satisfy the subject but crop the vehicle and have less detailed surface and wheel geometry. No required brand, framing or environment, so no sole winner among strongest."
+  },
+  "comparator_originals_verified": [
+    {
+      "path": "benchmarks/qwen21-turbo-dual-t4-10/outputs/T10.png",
+      "git_blob": "7e5b32085f6ea9833bb916775d0b96cd1a9d5fff",
+      "sha256": "ee9ef33e5d983cf533713887afb6cdee995bc674e6c295a0d588071181419cdb",
+      "bytes": 1507730,
+      "prompt": "red sports car",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T10.png",
+      "git_blob": "b4adf591a51a41f56493261d22cf53ff9b69c685",
+      "sha256": "91131b1e3bc6c8d093a2c844ed936aaad57970e1fd5c6eb015db788b2c969a97",
+      "bytes": 1590548,
+      "prompt": "red sports car",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/flux2-klein-9b/outputs/T10.png",
+      "git_blob": "9a51a4a65e8145f4267808873874583ec4e497f3",
+      "sha256": "b9b9f90ce3a25c34fe975650462e16b24adca37d3f6c69cc7122ff8de33a08f1",
+      "bytes": 1767632,
+      "prompt": "red sports car",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/dreamlite-mobile/outputs/T10.png",
+      "git_blob": "56f42660a4c7f8f79dc48876157eaf985ab8294d",
+      "sha256": "e9fe7eb8e95844c07f44f77d0ee0a5aca6e7e5751353e345532f4bc65816b715",
+      "bytes": 1032240,
+      "prompt": "red sports car",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/dreamlite-base/outputs/T10.png",
+      "git_blob": "ae569affc59010237907be7b8cd0d840c6b98166",
+      "sha256": "5fe3c422b2f1f602f31576b6be2ac9280deae25e4746962aac60ce02e905e766",
+      "bytes": 797535,
+      "prompt": "red sports car",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/pruna-dwd-klein-4b-comfy/outputs/T10.png",
+      "git_blob": "4ced550e6e0250f0092826c68909e6f99984f3fd",
+      "sha256": "fd06c36c40c984d41efd7c5e9574ef29169b1cb96fc70ceb583d119ddc7a956b",
+      "bytes": 1635208,
+      "prompt": "red sports car",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "notes": "Scope is nine new images; embeddings and opaque tensors not redistributed. Human visual comparison is subjective and not a blind test."
+}
