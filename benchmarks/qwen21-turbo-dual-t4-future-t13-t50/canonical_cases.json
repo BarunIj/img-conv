@@ -1,0 +1,402 @@
+[
+  {
+    "id": "T01",
+    "prompt": "lion",
+    "seed": 42,
+    "canonical_blob": "f0574139be1ba0bdc3ab876aa13d2248c01070a5",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T02",
+    "prompt": "tiger",
+    "seed": 42,
+    "canonical_blob": "68f9ec3ab35a51b1d0bf19a0dd94bb0d001d2da0",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T03",
+    "prompt": "lion and tiger",
+    "seed": 42,
+    "canonical_blob": "667b0e38f1763f0b2d4c7887d6c39d89e04787ee",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T04",
+    "prompt": "lion fighting tiger",
+    "seed": 42,
+    "canonical_blob": "c72ac7c314596cece28b9dc7147dc9917772f199",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T05",
+    "prompt": "lion at train station",
+    "seed": 42,
+    "canonical_blob": "2ba65bf841a65e6fdca5e1326eaf8bd29dd803b8",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T06",
+    "prompt": "mountain",
+    "seed": 42,
+    "canonical_blob": "b7e0eb07ea28dc1d2bb3137d373b61e034aa5375",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T07",
+    "prompt": "coffee shop",
+    "seed": 42,
+    "canonical_blob": "b89a5aad860a13ebc274bc89995c71ca5118be45",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T08",
+    "prompt": "city street",
+    "seed": 42,
+    "canonical_blob": "cb46cebed998d96f993a1ef5bd8c99b3277fcd6b",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T09",
+    "prompt": "robot",
+    "seed": 42,
+    "canonical_blob": "a2f8b9a41c9ee021d2a491fc954932be16e95377",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T10",
+    "prompt": "red sports car",
+    "seed": 42,
+    "canonical_blob": "a02e7b87f87e2f11faa327b13e0abf03d971cd9d",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T11",
+    "prompt": "two elephants",
+    "seed": 42,
+    "canonical_blob": "04b929e57f17c11b6166bcf066813e2be4364515",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T12",
+    "prompt": "dragon",
+    "seed": 42,
+    "canonical_blob": "0e8d17744f94a6afa70a3852ef08f63bac095e9e",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T13",
+    "prompt": "Portrait photograph of a woman with curly hair wearing a green jacket in soft window light",
+    "seed": 42,
+    "canonical_blob": "edad171a6f619c53a4db90e66f95f7f13bc9a125",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T14",
+    "prompt": "A brass compass beside an antique map on a walnut desk",
+    "seed": 42,
+    "canonical_blob": "59e960d4c81572e5fd0df5f08e7053614f7a25f1",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T15",
+    "prompt": "An empty modern library with sweeping wooden staircases and natural light",
+    "seed": 42,
+    "canonical_blob": "994c468f956fcd55ff23cb739f5ad076b9070513",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T16",
+    "prompt": "A cinematic shot of two astronauts walking on a rocky moon beneath a pale planet",
+    "seed": 42,
+    "canonical_blob": "82eb3c4b9dab1d720a22a064b209cbaf251c3859",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T17",
+    "prompt": "A white porcelain teapot and two cups on a blue linen cloth",
+    "seed": 42,
+    "canonical_blob": "007683b8245ac964d67070d85dea7f762fa5867a",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T18",
+    "prompt": "A watercolor painting of a rainy old city alley with umbrellas",
+    "seed": 42,
+    "canonical_blob": "d81619f7f802da68a8b36db04c5d409a037c006e",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T19",
+    "prompt": "A poster with the exact title \"NIGHT GARDEN\" and subtitle \"OPEN SATURDAY\"",
+    "seed": 42,
+    "canonical_blob": "c5a4b8375c714319e5e1f4098ddefd4a5115a626",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T20",
+    "prompt": "A colorful tropical fruit market with pineapples, mangoes and baskets of oranges",
+    "seed": 42,
+    "canonical_blob": "0f39ff2d0856d4399a00706a469d7e71c424e601",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T21",
+    "prompt": "A wildlife photograph of a kingfisher perched on a mossy branch over still water, crisp blue and orange plumage",
+    "seed": 42,
+    "canonical_blob": "294ab0dac8af4c6cac2816313813f708982244b2",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T22",
+    "prompt": "A macro photograph of a dew-covered spiderweb between lavender stems, soft dawn light",
+    "seed": 42,
+    "canonical_blob": "a4753e67221ab5494cb818a6c90942cc2b8706cb",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T23",
+    "prompt": "A snow leopard crossing a rocky mountain ridge during light snowfall, full body visible",
+    "seed": 42,
+    "canonical_blob": "87f20c8a844885dfb2cf7295f9e158b4d6df3099",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T24",
+    "prompt": "Three yellow rubber ducks floating in a row on a clear pond, exactly three ducks",
+    "seed": 42,
+    "canonical_blob": "041b916432485f888afb5122c04b7b63f645a997",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T25",
+    "prompt": "A red apple on the left of a green pear, both on a plain white table against a blue wall",
+    "seed": 42,
+    "canonical_blob": "0193b4ad8bb88815b9daadd10eca2d827fb7bed6",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T26",
+    "prompt": "Five wooden blocks stacked vertically, from bottom to top: red, blue, yellow, green, orange",
+    "seed": 42,
+    "canonical_blob": "bba53e5f8b3c9f4d99bd1c9da4452c6c10ba5e82",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T27",
+    "prompt": "A child-sized blue bicycle leaning against a brick wall, with a yellow flower basket on its handlebars",
+    "seed": 42,
+    "canonical_blob": "7dda67ea201cc099d343e6fe7ad6d9e3622809ab",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T28",
+    "prompt": "A transparent glass filled halfway with water beside a bright orange slice on a dark slate surface",
+    "seed": 42,
+    "canonical_blob": "ed4eb9bc81221f9417eba0b908714323d9575e5f",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T29",
+    "prompt": "A still-life photograph of a loaf of bread, a ceramic bowl of strawberries and a folded linen napkin",
+    "seed": 42,
+    "canonical_blob": "82f7d97b4a72d4f6b02e5af3e48a237ee6bf0099",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T30",
+    "prompt": "A watercolor illustration of a peaceful Japanese garden with a red bridge, koi pond and cherry blossoms",
+    "seed": 42,
+    "canonical_blob": "1d4e57d06ad616003f2290e00b9ca343004d45d2",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T31",
+    "prompt": "A wide-angle architectural photograph of a futuristic glass greenhouse set among desert dunes",
+    "seed": 42,
+    "canonical_blob": "8800f94f15442b4c5e50eac9db266800498243c9",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T32",
+    "prompt": "An isometric pixel-art train station with a blue locomotive, tiny benches and a clock tower",
+    "seed": 42,
+    "canonical_blob": "92a9b0c0cc84d5e361e995740ef64e0699ac75bc",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T33",
+    "prompt": "A claymation-style miniature cafe kitchen with a steaming kettle, cups and shelves",
+    "seed": 42,
+    "canonical_blob": "203f7081f9a3e509ff7935d075e83e3f7327c6f6",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T34",
+    "prompt": "A hand-drawn monochrome pencil sketch of a Victorian streetlamp beside a park bench",
+    "seed": 42,
+    "canonical_blob": "e4d70ed08f1b6fca3af21922ab42d666eac0f9d0",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T35",
+    "prompt": "An oil painting of a lighthouse during a turbulent ocean storm, waves breaking against rocks",
+    "seed": 42,
+    "canonical_blob": "7b93d3d3c5f7263c844f2c4acfcaa3aac2e4834e",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T36",
+    "prompt": "A flat vector illustration of a friendly green robot holding a red balloon, plain cream background",
+    "seed": 42,
+    "canonical_blob": "632fff4e210f3ee782eefac9cab31417b988a40b",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T37",
+    "prompt": "A close-up product photograph of a mechanical wristwatch on dark leather, readable simple clock face",
+    "seed": 42,
+    "canonical_blob": "f6bcd2429d661933e52ead9241cd1378a3ced174",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T38",
+    "prompt": "A stylish sneaker in navy blue and white on a neutral gray studio backdrop",
+    "seed": 42,
+    "canonical_blob": "774f2f0b84a818f40796dc6cccbf7776ad30b008",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T39",
+    "prompt": "A professional food photograph of a steaming bowl of vegetable ramen with chopsticks and an egg",
+    "seed": 42,
+    "canonical_blob": "71abc874fb92cb2f85ad141c164e739a660053b1",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T40",
+    "prompt": "A cozy reading nook with a red armchair, a floor lamp and three stacked books under rainy window light",
+    "seed": 42,
+    "canonical_blob": "6631e36a7d6d477891150b9b19bf1fba8e230ad1",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T41",
+    "prompt": "A cinematic desert scene of a camel caravan silhouetted under a sunset, distant dunes",
+    "seed": 42,
+    "canonical_blob": "fafa37537986e45e37c25a46aabb2e337b2dcf65",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T42",
+    "prompt": "An underwater coral reef with a sea turtle, colorful fish and shafts of sunlight",
+    "seed": 42,
+    "canonical_blob": "f5a252c6b5cffddcdc761c8dd751123edb83fa6d",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T43",
+    "prompt": "A night photograph of a busy city crossing with wet pavement and neon reflections",
+    "seed": 42,
+    "canonical_blob": "5ec3e62d3b7f832e2fe3144ad8b249c013ec6407",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T44",
+    "prompt": "A vibrant comic-book illustration of two friendly robots playing chess on a wooden table",
+    "seed": 42,
+    "canonical_blob": "687e7cd0857c8aa3a07aa34e4034bc84de80d870",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T45",
+    "prompt": "An editorial poster with the exact large title \"SUMMER STUDIO\" and smaller line \"DRAW EVERY DAY\"",
+    "seed": 42,
+    "canonical_blob": "d7f6c715dd19d0d3debf3313a8b87600d3ab8876",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T46",
+    "prompt": "A simple coffee shop window sign reading exactly \"OPEN TODAY\", black letters on a white sign",
+    "seed": 42,
+    "canonical_blob": "0d8cc5bcf4af766eda68b019de5ab224a172ee8b",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T47",
+    "prompt": "A chalkboard menu with the exact three words \"TEA\", \"COFFEE\", and \"JUICE\", neatly arranged in one column",
+    "seed": 42,
+    "canonical_blob": "6c641bf71395a559acd08ff819c8ffb4446c4682",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T48",
+    "prompt": "A minimal botanical poster with the exact title \"GREEN HOUSE\" above a single illustrated fern",
+    "seed": 42,
+    "canonical_blob": "ab8df762f65b78f4a4d9bbc8e92fd504e50cb755",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T49",
+    "prompt": "A clean square infographic with three horizontal colored bars labeled exactly \"ONE\", \"TWO\", and \"THREE\"",
+    "seed": 42,
+    "canonical_blob": "a63145b7353feae5ae6d8ea3e99514d00e5384a1",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "T50",
+    "prompt": "A photorealistic pair of hands arranging colorful origami paper cranes on a wooden craft table",
+    "seed": 42,
+    "canonical_blob": "5cf392dd0d317d724c32ad53bc2652505c6086e4",
+    "width": 1024,
+    "height": 1024
+  }
+]

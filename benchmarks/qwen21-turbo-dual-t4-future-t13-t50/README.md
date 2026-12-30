@@ -1,0 +1,25 @@
+# Qwen-Image 2.1 Turbo — verified future-only T13–T50 continuation (prepared, unexecuted)
+
+**Current genuine matched count: 12/50. Future outputs from this notebook: 0.** This is a guarded continuation, not a new benchmark result. The prior actual [T01–T10](../qwen21-turbo-dual-t4-10/README.md) and [T11–T12](../qwen21-turbo-dual-t4-continuation-t11-t12/README.md) reports and artifacts remain untouched. Every one of those 12 committed original PNG byte streams was independently re-hashed against its existing output SHA256, exact 1024×1024 dimensions and case metadata. The immutable prior ledger and canonical 50 prompt records are embedded in the notebook and also attached below.
+
+## Future-only method
+
+- [Self-contained notebook](Qwen21_Turbo_DualT4_Future_T13_T50_Resume.ipynb): 38 pending canonical T13–T50 exact original text prompts, seed 42 / 1024×1024 / same native 8 sigmas / true CFG1. The existing 12 are excluded from selection unconditionally.
+- Exact official Qwen checkpoint revision [fc13ba1986fcb905854dc8de2f52eee395f49b5b](https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo/tree/fc13ba1986fcb905854dc8de2f52eee395f49b5b), original manifest SHA256 `1966fe524f60f0039a32462e18951ffe9d4e3debf96b55644c9580426b21992c`; pinned Diffusers revision c15a6b0e; original BF16 weights cast experimental FP16 TE/DiT and FP32 native VAE, not native BF16 or model substitution. Uses exactly the previously validated dynamic 3-worker source, including original Transformers native repeat_kv GQA branch, not new model math changes. All 36 encoder / 256 DiT block calls and eight finite scheduler callbacks per case remain mandatory, with original-derived embedding/latent/output SHA chain.
+- Default is **unarmed**: no GPU/model fetch or inference, no auto-launch. Before an authorized Kaggle T4×2 run, inspect fresh remaining quota, enable RUN_GENERATION, choose explicit first-after-T12 only if no later original exists, or verified-resume with explicit archive path and exact SHA256. Choose bounded MAX_NEW_CASES and unique RUN_LABEL. Actual allowance must cover total configured budget; work cap starts at config execution and excludes ≥300s reserved export time. New case admission requires ≥300s *after* setup and *before* export reserve. Download child uses remaining budget timeout. No uncontrolled fallback, paid accelerator, or unrelated file removal.
+- Each full case is verified, archived independently and included in the atomic cumulative future checkpoint after completion. Restore only verified actual future cases from explicit aggregate ZIP(s) or independently completed case ZIP(s); validate ZIP CRC and paths, original 1024² PNG internal chunk CRC, exact case metadata/weight hash, embedding and latent bytes and all phase exits. Reject modified ledger, prior IDs, conflict hashes, unknown or unindexed originals. The planner then skips every restored ID and selects the next canonical missing cases. Keep partial-run ZIPs intact; if an unindexed original is discovered, stop and verify/recover before further generation. No prior image recomputation. 
+- After each bounded run, collect aggregate and per-case ZIPs and executed notebook before explicitly stopping the GPU. Do not assume a prior runtime remains available. A future completed-archive round trip cannot be tested until genuine T13+ outputs exist; this is a prepared workflow, not proven runtime expansion.
+
+## Verified static evidence
+
+- [Canonical 50 exact prompt/source blob ledger](canonical_cases.json), [12 prior immutable verified output hashes](prior_verified_ledger.json).
+- [CPU-only static test runner](static_test.py), [actual static test evidence](static_test_evidence.json).
+- All seven notebook code cells and all 114 case-specific worker scripts (38 prompts × 3) compiled; all exact prompt constants checked. Selection tested: T13–T16 initial four, all38 pending, skip restored IDs, refuse prior/unknown IDs and invalid limits, no extra case if all done.
+- Default unarmed preflight and insufficient declared quota refused before hardware calls. 300s admission boundary tested; tampered immutable ledger rejected. Generic new verifier revalidated the **real historical** T11/T12 original archive (SHA256 `5a2fcccde127bbf5bb342696c79f3ab74ab7aee634df5a511217584e333d5483`), including PNG, embedding, latent and phase evidence; flipped PNG bytes, latent bytes and wrong prompt rejected. Metadata-only empty resume and bad SHA/path/ledger/prior-case archive tested. No synthetic fixture is counted as a generated result.
+- Portable test command, given the existing exact real T11/T12 archive:
+
+```bash
+python static_test.py --notebook Qwen21_Turbo_DualT4_Future_T13_T50_Resume.ipynb --actual-archive Qwen21_Turbo_T11_T12_Actual_Complete_Bounded.zip --evidence-output static_test_evidence.json
+```
+
+**No GPU/browser session or model inference was launched for this preparation. T13–T50 remain untested.** The model license and hardware restrictions remain as described in the existing actual reports; no commercial-use or native precision claim is added here.

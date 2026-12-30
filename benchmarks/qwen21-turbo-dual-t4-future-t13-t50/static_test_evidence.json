@@ -1,0 +1,27 @@
+{
+  "notebook_sha256": "0f2469cebf5fd90be794c67dd559150f4ebd5e3443fbb0f2769fe8e5057f2b66",
+  "code_cells_compiled": 7,
+  "exact_future_prompt_count": 38,
+  "per_case_worker_scripts_compiled": 114,
+  "prior_verified_png_count": 12,
+  "prior_ledger_sha256": "8f16cc1ff8c6695d5465e93c41807a6d3df9c6a9f92117dfe3a3c2b042505284",
+  "canonical_sha256": "cc07b0eeaa678631cf5587910e77b08375e542fe6736047542a9fad37a779e86",
+  "worker_template_sha256": [
+    "f5c47da19ce12d8b86c8c0eef414395cad4174c1bbf521356a906924916e1852",
+    "6c0d4883bf92d59bf46f675d00a733374a221d7bb2aad309f370a2303210ed40",
+    "628aefb22bd256b00c055d07c117f70b83c1e64105a1fad5c3d3a4b63c19d12b"
+  ],
+  "offline_tests": [
+    "default unarmed preflight refused",
+    "initial 4 and ALL38 canonical selection",
+    "skip restored IDs; no prior/unknown/invalid limit",
+    "all future IDs already completed gives zero",
+    "fresh confirmation required; resume archive required",
+    "300 second boundary; quota guard before GPU",
+    "immutable prior ledger tamper refused",
+    "actual historical T11/T12 original hashes and source chain verified; corruption refused",
+    "metadata-only empty resume accepted; bad SHA/path/ledger and prior case refused"
+  ],
+  "actual_future_generated": 0,
+  "model_inference_tested": false
+}
