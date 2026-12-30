@@ -1,0 +1,11 @@
+{
+  "case": "G02-03",
+  "track": "G02_T4_EXPERIMENTAL_FP32_REMAINING_SIX_V1",
+  "status": "actual_bounded_first_chunk_unreviewed",
+  "frames_per_camera": 25,
+  "actual_images": 75,
+  "phase1_total_seconds": 1538.543903656,
+  "phase2_total_seconds": 80.421110409,
+  "denoise_elapsed_includes_encode": 1492.604424173,
+  "decode_seconds": 63.57814162099976
+}
