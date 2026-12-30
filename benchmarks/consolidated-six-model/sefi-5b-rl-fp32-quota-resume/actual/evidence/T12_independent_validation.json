@@ -1,0 +1,126 @@
+{
+  "case": "T12",
+  "archive": {
+    "cumulative_sha256": "7c55037e55e2d99d884cd80b7f5b66d01bd0160cbc86adbf0b3682a954e0031d",
+    "bytes": 488859057,
+    "members": 70,
+    "crc_verified": true,
+    "prior_cumulative_sha256": "3b7c928962628764ac9d4f72662bb6cdec87a963a5d88dc85f25201d8f81883c",
+    "prior_T01_T11_png_result_byte_identical": true,
+    "original_pair_sha256": "1ab59df610a5aebf5ff9ec2fb94a9ee0db50f9fcb4f4b5e0bef35102f8fe8091",
+    "private_full_archive": true
+  },
+  "actual_generated": 12,
+  "expected": 50,
+  "new_generated": 11,
+  "failed": 0,
+  "new_mean_seconds": 1544.3908449346368,
+  "prompt_encoding": {
+    "records_checked": 16,
+    "all_finite_fp32": true,
+    "shape": [
+      1,
+      1024,
+      7680
+    ],
+    "text_gpu_layer_calls": [
+      17,
+      19
+    ],
+    "blank_encode_seconds": 2.340170545000035,
+    "t12_prompt_encode_seconds": 2.293080505999967
+  },
+  "efficient_only_sdpa": {
+    "phase1_and_phase2_both_T4": true,
+    "shape": [
+      1,
+      26,
+      5120,
+      128
+    ],
+    "reference_max_abs": 1.825392246246338e-7
+  },
+  "stored_weight_manifest_equal_original": true,
+  "source_patch_hashes_equal_original": true,
+  "latent_finite_guards_present": true,
+  "latent_tensors_persisted": false,
+  "final_archive_source_scripts_present": false,
+  "output": {
+    "sha256": "56790df3459c979e74edf5c0b201c2238fdf6d3594b0dd7bf5b522b84eaf2afc",
+    "bytes": 1435072,
+    "git_blob": "65f027a3e6f4b13255be49c34340873158f931e1",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "rgb_std": 72.95263726303946
+  },
+  "visual_review": {
+    "sefi_prompt_fidelity": "full",
+    "preference": "Tie",
+    "observation": "SeFi renders a coherent cinematic dark winged dragon with strong textured scales, horns and layered shadows; FLUX.2 4B/9B and DWD give broader fantasy illustrations, Qwen detailed reptilian dragon head, DreamLite Mobile green winged close portrait and Base stylized Eastern-inspired dragon. All valid as dragon. No specified style, morphology or framing."
+  },
+  "comparator_originals_verified": [
+    {
+      "path": "benchmarks/qwen21-turbo-dual-t4-continuation-t11-t12/outputs/T12.png",
+      "git_blob": "6c744040718136d0812befa3a45a7e1440aaee2a",
+      "sha256": "c8bfb56e1d9490d12e6e81fcc75e5e2df0ca1fe1239f1d87d8b7e64c787f6b87",
+      "bytes": 1798108,
+      "prompt": "dragon",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T12.png",
+      "git_blob": "d8774b9fecae02e32b3d94246b11abb7e8f79f46",
+      "sha256": "2276763f0ee873f610ad99636e293ee66ca04eba433e37aca8e752cc106dfe23",
+      "bytes": 1371137,
+      "prompt": "dragon",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/flux2-klein-9b/outputs/T12.png",
+      "git_blob": "f70cb4c452ccc21e2411fb5c2c4a479212fe3952",
+      "sha256": "871241e1fea2be3d1e71b1ad99d61fc09134b24e269da36b07305003b9c468fa",
+      "bytes": 1583619,
+      "prompt": "dragon",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/dreamlite-mobile/outputs/T12.png",
+      "git_blob": "3d04636ad10a89b68c2f6d3b07e23bcd20d93146",
+      "sha256": "074275896be990bfc139d2e05ac3619e0fef69f0df8acfab39e5e5a606b835a3",
+      "bytes": 1264028,
+      "prompt": "dragon",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/dreamlite-base/outputs/T12.png",
+      "git_blob": "85b76099336dea8f7969e59b8b605b2dc850cba3",
+      "sha256": "488e267e13f4d4ae3662f7e529af76936ed1761863f515bfedacec3dc544a60c",
+      "bytes": 1219608,
+      "prompt": "dragon",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/pruna-dwd-klein-4b-comfy/outputs/T12.png",
+      "git_blob": "d07f687ac5bb89db6d9b6ec43b744fbc18f21b16",
+      "sha256": "9e0126d1153fa4fe672cde6be5b99bc7c9d075567b989a7d3070ccb9fa23bc3e",
+      "bytes": 1383505,
+      "prompt": "dragon",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "notes": "Scope is eleven new images; embeddings and opaque tensors not redistributed. Human visual comparison is subjective and not a blind test."
+}
