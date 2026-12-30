@@ -1,0 +1,22 @@
+{
+  "track": "G02_T4_EXPERIMENTAL_FP32_REMAINING_SIX_V1",
+  "source_revision": "508c60f1a737a54ad2aaa974e63489c7f0c1b1a2",
+  "model_revision": "65bce46a20966507be85e4d33359e5cc3c7d7751",
+  "dataset_revision": "f1eb3cb313b6631c57b74dee22688b5380a4acea",
+  "phase1_sha256": "90ac81421b6d8bb26dbfae229936224f78b89af71ba3c9732b4716a1c281db86",
+  "phase2_sha256": "9586a0fc0d1f5f5e31d8d58c00d25272f5ef128f85280c5948d953a93863e94a",
+  "prior_archive_sha256": "903c0904de3886766005722f4df7f45aa6d0c0c4d92f370d870b76f45475381c",
+  "dtype": "FP32 CUDA0 original BF16 weight expansion; FP32 CUDA1 original VAE",
+  "seed": 42,
+  "steps": 20,
+  "CFG": 1.0,
+  "frames": 25,
+  "width": 512,
+  "height": 384,
+  "fps": 30,
+  "cameras": [
+    "top_head",
+    "hand_left",
+    "hand_right"
+  ]
+}
