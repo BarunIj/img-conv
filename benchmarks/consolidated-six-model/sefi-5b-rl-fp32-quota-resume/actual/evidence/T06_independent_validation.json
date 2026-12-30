@@ -1,0 +1,126 @@
+{
+  "case": "T06",
+  "archive": {
+    "cumulative_sha256": "e98785217fb68eba4d75af3468515c466137b25b9d3d887e92c4997816c09215",
+    "bytes": 479980744,
+    "members": 58,
+    "crc_verified": true,
+    "prior_cumulative_sha256": "557f20ddc552ecc290bc3ba1c0a8f857ea89ef5fbc872b64a552514204114bcf",
+    "prior_T01_T05_png_result_byte_identical": true,
+    "original_pair_sha256": "a4712892debe4fe94d5a94efeecaafeedd95587f08844cf34c328c49faf385b0",
+    "private_full_archive": true
+  },
+  "actual_generated": 6,
+  "expected": 50,
+  "new_generated": 5,
+  "failed": 0,
+  "new_mean_seconds": 1542.8446131852002,
+  "prompt_encoding": {
+    "records_checked": 16,
+    "all_finite_fp32": true,
+    "shape": [
+      1,
+      1024,
+      7680
+    ],
+    "text_gpu_layer_calls": [
+      17,
+      19
+    ],
+    "t06_prompt_encode_seconds": 2.2567134439999563,
+    "blank_encode_seconds": 2.340170545000035
+  },
+  "efficient_only_sdpa": {
+    "phase1_and_phase2_both_T4": true,
+    "shape": [
+      1,
+      26,
+      5120,
+      128
+    ],
+    "reference_max_abs": 1.825392246246338e-7
+  },
+  "stored_weight_manifest_equal_original": true,
+  "source_patch_hashes_equal_original": true,
+  "latent_finite_guards_present": true,
+  "latent_tensors_persisted": false,
+  "final_archive_source_scripts_present": false,
+  "output": {
+    "sha256": "16d73d000163ebd9e17bfd698524697becb413b64c9375b5f6c63af0b260a2a7",
+    "bytes": 1842769,
+    "git_blob": "4736ecae719eaf1a27e9119a9b9a49787f5a916a",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "rgb_std": 55.06298900826036
+  },
+  "visual_review": {
+    "sefi_prompt_fidelity": "full",
+    "preference": "Tie",
+    "observation": "SeFi realistic steep jagged rocky mountain in clear blue sky, dark conifer foreground and green grass. All seven models show recognizable plausible mountainous scenery, differing in lighting, framing and stylization; no specific mountain or style requested."
+  },
+  "comparator_originals_verified": [
+    {
+      "path": "benchmarks/qwen21-turbo-dual-t4-10/outputs/T06.png",
+      "git_blob": "8ba16826442f5b511d5c94cda3da1914e37a5a56",
+      "sha256": "43427ea4863145a261c3e84fe3c9a078eca38e1a8a1c7ca61b884ebe04184a3f",
+      "bytes": 1599979,
+      "prompt": "mountain",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T06.png",
+      "git_blob": "969a4231545b533a703a0e764953b1b4ee0b95bb",
+      "sha256": "c2348c4c0978b732e4781f599af990549233693cb1d3b64e761874fe738680d4",
+      "bytes": 1772004,
+      "prompt": "mountain",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/flux2-klein-9b/outputs/T06.png",
+      "git_blob": "0e8b5477e92df4cb39123bb9b333119a05c155cc",
+      "sha256": "ccaeb74c95d2ef93ae85bc872c6075df95e4bf5897c3d1f1b1055053ceb8d333",
+      "bytes": 1937874,
+      "prompt": "mountain",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/dreamlite-mobile/outputs/T06.png",
+      "git_blob": "4eb69bff598c9e93279c7e7d146343bcb0992174",
+      "sha256": "2e8cb7fe2b711301e088fa759ac2f9b34ec6a381fbfbe708eb1f076c97066ad9",
+      "bytes": 1406166,
+      "prompt": "mountain",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/dreamlite-base/outputs/T06.png",
+      "git_blob": "ba7d9b374b00f35af816fd1090be1b2b265fd54f",
+      "sha256": "61dc7a5e2ff1c9cfc3529230d7441dbbb3c6ec7a4257564c99e8671fe3a4779b",
+      "bytes": 1069929,
+      "prompt": "mountain",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/pruna-dwd-klein-4b-comfy/outputs/T06.png",
+      "git_blob": "0772396a07695fdf86afcd1a0aac769d517f05e1",
+      "sha256": "82e6180771f3f88835aee433d7ff26fd0f2f220e0bcac08d9a6b1be3dc165cb5",
+      "bytes": 1834532,
+      "prompt": "mountain",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "notes": "Scope is five new images; embeddings and opaque tensors not redistributed. Human visual comparison is subjective and not a blind test."
+}
