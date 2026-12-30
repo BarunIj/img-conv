@@ -1,0 +1,126 @@
+{
+  "case": "T04",
+  "archive": {
+    "cumulative_sha256": "123aac9642d4766b06500c745e8b422cd2e2729cc2e176e0efb6af373b373a1f",
+    "bytes": 476794473,
+    "members": 54,
+    "crc_verified": true,
+    "prior_cumulative_sha256": "b9f7b2f6fe19212310702c59c3ed68b4595eb7acf27f60186e39e1c2e5ac26b0",
+    "prior_T01_T03_png_result_byte_identical": true,
+    "original_pair_sha256": "9f8b2be8ff1520727f73f523b87bfb85e881e586204ace5678c06a1b324b5304",
+    "private_full_archive": true
+  },
+  "actual_generated": 4,
+  "expected": 50,
+  "new_generated": 3,
+  "failed": 0,
+  "new_mean_seconds": 1542.124388202333,
+  "prompt_encoding": {
+    "records_checked": 16,
+    "all_finite_fp32": true,
+    "shape": [
+      1,
+      1024,
+      7680
+    ],
+    "text_gpu_layer_calls": [
+      17,
+      19
+    ],
+    "t04_prompt_encode_seconds": 2.2247797389999846,
+    "blank_encode_seconds": 2.340170545000035
+  },
+  "efficient_only_sdpa": {
+    "phase1_and_phase2_both_T4": true,
+    "shape": [
+      1,
+      26,
+      5120,
+      128
+    ],
+    "reference_max_abs": 1.825392246246338e-7
+  },
+  "stored_weight_manifest_equal_original": true,
+  "source_patch_hashes_equal_original": true,
+  "latent_finite_guards_present": true,
+  "latent_tensors_persisted": false,
+  "final_archive_source_scripts_present": false,
+  "output": {
+    "sha256": "57190a304ae2020c6932e1ed4fb3d27525c7c7bfe54b52be0ce09e882ed2b2dd",
+    "bytes": 1800301,
+    "git_blob": "4468ae2233373d46b60b9cf79119e85c635c2c76",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "rgb_std": 56.59765187012172
+  },
+  "visual_review": {
+    "sefi_prompt_fidelity": "full",
+    "preference": "SeFi 5B RL",
+    "observation": "Distinct lion and tiger face off with snarling faces, crossing extended paws and dust suggesting an ongoing fight. Clear species separation and physical contact; Qwen two tigers, FLUX2 4B/9B and DWD lion exhibits tiger stripes, DreamLite confrontation rather than clear physical fight."
+  },
+  "comparator_originals_verified": [
+    {
+      "path": "benchmarks/qwen21-turbo-dual-t4-10/outputs/T04.png",
+      "git_blob": "342fca0c1e55a41230c02614353d7d769e41aa0e",
+      "sha256": "0590bb89b6362108307a0f1a1bc40b1cb697b4793b73a886455a483972216aac",
+      "bytes": 2266047,
+      "prompt": "lion fighting tiger",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T04.png",
+      "git_blob": "a8adff8e5f85d7c75a659b615b01a133fd9b9f44",
+      "sha256": "2a4819c5ac04e874c7ba1add834cce54887f2f46086c922afaf75f932be81bae",
+      "bytes": 2044890,
+      "prompt": "lion fighting tiger",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/flux2-klein-9b/outputs/T04.png",
+      "git_blob": "7459b7bffda2645e3026d26bf2ff6d9b86488181",
+      "sha256": "e10df720bbf3ff79f3ba6f7c578367dceb7fa6b84870513a3f8724a2dbb2d329",
+      "bytes": 1990866,
+      "prompt": "lion fighting tiger",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/dreamlite-mobile/outputs/T04.png",
+      "git_blob": "7c301179571ca8607f94582a5cc635170fd68581",
+      "sha256": "48ea42adf61b4747fe20a18657f5084b871feb07ca8b495402f989a5f4a42cc0",
+      "bytes": 1475323,
+      "prompt": "lion fighting tiger",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/dreamlite-base/outputs/T04.png",
+      "git_blob": "19bf1f1c0749eda4ccdfdcdd12b14d3c12aab200",
+      "sha256": "485f887f888fa31dc36f6e4c31b1837cf74108a87560648ffe88ab1fee09aaf7",
+      "bytes": 1197195,
+      "prompt": "lion fighting tiger",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/pruna-dwd-klein-4b-comfy/outputs/T04.png",
+      "git_blob": "c666c9190fbbf6532b2709e7cc3d7055203c635f",
+      "sha256": "6230e51bb6be040d67e471d08b4e9db44db9609e6c2a785f693d78e31ccbd8fb",
+      "bytes": 1980148,
+      "prompt": "lion fighting tiger",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "notes": "Scope is three new images; embeddings and opaque tensors not redistributed. Human visual comparison is subjective and not a blind test."
+}
