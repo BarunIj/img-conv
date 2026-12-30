@@ -1,0 +1,126 @@
+{
+  "case": "T09",
+  "archive": {
+    "cumulative_sha256": "abcb6838db53f945a22698c26e3ea57ac96edd6ef9bb1132c681cdb10b201330",
+    "bytes": 484442971,
+    "members": 64,
+    "crc_verified": true,
+    "prior_cumulative_sha256": "a8198e69be095259d5069f01db3f23add30b58d5b49ab8b2b8515237bb2c8eff",
+    "prior_T01_T08_png_result_byte_identical": true,
+    "original_pair_sha256": "dd42250cb8e07c6f6f4d36cad44856364c0bf0050a40a6d1646f587f5cf1bfff",
+    "private_full_archive": true
+  },
+  "actual_generated": 9,
+  "expected": 50,
+  "new_generated": 8,
+  "failed": 0,
+  "new_mean_seconds": 1543.3299910285002,
+  "prompt_encoding": {
+    "records_checked": 16,
+    "all_finite_fp32": true,
+    "shape": [
+      1,
+      1024,
+      7680
+    ],
+    "text_gpu_layer_calls": [
+      17,
+      19
+    ],
+    "blank_encode_seconds": 2.340170545000035,
+    "t09_prompt_encode_seconds": 2.276780978999966
+  },
+  "efficient_only_sdpa": {
+    "phase1_and_phase2_both_T4": true,
+    "shape": [
+      1,
+      26,
+      5120,
+      128
+    ],
+    "reference_max_abs": 1.825392246246338e-7
+  },
+  "stored_weight_manifest_equal_original": true,
+  "source_patch_hashes_equal_original": true,
+  "latent_finite_guards_present": true,
+  "latent_tensors_persisted": false,
+  "final_archive_source_scripts_present": false,
+  "output": {
+    "sha256": "c5daf2969abcccaca022bd041aaf2cd1416c95073a5177af30665c737b6ecfc4",
+    "bytes": 1382425,
+    "git_blob": "8e2ca18bfc88d4459e09aca8dbaba08c7bee9b99",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "rgb_std": 32.957257656350464
+  },
+  "visual_review": {
+    "sefi_prompt_fidelity": "full",
+    "preference": "Tie",
+    "observation": "All seven depict recognizable robots. SeFi gives a dark cinematic metallic android portrait with detailed panel seams and glowing eyes; Qwen gives a clean front portrait with exposed mechanics; FLUX.2 4B/9B and DWD provide coherent full-body robot designs; DreamLite Mobile/Base have clear lighter stylized robot portraits. No exact style or framing was requested; no sole winner among valid polished designs."
+  },
+  "comparator_originals_verified": [
+    {
+      "path": "benchmarks/qwen21-turbo-dual-t4-10/outputs/T09.png",
+      "git_blob": "13e5e8de8dbb8ce8da66fd769df985087096bfcc",
+      "sha256": "54daf07c2a75633d5f3a93a6eb0dea452641a36c5749d33b3088758b00f4358a",
+      "bytes": 1285347,
+      "prompt": "robot",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T09.png",
+      "git_blob": "1c6e020ef8a71ddf4db599f295698564205abb30",
+      "sha256": "96cfdaf528c98e9632b9ea0624207400fd54dd4a5612f6a35a3275149e772364",
+      "bytes": 1132395,
+      "prompt": "robot",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/flux2-klein-9b/outputs/T09.png",
+      "git_blob": "9ed2c06ea876f04f4c4c708690b8e60fff9b74a3",
+      "sha256": "1d6b96db7852c885f9b871e69d5913919440c46abdd029e0a55b53c3284c6b2d",
+      "bytes": 1428738,
+      "prompt": "robot",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/dreamlite-mobile/outputs/T09.png",
+      "git_blob": "b81c61ff0aebb5fb761b2d6d60f5b931e3a22c33",
+      "sha256": "9d8d0e163b8f64cd3130f16de9fd7b98a404072411578696d512b4509d33011e",
+      "bytes": 968386,
+      "prompt": "robot",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/dreamlite-base/outputs/T09.png",
+      "git_blob": "d5b1b5b866695b996cd6c420cc27d4eb02c06911",
+      "sha256": "50b4a877c5ca7def82106e688a4f9ee714d0d85832d9edcb62562e3fe610f530",
+      "bytes": 841250,
+      "prompt": "robot",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/pruna-dwd-klein-4b-comfy/outputs/T09.png",
+      "git_blob": "97ec75c0c8ac13f8c868452e696ce124f8832eac",
+      "sha256": "618f44b6f093aae57f50baac1a73b65ee6055d26bea80ef84cfdb20e0aa3a963",
+      "bytes": 1130148,
+      "prompt": "robot",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "notes": "Scope is eight new images; embeddings and opaque tensors not redistributed. Human visual comparison is subjective and not a blind test."
+}

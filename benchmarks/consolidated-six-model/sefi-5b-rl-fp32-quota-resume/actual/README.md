@@ -1,13 +1,13 @@
 # SeFi-Image 5B RL — matched FP32 dual-T4 continuation (actual progress)
 
-**8/50 actual original images verified (T01 immutable + T02–T08 new); 42 not yet generated.** At this checkpoint the live continuation has started T09; it is not counted. No synthetic replacement, reduction in steps, or duplicate T01 generation. The previous [T01 actual report](../../sefi-5b-rl-fp32-two-process-actual/README.md) and [prepared quota-guarded notebook](../README.md) retain their historical scope. This page records verified incremental results only.
+**9/50 actual original images verified (T01 immutable + T02–T09 new); 41 not yet generated.** At this checkpoint the live continuation has started T10; it is not counted. No synthetic replacement, reduction in steps, or duplicate T01 generation. The previous [T01 actual report](../../sefi-5b-rl-fp32-two-process-actual/README.md) and [prepared quota-guarded notebook](../README.md) retain their historical scope. This page records verified incremental results only.
 
 ## Exact configuration and scope
 
 - [Official gated checkpoint](https://huggingface.co/SeFi-Image/SeFi-Image-5B-RL), immutable revision `4e1fbe9162c68f434aa505fcd1395902c798be72`; [author source revision](https://github.com/jmliu206/SeFi-Image/tree/f5d85ef656b974a25f2e45fce4a17a3eeeea7eef). Original BF16-stored model expanded to FP32: separate FP32 Qwen text phase distributed across two Tesla T4s, then split FP32 DiT with efficient-only SDPA, CPU FP32 VAE. No native BF16 claim. T4 (SM7.5) lacks native BF16 support. The two GPUs have separate 15,360 MiB each; they are not treated as one pooled GPU. Exact split cut 4, original weight ledger and source patch hashes verified.
 - T2I, exact original canonical prompts, **seed 42, 1024×1024 RGB, 50 original scheduler steps, CFG4.0, timestep shift alpha0.3 and delta-t0.1**. Torch 2.11.0+cu130, Diffusers 0.43.0, Transformers 5.27.1. No reference image required.
 - At launch, 9h46m actual quota remaining; guarded budget 576 minutes, 35 minutes per admitted case, 20 + 20 minute reserves, up to 15 new cases, T02–T16. This is an admission cap, not a guarantee of successful output. The 16 original text embeddings (15 planned positives + blank) are precomputed, not 16 output images. No concurrent GPU workload; original T01 was restored and skipped.
-- Current verified aggregate SHA-256 `a8198e69be095259d5069f01db3f23add30b58d5b49ab8b2b8515237bb2c8eff` (483,059,023 bytes, 62 members). CRC verified; T01–T07 original PNG/result pairs are byte-identical to previous cumulative SHA `d301bd59276474a8f94f61d55f65b806aba382d9c4ef84f4f5c09bac0df2cfea`. Both prior T01 original PNG and exact result bytes match the original 60,492,260-byte archive SHA `5beabf30ac9b409dcd01ba8a12272b2e1e2d4f567a2d3aa03d73aa86606614bc`. Full aggregate and embeddings are preserved privately; no model weights, raw conditioning tensors or credentials redistributed. The intermediate archive does not contain final phase scripts; original recorded source hashes and prior immutable source were checked.
+- Current verified aggregate SHA-256 `abcb6838db53f945a22698c26e3ea57ac96edd6ef9bb1132c681cdb10b201330` (484,442,971 bytes, 64 members). CRC verified; T01–T08 original PNG/result pairs are byte-identical to previous cumulative SHA `a8198e69be095259d5069f01db3f23add30b58d5b49ab8b2b8515237bb2c8eff`. Both prior T01 original PNG and exact result bytes match the original 60,492,260-byte archive SHA `5beabf30ac9b409dcd01ba8a12272b2e1e2d4f567a2d3aa03d73aa86606614bc`. Full aggregate and embeddings are preserved privately; no model weights, raw conditioning tensors or credentials redistributed. The intermediate archive does not contain final phase scripts; original recorded source hashes and prior immutable source were checked.
 
 ## Actual measurements
 
@@ -20,15 +20,16 @@
 | T05 (new) | lion at train station | 1024² RGB | 1545.231 | 100 / 100 | Full | Tie |
 | T06 (new) | mountain | 1024² RGB | 1542.619 | 100 / 100 | Full | Tie |
 | T07 (new) | coffee shop | 1024² RGB | 1545.257 | 100 / 100 | Full (sign artifact) | Tie: FLUX.2 4B/9B, DWD |
-| T08 (new) | city street | 1024² RGB | **1542.429** | 100 / 100 | Full | Tie |
+| T08 (new) | city street | 1024² RGB | 1542.429 | 100 / 100 | Full | Tie |
+| T09 (new) | robot | 1024² RGB | **1544.730** | 100 / 100 | Full | Tie |
 
 T02 actual DiT GPU0 time 534.408s, GPU1 time 931.592s, transfer 0.740s, peak allocated 11,548,224,000 / 11,326,477,312 bytes, peak reserved 12,087,984,128 / 11,746,148,352 bytes. Actual text phase executes 17 / 19 decoder layers on respective T4s; positive Tiger encoding 6.527s, blank 2.340s. Both GPUs in both phases passed full-shape FP32 efficient SDPA parity ([1,26,5120,128], max abs difference 1.825392246e−7). Validation checks 16 prompt/blank safetensors exact hash, shape [1,1024,7680], finite FP32; original latent finite guards run in the model but latent tensors are not persisted, so no fabricated offline latent test. The actual call telemetry confirms model parallelism, not two copies or 2× speed.
 
-T03 actual DiT GPU0 time 539.077s, GPU1 937.125s, transfer 0.738s; allocated and reserved peaks unchanged. Positive T03 text encoding 2.227s. T04 actual DiT GPU0 540.321s, GPU1 934.290s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.225s. T05 actual DiT GPU0 540.243s, GPU1 935.073s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.242s. T06 actual DiT GPU0 538.770s, GPU1 933.664s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.257s. T07 actual DiT GPU0 539.292s, GPU1 935.494s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.269s. T08 actual DiT GPU0 539.834s, GPU1 933.078s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.274s. New continuation mean **1543.130s (~25m43s)** on seven samples; T01 was ~26m36s in a separate session. These inference timings exclude dependency and weight loading, precomputed text or export. Do not equate different model timing boundaries, steps, precision and hardware. At the current mean, 42 further images are roughly 18.0h inference alone, more than available quota. T09–T50 remain unverified at this checkpoint.
+T03 actual DiT GPU0 time 539.077s, GPU1 937.125s, transfer 0.738s; allocated and reserved peaks unchanged. Positive T03 text encoding 2.227s. T04 actual DiT GPU0 540.321s, GPU1 934.290s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.225s. T05 actual DiT GPU0 540.243s, GPU1 935.073s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.242s. T06 actual DiT GPU0 538.770s, GPU1 933.664s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.257s. T07 actual DiT GPU0 539.292s, GPU1 935.494s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.269s. T08 actual DiT GPU0 539.834s, GPU1 933.078s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.274s. T09 actual DiT GPU0 540.084s, GPU1 934.670s, transfer 0.739s; allocated and reserved peaks unchanged, text encoding 2.277s. New continuation mean **1543.330s (~25m43s)** on eight samples; T01 was ~26m36s in a separate session. These inference timings exclude dependency and weight loading, precomputed text or export. Do not equate different model timing boundaries, steps, precision and hardware. At the current mean, 41 further images are roughly 17.6h inference alone, more than available quota. T10–T50 remain unverified at this checkpoint.
 
 ## Exact matched original images and per-case judgments
 
-All six existing comparator original PNGs per case were freshly fetched from GitHub, inspected and SHA-256 recomputed against their actual records; exact prompt, seed and 1024² dimensions matched. The SeFi T01–T08 outputs are original bytes. The output comparison is a non-blind subjective review, literal prompt fidelity first, then coherent anatomy and composition. Results below are not a leaderboard over unfinished tests. Model-specific settings remain linked; DreamLite generation history is included here only, not an editing score.
+All six existing comparator original PNGs per case were freshly fetched from GitHub, inspected and SHA-256 recomputed against their actual records; exact prompt, seed and 1024² dimensions matched. The SeFi T01–T09 outputs are original bytes. The output comparison is a non-blind subjective review, literal prompt fidelity first, then coherent anatomy and composition. Results below are not a leaderboard over unfinished tests. Model-specific settings remain linked; DreamLite generation history is included here only, not an editing score.
 
 ### T01 — lion (locked prior output)
 
@@ -170,7 +171,25 @@ SeFi original SHA-256 `68bfc322e8d2e960bd2ae57a2c841af24b096ad2f6d570710395c0a30
 | [Actual record](../../dreamlite-mobile/results/T08.json) | [Actual record](../../dreamlite-base/results/T08.json) | [Actual record](../../pruna-dwd-klein-4b-comfy/results/T08.json) |
 
 
-SeFi original SHA-256 `174128f81ac3d4ad137d3f81b773dabac587a5f794a582e33acc7615e71fefd4` (1,687,962 bytes, RGB 1024×1024). [Exact T08 result](results/T08.json), [independent verification and six matched original hashes](evidence/T08_independent_validation.json). Current SeFi literal fidelity **8/8 reviewed**, one sole preference, six competitive ties including SeFi, one tie preferred among other models. No whole-model conclusion.
+SeFi original SHA-256 `174128f81ac3d4ad137d3f81b773dabac587a5f794a582e33acc7615e71fefd4` (1,687,962 bytes, RGB 1024×1024). [Exact T08 result](results/T08.json), [independent verification and six matched original hashes](evidence/T08_independent_validation.json). At the T08 checkpoint SeFi literal fidelity was 8/8 reviewed, one sole preference, six competitive ties including SeFi, one tie preferred among other models. No whole-model conclusion.
+
+### T09 — robot (new)
+
+**SeFi fidelity full. Preference: tie.** SeFi depicts a polished, dark cinematic metallic android portrait, with coherent panel seams, illuminated eyes and exposed neck mechanisms. Qwen gives a brighter frontal android portrait with intricate mechanical parts. FLUX.2 4B/9B and DWD produce convincing full-body robots, with 9B's industrial setting giving particularly rich staging. DreamLite Mobile and Base show clear, stylized compact robot portraits; Base has clean glossy surfaces. All seven satisfy the generic robot prompt. The requested input does not specify style, pose or framing, so no sole quality winner is justified.
+
+| SeFi 5B RL | Qwen Turbo | FLUX.2 Klein 4B | FLUX.2 Klein 9B |
+| :---: | :---: | :---: | :---: |
+| ![SeFi 5B RL T09](./outputs/T09.png) | ![Qwen Turbo T09](../../../qwen21-turbo-dual-t4-10/outputs/T09.png) | ![FLUX.2 Klein 4B T09](../../flux2-klein-4b/outputs/T09.png) | ![FLUX.2 Klein 9B T09](../../flux2-klein-9b/outputs/T09.png) |
+| [Actual record](./results/T09.json) | [Actual record](../../../qwen21-turbo-dual-t4-10/results/T09.json) | [Actual record](../../flux2-klein-4b/results/T09.json) | [Actual record](../../flux2-klein-9b/results/T09.json) |
+
+
+| DreamLite Mobile | DreamLite Base | Pruna DWD |
+| :---: | :---: | :---: |
+| ![DreamLite Mobile T09](../../dreamlite-mobile/outputs/T09.png) | ![DreamLite Base T09](../../dreamlite-base/outputs/T09.png) | ![Pruna DWD T09](../../pruna-dwd-klein-4b-comfy/outputs/T09.png) |
+| [Actual record](../../dreamlite-mobile/results/T09.json) | [Actual record](../../dreamlite-base/results/T09.json) | [Actual record](../../pruna-dwd-klein-4b-comfy/results/T09.json) |
+
+
+SeFi original SHA-256 `c5daf2969abcccaca022bd041aaf2cd1416c95073a5177af30665c737b6ecfc4` (1,382,425 bytes, RGB 1024×1024). [Exact T09 result](results/T09.json), [independent verification and six matched original hashes](evidence/T09_independent_validation.json). Current SeFi literal fidelity **9/9 reviewed**, one sole preference, seven competitive ties including SeFi, one tie preferred among other models. No whole-model conclusion.
 
 ## Resume discipline
 
