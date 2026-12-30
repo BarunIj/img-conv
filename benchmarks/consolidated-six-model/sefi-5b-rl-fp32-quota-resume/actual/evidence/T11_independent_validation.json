@@ -1,0 +1,126 @@
+{
+  "case": "T11",
+  "archive": {
+    "cumulative_sha256": "3b7c928962628764ac9d4f72662bb6cdec87a963a5d88dc85f25201d8f81883c",
+    "bytes": 487422394,
+    "members": 68,
+    "crc_verified": true,
+    "prior_cumulative_sha256": "6191031357da60fe3d28e92f337f193c9a18aaa36688b95e6e13d45f5bb7f290",
+    "prior_T01_T10_png_result_byte_identical": true,
+    "original_pair_sha256": "aa99d99d4f8a6ee95a8bf2e3afea60e13699edb97773516c5e3c976ae3ff51ad",
+    "private_full_archive": true
+  },
+  "actual_generated": 11,
+  "expected": 50,
+  "new_generated": 10,
+  "failed": 0,
+  "new_mean_seconds": 1543.9744288225002,
+  "prompt_encoding": {
+    "records_checked": 16,
+    "all_finite_fp32": true,
+    "shape": [
+      1,
+      1024,
+      7680
+    ],
+    "text_gpu_layer_calls": [
+      17,
+      19
+    ],
+    "blank_encode_seconds": 2.340170545000035,
+    "t11_prompt_encode_seconds": 2.283799034000026
+  },
+  "efficient_only_sdpa": {
+    "phase1_and_phase2_both_T4": true,
+    "shape": [
+      1,
+      26,
+      5120,
+      128
+    ],
+    "reference_max_abs": 1.825392246246338e-7
+  },
+  "stored_weight_manifest_equal_original": true,
+  "source_patch_hashes_equal_original": true,
+  "latent_finite_guards_present": true,
+  "latent_tensors_persisted": false,
+  "final_archive_source_scripts_present": false,
+  "output": {
+    "sha256": "143d741c8d25d8f802441c14c3571bf9b2dee62a217487cbd33b4a82e9883cce",
+    "bytes": 1688531,
+    "git_blob": "03715e2f9b79817258ffafc39995a451bf6cee75",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "rgb_std": 73.05496161273403
+  },
+  "visual_review": {
+    "sefi_prompt_fidelity": "full",
+    "preference": "Tie",
+    "observation": "SeFi shows two elephants in convincing close frontal portrait with detailed skin and distinct trunks/tusks; Qwen depicts a larger and smaller elephant; FLUX.2 4B/9B and DWD show coherent pairs with wider full-body framing. DreamLite both satisfy count, but Mobile has heavy artificial trunk folds and Base right elephant appears to have an extra tusk-shaped protrusion. No requested framing, species or age."
+  },
+  "comparator_originals_verified": [
+    {
+      "path": "benchmarks/qwen21-turbo-dual-t4-continuation-t11-t12/outputs/T11.png",
+      "git_blob": "0ff2bbddad116a48185a039e808b450b36425aaf",
+      "sha256": "ae395a54e127af4938e88ec610782e8d93323d2b99ed50f75bddd0d1913a3c98",
+      "bytes": 2256549,
+      "prompt": "two elephants",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T11.png",
+      "git_blob": "29f77a2f85aa1ddc2c3aabf0fcff56c5a7d25eaa",
+      "sha256": "2d0d7c0a867a0aad9e52b6a036867d873db7a7635a1bdf55ba8250d225ed5118",
+      "bytes": 1906790,
+      "prompt": "two elephants",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/flux2-klein-9b/outputs/T11.png",
+      "git_blob": "da8c6e71cfb843c9c3a5762992d92236170ac793",
+      "sha256": "60ece2151652683b92c34ddfdafee1b4de0c3cf7f55336062e1ba35c168d2ab2",
+      "bytes": 2097421,
+      "prompt": "two elephants",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/dreamlite-mobile/outputs/T11.png",
+      "git_blob": "8ef8e0284d31f0dfa90267ffdb942cabe5797e16",
+      "sha256": "14cb8e69c4f721bf98fd6d95c546beae5e5ec133d4b1172f13b6b1aee620cb56",
+      "bytes": 1569723,
+      "prompt": "two elephants",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/dreamlite-base/outputs/T11.png",
+      "git_blob": "d53c9a1c02750daca47b7cc0ac2dc1c3dc10aef6",
+      "sha256": "ba7d56bfb1ed978c443e8a3efc412ebb21b5937539cbd4e4ff6036ad6f4eb6d2",
+      "bytes": 1378909,
+      "prompt": "two elephants",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "benchmarks/consolidated-six-model/pruna-dwd-klein-4b-comfy/outputs/T11.png",
+      "git_blob": "dfc8220b9104dc5d965a58fdf1d22b78c02eb07c",
+      "sha256": "815964c19a114b1e2662ddb9af4078dee91db3901047350a63f7583c9e82b5ff",
+      "bytes": 1858949,
+      "prompt": "two elephants",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "notes": "Scope is ten new images; embeddings and opaque tensors not redistributed. Human visual comparison is subjective and not a blind test."
+}
