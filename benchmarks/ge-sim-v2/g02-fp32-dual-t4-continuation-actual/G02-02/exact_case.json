@@ -1,0 +1,77 @@
+{
+  "id": "G02-02",
+  "task": "hangtowel",
+  "episode": "ep000019",
+  "relative_path": "hangtowel/ep000019",
+  "input_files": [
+    {
+      "path": "hangtowel/ep000019/calibration.json",
+      "remote_path": "inputs/agibot/hangtowel/ep000019/calibration.json",
+      "sha256": "449b7341c3154aeff9d6d0e9f513b3a41c15b231402c0f42d3da7ff721ccc3a8",
+      "bytes": 3770
+    },
+    {
+      "path": "hangtowel/ep000019/metadata.json",
+      "remote_path": "inputs/agibot/hangtowel/ep000019/metadata.json",
+      "sha256": "dc01199209959da9c91c4fd88fadbe72e87f7ab4c1e44b35dac2a18deeeb65d5",
+      "bytes": 490
+    },
+    {
+      "path": "hangtowel/ep000019/observations/hand_left.png",
+      "remote_path": "inputs/agibot/hangtowel/ep000019/observations/hand_left.png",
+      "sha256": "46e9be2165e59b5f8396a030dfd5fbee9ef70205080595dbc09128c84810c2c6",
+      "bytes": 341167
+    },
+    {
+      "path": "hangtowel/ep000019/observations/hand_right.png",
+      "remote_path": "inputs/agibot/hangtowel/ep000019/observations/hand_right.png",
+      "sha256": "2acad7aba1f936c10ef824492ac655a9e0bc876317de7445acda031e916e20fd",
+      "bytes": 384794
+    },
+    {
+      "path": "hangtowel/ep000019/observations/top_head.png",
+      "remote_path": "inputs/agibot/hangtowel/ep000019/observations/top_head.png",
+      "sha256": "4deb00b2562e036f812191ac915d0a303cf5a541a04b98576b3d77d42948f425",
+      "bytes": 241159
+    },
+    {
+      "path": "hangtowel/ep000019/trajectory.parquet",
+      "remote_path": "inputs/agibot/hangtowel/ep000019/trajectory.parquet",
+      "sha256": "fc3d4001d0fa1db16f5a75d906e9455ed8b8e161b2ee93b0fced1bd94bba5b71",
+      "bytes": 2213561
+    },
+    {
+      "path": "hangtowel/schema.json",
+      "remote_path": "inputs/agibot/hangtowel/schema.json",
+      "sha256": "bc1324bed0254ea74c1176070441715110efab807264bb352878ec66a454d93a",
+      "bytes": 20384
+    },
+    {
+      "path": "hangtowel/task.json",
+      "remote_path": "inputs/agibot/hangtowel/task.json",
+      "sha256": "75c9482b2b78da24b65e24e70bf8cf9b8033aad1d02ac8e8a3c0c2403f738167",
+      "bytes": 20645
+    },
+    {
+      "path": "schema.json",
+      "remote_path": "inputs/agibot/schema.json",
+      "sha256": "78d55a1cbe17601b8adb48bb876de655f938045dae8958961bee833d7092161c",
+      "bytes": 248
+    }
+  ],
+  "ground_truth": {
+    "remote_path": "data/agibot/hangtowel/ep000019.tar",
+    "sha256": "51e4bdc9feee025ff4df27e077955010b04ea72a7af0b6e20ab7369f0ed2facd",
+    "bytes": 940625920,
+    "downloaded": false,
+    "scope": "Optional held separate; never model input"
+  },
+  "recorded_frames": 3519,
+  "fps": 30.0,
+  "duration_seconds": 117.3,
+  "inference_steps": 20,
+  "chunk_size": 25,
+  "n_previous": 4,
+  "seed": 42,
+  "status": "verified_input_not_inferred"
+}

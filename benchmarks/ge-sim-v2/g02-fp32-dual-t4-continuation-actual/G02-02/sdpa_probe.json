@@ -1,0 +1,28 @@
+{
+  "status": "passed_full_shape",
+  "small_fp32_vs_cpu_dense_max_error": 6.198883056640625e-06,
+  "shapes": [
+    [
+      1,
+      16,
+      25344,
+      25344,
+      128
+    ],
+    [
+      3,
+      16,
+      8448,
+      8448,
+      128
+    ],
+    [
+      1,
+      16,
+      25344,
+      512,
+      128
+    ]
+  ],
+  "no_math_fallback": true
+}

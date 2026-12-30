@@ -1,0 +1,11 @@
+{
+  "model_keys": 570,
+  "max_original_weight_abs": 4.71875,
+  "model_seconds": 23.23837504100004,
+  "model": "exact native G02 VideoOnlyTransformer",
+  "original_weight_dtype": "BF16",
+  "experimental_dit_compute": "FP32 cuda:0",
+  "vae": "exact FP32 cuda:1 with official batch slicing; posterior copied to cuda:0 before sampling",
+  "text_encoder": "none, exact official 512 token FPS embed",
+  "source_modified": false
+}
