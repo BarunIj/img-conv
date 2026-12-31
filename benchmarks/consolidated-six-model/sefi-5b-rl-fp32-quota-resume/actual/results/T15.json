@@ -1,0 +1,80 @@
+{
+  "id": "T15",
+  "task": "text_to_image",
+  "prompt": "An empty modern library with sweeping wooden staircases and natural light",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "status": "generated",
+  "output_sha256": "04497a1cb1cf139c1c24f8f02b5a59cf40554619e5c06946be625707b44836d3",
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_std": 67.07114582923634,
+  "requires_visual_review": true,
+  "config_fingerprint": {
+    "repo": "SeFi-Image/SeFi-Image-5B-RL",
+    "revision": "4e1fbe9162c68f434aa505fcd1395902c798be72",
+    "source_revision": "f5d85ef656b974a25f2e45fce4a17a3eeeea7eef",
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.43.0",
+    "transformers": "5.27.1",
+    "gpu": "Tesla T4",
+    "precision": "Original FP32 weights; exact Qwen dual-T4 phase1 and source-derived FP32 CFG lanes; FP32 solver, CPU FP32 VAE",
+    "split_cut": 4,
+    "steps": 50,
+    "guidance": 4,
+    "seed": 42,
+    "scheduler_alpha": 0.3,
+    "delta_t": 0.1,
+    "algorithm": "option3-cooperative-independent-lanes-v3-original-cpu-default-decode",
+    "runner_sha256": "2613fa8715193619ff9cf06607cc961068a22cebc8e0cdf175692f4e554db76c",
+    "transformer_sha256": "3765080626de3a27598e919d7ac873c8be037769be7021cfb7a290796f880745",
+    "case_manifest_sha256": "5398b7f37346682134f3f251e5e4e9b837239885614ca35d98300a5dc67fa1be"
+  },
+  "pipeline_group": {
+    "group": [
+      "T15",
+      "T16"
+    ],
+    "pipeline_pair_wall_seconds": 2048.664097994999,
+    "calibration_extra_reference_seconds": 112.22849114900009,
+    "actual_pipeline_forward_calls": 200,
+    "extra_reference_forward_calls": 8,
+    "actual_stage_calls_by_gpu": [
+      200,
+      200
+    ],
+    "actual_cuda_event_seconds_by_gpu": [
+      985.5449990234375,
+      1800.523724609375
+    ],
+    "strict_positive_event_interval_overlap_lower_bound_seconds": 737.4046256378139,
+    "dual_nonzero_util_samples": 984,
+    "peak_allocated": [
+      11656433664,
+      11435447296
+    ],
+    "peak_reserved": [
+      12899581952,
+      12144607232
+    ],
+    "parity_passed_steps": [
+      1,
+      50
+    ],
+    "wall_seconds_including_reference": 2312.521199333,
+    "wall_seconds_excluding_extra_reference": 2200.292708184,
+    "effective_seconds_per_image_excluding_extra_reference": 1100.146354092,
+    "baseline_T02_reference_seconds_per_image": 1536.009851936,
+    "ratio_vs_T02_reference_not_same_prompt": 1.3961868311636934
+  },
+  "parity_passed_steps": [
+    1,
+    50
+  ],
+  "generation_route": "Independent FP32 lane, no batched image model call",
+  "private_original_record_sha256": "eda12052bd46f80a1562210dad444875dfa520db1c45e716995939aec1340b80",
+  "public_record": "sanitized: private noise/state hashes removed; no raw tensors included"
+}

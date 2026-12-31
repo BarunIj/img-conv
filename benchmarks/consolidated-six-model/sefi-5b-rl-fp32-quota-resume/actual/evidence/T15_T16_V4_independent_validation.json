@@ -1,0 +1,226 @@
+{
+  "scope": "T15/T16 cooperative original FP32 actual native outputs independently verified; T13/T14 originals and final states unchanged, T01–T12 untouched",
+  "archive": {
+    "sha256": "c90660c7b527fd85f31d442713dade05d37f92d8c380d68c8c943a3d69483a5e",
+    "bytes": 17448969,
+    "members": 39,
+    "crc_verified": true,
+    "prior_archive_sha256": "7939b6cbea1387409fcaf3304da78f702015f2b226b01855d41af69eff1b6aaa",
+    "prior_T13_T14_original_png_result_and_final_checkpoint_files_byte_equal": 8,
+    "private_archive_not_redistributed": true
+  },
+  "actual_generated_total": 16,
+  "actual_generated_new": 2,
+  "expected": 50,
+  "failed_in_this_pair": 0,
+  "trace": {
+    "consecutive_solver_steps": 50,
+    "all_four_lane_branch_combinations_each_stage": true,
+    "stage_rows": 400,
+    "stage_calls_by_gpu": [
+      200,
+      200
+    ],
+    "first_final_reference_exact_comparisons": 8,
+    "max_abs": 0,
+    "extra_reference_forward_calls": 8,
+    "all_first_final_branch_sha_pairs_equal": true,
+    "prior_full_intermediate_sequential_parity_not_claimed": true
+  },
+  "group": {
+    "group": [
+      "T15",
+      "T16"
+    ],
+    "pipeline_pair_wall_seconds": 2048.664097994999,
+    "calibration_extra_reference_seconds": 112.22849114900009,
+    "actual_pipeline_forward_calls": 200,
+    "extra_reference_forward_calls": 8,
+    "actual_stage_calls_by_gpu": [
+      200,
+      200
+    ],
+    "actual_cuda_event_seconds_by_gpu": [
+      985.5449990234375,
+      1800.523724609375
+    ],
+    "strict_positive_event_interval_overlap_lower_bound_seconds": 737.4046256378139,
+    "dual_nonzero_util_samples": 984,
+    "peak_allocated": [
+      11656433664,
+      11435447296
+    ],
+    "peak_reserved": [
+      12899581952,
+      12144607232
+    ],
+    "parity_passed_steps": [
+      1,
+      50
+    ],
+    "wall_seconds_including_reference": 2312.521199333,
+    "wall_seconds_excluding_extra_reference": 2200.292708184,
+    "effective_seconds_per_image_excluding_extra_reference": 1100.146354092,
+    "baseline_T02_reference_seconds_per_image": 1536.009851936,
+    "ratio_vs_T02_reference_not_same_prompt": 1.3961868311636934
+  },
+  "cpu_decode": {
+    "default_flags_restored": true,
+    "backend_verified": "original default CPU attention route; recorded actual T02 byte parity"
+  },
+  "cases": {
+    "T15": {
+      "prompt": "An empty modern library with sweeping wooden staircases and natural light",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "04497a1cb1cf139c1c24f8f02b5a59cf40554619e5c06946be625707b44836d3",
+      "bytes": 1272326,
+      "git_blob": "bdd8816c249a95ca3ddeb1cc50d6882ecc5f2bdf",
+      "private_original_record_sha256": "eda12052bd46f80a1562210dad444875dfa520db1c45e716995939aec1340b80",
+      "visual_review": {
+        "fidelity": "full",
+        "preference": "Tie: SeFi/FLUX2 4B/9B/DWD"
+      },
+      "comparator_originals_verified": [
+        {
+          "path": "benchmarks/qwen21-turbo-dual-t4-actual-t13-t50/outputs/T15.png",
+          "git_blob": "a74d8ab9bd12241e19ebd754e6b1dd6c19b29abf",
+          "sha256": "7c1f283b500ed846f9220e1764db89272977f50549a31fa263eae17075d3623e",
+          "bytes": 1499581,
+          "prompt": "An empty modern library with sweeping wooden staircases and natural light",
+          "seed": 42,
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "path": "benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T15.png",
+          "git_blob": "9a7da965f90b2b0a12191a6c13b16b34193474cf",
+          "sha256": "4bfc62b6ba771ca4b8709619bc2963eef3b36cc3be0a5b0763bcc80eca73a0cc",
+          "bytes": 1530440,
+          "prompt": "An empty modern library with sweeping wooden staircases and natural light",
+          "seed": 42,
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "path": "benchmarks/consolidated-six-model/flux2-klein-9b/outputs/T15.png",
+          "git_blob": "fb6c14e4e08ef7dd2633a0bca75ea59318c94856",
+          "sha256": "afd300a47c737f5d3f8978452f46e28bab47dc516cd00f2f5ff90574b2123d24",
+          "bytes": 1590787,
+          "prompt": "An empty modern library with sweeping wooden staircases and natural light",
+          "seed": 42,
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "path": "benchmarks/consolidated-six-model/dreamlite-mobile/outputs/T15.png",
+          "git_blob": "3d5d4e1188d084e8bc8e492ac2132c72a4937883",
+          "sha256": "4306a39be761304a6d039529346fd386dc3f04509aadc0d8f1a9eff5cad66428",
+          "bytes": 1239193,
+          "prompt": "An empty modern library with sweeping wooden staircases and natural light",
+          "seed": 42,
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "path": "benchmarks/consolidated-six-model/dreamlite-base/outputs/T15.png",
+          "git_blob": "24c52014e2a32bd1ecd256d184bc1c039cd0ac2e",
+          "sha256": "6fd96b1171761782a68eef1922e9ea2a1cf29afa0accf997d60ab7f82927d744",
+          "bytes": 1156514,
+          "prompt": "An empty modern library with sweeping wooden staircases and natural light",
+          "seed": 42,
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "path": "benchmarks/consolidated-six-model/pruna-dwd-klein-4b-comfy/outputs/T15.png",
+          "git_blob": "4dc2f07fe0906190638d0a10da1e4fb194b86895",
+          "sha256": "873bf88508e1e8d0f93b13d1a2244730cb2c1c957594013447d610685095fe7b",
+          "bytes": 1617780,
+          "prompt": "An empty modern library with sweeping wooden staircases and natural light",
+          "seed": 42,
+          "width": 1024,
+          "height": 1024
+        }
+      ]
+    },
+    "T16": {
+      "prompt": "A cinematic shot of two astronauts walking on a rocky moon beneath a pale planet",
+      "seed": 42,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "90d3513957aedee1bee7cce0b72c3672888ba7cb48895366e03b8a8a87190580",
+      "bytes": 1417104,
+      "git_blob": "27bfab3f124ab7243ba8a40cbae56fe7f1b07477",
+      "private_original_record_sha256": "7e2e9313b90ee7ff05db829a6893133c21dacfd4a5cfff4307583aa07651464e",
+      "visual_review": {
+        "fidelity": "full",
+        "preference": "Tie: SeFi/Qwen/FLUX2 4B/9B/DWD"
+      },
+      "comparator_originals_verified": [
+        {
+          "path": "benchmarks/qwen21-turbo-dual-t4-actual-t13-t50/outputs/T16.png",
+          "git_blob": "3ba95e6ab77174cffa72e730b16c3622a81f959a",
+          "sha256": "a608d87834c86d4e98115aaf9566ec42fad6fde24f1e1846323c059d73fc9c00",
+          "bytes": 1886119,
+          "prompt": "A cinematic shot of two astronauts walking on a rocky moon beneath a pale planet",
+          "seed": 42,
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "path": "benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T16.png",
+          "git_blob": "9f8b674d2b200cad5b8d10c9cdd1065dd5ebe69b",
+          "sha256": "9a99e5778f8fdfc6af725cb48f1f741a3b7d36020b510a3e08cc2c948ca7161d",
+          "bytes": 1506294,
+          "prompt": "A cinematic shot of two astronauts walking on a rocky moon beneath a pale planet",
+          "seed": 42,
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "path": "benchmarks/consolidated-six-model/flux2-klein-9b/outputs/T16.png",
+          "git_blob": "fd71689e6b5a4f6d01afb4fde67a8d711bcbff4d",
+          "sha256": "3b38bcee436bd8982796dbfad121791608b3126850e67760c6a0cfb274b64fea",
+          "bytes": 1644620,
+          "prompt": "A cinematic shot of two astronauts walking on a rocky moon beneath a pale planet",
+          "seed": 42,
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "path": "benchmarks/consolidated-six-model/dreamlite-mobile/outputs/T16.png",
+          "git_blob": "1eeb1e463b1c33535d1149a399dce5a1b903b328",
+          "sha256": "fe0285df86b3abce95fa4279b85b5b1c302d125fd16e30b0659c8128b70de9c4",
+          "bytes": 1009693,
+          "prompt": "A cinematic shot of two astronauts walking on a rocky moon beneath a pale planet",
+          "seed": 42,
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "path": "benchmarks/consolidated-six-model/dreamlite-base/outputs/T16.png",
+          "git_blob": "b78f1f6b0cf5d75a5de31ebaac88ea9ea653e71a",
+          "sha256": "8bc9fa745bcf0c2cbc7abc516c750e570d4b9e70d61dfaa4eb796d457902b734",
+          "bytes": 997508,
+          "prompt": "A cinematic shot of two astronauts walking on a rocky moon beneath a pale planet",
+          "seed": 42,
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "path": "benchmarks/consolidated-six-model/pruna-dwd-klein-4b-comfy/outputs/T16.png",
+          "git_blob": "6488a0cf1b7552c237bbb74ebd898d3253905e42",
+          "sha256": "6b6b702109ef3306560b5c8c663c8b5937418c5a0d8752c35ebb1983b5542c51",
+          "bytes": 1563361,
+          "prompt": "A cinematic shot of two astronauts walking on a rocky moon beneath a pale planet",
+          "seed": 42,
+          "width": 1024,
+          "height": 1024
+        }
+      ]
+    }
+  },
+  "notes": "Only exact PNG originals and safe summarized evidence are published. Private latent checkpoints, conditioning embeddings, model weights and credentials not redistributed. Cross-prompt effective pair timing is not same-prompt speed or single-case latency."
+}
