@@ -1,4 +1,6 @@
-# Benchmark status — 31 December 2026 (IST; updated 06:11)
+# Benchmark status — 31 December 2026 (IST; current snapshot 19:47)
+
+**[Current consolidated done / remaining / blocked report](CURRENT_BENCHMARK_STATUS_2026-12-31.md)** — 16/50 SeFi 5B verified, 34 left; seven user-managed suites await 111 original-output verifications (36 previously reported done). Geometry dual-T4 notebook delivered, 0/10 actual. Historical chronological entries below retain the earlier checkpoint dates.
 
 This index records **actual generated outputs** separately from fixture preparation, smoke failures, and hardware/access gates. Original output images, matched input fixtures, prompts, timings, model revisions, and notebooks are stored in the linked reports. No generated frames from conditioning are counted as new results.
 
