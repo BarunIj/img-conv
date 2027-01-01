@@ -1,17 +1,17 @@
 # Strict matched 40-case image benchmark
 
-**40 unique literal prompts in four tasks, 10 per task. 237 actual retained outputs** across 17 model/variant/compute slots. This is a verified evidence consolidation, not 40 new executions per model. **113 known-compatible executions remain pending; 90 more slots require capability/adapter validation; 240 are N/A under the tested route.** No simulated or substitute outputs are included.
+**40 unique literal prompts in four tasks, 10 per task. 251 actual retained outputs** across 17 model/variant/compute slots. This is a verified evidence consolidation, not 40 new executions per model. **99 known-compatible executions remain pending; 90 more slots require capability/adapter validation; 240 are N/A under the tested route.** No simulated or substitute outputs are included.
 
 Machine-readable: [strict-matched-40-cases.json](strict-matched-40-cases.json) contains exact prompt, seed, canonical input SHA256 and Git blob, output PNG SHA256 and Git blob, dimensions, original result record, score/timing and missing reason. Images below are native originals inline; display width is presentation only.
 
-## Missing-only continuation (1 actual, 64 pending C/D)
+## Missing-only continuation (15 actual, 50 pending C/D)
 
 At initial notebook preparation, Kaggle live quota dialog on 1 January displayed **0 hours remaining** under the 45h T4×2 weekly entitlement, global Active Events 0; accelerator left None, no GPU started. Local environment had no CUDA GPU and ~7GiB available RAM; no new inference. These two source-pinned notebooks prepare **all 65 known missing C/D edits/generated-reference outputs** without repeating the verified cases:
 
-- [FLUX.2 4B/9B and DreamLite Base/Mobile missing-only notebook](strict-matched-40/Strict_Matched40_Flux2_DreamLite_Missing15_Kaggle_OFF.ipynb) · [instructions](strict-matched-40/Four_Model_Missing15_Kaggle_Continuation.md) · [exact canonical input ZIP](strict-matched-40/Strict_Matched40_Missing15_Exact_Original_Inputs.zip): 15 pending per model, 60 total, default OFF, exact original per-model workers/settings and 15/15 prompt/input SHA mapping to this ledger tested offline. Fresh quota subsequently allowed the FLUX.2 4B I07 smoke: one verified original, 59 of the four-model continuation outputs still pending.
+- [FLUX.2 4B/9B and DreamLite Base/Mobile missing-only notebook](strict-matched-40/Strict_Matched40_Flux2_DreamLite_Missing15_Kaggle_OFF.ipynb) · [instructions](strict-matched-40/Four_Model_Missing15_Kaggle_Continuation.md) · [exact canonical input ZIP](strict-matched-40/Strict_Matched40_Missing15_Exact_Original_Inputs.zip): 15 pending per model, 60 total, default OFF, exact original per-model workers/settings and 15/15 prompt/input SHA mapping to this ledger tested offline. Fresh quota allowed the FLUX.2 4B smoke and full 15/15 missing-only continuation. All native originals were independently verified, including the immutable I07 smoke. FLUX.2 4B now 40/40 in this strict panel; 45 four-model continuation outputs remain pending. Across the 15 new C/D outputs, total inference 355.800 s, mean 23.720 s, original GPU0 FP16 CPU-offload and 17 official weight files. This is not model-parallel timing.
 - [MOSS SFT missing D06–D10 (F31–F35) notebook](strict-matched-40/MOSS_SFT_Strict_Creative_F31_F35_Kaggle.ipynb) · [source manifest and notes](strict-matched-40/MOSS_SFT_Strict_Creative_F31_F35_NOTES.md): five pending, default OFF, exact original PNGs, 512² seed42 Euler50 CFG3 strength .55, offline command plan 5/5, no inference.
 
-Other 49 pending A slots include previously assigned manual runs, optional Qwen Base and gated Krea; collect originals first, never duplicate user-started jobs or bypass access/license gates. The first continuation result is now included in the model counts below.
+Other 49 pending A slots include previously assigned manual runs, optional Qwen Base and gated Krea; collect originals first, never duplicate user-started jobs or bypass access/license gates. The 15 genuine FLUX.2 4B continuation results are included in the model counts below.
 
 ## Rules
 
@@ -27,9 +27,9 @@ Other 49 pending A slots include previously assigned manual runs, optional Qwen 
 |---|---:|---:|---:|---:|---:|
 | A — Text-to-image generation | 10 | 121 | 49 | 0 | 0 |
 | B — Tiny text editing (replace/remove) | 10 | 60 | 0 | 30 | 80 |
-| C — Source-preserving image-to-image editing | 10 | 37 | 23 | 30 | 80 |
-| D — Creative reference-guided image-to-image generation | 10 | 19 | 41 | 30 | 80 |
-| **Total** | **40** | **237** | **113** | **90** | **240** |
+| C — Source-preserving image-to-image editing | 10 | 42 | 18 | 30 | 80 |
+| D — Creative reference-guided image-to-image generation | 10 | 28 | 32 | 30 | 80 |
+| **Total** | **40** | **251** | **99** | **90** | **240** |
 
 ### Model support and exact missing counts
 
@@ -37,7 +37,7 @@ Each task cell contains actual and pending counts from its 10 distinct cases. Va
 
 | Slot / model | A native size | A | B | C | D | Actual / known-compatible | Settings and caveat |
 |---|---:|---|---|---|---|---:|---|
-| FLUX.2 Klein 4B | 1024² | 10✓  | 10✓  | 5✓ /5 pending | 1✓ /9 pending | 26/40 | 4 steps CFG1 FP16 CPU offload T4; B/C/D 512 |
+| FLUX.2 Klein 4B | 1024² | 10✓  | 10✓  | 10✓  | 10✓  | 40/40 | 4 steps CFG1 FP16 CPU offload T4; B/C/D 512 |
 | FLUX.2 Klein 9B | 1024² | 10✓  | 10✓  | 4✓ /6 pending | 1✓ /9 pending | 25/40 | 4 steps CFG1 NF4 + FP16 T4; B/C/D 512 |
 | FLUX.3 Image Klein | 512² | 10✓  | 10✓  | 10✓  | 10✓  | 40/40 | 16 Euler CFG1, INT8 DiT/encoder, W4A8 required PUP; native512 |
 | MOSS SFT (+HQ for B) | 512² | 10✓  | 10✓  | 10✓  | 5✓ /5 pending | 35/40 | 50 Euler CFG3 UD-Q4_K_XL; B HQ LoRA1, C/D img2img strength .55 T4 |
@@ -990,7 +990,7 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | FLUX.2 Klein 4B | FLUX.2 Klein 9B | FLUX.3 Image Klein |
 |---|---|---|
-| **Pending — no exact original** | **Pending — no exact original** | <img src="flux3-moss-strict-38/cases/I08/flux.png" width="300" alt="C06 FLUX.3 Image Klein original"><br>512×512 · 66.852 s<br>[result record](flux3-moss-strict-38/cases/I08/matched_result.json) |
+| <img src="strict-matched-40/actual/flux2-klein-4b/I08.png" width="300" alt="C06 FLUX.2 Klein 4B original"><br>512×512 · 27.982 s<br>[result record](strict-matched-40/actual/flux2-klein-4b/I08.json) | **Pending — no exact original** | <img src="flux3-moss-strict-38/cases/I08/flux.png" width="300" alt="C06 FLUX.3 Image Klein original"><br>512×512 · 66.852 s<br>[result record](flux3-moss-strict-38/cases/I08/matched_result.json) |
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
@@ -998,7 +998,11 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 **Source FLUX.3/MOSS pair:** Visual verdict: FLUX. FLUX adds layered translucent spring mist and greener mountain slopes, retaining the main peaks and rows of evergreen trees. MOSS retains the geometry and makes the slopes a little greener, but does not convincingly depict mist.
 
-**Scope:** Source pair and additional four-panel judgments preserved; no new six-way ranking.
+**Incremental FLUX.2 4B comparison:** 4B depicts green spring grass/forest and layered white mist, preserving the main twin peak apices and row of triangular foreground trees although extra distant peaks/trees are introduced. Both 4B and FLUX.3 satisfy the mist/green transformation; MOSS source review found no convincing mist. Competitive tie among 4B and FLUX.3; no six-way verdict.
+
+**Scope:** Original FLUX.3/MOSS pair judgment retained; incrementally extended to FLUX.2 4B. Other three models pending; no six-way ranking.
+
+**Verification:** canonical input bytes, seed42, exact pinned model fingerprint and 17 official weight files; native PNG SHA256 `b25e59c5f116954c779d2efb34417fa28a39d8332929dd962fc2ef3f02ea9994`. Inference 27.982 s on actual GPU0 FP16 CPU offload; 2 T4 visible.
 
 ### C07 (source I10)
 
@@ -1012,7 +1016,7 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | FLUX.2 Klein 4B | FLUX.2 Klein 9B | FLUX.3 Image Klein |
 |---|---|---|
-| **Pending — no exact original** | **Pending — no exact original** | <img src="flux3-moss-strict-38/cases/I10/flux.png" width="300" alt="C07 FLUX.3 Image Klein original"><br>512×512 · 65.996 s<br>[result record](flux3-moss-strict-38/cases/I10/matched_result.json) |
+| <img src="strict-matched-40/actual/flux2-klein-4b/I10.png" width="300" alt="C07 FLUX.2 Klein 4B original"><br>512×512 · 22.156 s<br>[result record](strict-matched-40/actual/flux2-klein-4b/I10.json) | **Pending — no exact original** | <img src="flux3-moss-strict-38/cases/I10/flux.png" width="300" alt="C07 FLUX.3 Image Klein original"><br>512×512 · 65.996 s<br>[result record](flux3-moss-strict-38/cases/I10/matched_result.json) |
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
@@ -1020,7 +1024,11 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 **Source FLUX.3/MOSS pair:** Visual verdict: FLUX. FLUX makes a photorealistic white cottage, red tile roof, two windows, centered door and paved path. MOSS changes the walls toward white and preserves geometry but stays a flat illustration.
 
-**Scope:** Source pair and additional four-panel judgments preserved; no new six-way ranking.
+**Incremental FLUX.2 4B comparison:** 4B renders white walls, red tiled triangular roof, two windows, centered wooden door and straight path with photorealistic grass. It maintains the original building layout; similarly FLUX.3's source review found faithful photorealism, whereas MOSS stayed flat. Competitive tie between the two FLUX routes; no six-way verdict.
+
+**Scope:** Original FLUX.3/MOSS pair judgment retained; incrementally extended to FLUX.2 4B. Other three models pending; no six-way ranking.
+
+**Verification:** canonical input bytes, seed42, exact pinned model fingerprint and 17 official weight files; native PNG SHA256 `e5be5ff927e9f7a07611d5c1a8fa21b2a6337e272c328be32b51c74e7dafdd21`. Inference 22.156 s on actual GPU0 FP16 CPU offload; 2 T4 visible.
 
 ### C08 (source I11)
 
@@ -1034,7 +1042,7 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | FLUX.2 Klein 4B | FLUX.2 Klein 9B | FLUX.3 Image Klein |
 |---|---|---|
-| **Pending — no exact original** | **Pending — no exact original** | <img src="flux3-moss-strict-38/cases/I11/flux.png" width="300" alt="C08 FLUX.3 Image Klein original"><br>512×512 · 65.550 s<br>[result record](flux3-moss-strict-38/cases/I11/matched_result.json) |
+| <img src="strict-matched-40/actual/flux2-klein-4b/I11.png" width="300" alt="C08 FLUX.2 Klein 4B original"><br>512×512 · 21.826 s<br>[result record](strict-matched-40/actual/flux2-klein-4b/I11.json) | **Pending — no exact original** | <img src="flux3-moss-strict-38/cases/I11/flux.png" width="300" alt="C08 FLUX.3 Image Klein original"><br>512×512 · 65.550 s<br>[result record](flux3-moss-strict-38/cases/I11/matched_result.json) |
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
@@ -1042,7 +1050,11 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 **Source FLUX.3/MOSS pair:** Visual verdict: FLUX. FLUX clearly shows a dark star-filled night, glowing warm windows and porch light at the same cottage location. MOSS warms the walls and window colors a little but keeps a light sky with no stars.
 
-**Scope:** Source pair and additional four-panel judgments preserved; no new six-way ranking.
+**Incremental FLUX.2 4B comparison:** 4B gives a dark star-filled sky, illuminated windows, porch lights and straight front path, retaining the cottage facade but adding a chimney and small roof window. FLUX.3 also met nighttime and warm-window goals in the source review, unlike MOSS. Both successful; 4B has extra roof details, no sole winner.
+
+**Scope:** Original FLUX.3/MOSS pair judgment retained; incrementally extended to FLUX.2 4B. Other three models pending; no six-way ranking.
+
+**Verification:** canonical input bytes, seed42, exact pinned model fingerprint and 17 official weight files; native PNG SHA256 `d28ebefb2bb1c11a534b0d80e04bcc02a313fd24ff1fc99ef27c6ced3a2d3f20`. Inference 21.826 s on actual GPU0 FP16 CPU offload; 2 T4 visible.
 
 ### C09 (source I13)
 
@@ -1056,7 +1068,7 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | FLUX.2 Klein 4B | FLUX.2 Klein 9B | FLUX.3 Image Klein |
 |---|---|---|
-| **Pending — no exact original** | **Pending — no exact original** | <img src="flux3-moss-strict-38/cases/I13/flux.png" width="300" alt="C09 FLUX.3 Image Klein original"><br>512×512 · 63.643 s<br>[result record](flux3-moss-strict-38/cases/I13/matched_result.json) |
+| <img src="strict-matched-40/actual/flux2-klein-4b/I13.png" width="300" alt="C09 FLUX.2 Klein 4B original"><br>512×512 · 22.485 s<br>[result record](strict-matched-40/actual/flux2-klein-4b/I13.json) | **Pending — no exact original** | <img src="flux3-moss-strict-38/cases/I13/flux.png" width="300" alt="C09 FLUX.3 Image Klein original"><br>512×512 · 63.643 s<br>[result record](flux3-moss-strict-38/cases/I13/matched_result.json) |
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
@@ -1064,7 +1076,11 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 **Source FLUX.3/MOSS pair:** Visual verdict: FLUX (slight). Both preserve the left blue sphere and right golden cube. FLUX gives the sphere shading and a visibly wood-grained desk; MOSS retains nearly flat shapes and brown surface, so the object and material rendition is stronger in FLUX.
 
-**Scope:** Source pair and additional four-panel judgments preserved; no new six-way ranking.
+**Incremental FLUX.2 4B comparison:** 4B makes a shaded blue sphere left and gold cube right, nearly original positions, in a clean wood-grained desk composition. FLUX.3 also meets object/material fidelity per prior review; MOSS is more flat. Competitive tie for 4B/FLUX.3; no six-way verdict.
+
+**Scope:** Original FLUX.3/MOSS pair judgment retained; incrementally extended to FLUX.2 4B. Other three models pending; no six-way ranking.
+
+**Verification:** canonical input bytes, seed42, exact pinned model fingerprint and 17 official weight files; native PNG SHA256 `9eb7aace3dee3b8f910bd462e0dc7be403c9d25c3145cacd31d37acfaa721728`. Inference 22.485 s on actual GPU0 FP16 CPU offload; 2 T4 visible.
 
 ### C10 (source I14)
 
@@ -1078,7 +1094,7 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | FLUX.2 Klein 4B | FLUX.2 Klein 9B | FLUX.3 Image Klein |
 |---|---|---|
-| **Pending — no exact original** | **Pending — no exact original** | <img src="flux3-moss-strict-38/cases/I14/flux.png" width="300" alt="C10 FLUX.3 Image Klein original"><br>512×512 · 66.587 s<br>[result record](flux3-moss-strict-38/cases/I14/matched_result.json) |
+| <img src="strict-matched-40/actual/flux2-klein-4b/I14.png" width="300" alt="C10 FLUX.2 Klein 4B original"><br>512×512 · 22.585 s<br>[result record](strict-matched-40/actual/flux2-klein-4b/I14.json) | **Pending — no exact original** | <img src="flux3-moss-strict-38/cases/I14/flux.png" width="300" alt="C10 FLUX.3 Image Klein original"><br>512×512 · 66.587 s<br>[result record](flux3-moss-strict-38/cases/I14/matched_result.json) |
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
@@ -1086,7 +1102,11 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 **Source FLUX.3/MOSS pair:** Visual verdict: FLUX. FLUX gives the sphere clear silver-metal reflections, a red cube, studio lighting and shadows while preserving positions. MOSS recolors the circle grey and cube red, but no convincing metallic material or studio lighting is visible.
 
-**Scope:** Source pair and additional four-panel judgments preserved; no new six-way ranking.
+**Incremental FLUX.2 4B comparison:** 4B shows a convincing mirrored silver sphere, saturated red cube and soft studio shadows in matching positions. FLUX.3 also showed silver reflections and shadows; MOSS lacked convincing material transformation. Both FLUX routes meet the prompt; no sole winner.
+
+**Scope:** Original FLUX.3/MOSS pair judgment retained; incrementally extended to FLUX.2 4B. Other three models pending; no six-way ranking.
+
+**Verification:** canonical input bytes, seed42, exact pinned model fingerprint and 17 official weight files; native PNG SHA256 `e433ef7e9da6981b6cc8318809e07bf4a58bc2ef9cd1f6c46c6cab61cc8720ed`. Inference 22.585 s on actual GPU0 FP16 CPU offload; 2 T4 visible.
 
 ## D — Creative reference-guided image-to-image generation
 
@@ -1128,7 +1148,7 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | FLUX.2 Klein 4B | FLUX.2 Klein 9B | FLUX.3 Image Klein |
 |---|---|---|
-| **Pending — no exact original** | **Pending — no exact original** | <img src="flux3-moss-strict-38/cases/I06/flux.png" width="300" alt="D02 FLUX.3 Image Klein original"><br>512×512 · 65.580 s<br>[result record](flux3-moss-strict-38/cases/I06/matched_result.json) |
+| <img src="strict-matched-40/actual/flux2-klein-4b/I06.png" width="300" alt="D02 FLUX.2 Klein 4B original"><br>512×512 · 22.683 s<br>[result record](strict-matched-40/actual/flux2-klein-4b/I06.json) | **Pending — no exact original** | <img src="flux3-moss-strict-38/cases/I06/flux.png" width="300" alt="D02 FLUX.3 Image Klein original"><br>512×512 · 65.580 s<br>[result record](flux3-moss-strict-38/cases/I06/matched_result.json) |
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
@@ -1136,7 +1156,11 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 **Source FLUX.3/MOSS pair:** Visual verdict: No exact winner (FLUX closer). FLUX makes a detailed graphite-pencil sports car with a road and stripe, but renders it monochrome rather than visibly red. MOSS keeps red and the exact simple road arrangement but does not make a pencil sketch. Neither meets both explicit requirements.
 
-**Scope:** Source pair and additional four-panel judgments preserved; no new six-way ranking.
+**Incremental FLUX.2 4B comparison:** 4B renders a detailed red colored-pencil sports car in side profile on the road, preserving the car orientation and road setting; extra landscape/vehicle details are natural re-rendering. Prior FLUX.3 was monochrome rather than red and MOSS was a flat red silhouette rather than a sketch. 4B is preferred among the three available originals because it combines both explicit red and pencil requirements.
+
+**Scope:** Original FLUX.3/MOSS pair judgment retained; incrementally extended to FLUX.2 4B. Other three models pending; no six-way ranking.
+
+**Verification:** canonical input bytes, seed42, exact pinned model fingerprint and 17 official weight files; native PNG SHA256 `6cd55f43a5402be5ff06b97efd378bd2993a6620d4bff29defd430749fc5e3d7`. Inference 22.683 s on actual GPU0 FP16 CPU offload; 2 T4 visible.
 
 ### D03 (source I09)
 
@@ -1150,7 +1174,7 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | FLUX.2 Klein 4B | FLUX.2 Klein 9B | FLUX.3 Image Klein |
 |---|---|---|
-| **Pending — no exact original** | **Pending — no exact original** | <img src="flux3-moss-strict-38/cases/I09/flux.png" width="300" alt="D03 FLUX.3 Image Klein original"><br>512×512 · 65.620 s<br>[result record](flux3-moss-strict-38/cases/I09/matched_result.json) |
+| <img src="strict-matched-40/actual/flux2-klein-4b/I09.png" width="300" alt="D03 FLUX.2 Klein 4B original"><br>512×512 · 22.911 s<br>[result record](strict-matched-40/actual/flux2-klein-4b/I09.json) | **Pending — no exact original** | <img src="flux3-moss-strict-38/cases/I09/flux.png" width="300" alt="D03 FLUX.3 Image Klein original"><br>512×512 · 65.620 s<br>[result record](flux3-moss-strict-38/cases/I09/matched_result.json) |
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
@@ -1158,7 +1182,11 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 **Source FLUX.3/MOSS pair:** Visual verdict: FLUX. FLUX uses watercolor paper, pigment pooling and textured washes while keeping both peaks and foreground forest alignment. MOSS mainly recolors the flat mountain and trees; the watercolor request is not convincingly fulfilled.
 
-**Scope:** Source pair and additional four-panel judgments preserved; no new six-way ranking.
+**Incremental FLUX.2 4B comparison:** 4B gives vivid blue/green washes, pigment texture and a multicolor sky, preserving the main peaks and pine foreground. FLUX.3 had authentic watercolor texture/scene alignment per source review; MOSS lacked convincing watercolor. 4B and FLUX.3 both strong; no six-way verdict.
+
+**Scope:** Original FLUX.3/MOSS pair judgment retained; incrementally extended to FLUX.2 4B. Other three models pending; no six-way ranking.
+
+**Verification:** canonical input bytes, seed42, exact pinned model fingerprint and 17 official weight files; native PNG SHA256 `4a4acbd6651b8d65e43e38631b8bb61ab5aaaf399b978ceddf3bc627b1e06962`. Inference 22.911 s on actual GPU0 FP16 CPU offload; 2 T4 visible.
 
 ### D04 (source I12)
 
@@ -1172,7 +1200,7 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | FLUX.2 Klein 4B | FLUX.2 Klein 9B | FLUX.3 Image Klein |
 |---|---|---|
-| **Pending — no exact original** | **Pending — no exact original** | <img src="flux3-moss-strict-38/cases/I12/flux.png" width="300" alt="D04 FLUX.3 Image Klein original"><br>512×512 · 64.524 s<br>[result record](flux3-moss-strict-38/cases/I12/matched_result.json) |
+| <img src="strict-matched-40/actual/flux2-klein-4b/I12.png" width="300" alt="D04 FLUX.2 Klein 4B original"><br>512×512 · 23.276 s<br>[result record](strict-matched-40/actual/flux2-klein-4b/I12.json) | **Pending — no exact original** | <img src="flux3-moss-strict-38/cases/I12/flux.png" width="300" alt="D04 FLUX.3 Image Klein original"><br>512×512 · 64.524 s<br>[result record](flux3-moss-strict-38/cases/I12/matched_result.json) |
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
@@ -1180,7 +1208,11 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 **Source FLUX.3/MOSS pair:** Visual verdict: FLUX. FLUX visibly renders watercolor washes while preserving the roof, two windows, door and centered path. MOSS preserves the architecture but remains flat and largely unchanged.
 
-**Scope:** Source pair and additional four-panel judgments preserved; no new six-way ranking.
+**Incremental FLUX.2 4B comparison:** 4B creates a pale architectural watercolor with a terracotta roof, two windows, central wood door and straight path retained, adding surrounding trees. FLUX.3 also rendered visible watercolor washes and preserved layout; MOSS stayed flat. Both FLUX routes strong; no sole winner.
+
+**Scope:** Original FLUX.3/MOSS pair judgment retained; incrementally extended to FLUX.2 4B. Other three models pending; no six-way ranking.
+
+**Verification:** canonical input bytes, seed42, exact pinned model fingerprint and 17 official weight files; native PNG SHA256 `efdb2fb2246718eec286934cf3999132cd09ccf7d889a952140c126e933aa875`. Inference 23.276 s on actual GPU0 FP16 CPU offload; 2 T4 visible.
 
 ### D05 (source I15)
 
@@ -1194,7 +1226,7 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | FLUX.2 Klein 4B | FLUX.2 Klein 9B | FLUX.3 Image Klein |
 |---|---|---|
-| **Pending — no exact original** | **Pending — no exact original** | <img src="flux3-moss-strict-38/cases/I15/flux.png" width="300" alt="D05 FLUX.3 Image Klein original"><br>512×512 · 62.591 s<br>[result record](flux3-moss-strict-38/cases/I15/matched_result.json) |
+| <img src="strict-matched-40/actual/flux2-klein-4b/I15.png" width="300" alt="D05 FLUX.2 Klein 4B original"><br>512×512 · 23.373 s<br>[result record](strict-matched-40/actual/flux2-klein-4b/I15.json) | **Pending — no exact original** | <img src="flux3-moss-strict-38/cases/I15/flux.png" width="300" alt="D05 FLUX.3 Image Klein original"><br>512×512 · 62.591 s<br>[result record](flux3-moss-strict-38/cases/I15/matched_result.json) |
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
@@ -1202,7 +1234,11 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 **Source FLUX.3/MOSS pair:** Visual verdict: FLUX. FLUX visibly gives both objects kneaded clay textures and soft cast shadows, preserving the left sphere and right cube. MOSS remains nearly flat and lacks clay texture or cast shadows.
 
-**Scope:** Source pair and additional four-panel judgments preserved; no new six-way ranking.
+**Incremental FLUX.2 4B comparison:** 4B depicts blue and yellow kneaded clay objects on a wood table with clear soft shadowing; left/right placements survive, with lowered viewpoint and visible clay dents. FLUX.3 also provided distinct clay texture/shadows per source review; MOSS remained flat. Competitive tie.
+
+**Scope:** Original FLUX.3/MOSS pair judgment retained; incrementally extended to FLUX.2 4B. Other three models pending; no six-way ranking.
+
+**Verification:** canonical input bytes, seed42, exact pinned model fingerprint and 17 official weight files; native PNG SHA256 `d73f6b80a4baa38f7ee91e71a59b1791cde893852c7a4ec58d0b04a9db19a7c5`. Inference 23.373 s on actual GPU0 FP16 CPU offload; 2 T4 visible.
 
 ### D06 (source FLUX3-31)
 
@@ -1220,13 +1256,17 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | FLUX.2 Klein 4B | FLUX.2 Klein 9B | FLUX.3 Image Klein |
 |---|---|---|
-| **Pending — no exact original** | **Pending — no exact original** | <img src="flux3-image-klein/31/output.png" width="300" alt="D06 FLUX.3 Image Klein original"><br>512×512 · 60.567 s<br>[result record](flux3-image-klein/31/result.json) |
+| <img src="strict-matched-40/actual/flux2-klein-4b/F3-31.png" width="300" alt="D06 FLUX.2 Klein 4B original"><br>512×512 · 23.748 s<br>[result record](strict-matched-40/actual/flux2-klein-4b/F3-31.json) | **Pending — no exact original** | <img src="flux3-image-klein/31/output.png" width="300" alt="D06 FLUX.3 Image Klein original"><br>512×512 · 60.567 s<br>[result record](flux3-image-klein/31/result.json) |
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
 | **Pending — no exact original** | **Pending — no exact original** | **Pending — no exact original** |
 
-**Scope:** Only FLUX.3 actual; no same-input competitor and no winner. Future models must receive exact original source PNG, not the differing reencoded internal copy; decoder RGB equality independently verified.
+**Incremental FLUX.2 4B comparison:** 4B produces a markedly watercolor-like painted red mug, pale paper/brush washes, potted plant and window/table arrangement. FLUX.3 preserves the same composition and surfaces but looks considerably more photographic in the mug/plant despite watercolor effects in the background. 4B preferred for explicit watercolor conversion among two available outputs.
+
+**Scope:** FLUX.3 and FLUX.2 4B now actual; comparison limited to these two. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).
+
+**Verification:** canonical input bytes, seed42, exact pinned model fingerprint and 17 official weight files; native PNG SHA256 `69bd05a3833651df1563d2ff204726342605ab7a56e4a4428697c201f3990b72`. Inference 23.748 s on actual GPU0 FP16 CPU offload; 2 T4 visible.
 
 ### D07 (source FLUX3-32)
 
@@ -1244,13 +1284,17 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | FLUX.2 Klein 4B | FLUX.2 Klein 9B | FLUX.3 Image Klein |
 |---|---|---|
-| **Pending — no exact original** | **Pending — no exact original** | <img src="flux3-image-klein/32/output.png" width="300" alt="D07 FLUX.3 Image Klein original"><br>512×512 · 57.600 s<br>[result record](flux3-image-klein/32/result.json) |
+| <img src="strict-matched-40/actual/flux2-klein-4b/F3-32.png" width="300" alt="D07 FLUX.2 Klein 4B original"><br>512×512 · 23.731 s<br>[result record](strict-matched-40/actual/flux2-klein-4b/F3-32.json) | **Pending — no exact original** | <img src="flux3-image-klein/32/output.png" width="300" alt="D07 FLUX.3 Image Klein original"><br>512×512 · 57.600 s<br>[result record](flux3-image-klein/32/result.json) |
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
 | **Pending — no exact original** | **Pending — no exact original** | **Pending — no exact original** |
 
-**Scope:** Only FLUX.3 actual; no same-input competitor and no winner. Future models must receive exact original source PNG, not the differing reencoded internal copy; decoder RGB equality independently verified.
+**Incremental FLUX.2 4B comparison:** 4B turns the seated subject into a very light pastel illustration with preserved jacket, pose/window framing, but face/background highlights are almost washed out. FLUX.3 preserves the subject and layout much more clearly yet stays predominantly photorealistic. 4B preferred for requested pastel style; FLUX.3 stronger identity/detail retention. Not an all-model verdict.
+
+**Scope:** FLUX.3 and FLUX.2 4B now actual; comparison limited to these two. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).
+
+**Verification:** canonical input bytes, seed42, exact pinned model fingerprint and 17 official weight files; native PNG SHA256 `d00aea9c97db728c38d75175d3e8fdf809127ef5312cb197661a40ecf4b1adcb`. Inference 23.731 s on actual GPU0 FP16 CPU offload; 2 T4 visible.
 
 ### D08 (source FLUX3-33)
 
@@ -1268,13 +1312,17 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | FLUX.2 Klein 4B | FLUX.2 Klein 9B | FLUX.3 Image Klein |
 |---|---|---|
-| **Pending — no exact original** | **Pending — no exact original** | <img src="flux3-image-klein/33/output.png" width="300" alt="D08 FLUX.3 Image Klein original"><br>512×512 · 57.552 s<br>[result record](flux3-image-klein/33/result.json) |
+| <img src="strict-matched-40/actual/flux2-klein-4b/F3-33.png" width="300" alt="D08 FLUX.2 Klein 4B original"><br>512×512 · 23.544 s<br>[result record](strict-matched-40/actual/flux2-klein-4b/F3-33.json) | **Pending — no exact original** | <img src="flux3-image-klein/33/output.png" width="300" alt="D08 FLUX.3 Image Klein original"><br>512×512 · 57.552 s<br>[result record](flux3-image-klein/33/result.json) |
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
 | **Pending — no exact original** | **Pending — no exact original** | **Pending — no exact original** |
 
-**Scope:** Only FLUX.3 actual; no same-input competitor and no winner. Future models must receive exact original source PNG, not the differing reencoded internal copy; decoder RGB equality independently verified.
+**Incremental FLUX.2 4B comparison:** 4B gives a dramatic high-contrast black-and-white image, retaining seated puppy pose and broad framing, but enlarges contrast and darkens foreground. FLUX.3 gives a smoother monochrome photograph, clear fur and seated pose. Both meet the requested monochrome style; FLUX.3 slightly preferred for more natural rendering, 4B stronger dramatic contrast.
+
+**Scope:** FLUX.3 and FLUX.2 4B now actual; comparison limited to these two. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).
+
+**Verification:** canonical input bytes, seed42, exact pinned model fingerprint and 17 official weight files; native PNG SHA256 `54fcfc8872994c63a656c24215e519f30687237cb69a3c76659703aa6bf0c73b`. Inference 23.544 s on actual GPU0 FP16 CPU offload; 2 T4 visible.
 
 ### D09 (source FLUX3-34)
 
@@ -1292,13 +1340,17 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | FLUX.2 Klein 4B | FLUX.2 Klein 9B | FLUX.3 Image Klein |
 |---|---|---|
-| **Pending — no exact original** | **Pending — no exact original** | <img src="flux3-image-klein/34/output.png" width="300" alt="D09 FLUX.3 Image Klein original"><br>512×512 · 57.551 s<br>[result record](flux3-image-klein/34/result.json) |
+| <img src="strict-matched-40/actual/flux2-klein-4b/F3-34.png" width="300" alt="D09 FLUX.2 Klein 4B original"><br>512×512 · 23.763 s<br>[result record](strict-matched-40/actual/flux2-klein-4b/F3-34.json) | **Pending — no exact original** | <img src="flux3-image-klein/34/output.png" width="300" alt="D09 FLUX.3 Image Klein original"><br>512×512 · 57.551 s<br>[result record](flux3-image-klein/34/result.json) |
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
 | **Pending — no exact original** | **Pending — no exact original** | **Pending — no exact original** |
 
-**Scope:** Only FLUX.3 actual; no same-input competitor and no winner. Future models must receive exact original source PNG, not the differing reencoded internal copy; decoder RGB equality independently verified.
+**Incremental FLUX.2 4B comparison:** 4B gives warm orange architectural lighting and preserves aisles, tables, skylight and bilateral shelf arrangement. FLUX.3 also preserves the original library with warm illumination and a photographic appearance. Neither is clearly a miniature model; no exact winner among two available outputs.
+
+**Scope:** FLUX.3 and FLUX.2 4B now actual; comparison limited to these two. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).
+
+**Verification:** canonical input bytes, seed42, exact pinned model fingerprint and 17 official weight files; native PNG SHA256 `17c352574cd3e75196e1c5597e5e50a1983a8229e675c106acd2b3860fc0d465`. Inference 23.763 s on actual GPU0 FP16 CPU offload; 2 T4 visible.
 
 ### D10 (source FLUX3-35)
 
@@ -1316,13 +1368,17 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | FLUX.2 Klein 4B | FLUX.2 Klein 9B | FLUX.3 Image Klein |
 |---|---|---|
-| **Pending — no exact original** | **Pending — no exact original** | <img src="flux3-image-klein/35/output.png" width="300" alt="D10 FLUX.3 Image Klein original"><br>512×512 · 58.007 s<br>[result record](flux3-image-klein/35/result.json) |
+| <img src="strict-matched-40/actual/flux2-klein-4b/F3-35.png" width="300" alt="D10 FLUX.2 Klein 4B original"><br>512×512 · 23.879 s<br>[result record](strict-matched-40/actual/flux2-klein-4b/F3-35.json) | **Pending — no exact original** | <img src="flux3-image-klein/35/output.png" width="300" alt="D10 FLUX.3 Image Klein original"><br>512×512 · 58.007 s<br>[result record](flux3-image-klein/35/result.json) |
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
 | **Pending — no exact original** | **Pending — no exact original** | **Pending — no exact original** |
 
-**Scope:** Only FLUX.3 actual; no same-input competitor and no winner. Future models must receive exact original source PNG, not the differing reencoded internal copy; decoder RGB equality independently verified.
+**Incremental FLUX.2 4B comparison:** 4B applies a distressed sepia vintage-print/poster aesthetic without text, retaining the dominant mountain, forest and foreground scenery. FLUX.3 has a thin vintage border but largely remains a detailed color photograph. 4B preferred for explicit vintage poster style, neither adds text.
+
+**Scope:** FLUX.3 and FLUX.2 4B now actual; comparison limited to these two. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).
+
+**Verification:** canonical input bytes, seed42, exact pinned model fingerprint and 17 official weight files; native PNG SHA256 `fc88ba25523e15fe7f6e9b794da83162855e748e19d180d66a6726d9811fa170`. Inference 23.879 s on actual GPU0 FP16 CPU offload; 2 T4 visible.
 
 ## Provenance and next actions
 
@@ -1335,4 +1391,4 @@ Canonical original input is displayed for every prompt. All actual image outputs
 - [Unpaired FLUX.3 source evidence](FLUX_UNPAIRED_VISUAL.md)
 - [GenFirst and SeFi 1B historical output evidence](historical-models/README.md)
 
-Next: collect 49 missing A outputs (exact prompts) from compatible/prepared models, including already-started manual runs; do not overwrite/restart existing results. C needs 23 outputs across the four general editing routes; D needs 41 outputs (36 across four general routes and 5 MOSS SFT). B is complete for all six verified general instruction-edit configurations. Establish the exact adapter route for other 90 potential slots before attempting inference. Specialist protocols should retain separate matching fixtures. The original consolidated ledger was offline; the incremental FLUX.2 4B I07 smoke is a genuine newly executed GPU output.
+Next: collect 49 missing A outputs (exact prompts) from compatible/prepared models, including already-started manual runs; do not overwrite/restart existing results. C needs 18 outputs across the four general editing routes; D needs 32 outputs (27 across three general routes and 5 MOSS SFT). B is complete for all six verified general instruction-edit configurations. Establish the exact adapter route for other 90 potential slots before attempting inference. Specialist protocols should retain separate matching fixtures. The original consolidated ledger was offline; all 15 FLUX.2 4B continuation outputs are genuine newly executed GPU outputs.
