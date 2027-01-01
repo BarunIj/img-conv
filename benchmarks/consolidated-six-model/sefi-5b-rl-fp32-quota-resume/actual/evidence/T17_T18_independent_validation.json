@@ -1,0 +1,258 @@
+{
+  "scope": "T17/T18 cooperative original FP32 actual native outputs independently verified; T13–T16 images/results/final state bytes unchanged; T01–T12 immutable and untouched",
+  "archive": {
+    "sha256": "a9b306df560e3765299a9005b7bfabac92e0b12b0c407fd667c29a2ce3a64043",
+    "bytes": 28899403,
+    "members": 53,
+    "crc_verified": true,
+    "prior_archive_sha256": "c90660c7b527fd85f31d442713dade05d37f92d8c380d68c8c943a3d69483a5e",
+    "prior_T13_T16_png_result_and_final_checkpoint_files_byte_equal": 16,
+    "private_archive_not_redistributed": true,
+    "executed_notebook_sha256": "147954fe391f7c1b0e67bf083984410eccda945df0902913d0ca5a904981f4a6"
+  },
+  "actual_generated_total": 18,
+  "actual_generated_new": 2,
+  "expected": 50,
+  "failed_in_this_pair": 0,
+  "trace": {
+    "consecutive_solver_steps": 50,
+    "all_four_lane_branch_combinations_each_stage": true,
+    "stage_rows": 400,
+    "stage_calls_by_gpu": [
+      200,
+      200
+    ],
+    "first_final_reference_exact_comparisons": 8,
+    "max_abs": 0,
+    "extra_reference_forward_calls": 8,
+    "all_first_final_branch_sha_pairs_equal": true,
+    "prior_full_intermediate_sequential_parity_not_claimed": true
+  },
+  "group": {
+    "group": [
+      "T17",
+      "T18"
+    ],
+    "pipeline_pair_wall_seconds": 2312.2923693699995,
+    "calibration_extra_reference_seconds": 125.1864639150001,
+    "actual_pipeline_forward_calls": 200,
+    "extra_reference_forward_calls": 8,
+    "actual_stage_calls_by_gpu": [
+      200,
+      200
+    ],
+    "actual_cuda_event_seconds_by_gpu": [
+      1169.9215927734374,
+      2021.8754228515625
+    ],
+    "strict_positive_event_interval_overlap_lower_bound_seconds": 879.5046462550004,
+    "dual_nonzero_util_samples": 1177,
+    "peak_allocated": [
+      11656433664,
+      11435447296
+    ],
+    "peak_reserved": [
+      12899581952,
+      12144607232
+    ],
+    "parity_passed_steps": [
+      1,
+      50
+    ],
+    "wall_seconds_including_reference": 2599.810399365,
+    "wall_seconds_excluding_extra_reference": 2474.6239354500003,
+    "effective_seconds_per_image_excluding_extra_reference": 1237.3119677250002,
+    "baseline_T02_reference_seconds_per_image": 1536.009851936,
+    "ratio_vs_T02_reference_not_same_prompt": 1.2414087085573127
+  },
+  "cpu_decode": {
+    "cpu_flags": {
+      "flash": true,
+      "math": true,
+      "mem_efficient": true,
+      "cudnn": true
+    },
+    "restored_cuda_flags": {
+      "flash": false,
+      "math": false,
+      "mem_efficient": true,
+      "cudnn": false
+    },
+    "source": "original default CPU attention route, actual T02 byte parity",
+    "status": "decoded_and_restored"
+  },
+  "official_weights": {
+    "files": 12,
+    "source_fingerprint_exact_to_previous": true,
+    "source_revision": "f5d85ef656b974a25f2e45fce4a17a3eeeea7eef"
+  },
+  "cases": [
+    {
+      "id": "T17",
+      "prompt": "A white porcelain teapot and two cups on a blue linen cloth",
+      "seed": 42,
+      "output_sha256": "6277201a7940af5ccf38fd2f226174f0ed9702ef73010d1fbb8ec5b69bbf74b9",
+      "output_git_blob": "30e2665f0255581d440cf0056d3fa52dfc405823",
+      "output_bytes": 1317343,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "literal_fidelity": "full",
+      "comparison": "SeFi fidelity full. Preference: tie among SeFi, Qwen Turbo, FLUX.2 Klein 9B and Pruna DWD. SeFi depicts a coherent white porcelain pot with its spout, handle and lid, exactly two white handleless cups, and a deep blue linen-like cloth with natural folds and light. Qwen, 9B and DWD also show exactly two cups and a white teapot on blue cloth, with polished porcelain and visible fabric texture. FLUX.2 4B shows only one cup, despite strong materials. Both DreamLite versions include two cups and pot, with uneven handle/decorative details and softer edges. Cup handles and framing are not specified, so strongest faithful images tie.",
+      "matched_originals": [
+        {
+          "model": "Qwen Turbo",
+          "path": "benchmarks/qwen21-turbo-dual-t4-actual-t13-t50/outputs/T17.png",
+          "git_blob": "88511fe89c1626226988289a8f99b9bc2d8cc8b2",
+          "sha256": "a56670574eacc0ff6cf5491a05bc89fa32915603b7fa17e1636c1fcf15a92a85",
+          "bytes": 1420028,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A white porcelain teapot and two cups on a blue linen cloth",
+          "seed": 42
+        },
+        {
+          "model": "FLUX4",
+          "path": "benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T17.png",
+          "git_blob": "2f847384fcc1638b8e4ec0e81b067e4f13eaca6a",
+          "sha256": "a3ec5e2626e31540e314dde6bd5a753239720c34fa2d6e486b01279dbfcafd0f",
+          "bytes": 1366044,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A white porcelain teapot and two cups on a blue linen cloth",
+          "seed": 42
+        },
+        {
+          "model": "FLUX9",
+          "path": "benchmarks/consolidated-six-model/flux2-klein-9b/outputs/T17.png",
+          "git_blob": "7b111820f41dd70f5d77da5ec8eb15b4e09d2e15",
+          "sha256": "97f74c9bc2a2318e4341f0b27cf78925917442ffa4d1f6c37b27f8a94504601f",
+          "bytes": 1560321,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A white porcelain teapot and two cups on a blue linen cloth",
+          "seed": 42
+        },
+        {
+          "model": "DreamLite Mobile",
+          "path": "benchmarks/consolidated-six-model/dreamlite-mobile/outputs/T17.png",
+          "git_blob": "d16303e4d2f39be1ff8f0ae87552526169858f4c",
+          "sha256": "396b3efb88237fc8e69c48aafe2a8841e93190e2655cf9c72fca8bebcc0623b9",
+          "bytes": 1092559,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A white porcelain teapot and two cups on a blue linen cloth",
+          "seed": 42
+        },
+        {
+          "model": "DreamLite Base",
+          "path": "benchmarks/consolidated-six-model/dreamlite-base/outputs/T17.png",
+          "git_blob": "1fd3c546652c262f12eec6ec487597827e09a677",
+          "sha256": "d2084b511ba790461ce399c03921abbf50f0dd033406e7e068be8046bc28799a",
+          "bytes": 1050575,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A white porcelain teapot and two cups on a blue linen cloth",
+          "seed": 42
+        },
+        {
+          "model": "DWD",
+          "path": "benchmarks/consolidated-six-model/pruna-dwd-klein-4b-comfy/outputs/T17.png",
+          "git_blob": "99163a52a4357bad89e422ff421614a46ca40bc0",
+          "sha256": "6cc4d3379bf59adbca93acac40f801528dd925908eb57a2d97c8c2a45c68b562",
+          "bytes": 1369628,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A white porcelain teapot and two cups on a blue linen cloth",
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "id": "T18",
+      "prompt": "A watercolor painting of a rainy old city alley with umbrellas",
+      "seed": 42,
+      "output_sha256": "c3c19f477f02902faacabd01e97f0904217870e76cfa8605be6cc11603344a49",
+      "output_git_blob": "98ccf19fe62db255ebf12a9e239fe9cabdcb6fdc",
+      "output_bytes": 1883779,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "literal_fidelity": "full",
+      "comparison": "SeFi fidelity full. Preference: tie among Qwen Turbo and FLUX.2 Klein 9B. SeFi creates a convincingly rainy narrow old-city alley, wash-like watercolor texture, grey reflections and multiple umbrellas, with appealing weathered walls and wet cobbles. Umbrella holders are not clearly visible, making some umbrellas appear suspended. Qwen and FLUX.2 9B add coherent pedestrians carrying umbrellas, rainy reflections, textured paper and aged buildings, making the scene physically more convincing. FLUX.2 4B and DWD show colorful umbrella-lined streets with convincing watercolor, while DreamLite Base/Mobile have more loosely rendered architectural or suspended-umbrella details. People were not requested, so SeFi's core literal prompt passes; preference concerns visual coherence, not a stricter unrequested subject constraint.",
+      "matched_originals": [
+        {
+          "model": "Qwen Turbo",
+          "path": "benchmarks/qwen21-turbo-dual-t4-actual-t13-t50/outputs/T18.png",
+          "git_blob": "cb6c083d6b0a8476631739dc35508496ec1b2d21",
+          "sha256": "b48287df7097e5ab3230b9a0712c6fc225254091e2a06ae2d85262cd1b523ebf",
+          "bytes": 2398061,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A watercolor painting of a rainy old city alley with umbrellas",
+          "seed": 42
+        },
+        {
+          "model": "FLUX4",
+          "path": "benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T18.png",
+          "git_blob": "0f30295a69f3ea9a46b957096d53992f12bcb4d4",
+          "sha256": "55a6e397b04821c7d7ac31521d66a220d66ee50123c42b4e879e6e8231b7e3aa",
+          "bytes": 2175349,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A watercolor painting of a rainy old city alley with umbrellas",
+          "seed": 42
+        },
+        {
+          "model": "FLUX9",
+          "path": "benchmarks/consolidated-six-model/flux2-klein-9b/outputs/T18.png",
+          "git_blob": "4a16afefa75d43f657dbe687571a8e61533275e1",
+          "sha256": "acd11d2df3f427055ba3d79d96ff92b081de8a0abefe2cd331bf8560f182c530",
+          "bytes": 2258958,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A watercolor painting of a rainy old city alley with umbrellas",
+          "seed": 42
+        },
+        {
+          "model": "DreamLite Mobile",
+          "path": "benchmarks/consolidated-six-model/dreamlite-mobile/outputs/T18.png",
+          "git_blob": "948afc48021ad4e124f78ba443ca6ac41318032c",
+          "sha256": "a977c8bf0076fa0aff55a7a9ece4450ace47ada3a5aa39fe5bc85a2d1bcf30e4",
+          "bytes": 1952002,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A watercolor painting of a rainy old city alley with umbrellas",
+          "seed": 42
+        },
+        {
+          "model": "DreamLite Base",
+          "path": "benchmarks/consolidated-six-model/dreamlite-base/outputs/T18.png",
+          "git_blob": "389367706e0cecca9292d32b2b591da15135e6c5",
+          "sha256": "a0dfee271446996bc225d06a6b7cc4a4cc4877358cd885c35da02ba7ac9706b4",
+          "bytes": 1827011,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A watercolor painting of a rainy old city alley with umbrellas",
+          "seed": 42
+        },
+        {
+          "model": "DWD",
+          "path": "benchmarks/consolidated-six-model/pruna-dwd-klein-4b-comfy/outputs/T18.png",
+          "git_blob": "879ab5e6ec77156bc9d4cd9b6b23ff07527f55bf",
+          "sha256": "c7f67b5e84b64e680ea6b0998ce6745d422746f52d9c421be05e87bea6bd6e76",
+          "bytes": 2153942,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A watercolor painting of a rainy old city alley with umbrellas",
+          "seed": 42
+        }
+      ]
+    }
+  ],
+  "notes": "No unfinished T19/T20 counted, no raw conditioning tensors or latent checkpoint binaries redistributed. Timing ratio versus T02 is different-prompt effective throughput, not controlled same-prompt speedup."
+}
