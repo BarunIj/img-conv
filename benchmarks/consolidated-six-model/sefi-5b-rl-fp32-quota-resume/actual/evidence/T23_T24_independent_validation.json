@@ -1,0 +1,258 @@
+{
+  "scope": "T23/T24 cooperative original FP32 actual native outputs independently verified; T13–T22 images/results/final state bytes unchanged; T01–T12 immutable and untouched",
+  "archive": {
+    "sha256": "9fe3e7add09a3183bf5fb5b6751c4245cea6d8b9d25576641f2289d34ab811de",
+    "bytes": 62317173,
+    "members": 92,
+    "crc_verified": true,
+    "prior_archive_sha256": "24361443b826800c4009ab00c67ae160a11b49afd79fd900b9222a15c736bc97",
+    "prior_T13_T22_png_result_and_final_checkpoint_files_byte_equal": 40,
+    "private_archive_not_redistributed": true,
+    "executed_notebook_sha256": "34d2f596941ee5ba40a7941ccf8b878250020fa23bd2db42381e6d1f118fdc39"
+  },
+  "actual_generated_total": 24,
+  "actual_generated_new": 2,
+  "expected": 50,
+  "failed_in_this_pair": 0,
+  "trace": {
+    "consecutive_solver_steps": 50,
+    "all_four_lane_branch_combinations_each_stage": true,
+    "stage_rows": 400,
+    "stage_calls_by_gpu": [
+      200,
+      200
+    ],
+    "first_final_reference_exact_comparisons": 8,
+    "max_abs": 0,
+    "extra_reference_forward_calls": 8,
+    "all_first_final_branch_sha_pairs_equal": true,
+    "prior_full_intermediate_sequential_parity_not_claimed": true
+  },
+  "group": {
+    "group": [
+      "T23",
+      "T24"
+    ],
+    "pipeline_pair_wall_seconds": 2310.2155519169937,
+    "calibration_extra_reference_seconds": 125.63728864499899,
+    "actual_pipeline_forward_calls": 200,
+    "extra_reference_forward_calls": 8,
+    "actual_stage_calls_by_gpu": [
+      200,
+      200
+    ],
+    "actual_cuda_event_seconds_by_gpu": [
+      1170.1376186523437,
+      2019.972619140625
+    ],
+    "strict_positive_event_interval_overlap_lower_bound_seconds": 879.894685875975,
+    "dual_nonzero_util_samples": 1176,
+    "peak_allocated": [
+      11656433664,
+      11435447296
+    ],
+    "peak_reserved": [
+      12899581952,
+      12144607232
+    ],
+    "parity_passed_steps": [
+      1,
+      50
+    ],
+    "wall_seconds_including_reference": 2612.1968926669997,
+    "wall_seconds_excluding_extra_reference": 2486.5596040220007,
+    "effective_seconds_per_image_excluding_extra_reference": 1243.2798020110004,
+    "baseline_T02_reference_seconds_per_image": 1536.009851936,
+    "ratio_vs_T02_reference_not_same_prompt": 1.2354498556571978
+  },
+  "cpu_decode": {
+    "cpu_flags": {
+      "flash": true,
+      "math": true,
+      "mem_efficient": true,
+      "cudnn": true
+    },
+    "restored_cuda_flags": {
+      "flash": false,
+      "math": false,
+      "mem_efficient": true,
+      "cudnn": false
+    },
+    "source": "original default CPU attention route, actual T02 byte parity",
+    "status": "decoded_and_restored"
+  },
+  "official_weights": {
+    "files": 12,
+    "source_fingerprint_exact_to_previous": true,
+    "source_revision": "f5d85ef656b974a25f2e45fce4a17a3eeeea7eef"
+  },
+  "cases": [
+    {
+      "id": "T23",
+      "prompt": "A snow leopard crossing a rocky mountain ridge during light snowfall, full body visible",
+      "seed": 42,
+      "output_sha256": "896ebe21d3d09c402fc37593c6b79f2717770063952c13ca9bb7f008c198ac36",
+      "output_git_blob": "9b60ffb63370d542f00d239667a1303a4609b75a",
+      "output_bytes": 1918751,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "literal_fidelity": "full",
+      "comparison": "SeFi fidelity full. Preference: tie among SeFi, Qwen Turbo, FLUX.2 Klein 9B and Pruna DWD. SeFi shows a recognizably pale spotted snow leopard crossing an exposed jagged rocky slopes, all body including long curved tail visible, snowfall and snow on rock; realistic gait and fur. Qwen and FLUX.2 9B similarly preserve body and tail with light snowfall, and DWD has convincing climbing motion and mountain context. FLUX.2 4B shows a strong leopard scene but the tail curls behind the body, less distinct. DreamLite Mobile has cropped tail and distorted facial/limb regions, and Base has a more unnatural stretched body/head. No exact crossing direction or composition requested; strongest faithful wildlife renders tie.",
+      "matched_originals": [
+        {
+          "model": "Qwen Turbo",
+          "path": "benchmarks/qwen21-turbo-dual-t4-actual-t13-t50/outputs/T23.png",
+          "git_blob": "56d991be919f2987478000412f55a8697a16e29e",
+          "sha256": "71e5285dd0fe8b7b9577ca5688bcc0abe1fb5d8ee50cd857038e1e5bd9049977",
+          "bytes": 1981792,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A snow leopard crossing a rocky mountain ridge during light snowfall, full body visible",
+          "seed": 42
+        },
+        {
+          "model": "FLUX4",
+          "path": "benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T23.png",
+          "git_blob": "87d9dc56c65e3a3cb5bd8795f968f70b56466f78",
+          "sha256": "81a1d5f4ea798815d09def07c507b346a6e0ebd9981b0deff5bfb2f54da0ea3e",
+          "bytes": 1715678,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A snow leopard crossing a rocky mountain ridge during light snowfall, full body visible",
+          "seed": 42
+        },
+        {
+          "model": "FLUX9",
+          "path": "benchmarks/consolidated-six-model/flux2-klein-9b/outputs/T23.png",
+          "git_blob": "13d76676e72a14d1f0105f647749a237f4a5aa76",
+          "sha256": "ddfd7f4ae534dc04313d964c0186ba3129c7fc1e3f16cfec6ddffe5dfb20e5d9",
+          "bytes": 1993533,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A snow leopard crossing a rocky mountain ridge during light snowfall, full body visible",
+          "seed": 42
+        },
+        {
+          "model": "DreamLite Mobile",
+          "path": "benchmarks/consolidated-six-model/dreamlite-mobile/outputs/T23.png",
+          "git_blob": "012ed50cdeee9de0f948843de3a856cd453e583f",
+          "sha256": "74375b3878bd27e818fb879a3ff01a002dd3db762141d985dc97eaf18f400bd3",
+          "bytes": 1234541,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A snow leopard crossing a rocky mountain ridge during light snowfall, full body visible",
+          "seed": 42
+        },
+        {
+          "model": "DreamLite Base",
+          "path": "benchmarks/consolidated-six-model/dreamlite-base/outputs/T23.png",
+          "git_blob": "ffd1bd3229f98303011a9941310dfc90505809e7",
+          "sha256": "6cbb31aee5874897da19689f8dedb2c43aa1a1b1e3c114cd49583bf8c5a0ea9e",
+          "bytes": 1164277,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A snow leopard crossing a rocky mountain ridge during light snowfall, full body visible",
+          "seed": 42
+        },
+        {
+          "model": "DWD",
+          "path": "benchmarks/consolidated-six-model/pruna-dwd-klein-4b-comfy/outputs/T23.png",
+          "git_blob": "d26499c9a72b0cce166fd511f1d4105b85b82669",
+          "sha256": "8ef700a0c6942100b5a0459a6359f95aa2e08ab6530fa3b61eacb3706fe202f3",
+          "bytes": 1651520,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A snow leopard crossing a rocky mountain ridge during light snowfall, full body visible",
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "id": "T24",
+      "prompt": "Three yellow rubber ducks floating in a row on a clear pond, exactly three ducks",
+      "seed": 42,
+      "output_sha256": "e8dcd72f3705d66aaf2899359749a9231d1659fb8541acf40cf39385cc4ce9b7",
+      "output_git_blob": "bebfc01197fc10cd93047b4ce604bd2aa3ac99b9",
+      "output_bytes": 1057994,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "literal_fidelity": "full",
+      "comparison": "SeFi fidelity full (exactly three). Preference: tie among FLUX.2 Klein 4B/9B and Pruna DWD. SeFi shows exactly three separate yellow rubber duck toys in a horizontal row, clear pond surface with submerged plants and realistic ripples/reflections; the three small white loops above their heads are minor unwanted toy details. Both FLUX variants and DWD show three crisp toy ducks with clearer sunlit pond stones/caustics and clean duck contours. Qwen correctly renders three ducks in a row but the dark green water is less clearly transparent; both DreamLite variants get the count right with some uneven toy features or simplified reflection. All seven satisfy exact count, so preference is for clear-water and clean toy rendering, not a failed SeFi count.",
+      "matched_originals": [
+        {
+          "model": "Qwen Turbo",
+          "path": "benchmarks/qwen21-turbo-dual-t4-actual-t13-t50/outputs/T24.png",
+          "git_blob": "c35b290f4ec5ad3ed26d3d34c723e6b0c2137a8a",
+          "sha256": "bf600f159a41987173b76021b01aa93e4e0987f0cfa4f4fc4524cd4029e61842",
+          "bytes": 1079410,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Three yellow rubber ducks floating in a row on a clear pond, exactly three ducks",
+          "seed": 42
+        },
+        {
+          "model": "FLUX4",
+          "path": "benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T24.png",
+          "git_blob": "88bdbb54118f65fb0cdd11ef6b4b35733c7a5a8a",
+          "sha256": "97895a63ddc4c20cd205f454dadc67f2e48d812adb7661fb22bea9a89f840124",
+          "bytes": 1574629,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Three yellow rubber ducks floating in a row on a clear pond, exactly three ducks",
+          "seed": 42
+        },
+        {
+          "model": "FLUX9",
+          "path": "benchmarks/consolidated-six-model/flux2-klein-9b/outputs/T24.png",
+          "git_blob": "71cd4a339045733eb28725bfeae0de6f2ea95e71",
+          "sha256": "8de31829cc08e8fa7deda2202507f1ae2555593c002b176b26b7eada8e553c39",
+          "bytes": 1774207,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Three yellow rubber ducks floating in a row on a clear pond, exactly three ducks",
+          "seed": 42
+        },
+        {
+          "model": "DreamLite Mobile",
+          "path": "benchmarks/consolidated-six-model/dreamlite-mobile/outputs/T24.png",
+          "git_blob": "6c8857be4da21a911d4fc54d4c31ed03472a83a2",
+          "sha256": "6086cbd4a529bbe5ab4b31013d480b5aef9e442d0c9e3bbb014d4586ebe32ce6",
+          "bytes": 1013379,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Three yellow rubber ducks floating in a row on a clear pond, exactly three ducks",
+          "seed": 42
+        },
+        {
+          "model": "DreamLite Base",
+          "path": "benchmarks/consolidated-six-model/dreamlite-base/outputs/T24.png",
+          "git_blob": "8f23fa1bc46b0750a6163de0e2dfc121a2e530a6",
+          "sha256": "9704da53d232baa52d87d9a254615a1e99917c22c61006f21965cad23fc78e4c",
+          "bytes": 821275,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Three yellow rubber ducks floating in a row on a clear pond, exactly three ducks",
+          "seed": 42
+        },
+        {
+          "model": "DWD",
+          "path": "benchmarks/consolidated-six-model/pruna-dwd-klein-4b-comfy/outputs/T24.png",
+          "git_blob": "21407921c8cda1b81d06e85049081dec64f9e61b",
+          "sha256": "e63aa68af79ff36fd18803f3e60ee843764667c963dc8f5d069256a66801808c",
+          "bytes": 1361376,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Three yellow rubber ducks floating in a row on a clear pond, exactly three ducks",
+          "seed": 42
+        }
+      ]
+    }
+  ],
+  "notes": "No unfinished later cases counted, no raw conditioning tensors or latent checkpoint binaries redistributed. Timing ratio versus T02 is different-prompt effective throughput, not controlled same-prompt speedup."
+}
