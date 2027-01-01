@@ -1,0 +1,44 @@
+{
+  "id": "I06",
+  "prompt": "A detailed pencil sketch of a red sports car on the same road",
+  "seed": 42,
+  "model": "black-forest-labs/FLUX.2-klein-9B",
+  "model_revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-9B",
+    "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+    "precision_path": "NF4 transformer+text encoder (double quant), torch.float16 compute; official base weights; GPU0",
+    "steps": 4,
+    "guidance_scale": 1,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "inference_seconds": 10.213823290999926,
+  "wall_seconds_including_reference_prep_and_save": 10.606503427000007,
+  "peak_cuda_allocated_bytes": 11609478144,
+  "peak_cuda_reserved_bytes": 12142510080,
+  "weights_verified": true,
+  "weight_file_count": 21,
+  "gpu_count_visible": 2,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "9b7f5763af0bfb40c87a6d45ceca48b60ee502b4",
+  "input_sha256": "b66cfe3bcd557892b2e97aab30f45514eef34b7e5866f8b3c8601e16dbf5c0ad",
+  "output_sha256": "f9d015155c73089fac91ac838c2a134dd1c868ced2aeef8f9ec9aa231e490430",
+  "output_git_blob": "dcfc7cc1e2953101f97a0aaeda85c8d2ced80c82",
+  "output_bytes": 454101,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "a2d9cb93db90a933fdf1ffd2a0beb59a032112b0b884fe440cabec6fa09583e7",
+  "rgb": {
+    "rgb_min": 0,
+    "rgb_max": 255,
+    "rgb_std": 51.1384842168821
+  },
+  "verification": "Archive SHA/CRC, exact canonical input and prompt, original native PNG, complete pinned weight file map/config/telemetry independently validated",
+  "visual_observation": "9B gives a detailed red colored-pencil sports car in side profile on a pencil-marked road, preserving car direction and scene. Six-way preference: 4B/9B tie with both explicit red and pencil details; DreamLite variants valid but rougher, FLUX.3 monochrome and MOSS flat."
+}

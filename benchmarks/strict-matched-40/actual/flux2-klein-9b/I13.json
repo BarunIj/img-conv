@@ -1,0 +1,44 @@
+{
+  "id": "I13",
+  "prompt": "A blue sphere beside a golden cube on a wooden desk, preserve object placement",
+  "seed": 42,
+  "model": "black-forest-labs/FLUX.2-klein-9B",
+  "model_revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-9B",
+    "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+    "precision_path": "NF4 transformer+text encoder (double quant), torch.float16 compute; official base weights; GPU0",
+    "steps": 4,
+    "guidance_scale": 1,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "inference_seconds": 9.735779365000099,
+  "wall_seconds_including_reference_prep_and_save": 10.164240633999952,
+  "peak_cuda_allocated_bytes": 11609478144,
+  "peak_cuda_reserved_bytes": 12142510080,
+  "weights_verified": true,
+  "weight_file_count": 21,
+  "gpu_count_visible": 2,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "b49abbe91b984915006ee94f18056b3b683da96f",
+  "input_sha256": "61b69d1937a0aedc89fb72c6ef42a99fd64727ad53c063685b9e2c4f02ba17ab",
+  "output_sha256": "6bc9a16d4ea03db66b09b57bc8cae0d2695a7c0a43804befc71d4e00c47de914",
+  "output_git_blob": "e74eec8b3d0c050931b8c563793239f49da01eba",
+  "output_bytes": 241155,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "a2d9cb93db90a933fdf1ffd2a0beb59a032112b0b884fe440cabec6fa09583e7",
+  "rgb": {
+    "rgb_min": 0,
+    "rgb_max": 255,
+    "rgb_std": 72.28924744003913
+  },
+  "verification": "Archive SHA/CRC, exact canonical input and prompt, original native PNG, complete pinned weight file map/config/telemetry independently validated",
+  "visual_observation": "9B renders a shaded blue sphere and reflective gold cube in clear separated left/right positions on a wood-grained desk, with stronger metallic cube finish than 4B. Six-way preference: 9B slightly preferred for materials + source placements; 4B and FLUX.3 highly competitive. DreamLite and MOSS are weaker in shapes/material detail."
+}

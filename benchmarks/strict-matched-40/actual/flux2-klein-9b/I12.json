@@ -1,0 +1,44 @@
+{
+  "id": "I12",
+  "prompt": "An architectural watercolor cottage, same roof, door, windows and path",
+  "seed": 42,
+  "model": "black-forest-labs/FLUX.2-klein-9B",
+  "model_revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-9B",
+    "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+    "precision_path": "NF4 transformer+text encoder (double quant), torch.float16 compute; official base weights; GPU0",
+    "steps": 4,
+    "guidance_scale": 1,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "inference_seconds": 10.906651667999995,
+  "wall_seconds_including_reference_prep_and_save": 11.302601912,
+  "peak_cuda_allocated_bytes": 11609478144,
+  "peak_cuda_reserved_bytes": 12142510080,
+  "weights_verified": true,
+  "weight_file_count": 21,
+  "gpu_count_visible": 2,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "bf46b006f79ca16372924e9b54ba05e4e1214776",
+  "input_sha256": "a829cc2f2f51a66274177e8d159615ed7d6d7c6017548383c81ca7b58cb4239b",
+  "output_sha256": "3ae32a5ceac8108986b632c1a0a5270239daa60c5ec72a89162bc839093f6e51",
+  "output_git_blob": "2b0b9ca0f1930436f40df921d41c536ace132b31",
+  "output_bytes": 487749,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "a2d9cb93db90a933fdf1ffd2a0beb59a032112b0b884fe440cabec6fa09583e7",
+  "rgb": {
+    "rgb_min": 0,
+    "rgb_max": 255,
+    "rgb_std": 48.889025198698924
+  },
+  "verification": "Archive SHA/CRC, exact canonical input and prompt, original native PNG, complete pinned weight file map/config/telemetry independently validated",
+  "visual_observation": "9B renders an architectural watercolor with red roof, two windows, centered wooden door and path, preserving the original near-symmetric cottage with restrained surrounding changes. Six-way preference: 9B and FLUX.3 for strong layout fidelity and watercolor; 4B and Base also good, Mobile adds side structures, MOSS stays flat."
+}

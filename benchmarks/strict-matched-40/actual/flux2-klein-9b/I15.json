@@ -1,0 +1,44 @@
+{
+  "id": "I15",
+  "prompt": "A claymation sphere and cube on the same table with soft shadows",
+  "seed": 42,
+  "model": "black-forest-labs/FLUX.2-klein-9B",
+  "model_revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-9B",
+    "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+    "precision_path": "NF4 transformer+text encoder (double quant), torch.float16 compute; official base weights; GPU0",
+    "steps": 4,
+    "guidance_scale": 1,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "inference_seconds": 10.909508023999933,
+  "wall_seconds_including_reference_prep_and_save": 11.310400845999993,
+  "peak_cuda_allocated_bytes": 11609478144,
+  "peak_cuda_reserved_bytes": 12142510080,
+  "weights_verified": true,
+  "weight_file_count": 21,
+  "gpu_count_visible": 2,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "b49abbe91b984915006ee94f18056b3b683da96f",
+  "input_sha256": "61b69d1937a0aedc89fb72c6ef42a99fd64727ad53c063685b9e2c4f02ba17ab",
+  "output_sha256": "7e458e6a9ced6bbdce401a3c24f170c5d924d6b6a6b691352e830aaca3763204",
+  "output_git_blob": "10f0bce9a7cee3984cc77794c9afc7c68041f56d",
+  "output_bytes": 241950,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "a2d9cb93db90a933fdf1ffd2a0beb59a032112b0b884fe440cabec6fa09583e7",
+  "rgb": {
+    "rgb_min": 0,
+    "rgb_max": 253,
+    "rgb_std": 71.02618413198205
+  },
+  "verification": "Archive SHA/CRC, exact canonical input and prompt, original native PNG, complete pinned weight file map/config/telemetry independently validated",
+  "visual_observation": "9B gives a distinctly blue sphere and yellow kneaded clay cube separated on a wood table, visible soft shadows and tactile clay dents. Six-way preference: 4B/9B/FLUX.3 tie for two-object claymation fidelity; both DreamLite variants lose cube shape, MOSS flat."
+}

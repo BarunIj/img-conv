@@ -1,0 +1,44 @@
+{
+  "id": "I10",
+  "prompt": "A photorealistic white cottage with a red roof, preserve building geometry and path",
+  "seed": 42,
+  "model": "black-forest-labs/FLUX.2-klein-9B",
+  "model_revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-9B",
+    "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+    "precision_path": "NF4 transformer+text encoder (double quant), torch.float16 compute; official base weights; GPU0",
+    "steps": 4,
+    "guidance_scale": 1,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "inference_seconds": 9.337884678000137,
+  "wall_seconds_including_reference_prep_and_save": 9.697107547999849,
+  "peak_cuda_allocated_bytes": 11609478144,
+  "peak_cuda_reserved_bytes": 12142510080,
+  "weights_verified": true,
+  "weight_file_count": 21,
+  "gpu_count_visible": 2,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "bf46b006f79ca16372924e9b54ba05e4e1214776",
+  "input_sha256": "a829cc2f2f51a66274177e8d159615ed7d6d7c6017548383c81ca7b58cb4239b",
+  "output_sha256": "48724bdd5453141a60754f96ddc60cc37ba0f12d07fd9f3d1cea88bd29aed698",
+  "output_git_blob": "9489ea738dd83e4544a0437716151db10b9e6afb",
+  "output_bytes": 544569,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "a2d9cb93db90a933fdf1ffd2a0beb59a032112b0b884fe440cabec6fa09583e7",
+  "rgb": {
+    "rgb_min": 0,
+    "rgb_max": 255,
+    "rgb_std": 81.6327801892853
+  },
+  "verification": "Archive SHA/CRC, exact canonical input and prompt, original native PNG, complete pinned weight file map/config/telemetry independently validated",
+  "visual_observation": "9B gives a photorealistic white cottage with a red tiled roof, two windows, centered door and straight paved path, retaining frontal layout and adding surrounding trees. Six-way preference: FLUX.2 4B/9B and FLUX.3 tie for prompt and composition fidelity; DreamLite variants alter the facade/path and MOSS stays flat."
+}

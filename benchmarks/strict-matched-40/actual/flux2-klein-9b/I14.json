@@ -1,0 +1,44 @@
+{
+  "id": "I14",
+  "prompt": "A silver metallic sphere and a red cube in studio lighting, same composition",
+  "seed": 42,
+  "model": "black-forest-labs/FLUX.2-klein-9B",
+  "model_revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-9B",
+    "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+    "precision_path": "NF4 transformer+text encoder (double quant), torch.float16 compute; official base weights; GPU0",
+    "steps": 4,
+    "guidance_scale": 1,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "inference_seconds": 10.00334190600006,
+  "wall_seconds_including_reference_prep_and_save": 10.367941789000042,
+  "peak_cuda_allocated_bytes": 11609478144,
+  "peak_cuda_reserved_bytes": 12142510080,
+  "weights_verified": true,
+  "weight_file_count": 21,
+  "gpu_count_visible": 2,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "b49abbe91b984915006ee94f18056b3b683da96f",
+  "input_sha256": "61b69d1937a0aedc89fb72c6ef42a99fd64727ad53c063685b9e2c4f02ba17ab",
+  "output_sha256": "20f117053b965f020781800f46454c6ef2726b914cfc2e7840518d10fa858c27",
+  "output_git_blob": "f069d22c58a38675b0503d0404dd9ef556001a5e",
+  "output_bytes": 141759,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "a2d9cb93db90a933fdf1ffd2a0beb59a032112b0b884fe440cabec6fa09583e7",
+  "rgb": {
+    "rgb_min": 0,
+    "rgb_max": 255,
+    "rgb_std": 58.632439130020785
+  },
+  "verification": "Archive SHA/CRC, exact canonical input and prompt, original native PNG, complete pinned weight file map/config/telemetry independently validated",
+  "visual_observation": "9B depicts a convincing reflective silver sphere and red cube in studio lighting, preserving relative spacing, but replaces brown surface with white studio floor. Six-way preference: 4B/FLUX.3 for requested shapes/materials plus source table context; 9B strong if studio surface change allowed. Base objects nearly touching; Mobile loses sphere and MOSS flat."
+}

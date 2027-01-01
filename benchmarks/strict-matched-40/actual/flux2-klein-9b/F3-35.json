@@ -1,0 +1,44 @@
+{
+  "id": "F3-35",
+  "prompt": "Reimagine the same mountain scene as a vintage travel poster without text.",
+  "seed": 42,
+  "model": "black-forest-labs/FLUX.2-klein-9B",
+  "model_revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-9B",
+    "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+    "precision_path": "NF4 transformer+text encoder (double quant), torch.float16 compute; official base weights; GPU0",
+    "steps": 4,
+    "guidance_scale": 1,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "inference_seconds": 10.78696409600002,
+  "wall_seconds_including_reference_prep_and_save": 11.140393716000062,
+  "peak_cuda_allocated_bytes": 11609478144,
+  "peak_cuda_reserved_bytes": 12142510080,
+  "weights_verified": true,
+  "weight_file_count": 21,
+  "gpu_count_visible": 2,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "a2f8252239640469db28cbd0d36aab787ab8b117",
+  "input_sha256": "8b18ae08ef8d2b60677f34e5817c0f76de7596e41c32a33e7f1eede68d508a3e",
+  "output_sha256": "7c29f3788b3cd9aac9d6e5dacab03262fef267e6e99ee502f78a50b57fee528d",
+  "output_git_blob": "23dc5855a3ef0c5029dab50afec34c608e641efc",
+  "output_bytes": 602611,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "a2d9cb93db90a933fdf1ffd2a0beb59a032112b0b884fe440cabec6fa09583e7",
+  "rgb": {
+    "rgb_min": 0,
+    "rgb_max": 255,
+    "rgb_std": 69.55093356829889
+  },
+  "verification": "Archive SHA/CRC, exact canonical input and prompt, original native PNG, complete pinned weight file map/config/telemetry independently validated",
+  "visual_observation": "9B gives a detailed aged multicolor vintage poster print without text, preserved dominant mountain/forest/foreground. Six-way preference: 4B/9B tie for explicit distressed vintage poster treatment; 9B colorful print, 4B sepia. FLUX.3 is photo with border, DreamLite color-graded, MOSS photo-like."
+}

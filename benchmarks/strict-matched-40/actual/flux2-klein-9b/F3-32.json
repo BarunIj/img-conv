@@ -1,0 +1,44 @@
+{
+  "id": "F3-32",
+  "prompt": "Render the same scene as a soft pastel illustration, keeping subject and composition.",
+  "seed": 42,
+  "model": "black-forest-labs/FLUX.2-klein-9B",
+  "model_revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-9B",
+    "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+    "precision_path": "NF4 transformer+text encoder (double quant), torch.float16 compute; official base weights; GPU0",
+    "steps": 4,
+    "guidance_scale": 1,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "inference_seconds": 10.436354776000144,
+  "wall_seconds_including_reference_prep_and_save": 10.862543855000013,
+  "peak_cuda_allocated_bytes": 11609478144,
+  "peak_cuda_reserved_bytes": 12142510080,
+  "weights_verified": true,
+  "weight_file_count": 21,
+  "gpu_count_visible": 2,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "1d497d16b1e9c581821753701ae03945f428b834",
+  "input_sha256": "709d0d887ef894dc4471b9e2e384c13efbe9f4217addd97ef9afcfb940d6187d",
+  "output_sha256": "aca0aea6d47078cb0932390ae13dadb2b1e049771e51cab45b976fa44147e4f6",
+  "output_git_blob": "68391ec373a470de912617db526a20bb02b2a3a3",
+  "output_bytes": 406465,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "a2d9cb93db90a933fdf1ffd2a0beb59a032112b0b884fe440cabec6fa09583e7",
+  "rgb": {
+    "rgb_min": 99,
+    "rgb_max": 255,
+    "rgb_std": 19.155455399587048
+  },
+  "verification": "Archive SHA/CRC, exact canonical input and prompt, original native PNG, complete pinned weight file map/config/telemetry independently validated",
+  "visual_observation": "9B produces a soft pastel pink/teal illustrated seated woman with jacket, pose and window layout, though bright pale face reduces contrast. Six-way preference: DreamLite Mobile and 9B for soft illustration/subject compromise; 4B is more washed out, Base heavier graphic outlines, FLUX.3/MOSS photo-like. No exact identity guarantee."
+}

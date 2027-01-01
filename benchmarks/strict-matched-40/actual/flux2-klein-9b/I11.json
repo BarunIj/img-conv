@@ -1,0 +1,44 @@
+{
+  "id": "I11",
+  "prompt": "A cozy cottage at nighttime with warm lit windows and a starry sky",
+  "seed": 42,
+  "model": "black-forest-labs/FLUX.2-klein-9B",
+  "model_revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-9B",
+    "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+    "precision_path": "NF4 transformer+text encoder (double quant), torch.float16 compute; official base weights; GPU0",
+    "steps": 4,
+    "guidance_scale": 1,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "inference_seconds": 9.503334325999958,
+  "wall_seconds_including_reference_prep_and_save": 9.864140884000108,
+  "peak_cuda_allocated_bytes": 11609478144,
+  "peak_cuda_reserved_bytes": 12142510080,
+  "weights_verified": true,
+  "weight_file_count": 21,
+  "gpu_count_visible": 2,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "bf46b006f79ca16372924e9b54ba05e4e1214776",
+  "input_sha256": "a829cc2f2f51a66274177e8d159615ed7d6d7c6017548383c81ca7b58cb4239b",
+  "output_sha256": "47795ca7480969d9ae450eb5f00de47df1ea6f40df0c686a5d495418d95cc518",
+  "output_git_blob": "dfe1fa288e0d8c47061622fab64401e63c355129",
+  "output_bytes": 293475,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "a2d9cb93db90a933fdf1ffd2a0beb59a032112b0b884fe440cabec6fa09583e7",
+  "rgb": {
+    "rgb_min": 0,
+    "rgb_max": 255,
+    "rgb_std": 28.885410606534446
+  },
+  "verification": "Archive SHA/CRC, exact canonical input and prompt, original native PNG, complete pinned weight file map/config/telemetry independently validated",
+  "visual_observation": "9B depicts a dark star-filled night, two warm glowing windows, centered door/path and simple facade; chimney and shrubbery added. Very dark foreground reduces visible cottage detail. Six-way preference: FLUX.3/4B for clearer realistic night and source cottage; 9B strong if dark nocturnal atmosphere is desired, Base preserves the simple illustration but less photoreal. MOSS misses night."
+}

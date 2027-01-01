@@ -1,0 +1,44 @@
+{
+  "id": "F3-31",
+  "prompt": "Turn it into watercolor.",
+  "seed": 42,
+  "model": "black-forest-labs/FLUX.2-klein-9B",
+  "model_revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-9B",
+    "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+    "precision_path": "NF4 transformer+text encoder (double quant), torch.float16 compute; official base weights; GPU0",
+    "steps": 4,
+    "guidance_scale": 1,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "inference_seconds": 10.586906002999967,
+  "wall_seconds_including_reference_prep_and_save": 10.968525839999984,
+  "peak_cuda_allocated_bytes": 11609478144,
+  "peak_cuda_reserved_bytes": 12142510080,
+  "weights_verified": true,
+  "weight_file_count": 21,
+  "gpu_count_visible": 2,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "a16e586211bb2e64656bfd97d189e58299912786",
+  "input_sha256": "6132f4bca8c657e0a475dcd8d4ebd274843550f1cf88f5fc23c874f18b7094ff",
+  "output_sha256": "c0f81a0dc6df4085b008a0e18624a8e85d6d05dc13216cf2eb6e07617ca7dded",
+  "output_git_blob": "dbeedaa2467b48e17846c4221e20394524df6483",
+  "output_bytes": 520773,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "a2d9cb93db90a933fdf1ffd2a0beb59a032112b0b884fe440cabec6fa09583e7",
+  "rgb": {
+    "rgb_min": 0,
+    "rgb_max": 255,
+    "rgb_std": 52.52579716986156
+  },
+  "verification": "Archive SHA/CRC, exact canonical input and prompt, original native PNG, complete pinned weight file map/config/telemetry independently validated",
+  "visual_observation": "9B gives a richly painted red mug and potted plant, obvious watercolor paper texture and soft pigment pooling with matching window/table layout. Six-way preference: 4B/9B tie for watercolor transformation and finer preservation; both DreamLite variants valid expressive washes, FLUX.3 and MOSS more photographic."
+}

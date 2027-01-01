@@ -1,0 +1,44 @@
+{
+  "id": "I07",
+  "prompt": "A snow-covered mountain landscape at sunset, preserve mountain silhouette and trees",
+  "seed": 42,
+  "model": "black-forest-labs/FLUX.2-klein-9B",
+  "model_revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-9B",
+    "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+    "precision_path": "NF4 transformer+text encoder (double quant), torch.float16 compute; official base weights; GPU0",
+    "steps": 4,
+    "guidance_scale": 1,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "inference_seconds": 13.612343223000039,
+  "wall_seconds_including_reference_prep_and_save": 14.012287226000012,
+  "peak_cuda_allocated_bytes": 11612492800,
+  "peak_cuda_reserved_bytes": 12155092992,
+  "weights_verified": true,
+  "weight_file_count": 21,
+  "gpu_count_visible": 2,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "4dbe5971a50c54aa5992d89f98529c43b78a6a5d",
+  "input_sha256": "aadb9f068a835032f27f40b2a2d64258d6345a94beef60f7a69da8bbc6bda93e",
+  "output_sha256": "b9b95c2b44bafeef70aa371f2a4aa702ba46bfbb9ed6e10263202163608a4a08",
+  "output_git_blob": "3312af43c51ddd6a396191884a79868806ad97d8",
+  "output_bytes": 393797,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "a2d9cb93db90a933fdf1ffd2a0beb59a032112b0b884fe440cabec6fa09583e7",
+  "rgb": {
+    "rgb_min": 0,
+    "rgb_max": 255,
+    "rgb_std": 67.0574623706612
+  },
+  "verification": "Archive SHA/CRC, exact canonical input and prompt, original native PNG, complete pinned weight file map/config/telemetry independently validated",
+  "visual_observation": "9B produces a dramatic realistic orange-red sunset, retains two snow-covered triangular peaks and foreground repeated pine row more closely than 4B, though the exact flat illustrated geometry is re-rendered. Six-way preference: FLUX.3 for strict source silhouette/tree-row alignment and requested sunset; 9B for realistic winter rendering. 4B close; both DreamLite and MOSS have noted compromises."
+}
