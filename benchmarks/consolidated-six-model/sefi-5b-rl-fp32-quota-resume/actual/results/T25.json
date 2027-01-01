@@ -1,0 +1,86 @@
+{
+  "id": "T25",
+  "task": "text_to_image",
+  "prompt": "A red apple on the left of a green pear, both on a plain white table against a blue wall",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "status": "generated",
+  "output_sha256": "7454ecf1221bcb9cb36c99056902c65aeb6847731e0c579becb1ebc51a1fef4e",
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_std": 63.370366351466984,
+  "requires_visual_review": true,
+  "config_fingerprint": {
+    "repo": "SeFi-Image/SeFi-Image-5B-RL",
+    "revision": "4e1fbe9162c68f434aa505fcd1395902c798be72",
+    "source_revision": "f5d85ef656b974a25f2e45fce4a17a3eeeea7eef",
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.43.0",
+    "transformers": "5.27.1",
+    "gpu": "Tesla T4",
+    "precision": "Original FP32 weights; exact Qwen dual-T4 phase1 and source-derived FP32 CFG lanes; FP32 solver, CPU FP32 VAE",
+    "split_cut": 4,
+    "steps": 50,
+    "guidance": 4,
+    "seed": 42,
+    "scheduler_alpha": 0.3,
+    "delta_t": 0.1,
+    "algorithm": "option3-cooperative-independent-lanes-v3-original-cpu-default-decode",
+    "runner_sha256": "2613fa8715193619ff9cf06607cc961068a22cebc8e0cdf175692f4e554db76c",
+    "transformer_sha256": "3765080626de3a27598e919d7ac873c8be037769be7021cfb7a290796f880745",
+    "case_manifest_sha256": "5398b7f37346682134f3f251e5e4e9b837239885614ca35d98300a5dc67fa1be"
+  },
+  "pipeline_group": {
+    "group": [
+      "T25",
+      "T26"
+    ],
+    "pipeline_pair_wall_seconds": 2312.1823301120057,
+    "calibration_extra_reference_seconds": 125.3509478169999,
+    "actual_pipeline_forward_calls": 200,
+    "extra_reference_forward_calls": 8,
+    "actual_stage_calls_by_gpu": [
+      200,
+      200
+    ],
+    "actual_cuda_event_seconds_by_gpu": [
+      1173.9454350585938,
+      2021.9747001953126
+    ],
+    "strict_positive_event_interval_overlap_lower_bound_seconds": 883.7378051419005,
+    "dual_nonzero_util_samples": 1179,
+    "peak_allocated": [
+      11656433664,
+      11435447296
+    ],
+    "peak_reserved": [
+      12899581952,
+      12144607232
+    ],
+    "parity_passed_steps": [
+      1,
+      50
+    ],
+    "wall_seconds_including_reference": 2619.662012402001,
+    "wall_seconds_excluding_extra_reference": 2494.311064585001,
+    "effective_seconds_per_image_excluding_extra_reference": 1247.1555322925005,
+    "baseline_T02_reference_seconds_per_image": 1536.009851936,
+    "ratio_vs_T02_reference_not_same_prompt": 1.23161050259107
+  },
+  "parity_passed_steps": [
+    1,
+    50
+  ],
+  "generation_route": "Independent FP32 lane, no batched image model call",
+  "output_bytes": 1059825,
+  "output_git_blob": "e91e08513d17816cf7d8403af15e89952a905098",
+  "archive_sha256": "7749f1dd6467d28091bb6c70ba044aeb896f1d533d2432386817c2bad4639d1c",
+  "private_original_record_sha256": "df22ec9e5b909876f4d8fc8ff9b0d7a88586bde95a349c8ba7a778e242f1f965",
+  "verification": "Official weight/source fingerprint checked against prior immutable archive, all 50 trace steps and 8 exact sampled parity branches, exact native PNG; no raw tensors published",
+  "public_record": "sanitized: private noise/state hashes removed; no raw tensors included",
+  "visual_observation": "SeFi fidelity full (exact left/right placement). Preference: tie across all seven. SeFi shows a red apple clearly to the left of a green pear, together on a plain white table with blue wall, natural surface/fruit texture. The six matched comparison outputs all preserve the same left-right ordering and requested colors/baseline environment. Qwen and FLUX versions have particularly crisp fruit texture, while DreamLite Mobile visibly includes the table edge and Base its angled edge. No separation distance or composition specified; all seven fulfill the literal task; no sole winner.",
+  "literal_fidelity": "full"
+}
