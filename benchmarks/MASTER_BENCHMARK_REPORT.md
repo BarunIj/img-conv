@@ -1,5 +1,7 @@
 # Master image, editing, texture and world-model benchmark
 
+**Complete single-file visual galleries (published 1 January 2027):** [All image generation — 431 actual outputs](ALL_IMAGE_GENERATION_COMPARISON.md) · [All image editing — 130 cases, 380 actual outputs](ALL_IMAGE_EDITING_COMPARISON.md). Exact prompts, inputs and outputs inline. Controlled-generation appendix in editing repeats the 20 MOSS control outputs for context, not included in editing count. No new model tests were run.
+
 **Status: 31 December 2026, 19:47 IST consolidated evidence checkpoint.** [Open the current completion/remaining report](CURRENT_BENCHMARK_STATUS_2026-12-31.md). A chronological start-to-end record of the benchmark work, with the exact original results and per-case details linked from this one master file. [Current shorter status index](BENCHMARK_STATUS.md). All images shown here are original model outputs or explicitly labeled conditioning inputs; all linked exhaustive case galleries preserve exact prompts, input bytes, output PNGs/videos/assets and per-case metadata. Historical transcript-only results, prepared notebooks, failed attempts, and recovered actual output bytes are separated. No count based solely on a running log. **Execution coverage is not task-quality accuracy.**
 
 ## Executive scorecard: what is best for each task?
