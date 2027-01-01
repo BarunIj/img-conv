@@ -1,6 +1,6 @@
 # Strict matched 40-case image benchmark
 
-**40 unique literal prompts in four tasks, 10 per task. 286 actual retained outputs** across 17 model/variant/compute slots. This is a verified evidence consolidation, not 40 new executions per model. **64 known-compatible executions remain pending; 90 more slots require capability/adapter validation; 240 are N/A under the tested route.** No simulated or substitute outputs are included.
+**40 unique literal prompts in four tasks, 10 per task. 287 actual retained outputs** across 17 model/variant/compute slots. This is a verified evidence consolidation, not 40 new executions per model. **63 known-compatible executions remain pending; 90 more slots require capability/adapter validation; 240 are N/A under the tested route.** No simulated or substitute outputs are included.
 
 Machine-readable: [strict-matched-40-cases.json](strict-matched-40-cases.json) contains exact prompt, seed, canonical input SHA256 and Git blob, output PNG SHA256 and Git blob, dimensions, original result record, score/timing and missing reason. Images below are native originals inline; display width is presentation only.
 
@@ -11,7 +11,7 @@ At initial notebook preparation, Kaggle live quota dialog on 1 January displayed
 - [FLUX.2 4B/9B and DreamLite Base/Mobile missing-only notebook](strict-matched-40/Strict_Matched40_Flux2_DreamLite_Missing15_Kaggle_OFF.ipynb) · [instructions](strict-matched-40/Four_Model_Missing15_Kaggle_Continuation.md) · [exact canonical input ZIP](strict-matched-40/Strict_Matched40_Missing15_Exact_Original_Inputs.zip): initially 15 missing per model, 60 total, default OFF, exact original per-model workers/settings and 15/15 prompt/input SHA mapping to this ledger tested offline. Fresh quota allowed the FLUX.2 4B smoke and full 15/15 missing-only continuation. All native originals were independently verified, including the immutable I07 smoke. FLUX.2 4B now 40/40 in this strict panel; DreamLite Mobile subsequently completed all 15/15 missing exact originals using the original FP32 GPU0 CPU-offload route, 23 verified official weight files, total inference 163.541 s, mean 10.903 s. Mobile now 40/40. DreamLite Base completed all 15/15 missing exact originals with its original FP32 GPU0 CPU-offload route, 23 verified official weight files, 28 steps CFG3.5/image CFG1.5, total inference 521.607 s, mean 34.774 s. Base now 40/40; 15 of four-model continuation outputs remain pending (FLUX.2 9B). For the 15 FLUX.2 4B C/D outputs, total inference 355.800 s, mean 23.720 s, original GPU0 FP16 CPU-offload and 17 official weight files. This is not model-parallel timing.
 - [MOSS SFT missing D06–D10 (F31–F35) notebook](strict-matched-40/MOSS_SFT_Strict_Creative_F31_F35_Kaggle.ipynb) · [source manifest and notes](strict-matched-40/MOSS_SFT_Strict_Creative_F31_F35_NOTES.md): initially five missing, default OFF, exact original PNGs, 512² seed42 requested Euler50 CFG3 strength .55. All 5/5 now genuinely executed on GPU0 and independently verified; 28/28 effective denoise progress each. No HQ LoRA. CLI wall including model load mean 92.808 s; this latent init-image mechanism differs from FLUX3 reference conditioning. MOSS now 40/40; style compliance weak or absent across these five, not a quality pass.
 
-Other 49 pending A slots include previously assigned manual runs, optional Qwen Base and gated Krea; collect originals first, never duplicate user-started jobs or bypass access/license gates. The 50 genuine FLUX.2 4B, DreamLite Base/Mobile and MOSS SFT continuation results are included in the model counts below.
+48 pending A slots now remain, including 9 Qwen Base exact prompts after its genuine T01 smoke, previously assigned manual runs and gated Krea; collect originals first, never duplicate user-started jobs or bypass access/license gates. Qwen Base uses the original 40-step CFG1 dynamic native scheduler with experimental FP16 TE/DiT on two T4s and FP32 VAE, not native BF16. The 50 genuine FLUX.2 4B, DreamLite Base/Mobile and MOSS SFT continuation results are included in the model counts below.
 
 ## Rules
 
@@ -25,11 +25,11 @@ Other 49 pending A slots include previously assigned manual runs, optional Qwen 
 
 | Task | Distinct prompts | Actual | Pending | Validate | N/A |
 |---|---:|---:|---:|---:|---:|
-| A — Text-to-image generation | 10 | 121 | 49 | 0 | 0 |
+| A — Text-to-image generation | 10 | 122 | 48 | 0 | 0 |
 | B — Tiny text editing (replace/remove) | 10 | 60 | 0 | 30 | 80 |
 | C — Source-preserving image-to-image editing | 10 | 54 | 6 | 30 | 80 |
 | D — Creative reference-guided image-to-image generation | 10 | 51 | 9 | 30 | 80 |
-| **Total** | **40** | **286** | **64** | **90** | **240** |
+| **Total** | **40** | **287** | **63** | **90** | **240** |
 
 ### Model support and exact missing counts
 
@@ -51,7 +51,7 @@ Each task cell contains actual and pending counts from its 10 distinct cases. Va
 | GenFirst Variant A T4 | 384² | 10✓  | N/A | N/A | N/A | 10/10 | 10 CFG4 FP16 denoiser, FP32 text/VAE T4 |
 | SeFi Image 1B Turbo | 1024² | 1✓ /9 pending | N/A | N/A | N/A | 1/10 | 4 CFG1 CPU BF16 only one retained original; extra manual cases uncollected |
 | SeFi Image 1B Base | 1024² | 0✓ /10 pending | N/A | N/A | N/A | 0/10 | 50-step CPU interrupted; manual native BF16 notebook, no original |
-| Qwen Image 2.1 Base | 1024² | 0✓ /10 pending | N/A | N/A | N/A | 0/10 | Prepared staged T2I only, no native original |
+| Qwen Image 2.1 Base | 1024² | 1✓ /9 pending | N/A | N/A | N/A | 1/10 | 40 steps CFG1 native scheduler; experimental FP16 TE/DiT dual T4 + FP32 VAE, 1024² reduced; not native BF16 |
 | MOSS community merged 4-step Q4_0 | 512² | 0✓ /10 pending | 10 validate | 10 validate | 10 validate | 0/10 | Manual-reported 20 T2I+15 I2I uncollected; exact compatible routes require validation |
 | Krea2 Turbo INT8 | 1024² | 0✓ /10 pending | 10 validate | 10 validate | 10 validate | 0/10 | Prepared T4 route only; license/access and inference unverified |
 
@@ -110,9 +110,13 @@ Additional pilot/pending 1024² slots (not in previous seven-way review):
 
 | SeFi Image 1B Turbo | SeFi Image 1B Base | Qwen Image 2.1 Base | Krea2 Turbo INT8 |
 |---|---|---|---|
-| <img src="historical-models/sefi-turbo/S01.png" width="300" alt="A01 SeFi Image 1B Turbo original"><br>1024×1024 · 406.401 s<br>[result record](historical-models/sefi-turbo/result.json) | **Pending — no exact original** | **Pending — no exact original** | **Pending — no exact original** |
+| <img src="historical-models/sefi-turbo/S01.png" width="300" alt="A01 SeFi Image 1B Turbo original"><br>1024×1024 · 406.401 s<br>[result record](historical-models/sefi-turbo/result.json) | **Pending — no exact original** | <img src="strict-matched-40/actual/qwen21-base/T01.png" width="300" alt="A01 Qwen Image 2.1 Base original"><br>1024×1024 RGBA · 168.562 s denoise<br>[result record](strict-matched-40/actual/qwen21-base/T01.json) | **Pending — no exact original** |
 
 Pilot note: Recognizable lion with pseudo-text/grid corruption; technical success only.
+
+**Incremental Qwen Image 2.1 Base:** A highly realistic male lion portrait with clearly defined individual mane hairs, natural whiskers and eyes, strong sunlight and an unobtrusive green background. Full literal prompt fidelity; a strong additional same-resolution result alongside Qwen Turbo, SeFi, FLUX and DWD. Generic prompt does not establish framing preference; no sole winner added to the prior seven-way cohort.
+
+**Qwen Base verification:** native original model/diffusers revisions, 26 exact weight/config files, 40 finite native scheduler steps CFG1, terminal .02; actual text-layer calls GPU0/1 13/23 and DiT block calls 640/640, no duplicate model copies. Experimental FP16 TE/DiT + FP32 VAE, native RGBA PNG 1024² SHA256 `7e846a644619e6128fd67f8b82818c1540105c989b76c50fa9932340640c2c11`. Encode 3.933 s, denoise 168.562 s, decode 11.258 s, entire staged case 395.730 s; timings differ from other models.
 
 #### Native 512² cohort
 
@@ -1531,4 +1535,4 @@ Canonical original input is displayed for every prompt. All actual image outputs
 - [Unpaired FLUX.3 source evidence](FLUX_UNPAIRED_VISUAL.md)
 - [GenFirst and SeFi 1B historical output evidence](historical-models/README.md)
 
-Next: collect 49 missing A outputs (exact prompts) from compatible/prepared models, including already-started manual runs; do not overwrite/restart existing results. C needs 6 outputs from FLUX.2 9B; D needs 9 outputs from FLUX.2 9B. B is complete for all six verified general instruction-edit configurations. Establish the exact adapter route for other 90 potential slots before attempting inference. Specialist protocols should retain separate matching fixtures. The original consolidated ledger was offline; all 50 FLUX.2 4B / DreamLite Base/Mobile / MOSS SFT continuation outputs are genuine newly executed GPU outputs.
+Next: collect 48 missing A outputs (exact prompts) from compatible/prepared models, including already-started manual runs; do not overwrite/restart existing results. C needs 6 outputs from FLUX.2 9B; D needs 9 outputs from FLUX.2 9B. B is complete for all six verified general instruction-edit configurations. Establish the exact adapter route for other 90 potential slots before attempting inference. Specialist protocols should retain separate matching fixtures. The original consolidated ledger was offline; all 50 FLUX.2 4B / DreamLite Base/Mobile / MOSS SFT continuation outputs are genuine newly executed GPU outputs.

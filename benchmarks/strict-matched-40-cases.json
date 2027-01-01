@@ -192,7 +192,7 @@
       "key": "qwenbase",
       "name": "Qwen Image 2.1 Base",
       "a_resolution": 1024,
-      "settings": "Prepared staged T2I only, no native original",
+      "settings": "40 steps CFG1 native dynamic scheduler, terminal .02, FP16 TE/DiT split dual T4 + FP32 VAE, 1024² reduced from recommended 2048²; experimental not native BF16",
       "support": {
         "A": "yes",
         "B": "no",
@@ -258,8 +258,8 @@
   "counts": {
     "byTask": {
       "A": {
-        "actual": 121,
-        "pending": 49,
+        "actual": 122,
+        "pending": 48,
         "requires_validation": 0,
         "not_applicable": 0
       },
@@ -733,8 +733,8 @@
       },
       "qwenbase": {
         "A": {
-          "actual": 0,
-          "pending": 10,
+          "actual": 1,
+          "pending": 9,
           "requires_validation": 0,
           "not_applicable": 0
         },
@@ -757,8 +757,8 @@
           "not_applicable": 10
         },
         "total": {
-          "actual": 0,
-          "pending": 10,
+          "actual": 1,
+          "pending": 9,
           "requires_validation": 0,
           "not_applicable": 30
         }
@@ -829,8 +829,8 @@
       }
     },
     "totals": {
-      "actual": 286,
-      "pending": 64,
+      "actual": 287,
+      "pending": 63,
       "requires_validation": 90,
       "not_applicable": 240
     },
@@ -1081,8 +1081,25 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "qwenbase": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/qwen21-base/T01.png",
+          "git_blob": "31fe0f8c08da2689791d8566b1552781f3a52a86",
+          "bytes": 2399101,
+          "sha256": "7e846a644619e6128fd67f8b82818c1540105c989b76c50fa9932340640c2c11",
+          "width": 1024,
+          "height": 1024,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/qwen21-base/T01.json",
+            "git_blob": "5597cb9ac40fbb3b71390704912ba37b2bd65bd4",
+            "bytes": 4262
+          },
+          "source_case": "T01",
+          "timing_seconds": 168.56189930000005,
+          "timing_scope": "denoise only (encode/decode/whole case in source record)",
+          "model_revision": "d26bb61231c349cf6b7896fa83353113880e1ba3",
+          "run_precision": "experimental FP16 text/DiT, FP32 VAE, not native BF16",
+          "run_archive_sha256": "f53fb01442a15db01778e1ea25acc19b9d3ca1d474dabf3e3a024df544fc557f",
+          "visual": "A highly realistic male lion portrait with clearly defined individual mane hairs, natural whiskers and eyes, strong sunlight and an unobtrusive green background. Full literal prompt fidelity; a strong additional same-resolution result alongside Qwen Turbo, SeFi, FLUX and DWD. Generic prompt does not establish framing preference; no sole winner added to the prior seven-way cohort."
         },
         "moss4": {
           "status": "pending",
@@ -1099,7 +1116,8 @@
         "qwen_fidelity": "Full — Photorealistic male lion with individual mane hairs and clear eyes against a natural green backdrop.",
         "same_512_ranked_pair": "Tie.** FLUX shows a full-body standing lion in savanna; MOSS SFT is an intimate sleeping lion close-up, with credible fur and whiskers. Both depict a lion; framing and pose were not specified.",
         "moss_base_context": "Close tilted lion portrait, recognizable, less conventional framing.",
-        "same_384": "Tie: GenFirst CPU/T4 very close visual content; no byte parity asserted."
+        "same_384": "Tie: GenFirst CPU/T4 very close visual content; no byte parity asserted.",
+        "incremental_qwenbase": "A highly realistic male lion portrait with clearly defined individual mane hairs, natural whiskers and eyes, strong sunlight and an unobtrusive green background. Full literal prompt fidelity; a strong additional same-resolution result alongside Qwen Turbo, SeFi, FLUX and DWD. Generic prompt does not establish framing preference; no sole winner added to the prior seven-way cohort."
       }
     },
     {
