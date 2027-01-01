@@ -1,0 +1,44 @@
+{
+  "id": "I15",
+  "prompt": "A claymation sphere and cube on the same table with soft shadows",
+  "seed": 42,
+  "model": "carlofkl/DreamLite-mobile",
+  "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-mobile",
+    "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": null,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "inference_seconds": 9.960575910999978,
+  "wall_seconds_including_reference_prep_and_save": 10.458038662000035,
+  "peak_cuda_allocated_bytes": 8932646912,
+  "peak_cuda_reserved_bytes": 9160359936,
+  "weights_verified": true,
+  "weight_file_count": 23,
+  "gpu_count_visible": 2,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "b49abbe91b984915006ee94f18056b3b683da96f",
+  "input_sha256": "61b69d1937a0aedc89fb72c6ef42a99fd64727ad53c063685b9e2c4f02ba17ab",
+  "output_sha256": "2192e7cc0a649f4b09c06bdb58956e23781a1e113f326e8876eb5f95d78b6542",
+  "output_git_blob": "4700d516da043c91348c5a528c76b98fe2dfb3ad",
+  "output_bytes": 185779,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "072a3775ba4515cdd7977ff7259ea4bef6563de3ad2d3415f841bb148ec4736b",
+  "verification": "Original PNG SHA/CRC/native dimensions, exact canonical input bytes, prompt and settings independently validated",
+  "rgb": {
+    "rgb_min": 0,
+    "rgb_max": 255,
+    "rgb_std": 76.4336387922494
+  },
+  "visual_observation": "Mobile fuses shapes into a single irregular orange/blue cup-like object, losing the separate sphere and cube. The requested two-object claymation scene is not satisfied; 4B/FLUX.3 remain clearly stronger."
+}

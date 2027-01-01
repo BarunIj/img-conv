@@ -1,0 +1,44 @@
+{
+  "id": "F3-33",
+  "prompt": "Make a cinematic black-and-white photograph from this image; preserve the pose and framing.",
+  "seed": 42,
+  "model": "carlofkl/DreamLite-mobile",
+  "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-mobile",
+    "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": null,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "inference_seconds": 10.066554052000129,
+  "wall_seconds_including_reference_prep_and_save": 10.621949589999986,
+  "peak_cuda_allocated_bytes": 8935714816,
+  "peak_cuda_reserved_bytes": 9162457088,
+  "weights_verified": true,
+  "weight_file_count": 23,
+  "gpu_count_visible": 2,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "7cac43b74b4400cbdac2d9e1a4a7909a1e63775c",
+  "input_sha256": "b87e2134d6ca8bce8cbe6f5299a74b7e8a2c488d097501b11c5d06904ed36091",
+  "output_sha256": "af43f6e9894b07619826485c3c4d5dd1bc1bd49d2a166893ee8968573a60a4c8",
+  "output_git_blob": "bcf73e63e71e06dc75c81ca12e7451e8c36d2ef6",
+  "output_bytes": 350203,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "072a3775ba4515cdd7977ff7259ea4bef6563de3ad2d3415f841bb148ec4736b",
+  "verification": "Original PNG SHA/CRC/native dimensions, exact canonical input bytes, prompt and settings independently validated",
+  "rgb": {
+    "rgb_min": 0,
+    "rgb_max": 248,
+    "rgb_std": 62.89227942882648
+  },
+  "visual_observation": "Mobile makes a muted, dark near-monochrome puppy scene with pose/framing maintained, but slightly residual color and much weaker fur detail/brightness. FLUX.3 and 4B give clearer cinematic monochrome results."
+}

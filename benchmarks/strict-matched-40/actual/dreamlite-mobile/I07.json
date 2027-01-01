@@ -1,0 +1,44 @@
+{
+  "id": "I07",
+  "prompt": "A snow-covered mountain landscape at sunset, preserve mountain silhouette and trees",
+  "seed": 42,
+  "model": "carlofkl/DreamLite-mobile",
+  "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-mobile",
+    "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": null,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "inference_seconds": 17.781838009000012,
+  "wall_seconds_including_reference_prep_and_save": 18.503315360999977,
+  "peak_cuda_allocated_bytes": 8931799040,
+  "peak_cuda_reserved_bytes": 9168748544,
+  "weights_verified": true,
+  "weight_file_count": 23,
+  "gpu_count_visible": 2,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "4dbe5971a50c54aa5992d89f98529c43b78a6a5d",
+  "input_sha256": "aadb9f068a835032f27f40b2a2d64258d6345a94beef60f7a69da8bbc6bda93e",
+  "output_sha256": "38fc196e06aebce905fb4d4241a8a49e99fb4570c2110d5087f1432520e514ab",
+  "output_git_blob": "ef84e414e2d4b1efd653eab560a8c2f77ac437de",
+  "output_bytes": 229978,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "072a3775ba4515cdd7977ff7259ea4bef6563de3ad2d3415f841bb148ec4736b",
+  "verification": "Original PNG SHA/CRC/native dimensions, exact canonical input bytes, prompt and settings independently validated",
+  "rgb": {
+    "rgb_min": 0,
+    "rgb_max": 255,
+    "rgb_std": 77.35707065930585
+  },
+  "visual_observation": "Mobile depicts an orange sunset, snow on the tall peak, and a dark evergreen forest with the original triangular foreground tree row; the smaller right peak is less distinct and the scene is soft/partly posterized. FLUX.3 remains strongest for exact silhouette and tree-row geometry; 4B stronger realistic snow landscape. MOSS misses sunset."
+}

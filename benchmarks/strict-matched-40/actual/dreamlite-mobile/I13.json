@@ -1,0 +1,44 @@
+{
+  "id": "I13",
+  "prompt": "A blue sphere beside a golden cube on a wooden desk, preserve object placement",
+  "seed": 42,
+  "model": "carlofkl/DreamLite-mobile",
+  "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-mobile",
+    "revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": null,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "inference_seconds": 10.192752098000028,
+  "wall_seconds_including_reference_prep_and_save": 10.697704417000068,
+  "peak_cuda_allocated_bytes": 8933440512,
+  "peak_cuda_reserved_bytes": 9162457088,
+  "weights_verified": true,
+  "weight_file_count": 23,
+  "gpu_count_visible": 2,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "b49abbe91b984915006ee94f18056b3b683da96f",
+  "input_sha256": "61b69d1937a0aedc89fb72c6ef42a99fd64727ad53c063685b9e2c4f02ba17ab",
+  "output_sha256": "3ce81198b56badbf6b8f44ed85656976d63cf9bdbb4cd1db8774e9f03c5c7f41",
+  "output_git_blob": "54cc0572a81e9584e1dc8720019416ebf8a318b5",
+  "output_bytes": 199758,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "072a3775ba4515cdd7977ff7259ea4bef6563de3ad2d3415f841bb148ec4736b",
+  "verification": "Original PNG SHA/CRC/native dimensions, exact canonical input bytes, prompt and settings independently validated",
+  "rgb": {
+    "rgb_min": 0,
+    "rgb_max": 255,
+    "rgb_std": 79.5138094123546
+  },
+  "visual_observation": "Mobile makes an oversized overlapping blue rounded form and golden rectangular block with harsh outlined edges; relative placements are changed, sphere/cube are no longer cleanly separated. 4B/FLUX.3 preserve and render both objects more convincingly."
+}

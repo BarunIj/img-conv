@@ -270,14 +270,14 @@
         "not_applicable": 80
       },
       "C": {
-        "actual": 42,
-        "pending": 18,
+        "actual": 48,
+        "pending": 12,
         "requires_validation": 30,
         "not_applicable": 80
       },
       "D": {
-        "actual": 28,
-        "pending": 32,
+        "actual": 37,
+        "pending": 23,
         "requires_validation": 30,
         "not_applicable": 80
       }
@@ -457,20 +457,20 @@
           "not_applicable": 0
         },
         "C": {
-          "actual": 4,
-          "pending": 6,
+          "actual": 10,
+          "pending": 0,
           "requires_validation": 0,
           "not_applicable": 0
         },
         "D": {
-          "actual": 1,
-          "pending": 9,
+          "actual": 10,
+          "pending": 0,
           "requires_validation": 0,
           "not_applicable": 0
         },
         "total": {
-          "actual": 25,
-          "pending": 15,
+          "actual": 40,
+          "pending": 0,
           "requires_validation": 0,
           "not_applicable": 0
         }
@@ -829,8 +829,8 @@
       }
     },
     "totals": {
-      "actual": 251,
-      "pending": 99,
+      "actual": 266,
+      "pending": 84,
       "requires_validation": 90,
       "not_applicable": 240
     },
@@ -6213,8 +6213,32 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "dreammobile": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/I07.png",
+          "git_blob": "ef84e414e2d4b1efd653eab560a8c2f77ac437de",
+          "bytes": 229978,
+          "sha256": "38fc196e06aebce905fb4d4241a8a49e99fb4570c2110d5087f1432520e514ab",
+          "width": 512,
+          "height": 512,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/I07.json",
+            "git_blob": "c95e957d8b08eab5a393c47bd12fa7ff1731eec3",
+            "bytes": 2019
+          },
+          "source_case": "I07",
+          "timing_seconds": 17.781838009000012,
+          "timing_scope": "inference",
+          "verified_model_input": {
+            "path": "benchmarks/flux3-moss-strict-38/cases/I07/input.png",
+            "git_blob": "4dbe5971a50c54aa5992d89f98529c43b78a6a5d",
+            "bytes": 4432,
+            "sha256": "aadb9f068a835032f27f40b2a2d64258d6345a94beef60f7a69da8bbc6bda93e",
+            "role": "exact_shared_model_input"
+          },
+          "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+          "run_precision": "unquantized torch.float32 model CPU offload; GPU0",
+          "run_archive_sha256": "072a3775ba4515cdd7977ff7259ea4bef6563de3ad2d3415f841bb148ec4736b",
+          "visual": "Mobile depicts an orange sunset, snow on the tall peak, and a dark evergreen forest with the original triangular foreground tree row; the smaller right peak is less distinct and the scene is soft/partly posterized. FLUX.3 remains strongest for exact silhouette and tree-row geometry; 4B stronger realistic snow landscape. MOSS misses sunset."
         },
         "dwd": {
           "status": "not_applicable",
@@ -6264,8 +6288,9 @@
       "comparison": {
         "strict_pair": "Visual verdict: FLUX. FLUX creates a sunset sky with orange/purple light, snow caps, and the two-mountain/tree geometry still recognizable. MOSS retains virtually the same blue-grey mountains and pale daylight sky, missing sunset.",
         "additional_four": null,
-        "scope": "Original FLUX.3/MOSS pair judgment retained; incremental actual FLUX.2 4B comparison among three available originals. Other three pending; no six-way ranking.",
-        "incremental_three_model": "FLUX.2 4B renders a vivid realistic winter sunset with snow-covered tall left and smaller right peaks and abundant evergreen trees. Both major peak apices and broad silhouette survive, but individual foreground trees and flat-vector layout are substantially re-rendered, with extra slopes. FLUX.3 better preserves the original exact stylized mountain and evenly spaced tree-row geometry while adding sunset and snow; MOSS largely retains the source but misses the requested sunset. Preference among three available originals: FLUX.3 for strict preservation; FLUX.2 4B for realistic scene rendering. Not a six-way verdict."
+        "scope": "Original FLUX.3/MOSS pair and incremental FLUX.2 4B judgments retained; DreamLite Mobile added as fourth actual. Two other models pending; no six-way ranking.",
+        "incremental_three_model": "FLUX.2 4B renders a vivid realistic winter sunset with snow-covered tall left and smaller right peaks and abundant evergreen trees. Both major peak apices and broad silhouette survive, but individual foreground trees and flat-vector layout are substantially re-rendered, with extra slopes. FLUX.3 better preserves the original exact stylized mountain and evenly spaced tree-row geometry while adding sunset and snow; MOSS largely retains the source but misses the requested sunset. Preference among three available originals: FLUX.3 for strict preservation; FLUX.2 4B for realistic scene rendering. Not a six-way verdict.",
+        "incremental_dreammobile": "Mobile depicts an orange sunset, snow on the tall peak, and a dark evergreen forest with the original triangular foreground tree row; the smaller right peak is less distinct and the scene is soft/partly posterized. FLUX.3 remains strongest for exact silhouette and tree-row geometry; 4B stronger realistic snow landscape. MOSS misses sunset."
       }
     },
     {
@@ -6355,8 +6380,32 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "dreammobile": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/I08.png",
+          "git_blob": "42a2f5660abb41c1bcdcf227a70da60c82e02f28",
+          "bytes": 224668,
+          "sha256": "80938971d2ffdd8a49524ebfb5b91f69e59f34b5cc7a444bfee4ff223900916b",
+          "width": 512,
+          "height": 512,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/I08.json",
+            "git_blob": "3b6a818c76d0e66fad7d9d86ce1aa843aa0a28cb",
+            "bytes": 1902
+          },
+          "source_case": "I08",
+          "timing_seconds": 12.718983121000065,
+          "timing_scope": "inference",
+          "verified_model_input": {
+            "path": "benchmarks/flux3-moss-strict-38/cases/I08/input.png",
+            "git_blob": "4dbe5971a50c54aa5992d89f98529c43b78a6a5d",
+            "bytes": 4432,
+            "sha256": "aadb9f068a835032f27f40b2a2d64258d6345a94beef60f7a69da8bbc6bda93e",
+            "role": "exact_shared_model_input"
+          },
+          "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+          "run_precision": "unquantized torch.float32 model CPU offload; GPU0",
+          "run_archive_sha256": "072a3775ba4515cdd7977ff7259ea4bef6563de3ad2d3415f841bb148ec4736b",
+          "visual": "Mobile adds green mist and keeps both triangular peak apices and the foreground tree row, but intense uniform green tint and soft edges reduce natural detail; 4B/FLUX.3 remain stronger natural mist rendering. MOSS has no convincing mist."
         },
         "dwd": {
           "status": "not_applicable",
@@ -6406,8 +6455,9 @@
       "comparison": {
         "strict_pair": "Visual verdict: FLUX. FLUX adds layered translucent spring mist and greener mountain slopes, retaining the main peaks and rows of evergreen trees. MOSS retains the geometry and makes the slopes a little greener, but does not convincingly depict mist.",
         "additional_four": null,
-        "scope": "Original FLUX.3/MOSS pair judgment retained; incrementally extended to FLUX.2 4B. Other three models pending; no six-way ranking.",
-        "incremental_flux4": "4B depicts green spring grass/forest and layered white mist, preserving the main twin peak apices and row of triangular foreground trees although extra distant peaks/trees are introduced. Both 4B and FLUX.3 satisfy the mist/green transformation; MOSS source review found no convincing mist. Competitive tie among 4B and FLUX.3; no six-way verdict."
+        "scope": "Original FLUX.3/MOSS pair and incremental FLUX.2 4B judgments retained; DreamLite Mobile added as fourth actual. Two other models pending; no six-way ranking.",
+        "incremental_flux4": "4B depicts green spring grass/forest and layered white mist, preserving the main twin peak apices and row of triangular foreground trees although extra distant peaks/trees are introduced. Both 4B and FLUX.3 satisfy the mist/green transformation; MOSS source review found no convincing mist. Competitive tie among 4B and FLUX.3; no six-way verdict.",
+        "incremental_dreammobile": "Mobile adds green mist and keeps both triangular peak apices and the foreground tree row, but intense uniform green tint and soft edges reduce natural detail; 4B/FLUX.3 remain stronger natural mist rendering. MOSS has no convincing mist."
       }
     },
     {
@@ -6497,8 +6547,32 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "dreammobile": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/I10.png",
+          "git_blob": "2a63f8ae3c429b66f487fc1dd2e119fa3f05959b",
+          "bytes": 283007,
+          "sha256": "8f320a845104f9d8532a484120a31c70ca5eae71b06c977cb4a3d3ded39b19e9",
+          "width": 512,
+          "height": 512,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/I10.json",
+            "git_blob": "4e73341f71c2b62b1df6c1340f784f3235621f21",
+            "bytes": 1908
+          },
+          "source_case": "I10",
+          "timing_seconds": 11.666800498999919,
+          "timing_scope": "inference",
+          "verified_model_input": {
+            "path": "benchmarks/flux3-moss-strict-38/cases/I10/input.png",
+            "git_blob": "bf46b006f79ca16372924e9b54ba05e4e1214776",
+            "bytes": 3147,
+            "sha256": "a829cc2f2f51a66274177e8d159615ed7d6d7c6017548383c81ca7b58cb4239b",
+            "role": "exact_shared_model_input"
+          },
+          "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+          "run_precision": "unquantized torch.float32 model CPU offload; GPU0",
+          "run_archive_sha256": "072a3775ba4515cdd7977ff7259ea4bef6563de3ad2d3415f841bb148ec4736b",
+          "visual": "Mobile produces a white cottage and red roof but adds side perspective/windows, shifts the original front geometry and moves the straight path to the right edge. 4B/FLUX.3 better satisfy exact source preservation and photorealism."
         },
         "dwd": {
           "status": "not_applicable",
@@ -6548,8 +6622,9 @@
       "comparison": {
         "strict_pair": "Visual verdict: FLUX. FLUX makes a photorealistic white cottage, red tile roof, two windows, centered door and paved path. MOSS changes the walls toward white and preserves geometry but stays a flat illustration.",
         "additional_four": null,
-        "scope": "Original FLUX.3/MOSS pair judgment retained; incrementally extended to FLUX.2 4B. Other three models pending; no six-way ranking.",
-        "incremental_flux4": "4B renders white walls, red tiled triangular roof, two windows, centered wooden door and straight path with photorealistic grass. It maintains the original building layout; similarly FLUX.3's source review found faithful photorealism, whereas MOSS stayed flat. Competitive tie between the two FLUX routes; no six-way verdict."
+        "scope": "Original FLUX.3/MOSS pair and incremental FLUX.2 4B judgments retained; DreamLite Mobile added as fourth actual. Two other models pending; no six-way ranking.",
+        "incremental_flux4": "4B renders white walls, red tiled triangular roof, two windows, centered wooden door and straight path with photorealistic grass. It maintains the original building layout; similarly FLUX.3's source review found faithful photorealism, whereas MOSS stayed flat. Competitive tie between the two FLUX routes; no six-way verdict.",
+        "incremental_dreammobile": "Mobile produces a white cottage and red roof but adds side perspective/windows, shifts the original front geometry and moves the straight path to the right edge. 4B/FLUX.3 better satisfy exact source preservation and photorealism."
       }
     },
     {
@@ -6639,8 +6714,32 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "dreammobile": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/I11.png",
+          "git_blob": "7bd77eb06084a0cca3ad8dcc369490e409f49fae",
+          "bytes": 234980,
+          "sha256": "7efe28b062c6329646f85925a82042a94e45f5572566fc2bd136b3edbe5ba661",
+          "width": 512,
+          "height": 512,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/I11.json",
+            "git_blob": "8cd9becaed685b55982215c03f6663f00b453140",
+            "bytes": 1880
+          },
+          "source_case": "I11",
+          "timing_seconds": 10.936265048999985,
+          "timing_scope": "inference",
+          "verified_model_input": {
+            "path": "benchmarks/flux3-moss-strict-38/cases/I11/input.png",
+            "git_blob": "bf46b006f79ca16372924e9b54ba05e4e1214776",
+            "bytes": 3147,
+            "sha256": "a829cc2f2f51a66274177e8d159615ed7d6d7c6017548383c81ca7b58cb4239b",
+            "role": "exact_shared_model_input"
+          },
+          "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+          "run_precision": "unquantized torch.float32 model CPU offload; GPU0",
+          "run_archive_sha256": "072a3775ba4515cdd7977ff7259ea4bef6563de3ad2d3415f841bb148ec4736b",
+          "visual": "Mobile shows night, stars and warm glowing windows but adds a left wing/extra windows and changes the original symmetrical facade. The two FLUX outputs preserve the requested cottage identity better; MOSS misses night."
         },
         "dwd": {
           "status": "not_applicable",
@@ -6690,8 +6789,9 @@
       "comparison": {
         "strict_pair": "Visual verdict: FLUX. FLUX clearly shows a dark star-filled night, glowing warm windows and porch light at the same cottage location. MOSS warms the walls and window colors a little but keeps a light sky with no stars.",
         "additional_four": null,
-        "scope": "Original FLUX.3/MOSS pair judgment retained; incrementally extended to FLUX.2 4B. Other three models pending; no six-way ranking.",
-        "incremental_flux4": "4B gives a dark star-filled sky, illuminated windows, porch lights and straight front path, retaining the cottage facade but adding a chimney and small roof window. FLUX.3 also met nighttime and warm-window goals in the source review, unlike MOSS. Both successful; 4B has extra roof details, no sole winner."
+        "scope": "Original FLUX.3/MOSS pair and incremental FLUX.2 4B judgments retained; DreamLite Mobile added as fourth actual. Two other models pending; no six-way ranking.",
+        "incremental_flux4": "4B gives a dark star-filled sky, illuminated windows, porch lights and straight front path, retaining the cottage facade but adding a chimney and small roof window. FLUX.3 also met nighttime and warm-window goals in the source review, unlike MOSS. Both successful; 4B has extra roof details, no sole winner.",
+        "incremental_dreammobile": "Mobile shows night, stars and warm glowing windows but adds a left wing/extra windows and changes the original symmetrical facade. The two FLUX outputs preserve the requested cottage identity better; MOSS misses night."
       }
     },
     {
@@ -6781,8 +6881,32 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "dreammobile": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/I13.png",
+          "git_blob": "54cc0572a81e9584e1dc8720019416ebf8a318b5",
+          "bytes": 199758,
+          "sha256": "3ce81198b56badbf6b8f44ed85656976d63cf9bdbb4cd1db8774e9f03c5c7f41",
+          "width": 512,
+          "height": 512,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/I13.json",
+            "git_blob": "709cb790b67cf78de0327fed462d325c8e1f4b34",
+            "bytes": 1923
+          },
+          "source_case": "I13",
+          "timing_seconds": 10.192752098000028,
+          "timing_scope": "inference",
+          "verified_model_input": {
+            "path": "benchmarks/flux3-moss-strict-38/cases/I13/input.png",
+            "git_blob": "b49abbe91b984915006ee94f18056b3b683da96f",
+            "bytes": 2969,
+            "sha256": "61b69d1937a0aedc89fb72c6ef42a99fd64727ad53c063685b9e2c4f02ba17ab",
+            "role": "exact_shared_model_input"
+          },
+          "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+          "run_precision": "unquantized torch.float32 model CPU offload; GPU0",
+          "run_archive_sha256": "072a3775ba4515cdd7977ff7259ea4bef6563de3ad2d3415f841bb148ec4736b",
+          "visual": "Mobile makes an oversized overlapping blue rounded form and golden rectangular block with harsh outlined edges; relative placements are changed, sphere/cube are no longer cleanly separated. 4B/FLUX.3 preserve and render both objects more convincingly."
         },
         "dwd": {
           "status": "not_applicable",
@@ -6832,8 +6956,9 @@
       "comparison": {
         "strict_pair": "Visual verdict: FLUX (slight). Both preserve the left blue sphere and right golden cube. FLUX gives the sphere shading and a visibly wood-grained desk; MOSS retains nearly flat shapes and brown surface, so the object and material rendition is stronger in FLUX.",
         "additional_four": null,
-        "scope": "Original FLUX.3/MOSS pair judgment retained; incrementally extended to FLUX.2 4B. Other three models pending; no six-way ranking.",
-        "incremental_flux4": "4B makes a shaded blue sphere left and gold cube right, nearly original positions, in a clean wood-grained desk composition. FLUX.3 also meets object/material fidelity per prior review; MOSS is more flat. Competitive tie for 4B/FLUX.3; no six-way verdict."
+        "scope": "Original FLUX.3/MOSS pair and incremental FLUX.2 4B judgments retained; DreamLite Mobile added as fourth actual. Two other models pending; no six-way ranking.",
+        "incremental_flux4": "4B makes a shaded blue sphere left and gold cube right, nearly original positions, in a clean wood-grained desk composition. FLUX.3 also meets object/material fidelity per prior review; MOSS is more flat. Competitive tie for 4B/FLUX.3; no six-way verdict.",
+        "incremental_dreammobile": "Mobile makes an oversized overlapping blue rounded form and golden rectangular block with harsh outlined edges; relative placements are changed, sphere/cube are no longer cleanly separated. 4B/FLUX.3 preserve and render both objects more convincingly."
       }
     },
     {
@@ -6923,8 +7048,32 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "dreammobile": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/I14.png",
+          "git_blob": "6c79add519739eed031ba2fe10540b029e927b54",
+          "bytes": 179411,
+          "sha256": "4789efa0cd09b057e5ca2964656ccb9cc5e263f101e4fb9ed4cddca88d21b5d7",
+          "width": 512,
+          "height": 512,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/I14.json",
+            "git_blob": "1b702f5d9e9d6a9657ded21f9d0e3699d40eaf65",
+            "bytes": 1924
+          },
+          "source_case": "I14",
+          "timing_seconds": 9.874111956999968,
+          "timing_scope": "inference",
+          "verified_model_input": {
+            "path": "benchmarks/flux3-moss-strict-38/cases/I14/input.png",
+            "git_blob": "b49abbe91b984915006ee94f18056b3b683da96f",
+            "bytes": 2969,
+            "sha256": "61b69d1937a0aedc89fb72c6ef42a99fd64727ad53c063685b9e2c4f02ba17ab",
+            "role": "exact_shared_model_input"
+          },
+          "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+          "run_precision": "unquantized torch.float32 model CPU offload; GPU0",
+          "run_archive_sha256": "072a3775ba4515cdd7977ff7259ea4bef6563de3ad2d3415f841bb148ec4736b",
+          "visual": "Mobile shows a red cuboid but substitutes a tilted metallic drum/cylinder with a blue face for the silver sphere and changes object placements. Both FLUX outputs fulfill shape, material and source composition much more convincingly; no Mobile preference."
         },
         "dwd": {
           "status": "not_applicable",
@@ -6974,8 +7123,9 @@
       "comparison": {
         "strict_pair": "Visual verdict: FLUX. FLUX gives the sphere clear silver-metal reflections, a red cube, studio lighting and shadows while preserving positions. MOSS recolors the circle grey and cube red, but no convincing metallic material or studio lighting is visible.",
         "additional_four": null,
-        "scope": "Original FLUX.3/MOSS pair judgment retained; incrementally extended to FLUX.2 4B. Other three models pending; no six-way ranking.",
-        "incremental_flux4": "4B shows a convincing mirrored silver sphere, saturated red cube and soft studio shadows in matching positions. FLUX.3 also showed silver reflections and shadows; MOSS lacked convincing material transformation. Both FLUX routes meet the prompt; no sole winner."
+        "scope": "Original FLUX.3/MOSS pair and incremental FLUX.2 4B judgments retained; DreamLite Mobile added as fourth actual. Two other models pending; no six-way ranking.",
+        "incremental_flux4": "4B shows a convincing mirrored silver sphere, saturated red cube and soft studio shadows in matching positions. FLUX.3 also showed silver reflections and shadows; MOSS lacked convincing material transformation. Both FLUX routes meet the prompt; no sole winner.",
+        "incremental_dreammobile": "Mobile shows a red cuboid but substitutes a tilted metallic drum/cylinder with a blue face for the silver sphere and changes object placements. Both FLUX outputs fulfill shape, material and source composition much more convincingly; no Mobile preference."
       }
     },
     {
@@ -7262,8 +7412,32 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "dreammobile": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/I06.png",
+          "git_blob": "668a2452e18dd651d30c01af29e4a7b88e607756",
+          "bytes": 380794,
+          "sha256": "4871009412cf5f4f568bc5accc9e0aa9869c0b13eb4182ffc0594c3fc356f0bf",
+          "width": 512,
+          "height": 512,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/I06.json",
+            "git_blob": "d8ff7cedadc7374d8b15cb8ece46f9ff424e8735",
+            "bytes": 1924
+          },
+          "source_case": "I06",
+          "timing_seconds": 9.865842655000051,
+          "timing_scope": "inference",
+          "verified_model_input": {
+            "path": "benchmarks/flux3-moss-strict-38/cases/I06/input.png",
+            "git_blob": "9b7f5763af0bfb40c87a6d45ceca48b60ee502b4",
+            "bytes": 3331,
+            "sha256": "b66cfe3bcd557892b2e97aab30f45514eef34b7e5866f8b3c8601e16dbf5c0ad",
+            "role": "exact_shared_model_input"
+          },
+          "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+          "run_precision": "unquantized torch.float32 model CPU offload; GPU0",
+          "run_archive_sha256": "072a3775ba4515cdd7977ff7259ea4bef6563de3ad2d3415f841bb148ec4736b",
+          "visual": "Mobile shows a red colored-pencil car on a textured grey road, satisfying both red and sketch styling, but outline and perspective are rougher, with less sports-car detail than 4B. 4B remains the strongest available detailed red sketch; FLUX.3 monochrome and MOSS flat."
         },
         "dwd": {
           "status": "not_applicable",
@@ -7313,8 +7487,9 @@
       "comparison": {
         "strict_pair": "Visual verdict: No exact winner (FLUX closer). FLUX makes a detailed graphite-pencil sports car with a road and stripe, but renders it monochrome rather than visibly red. MOSS keeps red and the exact simple road arrangement but does not make a pencil sketch. Neither meets both explicit requirements.",
         "additional_four": null,
-        "scope": "Original FLUX.3/MOSS pair judgment retained; incrementally extended to FLUX.2 4B. Other three models pending; no six-way ranking.",
-        "incremental_flux4": "4B renders a detailed red colored-pencil sports car in side profile on the road, preserving the car orientation and road setting; extra landscape/vehicle details are natural re-rendering. Prior FLUX.3 was monochrome rather than red and MOSS was a flat red silhouette rather than a sketch. 4B is preferred among the three available originals because it combines both explicit red and pencil requirements."
+        "scope": "Original FLUX.3/MOSS pair and incremental FLUX.2 4B judgments retained; DreamLite Mobile added as fourth actual. Two other models pending; no six-way ranking.",
+        "incremental_flux4": "4B renders a detailed red colored-pencil sports car in side profile on the road, preserving the car orientation and road setting; extra landscape/vehicle details are natural re-rendering. Prior FLUX.3 was monochrome rather than red and MOSS was a flat red silhouette rather than a sketch. 4B is preferred among the three available originals because it combines both explicit red and pencil requirements.",
+        "incremental_dreammobile": "Mobile shows a red colored-pencil car on a textured grey road, satisfying both red and sketch styling, but outline and perspective are rougher, with less sports-car detail than 4B. 4B remains the strongest available detailed red sketch; FLUX.3 monochrome and MOSS flat."
       }
     },
     {
@@ -7404,8 +7579,32 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "dreammobile": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/I09.png",
+          "git_blob": "6ecec8d6e9e49365c733aa247972c7f8a08f4ae3",
+          "bytes": 344630,
+          "sha256": "606a916fecd1942d392606c05ac93981b2540236d276ea0c513f9ec8f7ad3557",
+          "width": 512,
+          "height": 512,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/I09.json",
+            "git_blob": "e7f3e732d1c2d69c83efe3a1fa8fbabd8d07c718",
+            "bytes": 1910
+          },
+          "source_case": "I09",
+          "timing_seconds": 10.014702813999975,
+          "timing_scope": "inference",
+          "verified_model_input": {
+            "path": "benchmarks/flux3-moss-strict-38/cases/I09/input.png",
+            "git_blob": "4dbe5971a50c54aa5992d89f98529c43b78a6a5d",
+            "bytes": 4432,
+            "sha256": "aadb9f068a835032f27f40b2a2d64258d6345a94beef60f7a69da8bbc6bda93e",
+            "role": "exact_shared_model_input"
+          },
+          "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+          "run_precision": "unquantized torch.float32 model CPU offload; GPU0",
+          "run_archive_sha256": "072a3775ba4515cdd7977ff7259ea4bef6563de3ad2d3415f841bb148ec4736b",
+          "visual": "Mobile adds vivid green watercolor-like pigment with recognizable twin peaks and triangular tree row. Some dark greens bleed into a simpler peak outline and sky is less varied; 4B and FLUX.3 provide richer watercolor detail. Mobile valid stylized result."
         },
         "dwd": {
           "status": "not_applicable",
@@ -7455,8 +7654,9 @@
       "comparison": {
         "strict_pair": "Visual verdict: FLUX. FLUX uses watercolor paper, pigment pooling and textured washes while keeping both peaks and foreground forest alignment. MOSS mainly recolors the flat mountain and trees; the watercolor request is not convincingly fulfilled.",
         "additional_four": null,
-        "scope": "Original FLUX.3/MOSS pair judgment retained; incrementally extended to FLUX.2 4B. Other three models pending; no six-way ranking.",
-        "incremental_flux4": "4B gives vivid blue/green washes, pigment texture and a multicolor sky, preserving the main peaks and pine foreground. FLUX.3 had authentic watercolor texture/scene alignment per source review; MOSS lacked convincing watercolor. 4B and FLUX.3 both strong; no six-way verdict."
+        "scope": "Original FLUX.3/MOSS pair and incremental FLUX.2 4B judgments retained; DreamLite Mobile added as fourth actual. Two other models pending; no six-way ranking.",
+        "incremental_flux4": "4B gives vivid blue/green washes, pigment texture and a multicolor sky, preserving the main peaks and pine foreground. FLUX.3 had authentic watercolor texture/scene alignment per source review; MOSS lacked convincing watercolor. 4B and FLUX.3 both strong; no six-way verdict.",
+        "incremental_dreammobile": "Mobile adds vivid green watercolor-like pigment with recognizable twin peaks and triangular tree row. Some dark greens bleed into a simpler peak outline and sky is less varied; 4B and FLUX.3 provide richer watercolor detail. Mobile valid stylized result."
       }
     },
     {
@@ -7546,8 +7746,32 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "dreammobile": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/I12.png",
+          "git_blob": "90fd027ec213394ef66a45b234067086f94fd335",
+          "bytes": 324759,
+          "sha256": "ef4611307817d0652ba4cf364d1b9faddac8628b61a8e8afb37d1968d51229c0",
+          "width": 512,
+          "height": 512,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/I12.json",
+            "git_blob": "fcb7465b75d4bce99bb1717adb0613e34e7657bb",
+            "bytes": 1892
+          },
+          "source_case": "I12",
+          "timing_seconds": 9.912705278999965,
+          "timing_scope": "inference",
+          "verified_model_input": {
+            "path": "benchmarks/flux3-moss-strict-38/cases/I12/input.png",
+            "git_blob": "bf46b006f79ca16372924e9b54ba05e4e1214776",
+            "bytes": 3147,
+            "sha256": "a829cc2f2f51a66274177e8d159615ed7d6d7c6017548383c81ca7b58cb4239b",
+            "role": "exact_shared_model_input"
+          },
+          "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+          "run_precision": "unquantized torch.float32 model CPU offload; GPU0",
+          "run_archive_sha256": "072a3775ba4515cdd7977ff7259ea4bef6563de3ad2d3415f841bb148ec4736b",
+          "visual": "Mobile gives a watercolor-like cottage with central door/path and red roof, but enlarges framing and introduces a second roof/wall and additional side windows not in source. 4B/FLUX.3 preserve original architectural layout better."
         },
         "dwd": {
           "status": "not_applicable",
@@ -7597,8 +7821,9 @@
       "comparison": {
         "strict_pair": "Visual verdict: FLUX. FLUX visibly renders watercolor washes while preserving the roof, two windows, door and centered path. MOSS preserves the architecture but remains flat and largely unchanged.",
         "additional_four": null,
-        "scope": "Original FLUX.3/MOSS pair judgment retained; incrementally extended to FLUX.2 4B. Other three models pending; no six-way ranking.",
-        "incremental_flux4": "4B creates a pale architectural watercolor with a terracotta roof, two windows, central wood door and straight path retained, adding surrounding trees. FLUX.3 also rendered visible watercolor washes and preserved layout; MOSS stayed flat. Both FLUX routes strong; no sole winner."
+        "scope": "Original FLUX.3/MOSS pair and incremental FLUX.2 4B judgments retained; DreamLite Mobile added as fourth actual. Two other models pending; no six-way ranking.",
+        "incremental_flux4": "4B creates a pale architectural watercolor with a terracotta roof, two windows, central wood door and straight path retained, adding surrounding trees. FLUX.3 also rendered visible watercolor washes and preserved layout; MOSS stayed flat. Both FLUX routes strong; no sole winner.",
+        "incremental_dreammobile": "Mobile gives a watercolor-like cottage with central door/path and red roof, but enlarges framing and introduces a second roof/wall and additional side windows not in source. 4B/FLUX.3 preserve original architectural layout better."
       }
     },
     {
@@ -7688,8 +7913,32 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "dreammobile": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/I15.png",
+          "git_blob": "4700d516da043c91348c5a528c76b98fe2dfb3ad",
+          "bytes": 185779,
+          "sha256": "2192e7cc0a649f4b09c06bdb58956e23781a1e113f326e8876eb5f95d78b6542",
+          "width": 512,
+          "height": 512,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/I15.json",
+            "git_blob": "ac694177be843f230d0ad8c7add6f540667aaddf",
+            "bytes": 1861
+          },
+          "source_case": "I15",
+          "timing_seconds": 9.960575910999978,
+          "timing_scope": "inference",
+          "verified_model_input": {
+            "path": "benchmarks/flux3-moss-strict-38/cases/I15/input.png",
+            "git_blob": "b49abbe91b984915006ee94f18056b3b683da96f",
+            "bytes": 2969,
+            "sha256": "61b69d1937a0aedc89fb72c6ef42a99fd64727ad53c063685b9e2c4f02ba17ab",
+            "role": "exact_shared_model_input"
+          },
+          "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+          "run_precision": "unquantized torch.float32 model CPU offload; GPU0",
+          "run_archive_sha256": "072a3775ba4515cdd7977ff7259ea4bef6563de3ad2d3415f841bb148ec4736b",
+          "visual": "Mobile fuses shapes into a single irregular orange/blue cup-like object, losing the separate sphere and cube. The requested two-object claymation scene is not satisfied; 4B/FLUX.3 remain clearly stronger."
         },
         "dwd": {
           "status": "not_applicable",
@@ -7739,8 +7988,9 @@
       "comparison": {
         "strict_pair": "Visual verdict: FLUX. FLUX visibly gives both objects kneaded clay textures and soft cast shadows, preserving the left sphere and right cube. MOSS remains nearly flat and lacks clay texture or cast shadows.",
         "additional_four": null,
-        "scope": "Original FLUX.3/MOSS pair judgment retained; incrementally extended to FLUX.2 4B. Other three models pending; no six-way ranking.",
-        "incremental_flux4": "4B depicts blue and yellow kneaded clay objects on a wood table with clear soft shadowing; left/right placements survive, with lowered viewpoint and visible clay dents. FLUX.3 also provided distinct clay texture/shadows per source review; MOSS remained flat. Competitive tie."
+        "scope": "Original FLUX.3/MOSS pair and incremental FLUX.2 4B judgments retained; DreamLite Mobile added as fourth actual. Two other models pending; no six-way ranking.",
+        "incremental_flux4": "4B depicts blue and yellow kneaded clay objects on a wood table with clear soft shadowing; left/right placements survive, with lowered viewpoint and visible clay dents. FLUX.3 also provided distinct clay texture/shadows per source review; MOSS remained flat. Competitive tie.",
+        "incremental_dreammobile": "Mobile fuses shapes into a single irregular orange/blue cup-like object, losing the separate sphere and cube. The requested two-object claymation scene is not satisfied; 4B/FLUX.3 remain clearly stronger."
       }
     },
     {
@@ -7824,8 +8074,32 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "dreammobile": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/F3-31.png",
+          "git_blob": "e69578a28f0325ba712eb91c7a7521506f085f47",
+          "bytes": 332254,
+          "sha256": "effc6950dd3aab40acafae1b9a8a442286ae29d5baca27ba92b9def61a224962",
+          "width": 512,
+          "height": 512,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/F3-31.json",
+            "git_blob": "5edf5c0d1f478d78cef6c95b9e06b22324d186ef",
+            "bytes": 1959
+          },
+          "source_case": "F3-31",
+          "timing_seconds": 10.020070517999784,
+          "timing_scope": "inference",
+          "verified_model_input": {
+            "path": "benchmarks/flux3-image-klein/31/ref_00_original.png",
+            "git_blob": "a16e586211bb2e64656bfd97d189e58299912786",
+            "bytes": 367746,
+            "sha256": "6132f4bca8c657e0a475dcd8d4ebd274843550f1cf88f5fc23c874f18b7094ff",
+            "role": "canonical_exact_original_input_for_all_future_models"
+          },
+          "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+          "run_precision": "unquantized torch.float32 model CPU offload; GPU0",
+          "run_archive_sha256": "072a3775ba4515cdd7977ff7259ea4bef6563de3ad2d3415f841bb148ec4736b",
+          "visual": "Mobile shows recognizable mug and plant in transparent watercolor pigment, with convincing loose washes and retained placement, though the shape/handle/plant are softened and fewer tabletop details remain. Both Mobile and 4B are stronger watercolor transformations than the more photographic FLUX.3 original; 4B has finer preserved detail."
         },
         "dwd": {
           "status": "not_applicable",
@@ -7873,8 +8147,9 @@
         }
       },
       "comparison": {
-        "scope": "FLUX.3 and FLUX.2 4B now actual; comparison limited to these two. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).",
-        "incremental_flux4": "4B produces a markedly watercolor-like painted red mug, pale paper/brush washes, potted plant and window/table arrangement. FLUX.3 preserves the same composition and surfaces but looks considerably more photographic in the mug/plant despite watercolor effects in the background. 4B preferred for explicit watercolor conversion among two available outputs."
+        "scope": "FLUX.3, FLUX.2 4B and DreamLite Mobile now actual; comparison limited to these three. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).",
+        "incremental_flux4": "4B produces a markedly watercolor-like painted red mug, pale paper/brush washes, potted plant and window/table arrangement. FLUX.3 preserves the same composition and surfaces but looks considerably more photographic in the mug/plant despite watercolor effects in the background. 4B preferred for explicit watercolor conversion among two available outputs.",
+        "incremental_dreammobile": "Mobile shows recognizable mug and plant in transparent watercolor pigment, with convincing loose washes and retained placement, though the shape/handle/plant are softened and fewer tabletop details remain. Both Mobile and 4B are stronger watercolor transformations than the more photographic FLUX.3 original; 4B has finer preserved detail."
       }
     },
     {
@@ -7958,8 +8233,32 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "dreammobile": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/F3-32.png",
+          "git_blob": "dce50df42ee4cd05322e9a2e4dc27a2c69231b94",
+          "bytes": 295568,
+          "sha256": "89ba69722e6beb9fab357ea34501a57992c2296b013c197b0a007a1abfd55136",
+          "width": 512,
+          "height": 512,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/F3-32.json",
+            "git_blob": "7bd597e969f23294dbb734676c855fec9d297fe9",
+            "bytes": 2045
+          },
+          "source_case": "F3-32",
+          "timing_seconds": 10.026699301999997,
+          "timing_scope": "inference",
+          "verified_model_input": {
+            "path": "benchmarks/flux3-image-klein/32/ref_00_original.png",
+            "git_blob": "1d497d16b1e9c581821753701ae03945f428b834",
+            "bytes": 393768,
+            "sha256": "709d0d887ef894dc4471b9e2e384c13efbe9f4217addd97ef9afcfb940d6187d",
+            "role": "canonical_exact_original_input_for_all_future_models"
+          },
+          "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+          "run_precision": "unquantized torch.float32 model CPU offload; GPU0",
+          "run_archive_sha256": "072a3775ba4515cdd7977ff7259ea4bef6563de3ad2d3415f841bb148ec4736b",
+          "visual": "Mobile produces a readable soft pastel-like seated woman, keeps teal jacket, window and central framing with warm peach tones, preserves visible facial detail better than the very washed-out 4B style. The FLUX.3 image stays photographic. Mobile is a strong style-and-subject compromise among available outputs; source facial identity should not be inferred exact."
         },
         "dwd": {
           "status": "not_applicable",
@@ -8007,8 +8306,9 @@
         }
       },
       "comparison": {
-        "scope": "FLUX.3 and FLUX.2 4B now actual; comparison limited to these two. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).",
-        "incremental_flux4": "4B turns the seated subject into a very light pastel illustration with preserved jacket, pose/window framing, but face/background highlights are almost washed out. FLUX.3 preserves the subject and layout much more clearly yet stays predominantly photorealistic. 4B preferred for requested pastel style; FLUX.3 stronger identity/detail retention. Not an all-model verdict."
+        "scope": "FLUX.3, FLUX.2 4B and DreamLite Mobile now actual; comparison limited to these three. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).",
+        "incremental_flux4": "4B turns the seated subject into a very light pastel illustration with preserved jacket, pose/window framing, but face/background highlights are almost washed out. FLUX.3 preserves the subject and layout much more clearly yet stays predominantly photorealistic. 4B preferred for requested pastel style; FLUX.3 stronger identity/detail retention. Not an all-model verdict.",
+        "incremental_dreammobile": "Mobile produces a readable soft pastel-like seated woman, keeps teal jacket, window and central framing with warm peach tones, preserves visible facial detail better than the very washed-out 4B style. The FLUX.3 image stays photographic. Mobile is a strong style-and-subject compromise among available outputs; source facial identity should not be inferred exact."
       }
     },
     {
@@ -8092,8 +8392,32 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "dreammobile": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/F3-33.png",
+          "git_blob": "bcf73e63e71e06dc75c81ca12e7451e8c36d2ef6",
+          "bytes": 350203,
+          "sha256": "af43f6e9894b07619826485c3c4d5dd1bc1bd49d2a166893ee8968573a60a4c8",
+          "width": 512,
+          "height": 512,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/F3-33.json",
+            "git_blob": "49bd4ab523a050ae87b13f7edc5b1de89d7c2dd7",
+            "bytes": 1896
+          },
+          "source_case": "F3-33",
+          "timing_seconds": 10.066554052000129,
+          "timing_scope": "inference",
+          "verified_model_input": {
+            "path": "benchmarks/flux3-image-klein/33/ref_00_original.png",
+            "git_blob": "7cac43b74b4400cbdac2d9e1a4a7909a1e63775c",
+            "bytes": 543498,
+            "sha256": "b87e2134d6ca8bce8cbe6f5299a74b7e8a2c488d097501b11c5d06904ed36091",
+            "role": "canonical_exact_original_input_for_all_future_models"
+          },
+          "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+          "run_precision": "unquantized torch.float32 model CPU offload; GPU0",
+          "run_archive_sha256": "072a3775ba4515cdd7977ff7259ea4bef6563de3ad2d3415f841bb148ec4736b",
+          "visual": "Mobile makes a muted, dark near-monochrome puppy scene with pose/framing maintained, but slightly residual color and much weaker fur detail/brightness. FLUX.3 and 4B give clearer cinematic monochrome results."
         },
         "dwd": {
           "status": "not_applicable",
@@ -8141,8 +8465,9 @@
         }
       },
       "comparison": {
-        "scope": "FLUX.3 and FLUX.2 4B now actual; comparison limited to these two. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).",
-        "incremental_flux4": "4B gives a dramatic high-contrast black-and-white image, retaining seated puppy pose and broad framing, but enlarges contrast and darkens foreground. FLUX.3 gives a smoother monochrome photograph, clear fur and seated pose. Both meet the requested monochrome style; FLUX.3 slightly preferred for more natural rendering, 4B stronger dramatic contrast."
+        "scope": "FLUX.3, FLUX.2 4B and DreamLite Mobile now actual; comparison limited to these three. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).",
+        "incremental_flux4": "4B gives a dramatic high-contrast black-and-white image, retaining seated puppy pose and broad framing, but enlarges contrast and darkens foreground. FLUX.3 gives a smoother monochrome photograph, clear fur and seated pose. Both meet the requested monochrome style; FLUX.3 slightly preferred for more natural rendering, 4B stronger dramatic contrast.",
+        "incremental_dreammobile": "Mobile makes a muted, dark near-monochrome puppy scene with pose/framing maintained, but slightly residual color and much weaker fur detail/brightness. FLUX.3 and 4B give clearer cinematic monochrome results."
       }
     },
     {
@@ -8226,8 +8551,32 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "dreammobile": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/F3-34.png",
+          "git_blob": "f200353b130bb4152f7485d2125aec7a17afe162",
+          "bytes": 345688,
+          "sha256": "a6753c78f0d3c21c6f79b40c8b7ae196b210e3d35b4b11d5b43ed53823226d5f",
+          "width": 512,
+          "height": 512,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/F3-34.json",
+            "git_blob": "5f7b61dd6d02b742ed5e2e34e3fb8ae11a8e39ba",
+            "bytes": 1968
+          },
+          "source_case": "F3-34",
+          "timing_seconds": 10.131705939000085,
+          "timing_scope": "inference",
+          "verified_model_input": {
+            "path": "benchmarks/flux3-image-klein/34/ref_00_original.png",
+            "git_blob": "6f7c2a7bc5c7751152d26c5c0c324650839b4b3e",
+            "bytes": 511973,
+            "sha256": "275bc58e46acf13f63638cb1a985cc3083231c7ab0b7db83fa097ba459d55ccf",
+            "role": "canonical_exact_original_input_for_all_future_models"
+          },
+          "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+          "run_precision": "unquantized torch.float32 model CPU offload; GPU0",
+          "run_archive_sha256": "072a3775ba4515cdd7977ff7259ea4bef6563de3ad2d3415f841bb148ec4736b",
+          "visual": "Mobile adds warm orange lighting and a softly painted miniature-like library effect, maintaining major aisles/skylight/table placement but blurs shelf details and darkens the space. More stylized than both FLUX routes, but not an unambiguous 3D architectural miniature. No exact winner."
         },
         "dwd": {
           "status": "not_applicable",
@@ -8275,8 +8624,9 @@
         }
       },
       "comparison": {
-        "scope": "FLUX.3 and FLUX.2 4B now actual; comparison limited to these two. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).",
-        "incremental_flux4": "4B gives warm orange architectural lighting and preserves aisles, tables, skylight and bilateral shelf arrangement. FLUX.3 also preserves the original library with warm illumination and a photographic appearance. Neither is clearly a miniature model; no exact winner among two available outputs."
+        "scope": "FLUX.3, FLUX.2 4B and DreamLite Mobile now actual; comparison limited to these three. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).",
+        "incremental_flux4": "4B gives warm orange architectural lighting and preserves aisles, tables, skylight and bilateral shelf arrangement. FLUX.3 also preserves the original library with warm illumination and a photographic appearance. Neither is clearly a miniature model; no exact winner among two available outputs.",
+        "incremental_dreammobile": "Mobile adds warm orange lighting and a softly painted miniature-like library effect, maintaining major aisles/skylight/table placement but blurs shelf details and darkens the space. More stylized than both FLUX routes, but not an unambiguous 3D architectural miniature. No exact winner."
       }
     },
     {
@@ -8360,8 +8710,32 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "dreammobile": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/F3-35.png",
+          "git_blob": "d7d4e7598989c22aea19e93de87926c70cb592dc",
+          "bytes": 419548,
+          "sha256": "47e822dfa43abe1cbb686f4d487b374b235ff2ba47e66b3527826089748c1d04",
+          "width": 512,
+          "height": 512,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/dreamlite-mobile/F3-35.json",
+            "git_blob": "7cf579cc3c784478be1cd80a572d451a18cfc872",
+            "bytes": 1958
+          },
+          "source_case": "F3-35",
+          "timing_seconds": 10.371299920999945,
+          "timing_scope": "inference",
+          "verified_model_input": {
+            "path": "benchmarks/flux3-image-klein/35/ref_00_original.png",
+            "git_blob": "a2f8252239640469db28cbd0d36aab787ab8b117",
+            "bytes": 550900,
+            "sha256": "8b18ae08ef8d2b60677f34e5817c0f76de7596e41c32a33e7f1eede68d508a3e",
+            "role": "canonical_exact_original_input_for_all_future_models"
+          },
+          "model_revision": "6695c3f4be230f0493fa5dbf78be3bc4d3bb2ab4",
+          "run_precision": "unquantized torch.float32 model CPU offload; GPU0",
+          "run_archive_sha256": "072a3775ba4515cdd7977ff7259ea4bef6563de3ad2d3415f841bb148ec4736b",
+          "visual": "Mobile applies a muted retro teal/brown illustrated color grade, retains mountain and forest and adds no text, but still resembles a painting/photo rather than an explicitly printed travel poster. 4B's distressed sepia print treatment remains strongest for the explicit poster aesthetic."
         },
         "dwd": {
           "status": "not_applicable",
@@ -8409,8 +8783,9 @@
         }
       },
       "comparison": {
-        "scope": "FLUX.3 and FLUX.2 4B now actual; comparison limited to these two. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).",
-        "incremental_flux4": "4B applies a distressed sepia vintage-print/poster aesthetic without text, retaining the dominant mountain, forest and foreground scenery. FLUX.3 has a thin vintage border but largely remains a detailed color photograph. 4B preferred for explicit vintage poster style, neither adds text."
+        "scope": "FLUX.3, FLUX.2 4B and DreamLite Mobile now actual; comparison limited to these three. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).",
+        "incremental_flux4": "4B applies a distressed sepia vintage-print/poster aesthetic without text, retaining the dominant mountain, forest and foreground scenery. FLUX.3 has a thin vintage border but largely remains a detailed color photograph. 4B preferred for explicit vintage poster style, neither adds text.",
+        "incremental_dreammobile": "Mobile applies a muted retro teal/brown illustrated color grade, retains mountain and forest and adds no text, but still resembles a painting/photo rather than an explicitly printed travel poster. 4B's distressed sepia print treatment remains strongest for the explicit poster aesthetic."
       }
     }
   ]
