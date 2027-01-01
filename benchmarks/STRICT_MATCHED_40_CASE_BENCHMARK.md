@@ -4,6 +4,15 @@
 
 Machine-readable: [strict-matched-40-cases.json](strict-matched-40-cases.json) contains exact prompt, seed, canonical input SHA256 and Git blob, output PNG SHA256 and Git blob, dimensions, original result record, score/timing and missing reason. Images below are native originals inline; display width is presentation only.
 
+## Missing-only continuation (prepared, not run)
+
+Kaggle live quota dialog on 1 January displayed **0 hours remaining** under the 45h T4×2 weekly entitlement, global Active Events 0; accelerator left None, no GPU started. Local environment had no CUDA GPU and ~7GiB available RAM; no new inference. These two source-pinned notebooks prepare **all 65 known missing C/D edits/generated-reference outputs** without repeating the verified cases:
+
+- [FLUX.2 4B/9B and DreamLite Base/Mobile missing-only notebook](strict-matched-40/Strict_Matched40_Flux2_DreamLite_Missing15_Kaggle_OFF.ipynb) · [instructions](strict-matched-40/Four_Model_Missing15_Kaggle_Continuation.md) · [exact canonical input ZIP](strict-matched-40/Strict_Matched40_Missing15_Exact_Original_Inputs.zip): 15 pending per model, 60 total, default OFF, exact original per-model workers/settings and 15/15 prompt/input SHA mapping to this ledger tested offline. Select one model and real smoke when fresh GPU quota permits; no GPU inference yet.
+- [MOSS SFT missing D06–D10 (F31–F35) notebook](strict-matched-40/MOSS_SFT_Strict_Creative_F31_F35_Kaggle.ipynb) · [source manifest and notes](strict-matched-40/MOSS_SFT_Strict_Creative_F31_F35_NOTES.md): five pending, default OFF, exact original PNGs, 512² seed42 Euler50 CFG3 strength .55, offline command plan 5/5, no inference.
+
+Other 49 pending A slots include previously assigned manual runs, optional Qwen Base and gated Krea; collect originals first, never duplicate user-started jobs or bypass access/license gates. The model output counts below have not changed.
+
 ## Rules
 
 - Same exact literal user prompt and seed 42. For B/C/D, use the exact canonical original PNG bytes shown (no generated replacement). For D06–D10 the historical FLUX.3 preprocessing copy is separately shown; its encoded bytes differ, but independent decoded RGB512 pixel equality was verified. All future model runs must use the canonical original.
