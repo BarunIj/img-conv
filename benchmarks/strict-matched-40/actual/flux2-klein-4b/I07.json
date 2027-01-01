@@ -1,0 +1,44 @@
+{
+  "id": "I07",
+  "prompt": "A snow-covered mountain landscape at sunset, preserve mountain silhouette and trees",
+  "seed": 42,
+  "model": "black-forest-labs/FLUX.2-klein-4B",
+  "model_revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+  "config_fingerprint": {
+    "repo": "black-forest-labs/FLUX.2-klein-4B",
+    "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+    "precision_path": "unquantized torch.float16 model CPU offload; GPU0",
+    "steps": 4,
+    "guidance_scale": 1,
+    "image_guidance_scale": null,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.41.0",
+    "transformers": "5.14.1",
+    "gpu": "Tesla T4"
+  },
+  "inference_seconds": 27.85774595099997,
+  "wall_seconds_including_reference_prep_and_save": 28.51597765300005,
+  "peak_cuda_allocated_bytes": 8698993664,
+  "peak_cuda_reserved_bytes": 8826912768,
+  "weights_verified": true,
+  "weight_file_count": 17,
+  "gpu_count_visible": 2,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "4dbe5971a50c54aa5992d89f98529c43b78a6a5d",
+  "input_sha256": "aadb9f068a835032f27f40b2a2d64258d6345a94beef60f7a69da8bbc6bda93e",
+  "output_sha256": "0a591b3e9d97037b5867ac38b6321bbea62d13ffdf9bcceb1527f2227522ab51",
+  "output_git_blob": "d7adabeda6597bd96bb5bb4c7d6d246abd856702",
+  "output_bytes": 391441,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "b330b527f8a7f1d58998c9e500cbca7fbadc57263a057a8500213cbfe39c3bbe",
+  "verification": "Original PNG SHA/CRC/native dimensions, exact canonical input bytes, prompt and settings independently validated",
+  "rgb": {
+    "rgb_min": 0,
+    "rgb_max": 255,
+    "rgb_std": 62.87055484998575
+  },
+  "visual_observation": "FLUX.2 4B renders a vivid realistic winter sunset with snow-covered tall left and smaller right peaks and abundant evergreen trees. Both major peak apices and broad silhouette survive, but individual foreground trees and flat-vector layout are substantially re-rendered, with extra slopes. FLUX.3 better preserves the original exact stylized mountain and evenly spaced tree-row geometry while adding sunset and snow; MOSS largely retains the source but misses the requested sunset. Preference among three available originals: FLUX.3 for strict preservation; FLUX.2 4B for realistic scene rendering. Not a six-way verdict."
+}

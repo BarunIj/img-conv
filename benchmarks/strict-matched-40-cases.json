@@ -270,8 +270,8 @@
         "not_applicable": 80
       },
       "C": {
-        "actual": 36,
-        "pending": 24,
+        "actual": 37,
+        "pending": 23,
         "requires_validation": 30,
         "not_applicable": 80
       },
@@ -297,8 +297,8 @@
           "not_applicable": 0
         },
         "C": {
-          "actual": 4,
-          "pending": 6,
+          "actual": 5,
+          "pending": 5,
           "requires_validation": 0,
           "not_applicable": 0
         },
@@ -309,8 +309,8 @@
           "not_applicable": 0
         },
         "total": {
-          "actual": 25,
-          "pending": 15,
+          "actual": 26,
+          "pending": 14,
           "requires_validation": 0,
           "not_applicable": 0
         }
@@ -829,8 +829,8 @@
       }
     },
     "totals": {
-      "actual": 236,
-      "pending": 114,
+      "actual": 237,
+      "pending": 113,
       "requires_validation": 90,
       "not_applicable": 240
     },
@@ -6177,8 +6177,32 @@
           "output_source_mae": 11.065928141276041
         },
         "flux4": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/flux2-klein-4b/I07.png",
+          "git_blob": "d7adabeda6597bd96bb5bb4c7d6d246abd856702",
+          "bytes": 391441,
+          "sha256": "0a591b3e9d97037b5867ac38b6321bbea62d13ffdf9bcceb1527f2227522ab51",
+          "width": 512,
+          "height": 512,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/flux2-klein-4b/I07.json",
+            "git_blob": "a51fd0b7bbf5f2b4595a9821cd1137b6ba50acd8",
+            "bytes": 2310
+          },
+          "source_case": "I07",
+          "timing_seconds": 27.85774595099997,
+          "timing_scope": "inference",
+          "verified_model_input": {
+            "path": "benchmarks/flux3-moss-strict-38/cases/I07/input.png",
+            "git_blob": "4dbe5971a50c54aa5992d89f98529c43b78a6a5d",
+            "bytes": 4432,
+            "sha256": "aadb9f068a835032f27f40b2a2d64258d6345a94beef60f7a69da8bbc6bda93e",
+            "role": "exact_shared_model_input"
+          },
+          "model_revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+          "run_precision": "unquantized torch.float16 model CPU offload; GPU0",
+          "run_archive_sha256": "b330b527f8a7f1d58998c9e500cbca7fbadc57263a057a8500213cbfe39c3bbe",
+          "visual": "FLUX.2 4B renders a vivid realistic winter sunset with snow-covered tall left and smaller right peaks and abundant evergreen trees. Both major peak apices and broad silhouette survive, but individual foreground trees and flat-vector layout are substantially re-rendered, with extra slopes. FLUX.3 better preserves the original exact stylized mountain and evenly spaced tree-row geometry while adding sunset and snow; MOSS largely retains the source but misses the requested sunset. Preference among three available originals: FLUX.3 for strict preservation; FLUX.2 4B for realistic scene rendering. Not a six-way verdict."
         },
         "flux9": {
           "status": "pending",
@@ -6240,7 +6264,8 @@
       "comparison": {
         "strict_pair": "Visual verdict: FLUX. FLUX creates a sunset sky with orange/purple light, snow caps, and the two-mountain/tree geometry still recognizable. MOSS retains virtually the same blue-grey mountains and pale daylight sky, missing sunset.",
         "additional_four": null,
-        "scope": "Source pair and additional four-panel judgments preserved; no new six-way ranking."
+        "scope": "Original FLUX.3/MOSS pair judgment retained; incremental actual FLUX.2 4B comparison among three available originals. Other three pending; no six-way ranking.",
+        "incremental_three_model": "FLUX.2 4B renders a vivid realistic winter sunset with snow-covered tall left and smaller right peaks and abundant evergreen trees. Both major peak apices and broad silhouette survive, but individual foreground trees and flat-vector layout are substantially re-rendered, with extra slopes. FLUX.3 better preserves the original exact stylized mountain and evenly spaced tree-row geometry while adding sunset and snow; MOSS largely retains the source but misses the requested sunset. Preference among three available originals: FLUX.3 for strict preservation; FLUX.2 4B for realistic scene rendering. Not a six-way verdict."
       }
     },
     {
