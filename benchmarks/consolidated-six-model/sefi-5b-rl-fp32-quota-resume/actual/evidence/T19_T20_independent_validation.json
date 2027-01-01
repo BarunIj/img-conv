@@ -1,0 +1,258 @@
+{
+  "scope": "T19/T20 cooperative original FP32 actual native outputs independently verified; T13–T18 images/results/final state bytes unchanged; T01–T12 immutable and untouched",
+  "archive": {
+    "sha256": "2fcef696181671032810ba7d9d937a6991426c76ef61493f9e1bebc2e90341be",
+    "bytes": 40096845,
+    "members": 66,
+    "crc_verified": true,
+    "prior_archive_sha256": "a9b306df560e3765299a9005b7bfabac92e0b12b0c407fd667c29a2ce3a64043",
+    "prior_T13_T18_png_result_and_final_checkpoint_files_byte_equal": 24,
+    "private_archive_not_redistributed": true,
+    "executed_notebook_sha256": "5ad4c38948d7ce60376b15e1d316208749b18583e5f37616ffa09af11eae5a61"
+  },
+  "actual_generated_total": 20,
+  "actual_generated_new": 2,
+  "expected": 50,
+  "failed_in_this_pair": 0,
+  "trace": {
+    "consecutive_solver_steps": 50,
+    "all_four_lane_branch_combinations_each_stage": true,
+    "stage_rows": 400,
+    "stage_calls_by_gpu": [
+      200,
+      200
+    ],
+    "first_final_reference_exact_comparisons": 8,
+    "max_abs": 0,
+    "extra_reference_forward_calls": 8,
+    "all_first_final_branch_sha_pairs_equal": true,
+    "prior_full_intermediate_sequential_parity_not_claimed": true
+  },
+  "group": {
+    "group": [
+      "T19",
+      "T20"
+    ],
+    "pipeline_pair_wall_seconds": 2312.0291067550042,
+    "calibration_extra_reference_seconds": 125.42081773600057,
+    "actual_pipeline_forward_calls": 200,
+    "extra_reference_forward_calls": 8,
+    "actual_stage_calls_by_gpu": [
+      200,
+      200
+    ],
+    "actual_cuda_event_seconds_by_gpu": [
+      1179.8077358398436,
+      2020.2864658203125
+    ],
+    "strict_positive_event_interval_overlap_lower_bound_seconds": 888.065094905152,
+    "dual_nonzero_util_samples": 1183,
+    "peak_allocated": [
+      11656433664,
+      11435447296
+    ],
+    "peak_reserved": [
+      12899581952,
+      12144607232
+    ],
+    "parity_passed_steps": [
+      1,
+      50
+    ],
+    "wall_seconds_including_reference": 2597.338148523,
+    "wall_seconds_excluding_extra_reference": 2471.9173307869996,
+    "effective_seconds_per_image_excluding_extra_reference": 1235.9586653934998,
+    "baseline_T02_reference_seconds_per_image": 1536.009851936,
+    "ratio_vs_T02_reference_not_same_prompt": 1.2427679783667935
+  },
+  "cpu_decode": {
+    "cpu_flags": {
+      "flash": true,
+      "math": true,
+      "mem_efficient": true,
+      "cudnn": true
+    },
+    "restored_cuda_flags": {
+      "flash": false,
+      "math": false,
+      "mem_efficient": true,
+      "cudnn": false
+    },
+    "source": "original default CPU attention route, actual T02 byte parity",
+    "status": "decoded_and_restored"
+  },
+  "official_weights": {
+    "files": 12,
+    "source_fingerprint_exact_to_previous": true,
+    "source_revision": "f5d85ef656b974a25f2e45fce4a17a3eeeea7eef"
+  },
+  "cases": [
+    {
+      "id": "T19",
+      "prompt": "A poster with the exact title \"NIGHT GARDEN\" and subtitle \"OPEN SATURDAY\"",
+      "seed": 42,
+      "output_sha256": "ffee71558722131cb91f34048851d795e14519f9e71e213931426805d48b8462",
+      "output_git_blob": "f51b81cd61175b5aa0e077f84e4575b603ae569a",
+      "output_bytes": 1163596,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "literal_fidelity": "full",
+      "comparison": "SeFi fidelity full (exact visible title and subtitle). Preference: tie between SeFi and FLUX.2 Klein 9B. SeFi renders the exact title NIGHT GARDEN and subtitle OPEN SATURDAY in crisp, white, unobstructed typography against dark garden foliage. FLUX.2 9B also spells both lines exactly in a visually coherent distressed botanical poster. SeFi's clean typography is especially readable, while 9B's distressed lettering is stylistically deliberate. FLUX.2 4B reads OPEN SATURDNAY, an extra N; Qwen obscures part of the top word behind a portrait; DWD renders both requested lines but adds conspicuous extraneous garbled letters, and both DreamLite variants have visibly corrupted subtitle/extra text. Exact legibility prioritized; no claim for other typography prompts.",
+      "matched_originals": [
+        {
+          "model": "Qwen Turbo",
+          "path": "benchmarks/qwen21-turbo-dual-t4-actual-t13-t50/outputs/T19.png",
+          "git_blob": "92fb747bb0682bc56cc62fdbeab8677f592a7392",
+          "sha256": "54e6bc90076b632d418a4b2ff7757bc3cb46e8d63684183115f7a8d52bce86d4",
+          "bytes": 1418766,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A poster with the exact title \"NIGHT GARDEN\" and subtitle \"OPEN SATURDAY\"",
+          "seed": 42
+        },
+        {
+          "model": "FLUX4",
+          "path": "benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T19.png",
+          "git_blob": "2e41f8e822f2af761e61a2daa7bd1700c2492175",
+          "sha256": "84e0976180badc4b7e29c708de41ab276a3a276dc19daca5fcaf87ef3eb8a68a",
+          "bytes": 937013,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A poster with the exact title \"NIGHT GARDEN\" and subtitle \"OPEN SATURDAY\"",
+          "seed": 42
+        },
+        {
+          "model": "FLUX9",
+          "path": "benchmarks/consolidated-six-model/flux2-klein-9b/outputs/T19.png",
+          "git_blob": "a027c2eb367934ee75c873db11873a5816543f69",
+          "sha256": "c4d6be263911b03f54082089073233c7e36c699f4c1ee7794b4d5d53c9f90081",
+          "bytes": 1493796,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A poster with the exact title \"NIGHT GARDEN\" and subtitle \"OPEN SATURDAY\"",
+          "seed": 42
+        },
+        {
+          "model": "DreamLite Mobile",
+          "path": "benchmarks/consolidated-six-model/dreamlite-mobile/outputs/T19.png",
+          "git_blob": "f49f037434d02feb2b34fb103f4de0675dff07bd",
+          "sha256": "410b79c5b322c88b5ab6c7951da3a20edb6ee6f29ea6b2de9296c646952af0d9",
+          "bytes": 1337831,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A poster with the exact title \"NIGHT GARDEN\" and subtitle \"OPEN SATURDAY\"",
+          "seed": 42
+        },
+        {
+          "model": "DreamLite Base",
+          "path": "benchmarks/consolidated-six-model/dreamlite-base/outputs/T19.png",
+          "git_blob": "b98078c3bf501f0b7d1c90f4fe19c3736e338fe5",
+          "sha256": "84ba7c10c76aad4e6bebd8ca565d3d503437b781c5c2d8b35a38540536426935",
+          "bytes": 674573,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A poster with the exact title \"NIGHT GARDEN\" and subtitle \"OPEN SATURDAY\"",
+          "seed": 42
+        },
+        {
+          "model": "DWD",
+          "path": "benchmarks/consolidated-six-model/pruna-dwd-klein-4b-comfy/outputs/T19.png",
+          "git_blob": "f50fb85be444aac2a482dc0042c784d7a3368214",
+          "sha256": "66457b45276ed7a9b4b5d3f4965bc3f614b77698a83ba43ff578e52529370311",
+          "bytes": 560074,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A poster with the exact title \"NIGHT GARDEN\" and subtitle \"OPEN SATURDAY\"",
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "id": "T20",
+      "prompt": "A colorful tropical fruit market with pineapples, mangoes and baskets of oranges",
+      "seed": 42,
+      "output_sha256": "e7e04072dcf60fce88ab1b46d9edafaa6f33ae4171c5ec23c9d9391d34f8c3a0",
+      "output_git_blob": "9e0624dd0321f373c98cf43214cf994766cdbf00",
+      "output_bytes": 1808475,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "literal_fidelity": "full",
+      "comparison": "SeFi fidelity full. Preference: tie among SeFi, FLUX.2 Klein 4B/9B and Pruna DWD. SeFi shows recognizable pineapples, green-yellow mangoes and a woven basket of oranges in the foreground, with market canopies and people visible behind; strong fruit texture, color and scene coherence. FLUX.2 4B/9B and DWD give equally convincing fruit assortment, baskets and broader market context. Qwen gives a tight fruit close-up with mango identity less clear and weaker market context. DreamLite Mobile/Base show bright tropical stalls but some fruit forms or pineapple textures are distorted and mangoes less distinct. The prompt does not require a particular market crowd, angle or number of baskets beyond the visible assortment, so the strongest faithful compositions tie.",
+      "matched_originals": [
+        {
+          "model": "Qwen Turbo",
+          "path": "benchmarks/qwen21-turbo-dual-t4-actual-t13-t50/outputs/T20.png",
+          "git_blob": "38d42c90eaa01ace3351172ca98950abca430ba9",
+          "sha256": "dc1f4da8c09d189f5ca36b2add0770d889197f7bbb617ab02dd00e8c33b1cf73",
+          "bytes": 2010642,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A colorful tropical fruit market with pineapples, mangoes and baskets of oranges",
+          "seed": 42
+        },
+        {
+          "model": "FLUX4",
+          "path": "benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T20.png",
+          "git_blob": "c74b061499ff7eb5212bff61334027303ad7db51",
+          "sha256": "05ae749a7652d40684e532d72cbae4bca4fac4421bc978ef1d6773aa6b081455",
+          "bytes": 1940162,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A colorful tropical fruit market with pineapples, mangoes and baskets of oranges",
+          "seed": 42
+        },
+        {
+          "model": "FLUX9",
+          "path": "benchmarks/consolidated-six-model/flux2-klein-9b/outputs/T20.png",
+          "git_blob": "fb3a08c2b47c8b8015432ff8a9593c7e15b54b43",
+          "sha256": "fd6ff67daeeb582c88cd2c2df51dd0b794fa2600acf1aefdad2f6cc7c5409be1",
+          "bytes": 2110338,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A colorful tropical fruit market with pineapples, mangoes and baskets of oranges",
+          "seed": 42
+        },
+        {
+          "model": "DreamLite Mobile",
+          "path": "benchmarks/consolidated-six-model/dreamlite-mobile/outputs/T20.png",
+          "git_blob": "5f0ce68f368ca00d301d1677c9fff9fae3adc2fb",
+          "sha256": "6ee6096f591fc4617b40300ba9b37a0e6a822528c21779ec51a8ae8fbf1b6d1d",
+          "bytes": 1852465,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A colorful tropical fruit market with pineapples, mangoes and baskets of oranges",
+          "seed": 42
+        },
+        {
+          "model": "DreamLite Base",
+          "path": "benchmarks/consolidated-six-model/dreamlite-base/outputs/T20.png",
+          "git_blob": "e0f0aa9510abb5cefc879463c2ffbbbb477d8577",
+          "sha256": "da45c8b52dd27066bf5a19f4db6cc1e9bda73ff817e4cf6076e23cbee805ccd8",
+          "bytes": 1351774,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A colorful tropical fruit market with pineapples, mangoes and baskets of oranges",
+          "seed": 42
+        },
+        {
+          "model": "DWD",
+          "path": "benchmarks/consolidated-six-model/pruna-dwd-klein-4b-comfy/outputs/T20.png",
+          "git_blob": "a3ec943a81e58e4ce082ab54e621f8fa6d8de676",
+          "sha256": "e9d6fa65314dfa55b3441bff86d4339299b2db93224c32f22b30b4af2fbe6b3b",
+          "bytes": 1991413,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A colorful tropical fruit market with pineapples, mangoes and baskets of oranges",
+          "seed": 42
+        }
+      ]
+    }
+  ],
+  "notes": "No unfinished later cases counted, no raw conditioning tensors or latent checkpoint binaries redistributed. Timing ratio versus T02 is different-prompt effective throughput, not controlled same-prompt speedup."
+}
