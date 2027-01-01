@@ -1,5 +1,7 @@
 # Complete benchmark status — 31 December 2026, 19:47 IST
 
+**Complete single-file visual galleries (published 1 January 2027):** [All image generation — 431 actual outputs](ALL_IMAGE_GENERATION_COMPARISON.md) · [All image editing — 130 cases, 380 actual outputs](ALL_IMAGE_EDITING_COMPARISON.md). Exact prompts, inputs and outputs inline. Controlled-generation appendix in editing repeats the 20 MOSS control outputs for context, not included in editing count. No new model tests were run.
+
 **Current evidence checkpoint.** This is the consolidated handoff for the entire image, editing, texture, and world-model campaign. It reconciles the chronological [master report](MASTER_BENCHMARK_REPORT.md), [historical status/evidence ledger](BENCHMARK_STATUS.md), and the newest geometry handoff. All numbers below represent verified actual outputs unless explicitly marked **reported by user**, **prepared only**, or **optional**. GitHub main was checked through commit `1afda7bce40f18274ea3449d3adecb0b3deaeff0`; no newer results were published before this snapshot. This is not a fresh GPU-runtime or quota check.
 
 ## 1. Done — verified execution coverage
