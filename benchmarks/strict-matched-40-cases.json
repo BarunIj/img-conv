@@ -258,8 +258,8 @@
   "counts": {
     "byTask": {
       "A": {
-        "actual": 128,
-        "pending": 42,
+        "actual": 131,
+        "pending": 39,
         "requires_validation": 0,
         "not_applicable": 0
       },
@@ -733,8 +733,8 @@
       },
       "qwenbase": {
         "A": {
-          "actual": 7,
-          "pending": 3,
+          "actual": 10,
+          "pending": 0,
           "requires_validation": 0,
           "not_applicable": 0
         },
@@ -757,8 +757,8 @@
           "not_applicable": 10
         },
         "total": {
-          "actual": 7,
-          "pending": 3,
+          "actual": 10,
+          "pending": 0,
           "requires_validation": 0,
           "not_applicable": 30
         }
@@ -829,8 +829,8 @@
       }
     },
     "totals": {
-      "actual": 293,
-      "pending": 57,
+      "actual": 296,
+      "pending": 54,
       "requires_validation": 90,
       "not_applicable": 240
     },
@@ -2921,8 +2921,26 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "qwenbase": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/qwen21-base/T08.png",
+          "git_blob": "ae5571fbffc06859645ac6719fe73a6d49c5506f",
+          "bytes": 1730035,
+          "sha256": "491800dca650b57c87e2c1f4045f1139217798860960a2a3b9f6fa9d9274207e",
+          "width": 1024,
+          "height": 1024,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/qwen21-base/T08.json",
+            "git_blob": "ac6449b4934ee7ae24bae50458319448c9685979",
+            "bytes": 4252
+          },
+          "source_case": "T08",
+          "timing_seconds": 175.74648600199998,
+          "timing_scope": "denoise only (encode/decode/whole case in source record)",
+          "model_revision": "d26bb61231c349cf6b7896fa83353113880e1ba3",
+          "run_precision": "experimental FP16 text/DiT, FP32 VAE, not native BF16",
+          "run_archive_sha256": "2363f29eabef9f55fef5e2c89c4ec36d85e214fc6bac8d409d68682cdc750b17",
+          "visual": "Full literal fidelity. Wide paved urban street with marked lanes, streetlight, a moving car, bordering trees and a distant apartment-tower skyline under clear blue sky; credible open urban roadway, similar broader city context to Qwen Turbo. Strong literal match; generic prompt specifies no dense sidewalk or framing, no sole winner.",
+          "literal_fidelity": "full"
         },
         "moss4": {
           "status": "pending",
@@ -2939,7 +2957,8 @@
         "qwen_fidelity": "Full — Coherent broad city road, lane markings, vehicles, trees and high-rise background.",
         "same_512_ranked_pair": "MOSS SFT (slight).** Both clearly depict city streets. MOSS SFT has a strong centered avenue, coherent vanishing point and evening lighting; FLUX has more foreground activity (cyclist and crossing) but a cluttered composition. Subjective preference for MOSS composition, not a semantic failure by FLUX.",
         "moss_base_context": "Recognizable urban street with buildings, vehicles and pedestrians.",
-        "same_384": "Tie: GenFirst CPU/T4 very close visual content; no byte parity asserted."
+        "same_384": "Tie: GenFirst CPU/T4 very close visual content; no byte parity asserted.",
+        "incremental_qwenbase": "Full literal fidelity. Wide paved urban street with marked lanes, streetlight, a moving car, bordering trees and a distant apartment-tower skyline under clear blue sky; credible open urban roadway, similar broader city context to Qwen Turbo. Strong literal match; generic prompt specifies no dense sidewalk or framing, no sole winner."
       }
     },
     {
@@ -3165,8 +3184,26 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "qwenbase": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/qwen21-base/T09.png",
+          "git_blob": "d10bb3fc3f7f12cb5609605ca607280e01f05509",
+          "bytes": 1308906,
+          "sha256": "a37504523f9e904bf9434281890cb32a5ba132c602882d58e1569d045c7d5e09",
+          "width": 1024,
+          "height": 1024,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/qwen21-base/T09.json",
+            "git_blob": "dd02d9e0e5968af68244cf54cee13a518e8fd871",
+            "bytes": 4247
+          },
+          "source_case": "T09",
+          "timing_seconds": 176.3477717779997,
+          "timing_scope": "denoise only (encode/decode/whole case in source record)",
+          "model_revision": "d26bb61231c349cf6b7896fa83353113880e1ba3",
+          "run_precision": "experimental FP16 text/DiT, FP32 VAE, not native BF16",
+          "run_archive_sha256": "2363f29eabef9f55fef5e2c89c4ec36d85e214fc6bac8d409d68682cdc750b17",
+          "visual": "Full literal fidelity. A detailed seated white humanoid robot with joint panels, exposed mechanical mechanisms and a neutral studio backdrop, polished realistic surfaces and expressive pose. Some stylized asymmetry/scuffing, but no specific robot type or pose requested; competitive with the other full robot outputs and no sole winner.",
+          "literal_fidelity": "full"
         },
         "moss4": {
           "status": "pending",
@@ -3183,7 +3220,8 @@
         "qwen_fidelity": "Full — Clean humanoid robot portrait, mechanical neck, torso and joints on a plain studio background.",
         "same_512_ranked_pair": "FLUX.** FLUX presents a detailed, coherent full-body humanoid robot in a workshop. MOSS SFT has a charming robot but includes large garbled, unsolicited text, while Base is a minimal drawing. FLUX avoids that distraction.",
         "moss_base_context": "Minimal stylized robot-head line drawing, valid generic robot but much less detail.",
-        "same_384": "Tie: GenFirst CPU/T4 very close visual content; no byte parity asserted."
+        "same_384": "Tie: GenFirst CPU/T4 very close visual content; no byte parity asserted.",
+        "incremental_qwenbase": "Full literal fidelity. A detailed seated white humanoid robot with joint panels, exposed mechanical mechanisms and a neutral studio backdrop, polished realistic surfaces and expressive pose. Some stylized asymmetry/scuffing, but no specific robot type or pose requested; competitive with the other full robot outputs and no sole winner."
       }
     },
     {
@@ -3409,8 +3447,26 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "qwenbase": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/qwen21-base/T10.png",
+          "git_blob": "f1a88f59894c5a3cb6eb6eeac293109ed38301cb",
+          "bytes": 1602357,
+          "sha256": "9fd626673ef21d782627b49ad391224cb17b2fd60ea5ccf7e30ebaae8ed4aec8",
+          "width": 1024,
+          "height": 1024,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/qwen21-base/T10.json",
+            "git_blob": "b285a4d8b0fc7cee5d0a1d5e519269f97489f0b1",
+            "bytes": 4284
+          },
+          "source_case": "T10",
+          "timing_seconds": 175.55129327000031,
+          "timing_scope": "denoise only (encode/decode/whole case in source record)",
+          "model_revision": "d26bb61231c349cf6b7896fa83353113880e1ba3",
+          "run_precision": "experimental FP16 text/DiT, FP32 VAE, not native BF16",
+          "run_archive_sha256": "2363f29eabef9f55fef5e2c89c4ec36d85e214fc6bac8d409d68682cdc750b17",
+          "visual": "Full literal fidelity. Photographic red sports coupe from front three-quarter angle, visible wheels, clean body panels and distinctive red finish in a simple outdoor composition; believable windshield/reflections. Generic prompt specifies no make, logo or framing. Strong match comparable with the other faithful same-resolution sports-car outputs; no sole winner.",
+          "literal_fidelity": "full"
         },
         "moss4": {
           "status": "pending",
@@ -3427,7 +3483,8 @@
         "qwen_fidelity": "Full — Plausible vivid red sports car, three-quarter angle, visible wheels and coherent reflections.",
         "same_512_ranked_pair": "Tie.** Both depict realistic red sports cars in motion. FLUX adds a race-track setting, detailed reflections and race number; MOSS SFT shows a coherent road-going sports car with attractive motion blur. Neither road/track nor car type was specified.",
         "moss_base_context": "Red sports car driving on road, clear requested subject.",
-        "same_384": "Tie: GenFirst CPU/T4 very close visual content; no byte parity asserted."
+        "same_384": "Tie: GenFirst CPU/T4 very close visual content; no byte parity asserted.",
+        "incremental_qwenbase": "Full literal fidelity. Photographic red sports coupe from front three-quarter angle, visible wheels, clean body panels and distinctive red finish in a simple outdoor composition; believable windshield/reflections. Generic prompt specifies no make, logo or framing. Strong match comparable with the other faithful same-resolution sports-car outputs; no sole winner."
       }
     },
     {
