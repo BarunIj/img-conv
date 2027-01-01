@@ -1,0 +1,133 @@
+{
+  "source_master_commit": "10f3531e7539240947c30509020a0ebecb5d3945",
+  "source_original_commit": "d1edf9c2425a6aa34d961e8e27fa1a535281215b",
+  "status": "offline_validated_not_executed",
+  "new_model_outputs": 0,
+  "planned_missing_per_model": 15,
+  "planned_four_model_total": 60,
+  "notebook_sha256": "230568255db69962bb42b390aea0d7b66e5dd97e62da3f4dd1ab19c38530e4e7",
+  "fixture_zip_sha256": "74807c7303dcab53a62354f8f402e401bec9fc36aa23470c2ab27c2a4f580a96",
+  "canonical_ledger_sha256": "3168c0380ba7c6750e892c9ffb27522a2ee51a850ff55d1ad6b6fbc9f4000a67",
+  "cases": [
+    {
+      "continuation_id": "I07",
+      "strict_master_id": "C05",
+      "source_id": "I07",
+      "prompt": "A snow-covered mountain landscape at sunset, preserve mountain silhouette and trees",
+      "canonical_original_sha256": "aadb9f068a835032f27f40b2a2d64258d6345a94beef60f7a69da8bbc6bda93e",
+      "all_four_pending": true
+    },
+    {
+      "continuation_id": "I08",
+      "strict_master_id": "C06",
+      "source_id": "I08",
+      "prompt": "A misty green mountain landscape in spring, preserve the scene geometry",
+      "canonical_original_sha256": "aadb9f068a835032f27f40b2a2d64258d6345a94beef60f7a69da8bbc6bda93e",
+      "all_four_pending": true
+    },
+    {
+      "continuation_id": "I10",
+      "strict_master_id": "C07",
+      "source_id": "I10",
+      "prompt": "A photorealistic white cottage with a red roof, preserve building geometry and path",
+      "canonical_original_sha256": "a829cc2f2f51a66274177e8d159615ed7d6d7c6017548383c81ca7b58cb4239b",
+      "all_four_pending": true
+    },
+    {
+      "continuation_id": "I11",
+      "strict_master_id": "C08",
+      "source_id": "I11",
+      "prompt": "A cozy cottage at nighttime with warm lit windows and a starry sky",
+      "canonical_original_sha256": "a829cc2f2f51a66274177e8d159615ed7d6d7c6017548383c81ca7b58cb4239b",
+      "all_four_pending": true
+    },
+    {
+      "continuation_id": "I13",
+      "strict_master_id": "C09",
+      "source_id": "I13",
+      "prompt": "A blue sphere beside a golden cube on a wooden desk, preserve object placement",
+      "canonical_original_sha256": "61b69d1937a0aedc89fb72c6ef42a99fd64727ad53c063685b9e2c4f02ba17ab",
+      "all_four_pending": true
+    },
+    {
+      "continuation_id": "I14",
+      "strict_master_id": "C10",
+      "source_id": "I14",
+      "prompt": "A silver metallic sphere and a red cube in studio lighting, same composition",
+      "canonical_original_sha256": "61b69d1937a0aedc89fb72c6ef42a99fd64727ad53c063685b9e2c4f02ba17ab",
+      "all_four_pending": true
+    },
+    {
+      "continuation_id": "I06",
+      "strict_master_id": "D02",
+      "source_id": "I06",
+      "prompt": "A detailed pencil sketch of a red sports car on the same road",
+      "canonical_original_sha256": "b66cfe3bcd557892b2e97aab30f45514eef34b7e5866f8b3c8601e16dbf5c0ad",
+      "all_four_pending": true
+    },
+    {
+      "continuation_id": "I09",
+      "strict_master_id": "D03",
+      "source_id": "I09",
+      "prompt": "A vivid watercolor rendering of the mountain and forest scene",
+      "canonical_original_sha256": "aadb9f068a835032f27f40b2a2d64258d6345a94beef60f7a69da8bbc6bda93e",
+      "all_four_pending": true
+    },
+    {
+      "continuation_id": "I12",
+      "strict_master_id": "D04",
+      "source_id": "I12",
+      "prompt": "An architectural watercolor cottage, same roof, door, windows and path",
+      "canonical_original_sha256": "a829cc2f2f51a66274177e8d159615ed7d6d7c6017548383c81ca7b58cb4239b",
+      "all_four_pending": true
+    },
+    {
+      "continuation_id": "I15",
+      "strict_master_id": "D05",
+      "source_id": "I15",
+      "prompt": "A claymation sphere and cube on the same table with soft shadows",
+      "canonical_original_sha256": "61b69d1937a0aedc89fb72c6ef42a99fd64727ad53c063685b9e2c4f02ba17ab",
+      "all_four_pending": true
+    },
+    {
+      "continuation_id": "F3-31",
+      "strict_master_id": "D06",
+      "source_id": "FLUX3-31",
+      "prompt": "Turn it into watercolor.",
+      "canonical_original_sha256": "6132f4bca8c657e0a475dcd8d4ebd274843550f1cf88f5fc23c874f18b7094ff",
+      "all_four_pending": true
+    },
+    {
+      "continuation_id": "F3-32",
+      "strict_master_id": "D07",
+      "source_id": "FLUX3-32",
+      "prompt": "Render the same scene as a soft pastel illustration, keeping subject and composition.",
+      "canonical_original_sha256": "709d0d887ef894dc4471b9e2e384c13efbe9f4217addd97ef9afcfb940d6187d",
+      "all_four_pending": true
+    },
+    {
+      "continuation_id": "F3-33",
+      "strict_master_id": "D08",
+      "source_id": "FLUX3-33",
+      "prompt": "Make a cinematic black-and-white photograph from this image; preserve the pose and framing.",
+      "canonical_original_sha256": "b87e2134d6ca8bce8cbe6f5299a74b7e8a2c488d097501b11c5d06904ed36091",
+      "all_four_pending": true
+    },
+    {
+      "continuation_id": "F3-34",
+      "strict_master_id": "D09",
+      "source_id": "FLUX3-34",
+      "prompt": "Re-render this library as a warm 3D architectural miniature; keep the spatial layout.",
+      "canonical_original_sha256": "275bc58e46acf13f63638cb1a985cc3083231c7ab0b7db83fa097ba459d55ccf",
+      "all_four_pending": true
+    },
+    {
+      "continuation_id": "F3-35",
+      "strict_master_id": "D10",
+      "source_id": "FLUX3-35",
+      "prompt": "Reimagine the same mountain scene as a vintage travel poster without text.",
+      "canonical_original_sha256": "8b18ae08ef8d2b60677f34e5817c0f76de7596e41c32a33e7f1eede68d508a3e",
+      "all_four_pending": true
+    }
+  ]
+}
