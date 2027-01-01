@@ -1,8 +1,10 @@
-# Benchmark status — 31 December 2026 (IST; current snapshot 19:47)
+# Benchmark status — live report links and historical evidence
 
 **Complete single-file visual galleries (published 1 January 2027):** [All image generation — 431 actual outputs](ALL_IMAGE_GENERATION_COMPARISON.md) · [All image editing — 130 cases, 380 actual outputs](ALL_IMAGE_EDITING_COMPARISON.md). Exact prompts, inputs and outputs inline. Controlled-generation appendix in editing repeats the 20 MOSS control outputs for context, not included in editing count. No new model tests were run.
 
-**[Current consolidated done / remaining / blocked report](CURRENT_BENCHMARK_STATUS_2026-12-31.md)** — 16/50 SeFi 5B verified, 34 left; seven user-managed suites await 111 original-output verifications (36 previously reported done). Geometry dual-T4 notebook delivered, 0/10 actual. Historical chronological entries below retain the earlier checkpoint dates.
+**Live benchmark reports (verified 1 January 2027):** [Strict matched 40-case benchmark](STRICT_MATCHED_40_CASE_BENCHMARK.md) · [Machine-readable ledger](strict-matched-40-cases.json) — 311/350 actual; 39 known-compatible pending generation slots (29 user-managed/artifact-first and 10 Krea gate-dependent), 90 capability-validation slots and 240 N/A. All 180 known-compatible B/C/D editing and reference-generation slots complete. Separately, [SeFi 5B RL native FP32 generation](consolidated-six-model/sefi-5b-rl-fp32-quota-resume/actual/README.md) — 32/50 actual, 18 remaining. These figures are evidence counts, not a live GPU or quota reading; the linked reports are authoritative for newer progress.
+
+**[Historical consolidated done / remaining / blocked checkpoint](CURRENT_BENCHMARK_STATUS_2026-12-31.md)** — the dated snapshot recorded 16/50 SeFi 5B verified, 34 left; seven user-managed suites awaited 111 original-output verifications (36 previously reported done). Geometry dual-T4 notebook delivered, 0/10 actual. Historical chronological entries below retain their checkpoint dates.
 
 This index records **actual generated outputs** separately from fixture preparation, smoke failures, and hardware/access gates. Original output images, matched input fixtures, prompts, timings, model revisions, and notebooks are stored in the linked reports. No generated frames from conditioning are counted as new results.
 
