@@ -258,8 +258,8 @@
   "counts": {
     "byTask": {
       "A": {
-        "actual": 125,
-        "pending": 45,
+        "actual": 128,
+        "pending": 42,
         "requires_validation": 0,
         "not_applicable": 0
       },
@@ -733,8 +733,8 @@
       },
       "qwenbase": {
         "A": {
-          "actual": 4,
-          "pending": 6,
+          "actual": 7,
+          "pending": 3,
           "requires_validation": 0,
           "not_applicable": 0
         },
@@ -757,8 +757,8 @@
           "not_applicable": 10
         },
         "total": {
-          "actual": 4,
-          "pending": 6,
+          "actual": 7,
+          "pending": 3,
           "requires_validation": 0,
           "not_applicable": 30
         }
@@ -829,8 +829,8 @@
       }
     },
     "totals": {
-      "actual": 290,
-      "pending": 60,
+      "actual": 293,
+      "pending": 57,
       "requires_validation": 90,
       "not_applicable": 240
     },
@@ -2132,8 +2132,26 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "qwenbase": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/qwen21-base/T05.png",
+          "git_blob": "577e284f1be62049f66ae48cc9a03a882a023499",
+          "bytes": 2295001,
+          "sha256": "11df4fd223074dfc3601db18edf208de9630bd82410e4b04e569795adf7277b7",
+          "width": 1024,
+          "height": 1024,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/qwen21-base/T05.json",
+            "git_blob": "ee3f0842a54eb2d181dcde202fded9f9c135794d",
+            "bytes": 4216
+          },
+          "source_case": "T05",
+          "timing_seconds": 175.13958436600024,
+          "timing_scope": "denoise only (encode/decode/whole case in source record)",
+          "model_revision": "d26bb61231c349cf6b7896fa83353113880e1ba3",
+          "run_precision": "experimental FP16 text/DiT, FP32 VAE, not native BF16",
+          "run_archive_sha256": "826d93347dd6a139daed918dd4a17b825ba13f2afe0c4382fd11e2b9545c3fd7",
+          "visual": "Visual failure: strong photographic male lion portrait, but the background is natural vegetation and dry ground, not a train station. Same omission as Qwen Turbo. Source SeFi and DWD station scenes remain preferred because both lion and station are visibly present.",
+          "literal_fidelity": "failed_train_station_context"
         },
         "moss4": {
           "status": "pending",
@@ -2150,7 +2168,8 @@
         "qwen_fidelity": "Fail — Lion against a natural green background, with no train or platform.",
         "same_512_ranked_pair": "FLUX.** Both place a lion beside a train. FLUX includes a readable CENTRAL STATION sign, platform, carriage, and commuters, making the unusual requested location especially explicit. MOSS SFT is a convincing alternative with a resting lion and passing train.",
         "moss_base_context": "Lion centered on station platform, tracks/roof clearly visible.",
-        "same_384": "Tie: GenFirst CPU/T4 very close visual content; no byte parity asserted."
+        "same_384": "Tie: GenFirst CPU/T4 very close visual content; no byte parity asserted.",
+        "incremental_qwenbase": "Visual failure: strong photographic male lion portrait, but the background is natural vegetation and dry ground, not a train station. Same omission as Qwen Turbo. Source SeFi and DWD station scenes remain preferred because both lion and station are visibly present."
       }
     },
     {
@@ -2376,8 +2395,26 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "qwenbase": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/qwen21-base/T06.png",
+          "git_blob": "29e778f6acfd30bc2d45a4ac47f4be923bd62d0f",
+          "bytes": 1799952,
+          "sha256": "07868d6599db415a956210421149d6fd55845d11874143a2f7ea8a7bb97a7787",
+          "width": 1024,
+          "height": 1024,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/qwen21-base/T06.json",
+            "git_blob": "82a106e5dcf46e612b02b3fd0ebb64b7b29aa208",
+            "bytes": 4205
+          },
+          "source_case": "T06",
+          "timing_seconds": 175.34406610299993,
+          "timing_scope": "denoise only (encode/decode/whole case in source record)",
+          "model_revision": "d26bb61231c349cf6b7896fa83353113880e1ba3",
+          "run_precision": "experimental FP16 text/DiT, FP32 VAE, not native BF16",
+          "run_archive_sha256": "826d93347dd6a139daed918dd4a17b825ba13f2afe0c4382fd11e2b9545c3fd7",
+          "visual": "Full literal fidelity. Naturalistic wide rocky mountain ridge with forested slopes under a blue sky, warm low-angle light and receding ridges. Comparable to the Qwen Turbo ridge and other faithful alpine/mountain outputs; no specific mountain type, framing or snow requested, no sole winner.",
+          "literal_fidelity": "full"
         },
         "moss4": {
           "status": "pending",
@@ -2394,7 +2431,8 @@
         "qwen_fidelity": "Full — Credible forested jagged mountains with warm side lighting and atmospheric depth.",
         "same_512_ranked_pair": "FLUX (slight).** Both are faithful mountain scenes. FLUX has a sharply defined snowy peak and clear foreground/forest/valley layers; MOSS SFT presents softer, atmospheric distant slopes. Preference for FLUX is compositional clarity, not a missing subject in MOSS.",
         "moss_base_context": "Photographic snowy mountain under clouds.",
-        "same_384": "Tie: GenFirst CPU/T4 very close visual content; no byte parity asserted."
+        "same_384": "Tie: GenFirst CPU/T4 very close visual content; no byte parity asserted.",
+        "incremental_qwenbase": "Full literal fidelity. Naturalistic wide rocky mountain ridge with forested slopes under a blue sky, warm low-angle light and receding ridges. Comparable to the Qwen Turbo ridge and other faithful alpine/mountain outputs; no specific mountain type, framing or snow requested, no sole winner."
       }
     },
     {
@@ -2620,8 +2658,26 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "qwenbase": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/qwen21-base/T07.png",
+          "git_blob": "93cbfcd3c41364372fc379acc2e4e6f708518eee",
+          "bytes": 1454532,
+          "sha256": "b9aa069d15acce098cd11c7331a60052731cec495f51f19e092351caefbbe9af",
+          "width": 1024,
+          "height": 1024,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/qwen21-base/T07.json",
+            "git_blob": "e53552405cb872006bf63ee316b299af570f931e",
+            "bytes": 4234
+          },
+          "source_case": "T07",
+          "timing_seconds": 175.375738618,
+          "timing_scope": "denoise only (encode/decode/whole case in source record)",
+          "model_revision": "d26bb61231c349cf6b7896fa83353113880e1ba3",
+          "run_precision": "experimental FP16 text/DiT, FP32 VAE, not native BF16",
+          "run_archive_sha256": "826d93347dd6a139daed918dd4a17b825ba13f2afe0c4382fd11e2b9545c3fd7",
+          "visual": "Partial fidelity: convincing photographic cappuccino close-up in a white cup on a wood table, with blurred background, but no recognizable coffee-shop interior, barista counter or room context. Similar framing omission as Qwen Turbo. The source FLUX2 4B/9B and DWD coffee-shop scenes remain preferred.",
+          "literal_fidelity": "partial_coffee_shop_context"
         },
         "moss4": {
           "status": "pending",
@@ -2638,7 +2694,8 @@
         "qwen_fidelity": "Partial — Well-rendered latte art and cup on wood; only a blurred chair suggests a café, no plain shop scene.",
         "same_512_ranked_pair": "FLUX.** FLUX depicts an actual café interior, counter, barista and patrons; MOSS SFT gives a coffee-cup promotional graphic and unnecessary distorted lettering. MOSS Base is a logo with misspelled text. FLUX best realizes the literal location.",
         "moss_base_context": "Logo rather than shop environment; misspelled “Coffee Shap”.",
-        "same_384": "Tie: GenFirst CPU/T4 very close visual content; no byte parity asserted."
+        "same_384": "Tie: GenFirst CPU/T4 very close visual content; no byte parity asserted.",
+        "incremental_qwenbase": "Partial fidelity: convincing photographic cappuccino close-up in a white cup on a wood table, with blurred background, but no recognizable coffee-shop interior, barista counter or room context. Similar framing omission as Qwen Turbo. The source FLUX2 4B/9B and DWD coffee-shop scenes remain preferred."
       }
     },
     {
