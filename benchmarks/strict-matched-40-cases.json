@@ -258,8 +258,8 @@
   "counts": {
     "byTask": {
       "A": {
-        "actual": 122,
-        "pending": 48,
+        "actual": 125,
+        "pending": 45,
         "requires_validation": 0,
         "not_applicable": 0
       },
@@ -733,8 +733,8 @@
       },
       "qwenbase": {
         "A": {
-          "actual": 1,
-          "pending": 9,
+          "actual": 4,
+          "pending": 6,
           "requires_validation": 0,
           "not_applicable": 0
         },
@@ -757,8 +757,8 @@
           "not_applicable": 10
         },
         "total": {
-          "actual": 1,
-          "pending": 9,
+          "actual": 4,
+          "pending": 6,
           "requires_validation": 0,
           "not_applicable": 30
         }
@@ -829,8 +829,8 @@
       }
     },
     "totals": {
-      "actual": 287,
-      "pending": 63,
+      "actual": 290,
+      "pending": 60,
       "requires_validation": 90,
       "not_applicable": 240
     },
@@ -1343,8 +1343,26 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "qwenbase": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/qwen21-base/T02.png",
+          "git_blob": "a82195fd334f845a49e5cc74b62babfca6be6123",
+          "bytes": 2421438,
+          "sha256": "383a710500c1a31ba6832695754d5c53e1c891e63a8f726392283712407b8fbe",
+          "width": 1024,
+          "height": 1024,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/qwen21-base/T02.json",
+            "git_blob": "31938070dcd1850b13ac1bcdb990faf3daaebfad",
+            "bytes": 4194
+          },
+          "source_case": "T02",
+          "timing_seconds": 170.30905165500008,
+          "timing_scope": "denoise only (encode/decode/whole case in source record)",
+          "model_revision": "d26bb61231c349cf6b7896fa83353113880e1ba3",
+          "run_precision": "experimental FP16 text/DiT, FP32 VAE, not native BF16",
+          "run_archive_sha256": "973f06fd7fca746afd3bac9508b53c6356e10ac466bfb87efc074ea90630686e",
+          "visual": "Full literal fidelity. Strong photorealistic tiger close portrait in natural green setting; vivid stripe pattern, realistic fur and whiskers. Eyes mostly narrowed rather than the eye-open comparator, but prompt does not specify pose. Competitive same-resolution result; no sole winner.",
+          "literal_fidelity": "full"
         },
         "moss4": {
           "status": "pending",
@@ -1361,7 +1379,8 @@
         "qwen_fidelity": "Full — Sharp tiger portrait, characteristic stripes and whiskers, coherent facial anatomy.",
         "same_512_ranked_pair": "Tie.** FLUX renders a full-body tiger in a forest; MOSS SFT gives a centered, sharp-eyed face portrait with strong whisker and stripe detail. Neither approach is required by the prompt.",
         "moss_base_context": "Side-profile striped tiger outdoors, clear subject.",
-        "same_384": "Tie: GenFirst CPU/T4 very close visual content; no byte parity asserted."
+        "same_384": "Tie: GenFirst CPU/T4 very close visual content; no byte parity asserted.",
+        "incremental_qwenbase": "Full literal fidelity. Strong photorealistic tiger close portrait in natural green setting; vivid stripe pattern, realistic fur and whiskers. Eyes mostly narrowed rather than the eye-open comparator, but prompt does not specify pose. Competitive same-resolution result; no sole winner."
       }
     },
     {
@@ -1587,8 +1606,26 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "qwenbase": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/qwen21-base/T03.png",
+          "git_blob": "d40af8e104e0e23bccc854cee89e1d8985f27403",
+          "bytes": 2454238,
+          "sha256": "d6c8ff387c3ba680ad0cf60d436d2d63b1b118cb1ea4beefdb86aee80d834b0a",
+          "width": 1024,
+          "height": 1024,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/qwen21-base/T03.json",
+            "git_blob": "73b879655256e5bcdf95a48ccd25d1364cd60914",
+            "bytes": 4317
+          },
+          "source_case": "T03",
+          "timing_seconds": 175.50419769300015,
+          "timing_scope": "denoise only (encode/decode/whole case in source record)",
+          "model_revision": "d26bb61231c349cf6b7896fa83353113880e1ba3",
+          "run_precision": "experimental FP16 text/DiT, FP32 VAE, not native BF16",
+          "run_archive_sha256": "973f06fd7fca746afd3bac9508b53c6356e10ac466bfb87efc074ea90630686e",
+          "visual": "Visual failure: one photorealistic tiger rather than the requested lion and tiger. Lion absent and count wrong despite excellent individual tiger rendering. Several retained comparator models fail distinct-species composition; SeFi and DreamLite outputs that depict both animals remain better for literal fidelity. Do not count technical PNG completion as prompt pass.",
+          "literal_fidelity": "failed_distinct_species_or_count"
         },
         "moss4": {
           "status": "pending",
@@ -1605,7 +1642,8 @@
         "qwen_fidelity": "Fail — One tiger only: no lion visible at all.",
         "same_512_ranked_pair": "FLUX.** Both species are unmistakable and independently readable, standing together with mostly visible bodies. MOSS SFT has both too, but its close crop and open-mouthed lion obscure part of the animals; FLUX is the clearer two-subject composition.",
         "moss_base_context": "Distinct lion resting on rock and tiger in foreground, both unmistakable.",
-        "same_384": "Tie: GenFirst CPU/T4 very close visual content; no byte parity asserted."
+        "same_384": "Tie: GenFirst CPU/T4 very close visual content; no byte parity asserted.",
+        "incremental_qwenbase": "Visual failure: one photorealistic tiger rather than the requested lion and tiger. Lion absent and count wrong despite excellent individual tiger rendering. Several retained comparator models fail distinct-species composition; SeFi and DreamLite outputs that depict both animals remain better for literal fidelity. Do not count technical PNG completion as prompt pass."
       }
     },
     {
@@ -1831,8 +1869,26 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "qwenbase": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/qwen21-base/T04.png",
+          "git_blob": "e0d4f3faeb273474072449b1a77099aca41e7e04",
+          "bytes": 2341037,
+          "sha256": "7a46abe0730834eee5d6dbb01778d2c683e5d61848575e058f1d03f71e65a990",
+          "width": 1024,
+          "height": 1024,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/qwen21-base/T04.json",
+            "git_blob": "1219bb73b262d9c1e218728818295ec53e8cd691",
+            "bytes": 4238
+          },
+          "source_case": "T04",
+          "timing_seconds": 175.48693491099993,
+          "timing_scope": "denoise only (encode/decode/whole case in source record)",
+          "model_revision": "d26bb61231c349cf6b7896fa83353113880e1ba3",
+          "run_precision": "experimental FP16 text/DiT, FP32 VAE, not native BF16",
+          "run_archive_sha256": "973f06fd7fca746afd3bac9508b53c6356e10ac466bfb87efc074ea90630686e",
+          "visual": "Visual failure: two interacting tigers with visible biting or pawing, not a lion fighting a tiger. Action is broadly recognizable but distinct-species requirement fails. Earlier SeFi source review found both lion and tiger and fighting action; Qwen Base cannot displace that preference.",
+          "literal_fidelity": "failed_distinct_species_or_count"
         },
         "moss4": {
           "status": "pending",
@@ -1849,7 +1905,8 @@
         "qwen_fidelity": "Fail — Two tigers interacting; no lion. Sharp but wrong species count.",
         "same_512_ranked_pair": "FLUX.** Both animals visibly grapple with active forelegs and kicked-up dust. MOSS SFT shows a close confrontation, but the lion tongue/mouth area looks exaggerated and much of the tiger is cropped. FLUX has a clearer physical struggle, though touching paws overlap awkwardly.",
         "moss_base_context": "Lion and tiger physically grapple, recognizable species/action.",
-        "same_384": "Tie: GenFirst CPU/T4 very close visual content; no byte parity asserted."
+        "same_384": "Tie: GenFirst CPU/T4 very close visual content; no byte parity asserted.",
+        "incremental_qwenbase": "Visual failure: two interacting tigers with visible biting or pawing, not a lion fighting a tiger. Action is broadly recognizable but distinct-species requirement fails. Earlier SeFi source review found both lion and tiger and fighting action; Qwen Base cannot displace that preference."
       }
     },
     {
