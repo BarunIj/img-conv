@@ -1,0 +1,98 @@
+{
+  "id": "T31",
+  "task": "text_to_image",
+  "prompt": "A wide-angle architectural photograph of a futuristic glass greenhouse set among desert dunes",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "status": "generated",
+  "output_sha256": "289b5c21784b15ab1c7836a73b361a40a02815db9d4196da1616c315fa72aaf8",
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_std": 54.77369727675317,
+  "requires_visual_review": true,
+  "config_fingerprint": {
+    "repo": "SeFi-Image/SeFi-Image-5B-RL",
+    "revision": "4e1fbe9162c68f434aa505fcd1395902c798be72",
+    "source_revision": "f5d85ef656b974a25f2e45fce4a17a3eeeea7eef",
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.43.0",
+    "transformers": "5.27.1",
+    "gpu": "Tesla T4",
+    "precision": "Original FP32 weights; exact Qwen dual-T4 phase1 and source-derived FP32 CFG lanes; FP32 solver, CPU FP32 VAE",
+    "split_cut": 4,
+    "steps": 50,
+    "guidance": 4,
+    "seed": 42,
+    "scheduler_alpha": 0.3,
+    "delta_t": 0.1,
+    "algorithm": "option3-cooperative-independent-lanes-v3-original-cpu-default-decode",
+    "runner_sha256": "2613fa8715193619ff9cf06607cc961068a22cebc8e0cdf175692f4e554db76c",
+    "transformer_sha256": "3765080626de3a27598e919d7ac873c8be037769be7021cfb7a290796f880745",
+    "case_manifest_sha256": "5398b7f37346682134f3f251e5e4e9b837239885614ca35d98300a5dc67fa1be"
+  },
+  "pipeline_group": {
+    "group": [
+      "T31",
+      "T32"
+    ],
+    "pipeline_pair_wall_seconds": 2289.304866088002,
+    "calibration_extra_reference_seconds": 122.75637192800002,
+    "actual_pipeline_forward_calls": 200,
+    "extra_reference_forward_calls": 12,
+    "resumed_first_branch_parity_step": 36,
+    "prior_completed_steps": 35,
+    "resumed_pipeline_forward_calls": 60,
+    "resumed_extra_reference_forward_calls": 8,
+    "prior_trace_seconds": 1616.7423205990017,
+    "actual_stage_calls_by_gpu": [
+      200,
+      200
+    ],
+    "actual_cuda_event_seconds_by_gpu": [
+      1139.5669736328125,
+      2006.314931640625
+    ],
+    "strict_positive_event_interval_overlap_lower_bound_seconds": 856.5770391854355,
+    "dual_nonzero_util_samples": 1137,
+    "peak_allocated": [
+      11656957952,
+      11435447296
+    ],
+    "peak_reserved": [
+      12899581952,
+      12144607232
+    ],
+    "parity_passed_steps": [
+      1,
+      50
+    ],
+    "wall_seconds_including_reference": 948.119155895,
+    "wall_seconds_excluding_extra_reference": 825.3627839669999,
+    "effective_seconds_per_image_excluding_extra_reference": 412.68139198349996,
+    "elapsed_scope": "resumed portion only; baseline full-image speed not comparable",
+    "baseline_T02_reference_seconds_per_image": 1536.009851936,
+    "ratio_vs_T02_reference_not_same_prompt": null
+  },
+  "parity_passed_steps": [
+    1,
+    50
+  ],
+  "generation_route": "Independent FP32 lane, no batched image model call",
+  "output_bytes": 1526247,
+  "output_git_blob": "135cd190c759e686542f47bba2236a859c30400d",
+  "archive_sha256": "645801cd07e88014420cb66d8198c1b275abf42ea6c0bf812b2e34bea2c919f4",
+  "private_original_record_sha256": "47c2cbaa57a2b6d35acbd24a082cf741a91947f94c84ba25737bee7a9866cb14",
+  "verification": "Official model/source fingerprint checked, all 50 trace steps and 12 exact sampled parity branches, exact native PNG; no raw tensors published",
+  "public_record": "sanitized: private noise/state hashes removed; no raw tensors included",
+  "visual_observation": "SeFi fidelity full; preference tie SeFi, Qwen Turbo, FLUX.2 9B and DWD. SeFi presents interconnected glass greenhouse volumes with visible plants and expansive dune field at an elevated wide angle; its pitched roof forms read contemporary rather than strongly futuristic. Qwen's immense low geodesic glass dome is the most explicitly futuristic design, although cultivation is less visible. FLUX.2 9B has repeated angular glass roof trusses, 4B one conventional pitched greenhouse, DWD a sharply detailed glass span and strong architectural lighting. DreamLite Mobile and Base depict greenhouse and dunes but panel geometry is softer/warped; Base visibly includes plants. The prompt leaves architectural style subjective; no sole overall winner.",
+  "literal_fidelity": "full",
+  "parity_evidence_all_steps": [
+    1,
+    36,
+    50
+  ],
+  "elapsed_scope": "resumed portion only; not full image timing"
+}

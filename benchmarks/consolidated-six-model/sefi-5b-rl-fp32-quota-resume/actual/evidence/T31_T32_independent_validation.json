@@ -1,0 +1,274 @@
+{
+  "scope": "T31/T32 exact recovered original FP32 actual native outputs independently verified; T13–T30 PNG/result bytes identical; T01–T12 immutable and untouched",
+  "archive": {
+    "sha256": "645801cd07e88014420cb66d8198c1b275abf42ea6c0bf812b2e34bea2c919f4",
+    "bytes": 71252172,
+    "members": 113,
+    "crc_verified": true,
+    "prior_archive_sha256": "ba01e7cde54ac7b8e3bb66e0743df8843f9e13dc7b3d8acbb05cc3caa69b76c7",
+    "prior_T13_T30_png_result_files_byte_equal": 36,
+    "private_archive_not_redistributed": true,
+    "executed_notebook_sha256": "388d59ad0cdc7424b0a6fd218d42e32bfc6fc615bdab9615252baae1e542aed0"
+  },
+  "actual_generated_total": 32,
+  "actual_generated_new": 2,
+  "expected": 50,
+  "failed_generation_in_this_pair": 0,
+  "failed_literal_in_this_pair": 0,
+  "partial_literal_in_this_pair": 0,
+  "trace": {
+    "consecutive_solver_steps": 50,
+    "completed_before_resume": 35,
+    "resumed_steps": [
+      36,
+      50
+    ],
+    "stage_rows": 400,
+    "stage_calls_by_gpu": [
+      200,
+      200
+    ],
+    "sampled_parity_steps": [
+      1,
+      36,
+      50
+    ],
+    "exact_sampled_branch_comparisons": 12,
+    "max_abs": 0,
+    "original_step1_final_step50_and_resume_boundary_step36_exact": true,
+    "full_sequential_intermediate_parity_not_claimed": true
+  },
+  "group": {
+    "group": [
+      "T31",
+      "T32"
+    ],
+    "pipeline_pair_wall_seconds": 2289.304866088002,
+    "calibration_extra_reference_seconds": 122.75637192800002,
+    "actual_pipeline_forward_calls": 200,
+    "extra_reference_forward_calls": 12,
+    "resumed_first_branch_parity_step": 36,
+    "prior_completed_steps": 35,
+    "resumed_pipeline_forward_calls": 60,
+    "resumed_extra_reference_forward_calls": 8,
+    "prior_trace_seconds": 1616.7423205990017,
+    "actual_stage_calls_by_gpu": [
+      200,
+      200
+    ],
+    "actual_cuda_event_seconds_by_gpu": [
+      1139.5669736328125,
+      2006.314931640625
+    ],
+    "strict_positive_event_interval_overlap_lower_bound_seconds": 856.5770391854355,
+    "dual_nonzero_util_samples": 1137,
+    "peak_allocated": [
+      11656957952,
+      11435447296
+    ],
+    "peak_reserved": [
+      12899581952,
+      12144607232
+    ],
+    "parity_passed_steps": [
+      1,
+      50
+    ],
+    "wall_seconds_including_reference": 948.119155895,
+    "wall_seconds_excluding_extra_reference": 825.3627839669999,
+    "effective_seconds_per_image_excluding_extra_reference": 412.68139198349996,
+    "elapsed_scope": "resumed portion only; baseline full-image speed not comparable",
+    "baseline_T02_reference_seconds_per_image": 1536.009851936,
+    "ratio_vs_T02_reference_not_same_prompt": null
+  },
+  "cpu_decode": {
+    "cpu_flags": {
+      "flash": true,
+      "math": true,
+      "mem_efficient": true,
+      "cudnn": true
+    },
+    "restored_cuda_flags": {
+      "flash": false,
+      "math": false,
+      "mem_efficient": true,
+      "cudnn": false
+    },
+    "source": "original default CPU attention route, actual T02 byte parity",
+    "status": "decoded_and_restored"
+  },
+  "official_weights": {
+    "files": 12,
+    "source_fingerprint_exact_to_previous": true,
+    "source_revision": "f5d85ef656b974a25f2e45fce4a17a3eeeea7eef"
+  },
+  "cases": [
+    {
+      "id": "T31",
+      "prompt": "A wide-angle architectural photograph of a futuristic glass greenhouse set among desert dunes",
+      "seed": 42,
+      "output_sha256": "289b5c21784b15ab1c7836a73b361a40a02815db9d4196da1616c315fa72aaf8",
+      "output_git_blob": "135cd190c759e686542f47bba2236a859c30400d",
+      "output_bytes": 1526247,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "literal_fidelity": "full",
+      "comparison": "SeFi fidelity full; preference tie SeFi, Qwen Turbo, FLUX.2 9B and DWD. SeFi presents interconnected glass greenhouse volumes with visible plants and expansive dune field at an elevated wide angle; its pitched roof forms read contemporary rather than strongly futuristic. Qwen's immense low geodesic glass dome is the most explicitly futuristic design, although cultivation is less visible. FLUX.2 9B has repeated angular glass roof trusses, 4B one conventional pitched greenhouse, DWD a sharply detailed glass span and strong architectural lighting. DreamLite Mobile and Base depict greenhouse and dunes but panel geometry is softer/warped; Base visibly includes plants. The prompt leaves architectural style subjective; no sole overall winner.",
+      "matched_originals": [
+        {
+          "model": "Qwen Turbo",
+          "path": "benchmarks/qwen21-turbo-dual-t4-actual-t13-t50/outputs/T31.png",
+          "git_blob": "195889a9c20d7829c9f5327c37a0f53cbd208279",
+          "sha256": "aa7acff15f6d6d9187d108f37353b928df4eccb2ec9903828da585a7e6bdf030",
+          "bytes": 1493696,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A wide-angle architectural photograph of a futuristic glass greenhouse set among desert dunes",
+          "seed": 42
+        },
+        {
+          "model": "FLUX4",
+          "path": "benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T31.png",
+          "git_blob": "0797a80ac1fdac4c0040152791dd245a838ef780",
+          "sha256": "4342f32ac213786ae27755f99a914b69e03d6d4a9ca7c6c83172482a314c2420",
+          "bytes": 1458774,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A wide-angle architectural photograph of a futuristic glass greenhouse set among desert dunes",
+          "seed": 42
+        },
+        {
+          "model": "FLUX9",
+          "path": "benchmarks/consolidated-six-model/flux2-klein-9b/outputs/T31.png",
+          "git_blob": "475c02bf8e64f94f35f8cc6e0303b28423ae448a",
+          "sha256": "62f09feb8aa8baac4e977ef1eed13c373848df1c5b56d56711c234c2d8592e8e",
+          "bytes": 1453713,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A wide-angle architectural photograph of a futuristic glass greenhouse set among desert dunes",
+          "seed": 42
+        },
+        {
+          "model": "DreamLite Mobile",
+          "path": "benchmarks/consolidated-six-model/dreamlite-mobile/outputs/T31.png",
+          "git_blob": "afe48e8330c15179027ab40c13e2641a5e6b5e65",
+          "sha256": "944caa42aa0bedb57bebf60142d19d1ff3423799a42104a27536c567d04f4181",
+          "bytes": 1115084,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A wide-angle architectural photograph of a futuristic glass greenhouse set among desert dunes",
+          "seed": 42
+        },
+        {
+          "model": "DreamLite Base",
+          "path": "benchmarks/consolidated-six-model/dreamlite-base/outputs/T31.png",
+          "git_blob": "81695b7e8f8f4ec5455a9bdee5bef77dd3ee2e81",
+          "sha256": "bce34951111abb1e16ba77af6118f33016f0bccd5dc330d35683195cd80bb06d",
+          "bytes": 1163830,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A wide-angle architectural photograph of a futuristic glass greenhouse set among desert dunes",
+          "seed": 42
+        },
+        {
+          "model": "DWD",
+          "path": "benchmarks/consolidated-six-model/pruna-dwd-klein-4b-comfy/outputs/T31.png",
+          "git_blob": "9cfe88162ad0944f5efcada41a5b84aa51ef5f6d",
+          "sha256": "581a2d97f4e1f32cf52269a911cec0e5637d270020a2cac3f38f7a914a35a860",
+          "bytes": 1474701,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A wide-angle architectural photograph of a futuristic glass greenhouse set among desert dunes",
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "id": "T32",
+      "prompt": "An isometric pixel-art train station with a blue locomotive, tiny benches and a clock tower",
+      "seed": 42,
+      "output_sha256": "e70ac7e92c20ee76b575b0068f14f57aa3437d467117b368b6dd8e0aabba3e24",
+      "output_git_blob": "ee94d4b89d70f8444bc8e7359de9c1378e58d5aa",
+      "output_bytes": 1400473,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "literal_fidelity": "full",
+      "comparison": "SeFi fidelity full (all four requested motifs visible); preference tie Qwen Turbo and FLUX.2 4B/9B. SeFi has pronounced pixel-art grid, isometric tracks, blue locomotive, three small benches and a clock face on the tower, but the train and tower are cropped at opposite edges. Qwen gives a complete isolated station diorama with whole tower, benches and wheel/locomotive detail; 4B presents a large clock tower and sheltered platform with all elements, 9B has clear stylized pixel-art assets with fully visible clock tower and steam engine. DWD cleanly frames an isometric platform but locomotive looks more like a blue passenger carriage; DreamLite Mobile blocky and malformed details, Base simplified train and single discernible bench. No count specified beyond plural benches; stronger full-scene compositions were preferred.",
+      "matched_originals": [
+        {
+          "model": "Qwen Turbo",
+          "path": "benchmarks/qwen21-turbo-dual-t4-actual-t13-t50/outputs/T32.png",
+          "git_blob": "e2c115bcfab4a0ae2f660d26e4a4293fb0765c40",
+          "sha256": "44a8921fa0f0d4630ad323043eed1effee631259d4a9aff29fa7c64e0e333a67",
+          "bytes": 1332959,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "An isometric pixel-art train station with a blue locomotive, tiny benches and a clock tower",
+          "seed": 42
+        },
+        {
+          "model": "FLUX4",
+          "path": "benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T32.png",
+          "git_blob": "97c3ee643ad66610c43667887dc1c6d0dbe803db",
+          "sha256": "1b77f5277059f572588172bacaca57c46f85c1e6dfefcc721b851203c08b9770",
+          "bytes": 1576584,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "An isometric pixel-art train station with a blue locomotive, tiny benches and a clock tower",
+          "seed": 42
+        },
+        {
+          "model": "FLUX9",
+          "path": "benchmarks/consolidated-six-model/flux2-klein-9b/outputs/T32.png",
+          "git_blob": "7e0be47040e9278c91eadcf8697fd1632445a448",
+          "sha256": "f85643ea28eabeff6641356c4ed250928c820091613cfc5619db17981ba7ac88",
+          "bytes": 1732804,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "An isometric pixel-art train station with a blue locomotive, tiny benches and a clock tower",
+          "seed": 42
+        },
+        {
+          "model": "DreamLite Mobile",
+          "path": "benchmarks/consolidated-six-model/dreamlite-mobile/outputs/T32.png",
+          "git_blob": "8dd5414303b05365813152d8371d8db8f635b980",
+          "sha256": "a55d58485e9ff4e7492b646702dd0e67d0edf3846811df01884f93608af8616a",
+          "bytes": 1203042,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "An isometric pixel-art train station with a blue locomotive, tiny benches and a clock tower",
+          "seed": 42
+        },
+        {
+          "model": "DreamLite Base",
+          "path": "benchmarks/consolidated-six-model/dreamlite-base/outputs/T32.png",
+          "git_blob": "4b1455fdcc3d0ea85ae018c59818348373146d2a",
+          "sha256": "95fc67ec087feda8b65cbb919f5eed5f088c687542ddc7ed2a1bda88a798f6d0",
+          "bytes": 1100448,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "An isometric pixel-art train station with a blue locomotive, tiny benches and a clock tower",
+          "seed": 42
+        },
+        {
+          "model": "DWD",
+          "path": "benchmarks/consolidated-six-model/pruna-dwd-klein-4b-comfy/outputs/T32.png",
+          "git_blob": "7b773eba5b8241ee33a0b2f80171df889ba6c52e",
+          "sha256": "bc64c2e31fa9f28a5b5ab7fb2cc5aa9a08ffa175276ec1f79ed966fe12e8c620",
+          "bytes": 1329103,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "An isometric pixel-art train station with a blue locomotive, tiny benches and a clock tower",
+          "seed": 42
+        }
+      ]
+    }
+  ],
+  "notes": "progress.json was exported before post-decode completion list update (T13–T30), but both actual native T31/T32 PNGs and generated result records pass independent SHA/dimension/trace check. Elapsed 412.681s per image is resumed portion only; never compare to full-image timing. Raw private states not published."
+}
