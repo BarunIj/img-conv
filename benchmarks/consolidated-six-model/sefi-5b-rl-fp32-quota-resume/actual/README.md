@@ -1,6 +1,6 @@
 # SeFi-Image 5B RL — matched FP32 dual-T4 continuation (actual progress)
 
-**26/50 actual original images verified (T01–T12 immutable, T13–T26 cooperative FP32 lanes); 24 not yet generated.** No unfinished case is counted. No synthetic replacement, reduction in steps, or duplicate T01 generation. The previous [T01 actual report](../../sefi-5b-rl-fp32-two-process-actual/README.md) and [prepared quota-guarded notebook](../README.md) retain their historical scope. This page records verified incremental results only.
+**28/50 actual original images verified (T01–T12 immutable, T13–T28 cooperative FP32 lanes); 22 not yet generated.** No unfinished case is counted. No synthetic replacement, reduction in steps, or duplicate T01 generation. The previous [T01 actual report](../../sefi-5b-rl-fp32-two-process-actual/README.md) and [prepared quota-guarded notebook](../README.md) retain their historical scope. This page records verified incremental results only.
 
 ## Exact configuration and scope
 
@@ -39,10 +39,12 @@
 | T24 (cooperative FP32) | Three yellow rubber ducks floating in a row on a clear pond, exactly three ducks | 1024² RGB | **1243.280 effective pair average** | 100 / 100 | Full | Tie: FLUX.2 4B/9B/DWD |
 | T25 (cooperative FP32) | A red apple on the left of a green pear, both on a plain white table against a blue wall | 1024² RGB | **1247.156 effective pair average** | 100 / 100 | Full | Tie: all seven |
 | T26 (cooperative FP32) | Five wooden blocks stacked vertically, from bottom to top: red, blue, yellow, green, orange | 1024² RGB | **1247.156 effective pair average** | 100 / 100 | Failed (six blocks; duplicate orange) | Qwen Turbo |
+| T27 (cooperative FP32) | A child-sized blue bicycle leaning against a brick wall, with a yellow flower basket on its handlebars | 1024² RGB | **1247.489 effective pair average** | 100 / 100 | Full (yellow flowers in handlebar basket) | Tie: SeFi/DWD |
+| T28 (cooperative FP32) | A transparent glass filled halfway with water beside a bright orange slice on a dark slate surface | 1024² RGB | **1247.489 effective pair average** | 100 / 100 | Partial (water above halfway) | Closest tie: FLUX.2 4B/9B, DWD; no strict exact winner |
 
 T02 actual DiT GPU0 time 534.408s, GPU1 time 931.592s, transfer 0.740s, peak allocated 11,548,224,000 / 11,326,477,312 bytes, peak reserved 12,087,984,128 / 11,746,148,352 bytes. Actual text phase executes 17 / 19 decoder layers on respective T4s; positive Tiger encoding 6.527s, blank 2.340s. Both GPUs in both phases passed full-shape FP32 efficient SDPA parity ([1,26,5120,128], max abs difference 1.825392246e−7). Validation checks 16 prompt/blank safetensors exact hash, shape [1,1024,7680], finite FP32; original latent finite guards run in the model but latent tensors are not persisted, so no fabricated offline latent test. The actual call telemetry confirms model parallelism, not two copies or 2× speed.
 
-T03 actual DiT GPU0 time 539.077s, GPU1 937.125s, transfer 0.738s; allocated and reserved peaks unchanged. Positive T03 text encoding 2.227s. T04 actual DiT GPU0 540.321s, GPU1 934.290s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.225s. T05 actual DiT GPU0 540.243s, GPU1 935.073s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.242s. T06 actual DiT GPU0 538.770s, GPU1 933.664s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.257s. T07 actual DiT GPU0 539.292s, GPU1 935.494s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.269s. T08 actual DiT GPU0 539.834s, GPU1 933.078s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.274s. T09 actual DiT GPU0 540.084s, GPU1 934.670s, transfer 0.739s; allocated and reserved peaks unchanged, text encoding 2.277s. T10 actual DiT GPU0 539.021s, GPU1 937.051s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.302s. T11 actual DiT GPU0 540.284s, GPU1 937.101s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.284s. T12 actual DiT GPU0 540.559s, GPU1 937.670s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.293s. Historical sequential continuation mean **1544.391s (~25m44s)** on eleven samples; T01 was ~26m36s in a separate session. These inference timings exclude dependency and weight loading, precomputed text or export. Do not equate different model timing boundaries, steps, precision and hardware. The sequential T01–T12 timing cohort is kept separate from both actual cooperative pair groups below. T17–T50 remain unverified. The 34 remaining cases would be ~14.6h at the historical sequential rate; extrapolation from the two validated cooperative groups (mean effective 1176.143 s/image) is about 11.1h, excluding setup and reference checks; neither estimate is a guarantee.
+T03 actual DiT GPU0 time 539.077s, GPU1 937.125s, transfer 0.738s; allocated and reserved peaks unchanged. Positive T03 text encoding 2.227s. T04 actual DiT GPU0 540.321s, GPU1 934.290s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.225s. T05 actual DiT GPU0 540.243s, GPU1 935.073s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.242s. T06 actual DiT GPU0 538.770s, GPU1 933.664s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.257s. T07 actual DiT GPU0 539.292s, GPU1 935.494s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.269s. T08 actual DiT GPU0 539.834s, GPU1 933.078s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.274s. T09 actual DiT GPU0 540.084s, GPU1 934.670s, transfer 0.739s; allocated and reserved peaks unchanged, text encoding 2.277s. T10 actual DiT GPU0 539.021s, GPU1 937.051s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.302s. T11 actual DiT GPU0 540.284s, GPU1 937.101s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.284s. T12 actual DiT GPU0 540.559s, GPU1 937.670s, transfer 0.738s; allocated and reserved peaks unchanged, text encoding 2.293s. Historical sequential continuation mean **1544.391s (~25m44s)** on eleven samples; T01 was ~26m36s in a separate session. These inference timings exclude dependency and weight loading, precomputed text or export. Do not equate different model timing boundaries, steps, precision and hardware. The sequential T01–T12 timing cohort is kept separate from both actual cooperative pair groups below. At that historical T16 checkpoint, T17–T50 remained unverified. The then 34 remaining cases would be ~14.6h at the historical sequential rate; extrapolation from the two validated cooperative groups (mean effective 1176.143 s/image) is about 11.1h, excluding setup and reference checks; neither estimate is a guarantee.
 
 ## Cooperative original FP32 paired continuation (T13/T14, V4 actual)
 
@@ -176,6 +178,25 @@ The seventh completed pair used the same exact original FP32 and official source
 | Peak reserved bytes CUDA0 / CUDA1 | 12,899,581,952 / 12,144,607,232 |
 
 Historical T02 sequential baseline 1536.010s/image gives **1.231611×** observed effective pair throughput ratio; different prompts, not controlled same-prompt latency. Seven completed groups average 1222.356s/image excluding sampled reference checks (~20m22s); actual timings vary. Private cumulative archive SHA256 `7749f1dd6467d28091bb6c70ba044aeb896f1d533d2432386817c2bad4639d1c`, 67,751,488 bytes, 100 CRC-verified members; only two new native originals and safe metadata published, no raw conditioning tensors or checkpoint binaries. [Independent safe validation summary](evidence/T25_T26_independent_validation.json).
+
+## Cooperative original FP32 paired continuation (T27/T28 actual)
+
+The eighth completed pair used the same original FP32 checkpoint and source/weight fingerprint, split cut4 on two Tesla T4s, 50-step CFG4 solver and CPU FP32 VAE. Independent verification compared all 56 prior T13–T26 original PNG/result/final checkpoint files byte-for-byte; T01–T12 remain immutable. All 50 trace steps, 400 stage rows, 200 stage calls per GPU and 8 sampled exact branch comparisons at steps1/50 (max abs 0) confirmed. No full sequential intermediate parity claim. T28 technical generation completed but halfway-water fidelity is partial.
+
+| Group-only metric | Measured |
+|---|---:|
+| Full group wall including reference | 2620.289 s |
+| Extra reference checks | 125.310 s |
+| Wall excluding extra reference checks | 2494.979 s |
+| Effective wall / image (not single-case latency) | **1247.489 s (~20m47s)** |
+| Core paired pipeline wall | 2311.264 s |
+| CUDA0 / CUDA1 actual stage event sums | 1176.300 / 2020.706 s |
+| Strict positive event interval overlap lower bound | 885.742 s |
+| Both-device nonzero utilization samples | 1174 |
+| Peak allocated bytes CUDA0 / CUDA1 | 11,656,433,664 / 11,435,447,296 |
+| Peak reserved bytes CUDA0 / CUDA1 | 12,899,581,952 / 12,144,607,232 |
+
+Historical T02 sequential baseline 1536.010s/image gives **1.231281×** observed effective pair throughput ratio; different prompts, not controlled same-prompt latency. Eight completed groups average 1225.498s/image excluding sampled reference checks (~20m25s); actual timings vary. Private cumulative archive SHA256 `9715c31885d11b6521bd87f4f69e9b441f3813a80ab25cb1835021a262d417d2`, 79,011,909 bytes, 113 CRC-verified members; only two new native originals and safe metadata published, no raw conditioning tensors or checkpoint binaries. [Independent safe validation summary](evidence/T27_T28_independent_validation.json).
 
 ## Exact matched original images and per-case judgments
 
@@ -629,7 +650,39 @@ SeFi exact original SHA-256 `7454ecf1221bcb9cb36c99056902c65aeb6847731e0c579becb
 
 SeFi exact original SHA-256 `9ae784c176a9500cea680ba044e47424a886faed176e8d3a7e83e5a73f4b921d` (587,392 bytes, RGB 1024×1024). [Sanitized actual result](results/T26.json), [independent evidence and six matched original hashes](evidence/T25_T26_independent_validation.json).
 
-Current SeFi literal fidelity **24 full / 26 reviewed, 1 partial, 1 strict count failure**, one sole preference for SeFi, twenty competitive ties including SeFi, three ties preferred among other models, one sole Qwen Turbo preference and one closest preference for FLUX.2 9B with no strict exact winner. No whole-model conclusion.
+### T27 — A child-sized blue bicycle leaning against a brick wall, with a yellow flower basket on its handlebars (cooperative FP32 new)
+
+**SeFi fidelity full under the natural yellow-flower-basket interpretation; preference: tie SeFi/DWD.** SeFi has a small blue bicycle against a brick wall and one wicker handlebar basket filled with yellow flowers, convincing proportions. DWD has an actual bright-yellow perforated handlebar basket with yellow flowers, especially strong if yellow modifies the container. Qwen has a yellow flowerpot-like container, less clearly a basket. FLUX.2 4B and 9B both add a second flower basket at the rear/front; 9B's handlebar side has sparse flowers. DreamLite Mobile places the big yellow flowerpot over the rear rather than on the handlebars; Base renders a front yellow basket, but wheels/frame and handlebars are visibly synthetic. Exact angle of leaning cannot be measured from the single view; all are positioned directly against or near brick.
+
+| SeFi 5B RL | Qwen Turbo | FLUX.2 Klein 4B | FLUX.2 Klein 9B |
+| :---: | :---: | :---: | :---: |
+| ![SeFi 5B RL T27](./outputs/T27.png) | ![Qwen Turbo T27](../../../qwen21-turbo-dual-t4-actual-t13-t50/outputs/T27.png) | ![FLUX.2 Klein 4B T27](../../flux2-klein-4b/outputs/T27.png) | ![FLUX.2 Klein 9B T27](../../flux2-klein-9b/outputs/T27.png) |
+| [Actual record](./results/T27.json) | [Actual record](../../../qwen21-turbo-dual-t4-actual-t13-t50/results/T27.json) | [Actual record](../../flux2-klein-4b/results.json) | [Actual record](../../flux2-klein-9b/results.json) |
+
+| DreamLite Mobile | DreamLite Base | Pruna DWD |
+| :---: | :---: | :---: |
+| ![DreamLite Mobile T27](../../dreamlite-mobile/outputs/T27.png) | ![DreamLite Base T27](../../dreamlite-base/outputs/T27.png) | ![Pruna DWD T27](../../pruna-dwd-klein-4b-comfy/outputs/T27.png) |
+| [Actual record](../../dreamlite-mobile/results.json) | [Actual record](../../dreamlite-base/results.json) | [Actual record](../../pruna-dwd-klein-4b-comfy/results/T27.json) |
+
+SeFi exact original SHA-256 `a338465f7143320124a414056c427f465fdc55adf9113da57e138b12226fd2e8` (1,811,892 bytes, RGB 1024×1024). [Sanitized actual result](results/T27.json), [independent evidence and six matched original hashes](evidence/T27_T28_independent_validation.json).
+
+### T28 — A transparent glass filled halfway with water beside a bright orange slice on a dark slate surface (cooperative FP32 new)
+
+**SeFi fidelity partial: glass, water, orange and slate are clear, but water appears substantially above the halfway level and the citrus is a cut half rather than a thin slice.** Preference: closest tie FLUX.2 4B/9B and DWD; no strict exact winner. FLUX.2 4B depicts a clear orange wedge beside a transparent glass on a textured slate slab, 9B and DWD render bright orange halves with convincing dark slate and relatively lower visible waterlines. All three still appear more than half full. Qwen has a taller nearly-full glass on a dark surface and a cut half; DreamLite Mobile shows one wedge and slab but high waterline and softened glass detail; Base has two citrus pieces rather than one, also high waterline. All are genuine output images; exact liquid volume cannot be established from perspective, but none convincingly shows the requested half-full level.
+
+| SeFi 5B RL | Qwen Turbo | FLUX.2 Klein 4B | FLUX.2 Klein 9B |
+| :---: | :---: | :---: | :---: |
+| ![SeFi 5B RL T28](./outputs/T28.png) | ![Qwen Turbo T28](../../../qwen21-turbo-dual-t4-actual-t13-t50/outputs/T28.png) | ![FLUX.2 Klein 4B T28](../../flux2-klein-4b/outputs/T28.png) | ![FLUX.2 Klein 9B T28](../../flux2-klein-9b/outputs/T28.png) |
+| [Actual record](./results/T28.json) | [Actual record](../../../qwen21-turbo-dual-t4-actual-t13-t50/results/T28.json) | [Actual record](../../flux2-klein-4b/results.json) | [Actual record](../../flux2-klein-9b/results.json) |
+
+| DreamLite Mobile | DreamLite Base | Pruna DWD |
+| :---: | :---: | :---: |
+| ![DreamLite Mobile T28](../../dreamlite-mobile/outputs/T28.png) | ![DreamLite Base T28](../../dreamlite-base/outputs/T28.png) | ![Pruna DWD T28](../../pruna-dwd-klein-4b-comfy/outputs/T28.png) |
+| [Actual record](../../dreamlite-mobile/results.json) | [Actual record](../../dreamlite-base/results.json) | [Actual record](../../pruna-dwd-klein-4b-comfy/results/T28.json) |
+
+SeFi exact original SHA-256 `00477d51d5c43662ede77933c3e60e1b8f3024c95645cde5959a0df130734e96` (1,222,492 bytes, RGB 1024×1024). [Sanitized actual result](results/T28.json), [independent evidence and six matched original hashes](evidence/T27_T28_independent_validation.json).
+
+Current SeFi literal fidelity **25 full / 28 reviewed, 2 partial, 1 strict count failure**, one sole preference for SeFi, twenty-one competitive ties including SeFi, three ties preferred among other models, one sole Qwen Turbo preference and two closest preferences without strict exact winners (T14 FLUX.2 9B; T28 FLUX.2 4B/9B and DWD). No whole-model conclusion.
 
 ## Resume discipline
 
@@ -638,4 +691,4 @@ Preserve every completed image and result byte-for-byte, verify the prior pair b
 
 ## Why the exact FP32 T4 route is slow (T02 measured)
 
-1536.010 seconds total: CUDA0 block execution 534.408s, CUDA1 931.592s, cross-card transfer 0.740s, and remaining solver/CPU VAE/synchronization/other 69.270s combined (not separately measured). DiT compute accounts for 95.44%, transfer only 0.048%. The original 50 serial scheduler steps each execute separate positive and negative CFG forwards (100 actual calls per GPU). The split cut4 balances resident weights (~10.009/9.881GB), not time; rebalancing a synchronous model-parallel chain cannot remove the summed compute work, and risks exceeding available activation memory. Turing T4 has no native BF16 or TF32; prior FP16 attempt failed nonfinite at step12. Keep this successful exact FP32 cohort unchanged. Native BF16 on A100 with at least 28GiB free GPU memory is the preferred separate future precision cohort (existing guarded [notebook](../../../colab-ready/sefi-5b-rl-native-bf16-continuation/README.md)); the L4 cannot satisfy that notebook's current 28GiB guard. A100 timing remains unmeasured, no speedup promised. At the historical T02 checkpoint, guidance batching/overlap were untested candidates requiring independent full-shape parity and memory validation. The later actual cooperative independent-lane T13/T14, T15/T16, T17/T18, T19/T20, T21/T22, T23/T24 and T25/T26 runs above establish measured overlap and sampled exact first/final parity, not a universal throughput guarantee. Do not repeat completed cases. 
+1536.010 seconds total: CUDA0 block execution 534.408s, CUDA1 931.592s, cross-card transfer 0.740s, and remaining solver/CPU VAE/synchronization/other 69.270s combined (not separately measured). DiT compute accounts for 95.44%, transfer only 0.048%. The original 50 serial scheduler steps each execute separate positive and negative CFG forwards (100 actual calls per GPU). The split cut4 balances resident weights (~10.009/9.881GB), not time; rebalancing a synchronous model-parallel chain cannot remove the summed compute work, and risks exceeding available activation memory. Turing T4 has no native BF16 or TF32; prior FP16 attempt failed nonfinite at step12. Keep this successful exact FP32 cohort unchanged. Native BF16 on A100 with at least 28GiB free GPU memory is the preferred separate future precision cohort (existing guarded [notebook](../../../colab-ready/sefi-5b-rl-native-bf16-continuation/README.md)); the L4 cannot satisfy that notebook's current 28GiB guard. A100 timing remains unmeasured, no speedup promised. At the historical T02 checkpoint, guidance batching/overlap were untested candidates requiring independent full-shape parity and memory validation. The later actual cooperative independent-lane T13/T14, T15/T16, T17/T18, T19/T20, T21/T22, T23/T24, T25/T26 and T27/T28 runs above establish measured overlap and sampled exact first/final parity, not a universal throughput guarantee. Do not repeat completed cases. 

@@ -1,0 +1,86 @@
+{
+  "id": "T28",
+  "task": "text_to_image",
+  "prompt": "A transparent glass filled halfway with water beside a bright orange slice on a dark slate surface",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "status": "generated",
+  "output_sha256": "00477d51d5c43662ede77933c3e60e1b8f3024c95645cde5959a0df130734e96",
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_std": 59.166437269952986,
+  "requires_visual_review": true,
+  "config_fingerprint": {
+    "repo": "SeFi-Image/SeFi-Image-5B-RL",
+    "revision": "4e1fbe9162c68f434aa505fcd1395902c798be72",
+    "source_revision": "f5d85ef656b974a25f2e45fce4a17a3eeeea7eef",
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.43.0",
+    "transformers": "5.27.1",
+    "gpu": "Tesla T4",
+    "precision": "Original FP32 weights; exact Qwen dual-T4 phase1 and source-derived FP32 CFG lanes; FP32 solver, CPU FP32 VAE",
+    "split_cut": 4,
+    "steps": 50,
+    "guidance": 4,
+    "seed": 42,
+    "scheduler_alpha": 0.3,
+    "delta_t": 0.1,
+    "algorithm": "option3-cooperative-independent-lanes-v3-original-cpu-default-decode",
+    "runner_sha256": "2613fa8715193619ff9cf06607cc961068a22cebc8e0cdf175692f4e554db76c",
+    "transformer_sha256": "3765080626de3a27598e919d7ac873c8be037769be7021cfb7a290796f880745",
+    "case_manifest_sha256": "5398b7f37346682134f3f251e5e4e9b837239885614ca35d98300a5dc67fa1be"
+  },
+  "pipeline_group": {
+    "group": [
+      "T27",
+      "T28"
+    ],
+    "pipeline_pair_wall_seconds": 2311.263697467004,
+    "calibration_extra_reference_seconds": 125.30980515500232,
+    "actual_pipeline_forward_calls": 200,
+    "extra_reference_forward_calls": 8,
+    "actual_stage_calls_by_gpu": [
+      200,
+      200
+    ],
+    "actual_cuda_event_seconds_by_gpu": [
+      1176.3004189453125,
+      2020.7057734375
+    ],
+    "strict_positive_event_interval_overlap_lower_bound_seconds": 885.7424949158085,
+    "dual_nonzero_util_samples": 1174,
+    "peak_allocated": [
+      11656433664,
+      11435447296
+    ],
+    "peak_reserved": [
+      12899581952,
+      12144607232
+    ],
+    "parity_passed_steps": [
+      1,
+      50
+    ],
+    "wall_seconds_including_reference": 2620.288568208998,
+    "wall_seconds_excluding_extra_reference": 2494.978763053996,
+    "effective_seconds_per_image_excluding_extra_reference": 1247.489381526998,
+    "baseline_T02_reference_seconds_per_image": 1536.009851936,
+    "ratio_vs_T02_reference_not_same_prompt": 1.2312809028128453
+  },
+  "parity_passed_steps": [
+    1,
+    50
+  ],
+  "generation_route": "Independent FP32 lane, no batched image model call",
+  "output_bytes": 1222492,
+  "output_git_blob": "20b76cb56b77b6be6dc2c2fd7871d5543163c5bc",
+  "archive_sha256": "9715c31885d11b6521bd87f4f69e9b441f3813a80ab25cb1835021a262d417d2",
+  "private_original_record_sha256": "b7d9bc75e081b32ac4d2fdec22bd0ffea1d13a1d32649a5098fb8080ed93fb6c",
+  "verification": "Official weight/source fingerprint checked against prior immutable archive, all 50 trace steps and 8 exact sampled parity branches, exact native PNG; no raw tensors published",
+  "public_record": "sanitized: private noise/state hashes removed; no raw tensors included",
+  "visual_observation": "SeFi fidelity partial: glass, water, orange and slate are clear, but water appears substantially above the halfway level and the citrus is a cut half rather than a thin slice. Preference: closest tie FLUX.2 4B/9B and DWD; no strict exact winner. FLUX.2 4B depicts a clear orange wedge beside a transparent glass on a textured slate slab, 9B and DWD render bright orange halves with convincing dark slate and relatively lower visible waterlines. All three still appear more than half full. Qwen has a taller nearly-full glass on a dark surface and a cut half; DreamLite Mobile shows one wedge and slab but high waterline and softened glass detail; Base has two citrus pieces rather than one, also high waterline. All are genuine output images; exact liquid volume cannot be established from perspective, but none convincingly shows the requested half-full level.",
+  "literal_fidelity": "partial"
+}

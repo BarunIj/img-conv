@@ -1,0 +1,260 @@
+{
+  "scope": "T27/T28 cooperative original FP32 actual native outputs independently verified; T13–T26 images/results/final state bytes unchanged; T01–T12 immutable and untouched",
+  "archive": {
+    "sha256": "9715c31885d11b6521bd87f4f69e9b441f3813a80ab25cb1835021a262d417d2",
+    "bytes": 79011909,
+    "members": 113,
+    "crc_verified": true,
+    "prior_archive_sha256": "7749f1dd6467d28091bb6c70ba044aeb896f1d533d2432386817c2bad4639d1c",
+    "prior_T13_T26_png_result_and_final_checkpoint_files_byte_equal": 56,
+    "private_archive_not_redistributed": true,
+    "executed_notebook_sha256": "284ec25ada38790c75b681d3e10349a96d47bc16f79b329dd11e429c24645309"
+  },
+  "actual_generated_total": 28,
+  "actual_generated_new": 2,
+  "expected": 50,
+  "failed_generation_in_this_pair": 0,
+  "failed_literal_in_this_pair": 0,
+  "trace": {
+    "consecutive_solver_steps": 50,
+    "all_four_lane_branch_combinations_each_stage": true,
+    "stage_rows": 400,
+    "stage_calls_by_gpu": [
+      200,
+      200
+    ],
+    "first_final_reference_exact_comparisons": 8,
+    "max_abs": 0,
+    "extra_reference_forward_calls": 8,
+    "all_first_final_branch_sha_pairs_equal": true,
+    "prior_full_intermediate_sequential_parity_not_claimed": true
+  },
+  "group": {
+    "group": [
+      "T27",
+      "T28"
+    ],
+    "pipeline_pair_wall_seconds": 2311.263697467004,
+    "calibration_extra_reference_seconds": 125.30980515500232,
+    "actual_pipeline_forward_calls": 200,
+    "extra_reference_forward_calls": 8,
+    "actual_stage_calls_by_gpu": [
+      200,
+      200
+    ],
+    "actual_cuda_event_seconds_by_gpu": [
+      1176.3004189453125,
+      2020.7057734375
+    ],
+    "strict_positive_event_interval_overlap_lower_bound_seconds": 885.7424949158085,
+    "dual_nonzero_util_samples": 1174,
+    "peak_allocated": [
+      11656433664,
+      11435447296
+    ],
+    "peak_reserved": [
+      12899581952,
+      12144607232
+    ],
+    "parity_passed_steps": [
+      1,
+      50
+    ],
+    "wall_seconds_including_reference": 2620.288568208998,
+    "wall_seconds_excluding_extra_reference": 2494.978763053996,
+    "effective_seconds_per_image_excluding_extra_reference": 1247.489381526998,
+    "baseline_T02_reference_seconds_per_image": 1536.009851936,
+    "ratio_vs_T02_reference_not_same_prompt": 1.2312809028128453
+  },
+  "cpu_decode": {
+    "cpu_flags": {
+      "flash": true,
+      "math": true,
+      "mem_efficient": true,
+      "cudnn": true
+    },
+    "restored_cuda_flags": {
+      "flash": false,
+      "math": false,
+      "mem_efficient": true,
+      "cudnn": false
+    },
+    "source": "original default CPU attention route, actual T02 byte parity",
+    "status": "decoded_and_restored"
+  },
+  "official_weights": {
+    "files": 12,
+    "source_fingerprint_exact_to_previous": true,
+    "source_revision": "f5d85ef656b974a25f2e45fce4a17a3eeeea7eef"
+  },
+  "cases": [
+    {
+      "id": "T27",
+      "prompt": "A child-sized blue bicycle leaning against a brick wall, with a yellow flower basket on its handlebars",
+      "seed": 42,
+      "output_sha256": "a338465f7143320124a414056c427f465fdc55adf9113da57e138b12226fd2e8",
+      "output_git_blob": "d3b3adefe7ad3f031468b6de7bc84386d226b415",
+      "output_bytes": 1811892,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "literal_fidelity": "full",
+      "comparison": "SeFi fidelity full under the natural yellow-flower-basket interpretation; preference: tie SeFi/DWD. SeFi has a small blue bicycle against a brick wall and one wicker handlebar basket filled with yellow flowers, convincing proportions. DWD has an actual bright-yellow perforated handlebar basket with yellow flowers, especially strong if yellow modifies the container. Qwen has a yellow flowerpot-like container, less clearly a basket. FLUX.2 4B and 9B both add a second flower basket at the rear/front; 9B's handlebar side has sparse flowers. DreamLite Mobile places the big yellow flowerpot over the rear rather than on the handlebars; Base renders a front yellow basket, but wheels/frame and handlebars are visibly synthetic. Exact angle of leaning cannot be measured from the single view; all are positioned directly against or near brick.",
+      "matched_originals": [
+        {
+          "model": "Qwen Turbo",
+          "path": "benchmarks/qwen21-turbo-dual-t4-actual-t13-t50/outputs/T27.png",
+          "git_blob": "d659d7b50ba328b7710ebf01870f060cd9d89ef7",
+          "sha256": "e4774bbcee5a4ac4430cb9ce238ab0316e7508d371dc4b6e49b828e609f98718",
+          "bytes": 2463649,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A child-sized blue bicycle leaning against a brick wall, with a yellow flower basket on its handlebars",
+          "seed": 42
+        },
+        {
+          "model": "FLUX4",
+          "path": "benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T27.png",
+          "git_blob": "247754324ebd374a3e929d7eef52d2d36a95d609",
+          "sha256": "a6b8ffb0e6e85c7bed1d0e830c283ccc0e8adda7e7d1a356ef38379b149cedcb",
+          "bytes": 1949310,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A child-sized blue bicycle leaning against a brick wall, with a yellow flower basket on its handlebars",
+          "seed": 42
+        },
+        {
+          "model": "FLUX9",
+          "path": "benchmarks/consolidated-six-model/flux2-klein-9b/outputs/T27.png",
+          "git_blob": "7a6db18eaac5b2d72aa13b87b324b2d4eebe5289",
+          "sha256": "b78ad1dadb349a9c67ca53e85d51a23ef3fc61dc345858b0c352fdff3e9aa7f5",
+          "bytes": 2411084,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A child-sized blue bicycle leaning against a brick wall, with a yellow flower basket on its handlebars",
+          "seed": 42
+        },
+        {
+          "model": "DreamLite Mobile",
+          "path": "benchmarks/consolidated-six-model/dreamlite-mobile/outputs/T27.png",
+          "git_blob": "a8105782c23929cee48d01ccc1d26f266c79f55f",
+          "sha256": "d97bf5dedecf6fd1c4dbbbd79c846e8a70cdcb425134a2d347d4bb929ee52799",
+          "bytes": 1550757,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A child-sized blue bicycle leaning against a brick wall, with a yellow flower basket on its handlebars",
+          "seed": 42
+        },
+        {
+          "model": "DreamLite Base",
+          "path": "benchmarks/consolidated-six-model/dreamlite-base/outputs/T27.png",
+          "git_blob": "457ef1623120dd0b9d7def17d7f4b65b275ea142",
+          "sha256": "80d929b6f92c57280a492214035c5e849f7431a05f3156e47814a7524816c48b",
+          "bytes": 1674252,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A child-sized blue bicycle leaning against a brick wall, with a yellow flower basket on its handlebars",
+          "seed": 42
+        },
+        {
+          "model": "DWD",
+          "path": "benchmarks/consolidated-six-model/pruna-dwd-klein-4b-comfy/outputs/T27.png",
+          "git_blob": "c9330292016e85442a9834860656839d1a33efa4",
+          "sha256": "fc8785ae768032e6cd77510bce8183f8b3d1d4a12fd34df3146de752c378b587",
+          "bytes": 1866090,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A child-sized blue bicycle leaning against a brick wall, with a yellow flower basket on its handlebars",
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "id": "T28",
+      "prompt": "A transparent glass filled halfway with water beside a bright orange slice on a dark slate surface",
+      "seed": 42,
+      "output_sha256": "00477d51d5c43662ede77933c3e60e1b8f3024c95645cde5959a0df130734e96",
+      "output_git_blob": "20b76cb56b77b6be6dc2c2fd7871d5543163c5bc",
+      "output_bytes": 1222492,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "literal_fidelity": "partial",
+      "comparison": "SeFi fidelity partial: glass, water, orange and slate are clear, but water appears substantially above the halfway level and the citrus is a cut half rather than a thin slice. Preference: closest tie FLUX.2 4B/9B and DWD; no strict exact winner. FLUX.2 4B depicts a clear orange wedge beside a transparent glass on a textured slate slab, 9B and DWD render bright orange halves with convincing dark slate and relatively lower visible waterlines. All three still appear more than half full. Qwen has a taller nearly-full glass on a dark surface and a cut half; DreamLite Mobile shows one wedge and slab but high waterline and softened glass detail; Base has two citrus pieces rather than one, also high waterline. All are genuine output images; exact liquid volume cannot be established from perspective, but none convincingly shows the requested half-full level.",
+      "matched_originals": [
+        {
+          "model": "Qwen Turbo",
+          "path": "benchmarks/qwen21-turbo-dual-t4-actual-t13-t50/outputs/T28.png",
+          "git_blob": "169e67e222026a6b4716aaf26236710ddc9fe1a0",
+          "sha256": "74b3a463add909da24350a656bb0bca597e0b16a3ed4d97c6cb31d99901919c8",
+          "bytes": 1406648,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A transparent glass filled halfway with water beside a bright orange slice on a dark slate surface",
+          "seed": 42
+        },
+        {
+          "model": "FLUX4",
+          "path": "benchmarks/consolidated-six-model/flux2-klein-4b/outputs/T28.png",
+          "git_blob": "c2f2176c12b39167f5d1ed3185f474ed54a58874",
+          "sha256": "5c744e6ba5a03a3ec1284b10f77a6b08132d49b99dfd4c3a69a94ab7233a96d1",
+          "bytes": 1484890,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A transparent glass filled halfway with water beside a bright orange slice on a dark slate surface",
+          "seed": 42
+        },
+        {
+          "model": "FLUX9",
+          "path": "benchmarks/consolidated-six-model/flux2-klein-9b/outputs/T28.png",
+          "git_blob": "566e6c1deed48eed0293c7c9b3d40cb4ec6a2473",
+          "sha256": "e4e03ab4c72b5b63422f4840406b10e9d6b68f687ab860b41a3772f05200d542",
+          "bytes": 1658274,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A transparent glass filled halfway with water beside a bright orange slice on a dark slate surface",
+          "seed": 42
+        },
+        {
+          "model": "DreamLite Mobile",
+          "path": "benchmarks/consolidated-six-model/dreamlite-mobile/outputs/T28.png",
+          "git_blob": "62a075ef7b499a2d172af6e58b430bf01846a9b7",
+          "sha256": "fcf658db58cebc028040f3936c63c71bf8b3d394c91c610a24cd9389e4d0751a",
+          "bytes": 1123720,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A transparent glass filled halfway with water beside a bright orange slice on a dark slate surface",
+          "seed": 42
+        },
+        {
+          "model": "DreamLite Base",
+          "path": "benchmarks/consolidated-six-model/dreamlite-base/outputs/T28.png",
+          "git_blob": "5fe0181a5411a919bab126329592fce1bcb88c22",
+          "sha256": "fc41ff2a0c51dad2d5c2a47314a73f3457cc476a5202d3e13c8ea53be4ecc0ac",
+          "bytes": 822502,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A transparent glass filled halfway with water beside a bright orange slice on a dark slate surface",
+          "seed": 42
+        },
+        {
+          "model": "DWD",
+          "path": "benchmarks/consolidated-six-model/pruna-dwd-klein-4b-comfy/outputs/T28.png",
+          "git_blob": "190e512bd44dab0891f5bcbc2889baf64edbc144",
+          "sha256": "b8790077765578bbee5628c6089d3436afbec10af4f12965ea6c9259abb2db6d",
+          "bytes": 1346396,
+          "width": 1024,
+          "height": 1024,
+          "prompt": "A transparent glass filled halfway with water beside a bright orange slice on a dark slate surface",
+          "seed": 42
+        }
+      ]
+    }
+  ],
+  "notes": "No unfinished later cases counted, no raw conditioning tensors or latent checkpoint binaries redistributed. Timing ratio versus T02 is different-prompt effective throughput, not controlled same-prompt speedup.",
+  "partial_literal_in_this_pair": 1
+}
