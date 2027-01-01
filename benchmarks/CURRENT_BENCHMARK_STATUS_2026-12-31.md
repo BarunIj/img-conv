@@ -1,5 +1,7 @@
 # Complete benchmark status — 31 December 2026, 19:47 IST
 
+**Strict same-input 40-case benchmark (1 January):** [Four tasks × 10 distinct prompts](STRICT_MATCHED_40_CASE_BENCHMARK.md) · [Machine-readable ledger](strict-matched-40-cases.json). 236 exact archived outputs; 114 known-compatible cells pending, including the separate manual/optional/gated generation entries; 90 additional capability-validation cells and 240 N/A. No new inference. Latest Kaggle dialog showed 0 hours remaining, session left off.
+
 **Complete single-file visual galleries (published 1 January 2027):** [All image generation — 431 actual outputs](ALL_IMAGE_GENERATION_COMPARISON.md) · [All image editing — 130 cases, 380 actual outputs](ALL_IMAGE_EDITING_COMPARISON.md). Exact prompts, inputs and outputs inline. Controlled-generation appendix in editing repeats the 20 MOSS control outputs for context, not included in editing count. No new model tests were run.
 
 **Current evidence checkpoint.** This is the consolidated handoff for the entire image, editing, texture, and world-model campaign. It reconciles the chronological [master report](MASTER_BENCHMARK_REPORT.md), [historical status/evidence ledger](BENCHMARK_STATUS.md), and the newest geometry handoff. All numbers below represent verified actual outputs unless explicitly marked **reported by user**, **prepared only**, or **optional**. GitHub main was checked through commit `1afda7bce40f18274ea3449d3adecb0b3deaeff0`; no newer results were published before this snapshot. This is not a fresh GPU-runtime or quota check.
