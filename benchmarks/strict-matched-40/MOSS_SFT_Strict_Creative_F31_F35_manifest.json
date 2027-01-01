@@ -1,0 +1,100 @@
+{
+  "ref": "d1edf9c2425a6aa34d961e8e27fa1a535281215b",
+  "files": [
+    {
+      "id": 31,
+      "gitsha": "a16e586211bb2e64656bfd97d189e58299912786",
+      "prompt": "Turn it into watercolor.",
+      "flux_ref": "13",
+      "flux_output_sha256": "3115eb148c0064a1aef461b8ff89dc2281b4ab0b9ecf937a5968528e58053b8d",
+      "flux_model_ref_sha256": "480f51f4b85d0a515a7d3ffc5453980dfe470936540590d4a57472b847d3a134",
+      "url": "https://raw.githubusercontent.com/BarunIj/img-conv/d1edf9c2425a6aa34d961e8e27fa1a535281215b/benchmarks/flux3-image-klein/31/ref_00_original.png",
+      "sha256": "6132f4bca8c657e0a475dcd8d4ebd274843550f1cf88f5fc23c874f18b7094ff",
+      "size_bytes": 367746,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "flux_model_ref_size": [
+        512,
+        512
+      ],
+      "flux_model_ref_pixels_identical": true
+    },
+    {
+      "id": 32,
+      "gitsha": "1d497d16b1e9c581821753701ae03945f428b834",
+      "prompt": "Render the same scene as a soft pastel illustration, keeping subject and composition.",
+      "flux_ref": "14",
+      "flux_output_sha256": "a15358537168539e1da869f6874b5f08763618b9a41f584e3775c828a4e64097",
+      "flux_model_ref_sha256": "66e2cd47b36a2f5b8986ea790982e049ddb6fc1436ceaebd620c9c854cd27e4d",
+      "url": "https://raw.githubusercontent.com/BarunIj/img-conv/d1edf9c2425a6aa34d961e8e27fa1a535281215b/benchmarks/flux3-image-klein/32/ref_00_original.png",
+      "sha256": "709d0d887ef894dc4471b9e2e384c13efbe9f4217addd97ef9afcfb940d6187d",
+      "size_bytes": 393768,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "flux_model_ref_size": [
+        512,
+        512
+      ],
+      "flux_model_ref_pixels_identical": true
+    },
+    {
+      "id": 33,
+      "gitsha": "7cac43b74b4400cbdac2d9e1a4a7909a1e63775c",
+      "prompt": "Make a cinematic black-and-white photograph from this image; preserve the pose and framing.",
+      "flux_ref": "15",
+      "flux_output_sha256": "3231a8fbff01c95b2df1828e01895931ea1227e4daf27cc1e44bfb9f527e53ac",
+      "flux_model_ref_sha256": "0b58f1cd68e74a10d465eec66c2cf05134d4c4cff5d4a251316aecd9bacb00ac",
+      "url": "https://raw.githubusercontent.com/BarunIj/img-conv/d1edf9c2425a6aa34d961e8e27fa1a535281215b/benchmarks/flux3-image-klein/33/ref_00_original.png",
+      "sha256": "b87e2134d6ca8bce8cbe6f5299a74b7e8a2c488d097501b11c5d06904ed36091",
+      "size_bytes": 543498,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "flux_model_ref_size": [
+        512,
+        512
+      ],
+      "flux_model_ref_pixels_identical": true
+    },
+    {
+      "id": 34,
+      "gitsha": "6f7c2a7bc5c7751152d26c5c0c324650839b4b3e",
+      "prompt": "Re-render this library as a warm 3D architectural miniature; keep the spatial layout.",
+      "flux_ref": "19",
+      "flux_output_sha256": "dee5c35669aa167db943c333a8b818efcf927832f40b5902400d37477c542b8a",
+      "flux_model_ref_sha256": "513d8e4e96202c0b8f866d7a074164b1f717e2ff0c335aa0d77015c8224ae923",
+      "url": "https://raw.githubusercontent.com/BarunIj/img-conv/d1edf9c2425a6aa34d961e8e27fa1a535281215b/benchmarks/flux3-image-klein/34/ref_00_original.png",
+      "sha256": "275bc58e46acf13f63638cb1a985cc3083231c7ab0b7db83fa097ba459d55ccf",
+      "size_bytes": 511973,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "flux_model_ref_size": [
+        512,
+        512
+      ],
+      "flux_model_ref_pixels_identical": true
+    },
+    {
+      "id": 35,
+      "gitsha": "a2f8252239640469db28cbd0d36aab787ab8b117",
+      "prompt": "Reimagine the same mountain scene as a vintage travel poster without text.",
+      "flux_ref": "06",
+      "flux_output_sha256": "6d5fc7d9a400766c9a05fdd306815effcdaba2965bbfd09fad461922cbde8d0e",
+      "flux_model_ref_sha256": "f372cef6177b97f7b7be096edcb093456d1b238963cdf1df095c3e6f3083ffce",
+      "url": "https://raw.githubusercontent.com/BarunIj/img-conv/d1edf9c2425a6aa34d961e8e27fa1a535281215b/benchmarks/flux3-image-klein/35/ref_00_original.png",
+      "sha256": "8b18ae08ef8d2b60677f34e5817c0f76de7596e41c32a33e7f1eede68d508a3e",
+      "size_bytes": 550900,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "flux_model_ref_size": [
+        512,
+        512
+      ],
+      "flux_model_ref_pixels_identical": true
+    }
+  ]
+}
