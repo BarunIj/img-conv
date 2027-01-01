@@ -1,0 +1,44 @@
+{
+  "id": "F3-35",
+  "prompt": "Reimagine the same mountain scene as a vintage travel poster without text.",
+  "seed": 42,
+  "model": "carlofkl/DreamLite-base",
+  "model_revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-base",
+    "revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 28,
+    "guidance_scale": 3.5,
+    "image_guidance_scale": 1.5,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "inference_seconds": 34.97620813000003,
+  "wall_seconds_including_reference_prep_and_save": 35.50243922399977,
+  "peak_cuda_allocated_bytes": 9750959104,
+  "peak_cuda_reserved_bytes": 10110369792,
+  "weights_verified": true,
+  "weight_file_count": 23,
+  "gpu_count_visible": 2,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "a2f8252239640469db28cbd0d36aab787ab8b117",
+  "input_sha256": "8b18ae08ef8d2b60677f34e5817c0f76de7596e41c32a33e7f1eede68d508a3e",
+  "output_sha256": "1f8d6a5e40d8c73c36c5e7b2aa16242e1d1fe51f25e6c97bdf2d86a3392c3255",
+  "output_git_blob": "949f01f7fbb17ad5269a27ee0d4673473d4d503b",
+  "output_bytes": 494290,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "dab24d5e2bf323578c98b3ba462fd3bcea021f074154fc7b9f6b504c6453b478",
+  "verification": "Original PNG SHA/CRC/native dimensions, exact canonical input bytes, prompt and settings independently validated",
+  "rgb": {
+    "rgb_min": 0,
+    "rgb_max": 255,
+    "rgb_std": 74.33583662693863
+  },
+  "visual_observation": "Base maintains recognizable mountain, forest and foreground with warm vintage teal/ochre color grading and no text. It remains mostly a photo-like landscape rather than a printed vintage poster; 4B's distressed sepia print treatment is stronger for explicit style."
+}

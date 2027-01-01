@@ -1,0 +1,44 @@
+{
+  "id": "F3-34",
+  "prompt": "Re-render this library as a warm 3D architectural miniature; keep the spatial layout.",
+  "seed": 42,
+  "model": "carlofkl/DreamLite-base",
+  "model_revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-base",
+    "revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 28,
+    "guidance_scale": 3.5,
+    "image_guidance_scale": 1.5,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "inference_seconds": 34.986000429999876,
+  "wall_seconds_including_reference_prep_and_save": 35.5428125479998,
+  "peak_cuda_allocated_bytes": 9759981056,
+  "peak_cuda_reserved_bytes": 10116661248,
+  "weights_verified": true,
+  "weight_file_count": 23,
+  "gpu_count_visible": 2,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "6f7c2a7bc5c7751152d26c5c0c324650839b4b3e",
+  "input_sha256": "275bc58e46acf13f63638cb1a985cc3083231c7ab0b7db83fa097ba459d55ccf",
+  "output_sha256": "1bbab7a68c3d280f46424acd562c66bb7d42f52b16848125c0854e89f75a2fa8",
+  "output_git_blob": "5bc89561e951f8bc9f423f86581493d89003ecc3",
+  "output_bytes": 378257,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "dab24d5e2bf323578c98b3ba462fd3bcea021f074154fc7b9f6b504c6453b478",
+  "verification": "Original PNG SHA/CRC/native dimensions, exact canonical input bytes, prompt and settings independently validated",
+  "rgb": {
+    "rgb_min": 0,
+    "rgb_max": 255,
+    "rgb_std": 75.87859411393791
+  },
+  "visual_observation": "Base makes a warm orange-toned stylized library with dark shelves, colorful table lighting and retained central perspective/skylight. It does not convincingly resemble a miniature and loses some crisp detail; Mobile similarly stylized, FLUX outputs more photo-like. No exact winner."
+}

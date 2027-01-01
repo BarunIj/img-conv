@@ -1,17 +1,17 @@
 # Strict matched 40-case image benchmark
 
-**40 unique literal prompts in four tasks, 10 per task. 266 actual retained outputs** across 17 model/variant/compute slots. This is a verified evidence consolidation, not 40 new executions per model. **84 known-compatible executions remain pending; 90 more slots require capability/adapter validation; 240 are N/A under the tested route.** No simulated or substitute outputs are included.
+**40 unique literal prompts in four tasks, 10 per task. 281 actual retained outputs** across 17 model/variant/compute slots. This is a verified evidence consolidation, not 40 new executions per model. **69 known-compatible executions remain pending; 90 more slots require capability/adapter validation; 240 are N/A under the tested route.** No simulated or substitute outputs are included.
 
 Machine-readable: [strict-matched-40-cases.json](strict-matched-40-cases.json) contains exact prompt, seed, canonical input SHA256 and Git blob, output PNG SHA256 and Git blob, dimensions, original result record, score/timing and missing reason. Images below are native originals inline; display width is presentation only.
 
-## Missing-only continuation (30 actual, 35 pending C/D)
+## Missing-only continuation (45 actual, 20 pending C/D)
 
 At initial notebook preparation, Kaggle live quota dialog on 1 January displayed **0 hours remaining** under the 45h T4×2 weekly entitlement, global Active Events 0; accelerator left None, no GPU started. Local environment had no CUDA GPU and ~7GiB available RAM; no new inference. These two source-pinned notebooks prepare **all 65 known missing C/D edits/generated-reference outputs** without repeating the verified cases:
 
-- [FLUX.2 4B/9B and DreamLite Base/Mobile missing-only notebook](strict-matched-40/Strict_Matched40_Flux2_DreamLite_Missing15_Kaggle_OFF.ipynb) · [instructions](strict-matched-40/Four_Model_Missing15_Kaggle_Continuation.md) · [exact canonical input ZIP](strict-matched-40/Strict_Matched40_Missing15_Exact_Original_Inputs.zip): initially 15 missing per model, 60 total, default OFF, exact original per-model workers/settings and 15/15 prompt/input SHA mapping to this ledger tested offline. Fresh quota allowed the FLUX.2 4B smoke and full 15/15 missing-only continuation. All native originals were independently verified, including the immutable I07 smoke. FLUX.2 4B now 40/40 in this strict panel; DreamLite Mobile subsequently completed all 15/15 missing exact originals using the original FP32 GPU0 CPU-offload route, 23 verified official weight files, total inference 163.541 s, mean 10.903 s. Mobile now 40/40; 30 four-model continuation outputs remain pending. For the 15 FLUX.2 4B C/D outputs, total inference 355.800 s, mean 23.720 s, original GPU0 FP16 CPU-offload and 17 official weight files. This is not model-parallel timing.
+- [FLUX.2 4B/9B and DreamLite Base/Mobile missing-only notebook](strict-matched-40/Strict_Matched40_Flux2_DreamLite_Missing15_Kaggle_OFF.ipynb) · [instructions](strict-matched-40/Four_Model_Missing15_Kaggle_Continuation.md) · [exact canonical input ZIP](strict-matched-40/Strict_Matched40_Missing15_Exact_Original_Inputs.zip): initially 15 missing per model, 60 total, default OFF, exact original per-model workers/settings and 15/15 prompt/input SHA mapping to this ledger tested offline. Fresh quota allowed the FLUX.2 4B smoke and full 15/15 missing-only continuation. All native originals were independently verified, including the immutable I07 smoke. FLUX.2 4B now 40/40 in this strict panel; DreamLite Mobile subsequently completed all 15/15 missing exact originals using the original FP32 GPU0 CPU-offload route, 23 verified official weight files, total inference 163.541 s, mean 10.903 s. Mobile now 40/40. DreamLite Base completed all 15/15 missing exact originals with its original FP32 GPU0 CPU-offload route, 23 verified official weight files, 28 steps CFG3.5/image CFG1.5, total inference 521.607 s, mean 34.774 s. Base now 40/40; 15 of four-model continuation outputs remain pending (FLUX.2 9B). For the 15 FLUX.2 4B C/D outputs, total inference 355.800 s, mean 23.720 s, original GPU0 FP16 CPU-offload and 17 official weight files. This is not model-parallel timing.
 - [MOSS SFT missing D06–D10 (F31–F35) notebook](strict-matched-40/MOSS_SFT_Strict_Creative_F31_F35_Kaggle.ipynb) · [source manifest and notes](strict-matched-40/MOSS_SFT_Strict_Creative_F31_F35_NOTES.md): five pending, default OFF, exact original PNGs, 512² seed42 Euler50 CFG3 strength .55, offline command plan 5/5, no inference.
 
-Other 49 pending A slots include previously assigned manual runs, optional Qwen Base and gated Krea; collect originals first, never duplicate user-started jobs or bypass access/license gates. The 30 genuine FLUX.2 4B and DreamLite Mobile continuation results are included in the model counts below.
+Other 49 pending A slots include previously assigned manual runs, optional Qwen Base and gated Krea; collect originals first, never duplicate user-started jobs or bypass access/license gates. The 45 genuine FLUX.2 4B and DreamLite Base/Mobile continuation results are included in the model counts below.
 
 ## Rules
 
@@ -27,9 +27,9 @@ Other 49 pending A slots include previously assigned manual runs, optional Qwen 
 |---|---:|---:|---:|---:|---:|
 | A — Text-to-image generation | 10 | 121 | 49 | 0 | 0 |
 | B — Tiny text editing (replace/remove) | 10 | 60 | 0 | 30 | 80 |
-| C — Source-preserving image-to-image editing | 10 | 48 | 12 | 30 | 80 |
-| D — Creative reference-guided image-to-image generation | 10 | 37 | 23 | 30 | 80 |
-| **Total** | **40** | **266** | **84** | **90** | **240** |
+| C — Source-preserving image-to-image editing | 10 | 54 | 6 | 30 | 80 |
+| D — Creative reference-guided image-to-image generation | 10 | 46 | 14 | 30 | 80 |
+| **Total** | **40** | **281** | **69** | **90** | **240** |
 
 ### Model support and exact missing counts
 
@@ -41,7 +41,7 @@ Each task cell contains actual and pending counts from its 10 distinct cases. Va
 | FLUX.2 Klein 9B | 1024² | 10✓  | 10✓  | 4✓ /6 pending | 1✓ /9 pending | 25/40 | 4 steps CFG1 NF4 + FP16 T4; B/C/D 512 |
 | FLUX.3 Image Klein | 512² | 10✓  | 10✓  | 10✓  | 10✓  | 40/40 | 16 Euler CFG1, INT8 DiT/encoder, W4A8 required PUP; native512 |
 | MOSS SFT (+HQ for B) | 512² | 10✓  | 10✓  | 10✓  | 5✓ /5 pending | 35/40 | 50 Euler CFG3 UD-Q4_K_XL; B HQ LoRA1, C/D img2img strength .55 T4 |
-| DreamLite Base | 1024² | 10✓  | 10✓  | 4✓ /6 pending | 1✓ /9 pending | 25/40 | A/C/D T4 FP32 CPU offload 28 steps; B historical CPU BF16 |
+| DreamLite Base | 1024² | 10✓  | 10✓  | 10✓  | 10✓  | 40/40 | A/C/D T4 FP32 CPU offload 28 steps; B historical CPU BF16 |
 | DreamLite Mobile | 1024² | 10✓  | 10✓  | 10✓  | 10✓  | 40/40 | A/C/D T4 FP32 CPU offload 4 steps; B historical CPU BF16 |
 | Pruna DWD Klein 4B | 1024² | 10✓  | N/A | N/A | N/A | 10/10 | 4 steps FP16 Comfy T4, BF16 store, no VAE; tested T2I only |
 | Qwen Image 2.1 Turbo | 1024² | 10✓  | N/A | N/A | N/A | 10/10 | 8 CFG1 dual T4 experimental FP16 TE/DiT, FP32 VAE, not native BF16; distinct Edit model required |
@@ -968,7 +968,7 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
-| <img src="flux3-moss-strict-38/cases/I07/moss.png" width="300" alt="C05 MOSS SFT (+HQ for B) original"><br>512×512 · 97.246 s<br>[result record](flux3-moss-strict-38/cases/I07/matched_result.json) | **Pending — no exact original** | <img src="strict-matched-40/actual/dreamlite-mobile/I07.png" width="300" alt="C05 DreamLite Mobile original"><br>512×512 · 17.782 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/I07.json) |
+| <img src="flux3-moss-strict-38/cases/I07/moss.png" width="300" alt="C05 MOSS SFT (+HQ for B) original"><br>512×512 · 97.246 s<br>[result record](flux3-moss-strict-38/cases/I07/matched_result.json) | <img src="strict-matched-40/actual/dreamlite-base/I07.png" width="300" alt="C05 DreamLite Base original"><br>512×512 · 32.817 s<br>[result record](strict-matched-40/actual/dreamlite-base/I07.json) | <img src="strict-matched-40/actual/dreamlite-mobile/I07.png" width="300" alt="C05 DreamLite Mobile original"><br>512×512 · 17.782 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/I07.json) |
 
 **Source FLUX.3/MOSS pair:** Visual verdict: FLUX. FLUX creates a sunset sky with orange/purple light, snow caps, and the two-mountain/tree geometry still recognizable. MOSS retains virtually the same blue-grey mountains and pale daylight sky, missing sunset.
 
@@ -976,7 +976,11 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 **Incremental DreamLite Mobile comparison:** Mobile depicts an orange sunset, snow on the tall peak, and a dark evergreen forest with the original triangular foreground tree row; the smaller right peak is less distinct and the scene is soft/partly posterized. FLUX.3 remains strongest for exact silhouette and tree-row geometry; 4B stronger realistic snow landscape. MOSS misses sunset.
 
-**Scope:** Original FLUX.3/MOSS pair and incremental FLUX.2 4B judgments retained; DreamLite Mobile added as fourth actual. Two other models pending; no six-way ranking.
+**Incremental DreamLite Base comparison:** Base shows a vivid orange sunset behind dark trees and retains the row of triangular foreground trees, but loses both central mountain silhouettes and snow. It therefore fails the explicit shape/snow constraints; FLUX.3 remains strongest for source preservation, 4B realistic landscape, Mobile retains more of the peaks.
+
+**Scope:** Original FLUX.3/MOSS pair and incremental FLUX.2 4B/Mobile judgments retained; DreamLite Base added as fifth actual. FLUX.2 9B pending; no six-way ranking.
+
+**Base verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `723256154405f00aadb6b25825bcab2ccf7d5166a532068c6b794d614d868ca9`. Inference 32.817 s, actual GPU0 FP32 CPU offload, 28 steps CFG3.5 image CFG1.5; 2 T4 visible.
 
 **Mobile verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `38fc196e06aebce905fb4d4241a8a49e99fb4570c2110d5087f1432520e514ab`. Inference 17.782 s, actual GPU0 FP32 CPU offload, 4 steps; 2 T4 visible.
 
@@ -998,7 +1002,7 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
-| <img src="flux3-moss-strict-38/cases/I08/moss.png" width="300" alt="C06 MOSS SFT (+HQ for B) original"><br>512×512 · 97.663 s<br>[result record](flux3-moss-strict-38/cases/I08/matched_result.json) | **Pending — no exact original** | <img src="strict-matched-40/actual/dreamlite-mobile/I08.png" width="300" alt="C06 DreamLite Mobile original"><br>512×512 · 12.719 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/I08.json) |
+| <img src="flux3-moss-strict-38/cases/I08/moss.png" width="300" alt="C06 MOSS SFT (+HQ for B) original"><br>512×512 · 97.663 s<br>[result record](flux3-moss-strict-38/cases/I08/matched_result.json) | <img src="strict-matched-40/actual/dreamlite-base/I08.png" width="300" alt="C06 DreamLite Base original"><br>512×512 · 32.542 s<br>[result record](strict-matched-40/actual/dreamlite-base/I08.json) | <img src="strict-matched-40/actual/dreamlite-mobile/I08.png" width="300" alt="C06 DreamLite Mobile original"><br>512×512 · 12.719 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/I08.json) |
 
 **Source FLUX.3/MOSS pair:** Visual verdict: FLUX. FLUX adds layered translucent spring mist and greener mountain slopes, retaining the main peaks and rows of evergreen trees. MOSS retains the geometry and makes the slopes a little greener, but does not convincingly depict mist.
 
@@ -1006,7 +1010,11 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 **Incremental DreamLite Mobile comparison:** Mobile adds green mist and keeps both triangular peak apices and the foreground tree row, but intense uniform green tint and soft edges reduce natural detail; 4B/FLUX.3 remain stronger natural mist rendering. MOSS has no convincing mist.
 
-**Scope:** Original FLUX.3/MOSS pair and incremental FLUX.2 4B judgments retained; DreamLite Mobile added as fourth actual. Two other models pending; no six-way ranking.
+**Incremental DreamLite Base comparison:** Base gives bright green spring foliage, pale mist and a flowering plant, but replaces both distinctive triangular mountain peaks with a diffuse forest hillside. Source geometry is not preserved, unlike FLUX.3/4B and the simpler Mobile rendering.
+
+**Scope:** Original FLUX.3/MOSS pair and incremental FLUX.2 4B/Mobile judgments retained; DreamLite Base added as fifth actual. FLUX.2 9B pending; no six-way ranking.
+
+**Base verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `0497ba5c6eb6cca1389441a3de287777e452edf5b72fae94965b0dbf1cbcfebe`. Inference 32.542 s, actual GPU0 FP32 CPU offload, 28 steps CFG3.5 image CFG1.5; 2 T4 visible.
 
 **Mobile verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `80938971d2ffdd8a49524ebfb5b91f69e59f34b5cc7a444bfee4ff223900916b`. Inference 12.719 s, actual GPU0 FP32 CPU offload, 4 steps; 2 T4 visible.
 
@@ -1028,7 +1036,7 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
-| <img src="flux3-moss-strict-38/cases/I10/moss.png" width="300" alt="C07 MOSS SFT (+HQ for B) original"><br>512×512 · 97.693 s<br>[result record](flux3-moss-strict-38/cases/I10/matched_result.json) | **Pending — no exact original** | <img src="strict-matched-40/actual/dreamlite-mobile/I10.png" width="300" alt="C07 DreamLite Mobile original"><br>512×512 · 11.667 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/I10.json) |
+| <img src="flux3-moss-strict-38/cases/I10/moss.png" width="300" alt="C07 MOSS SFT (+HQ for B) original"><br>512×512 · 97.693 s<br>[result record](flux3-moss-strict-38/cases/I10/matched_result.json) | <img src="strict-matched-40/actual/dreamlite-base/I10.png" width="300" alt="C07 DreamLite Base original"><br>512×512 · 33.986 s<br>[result record](strict-matched-40/actual/dreamlite-base/I10.json) | <img src="strict-matched-40/actual/dreamlite-mobile/I10.png" width="300" alt="C07 DreamLite Mobile original"><br>512×512 · 11.667 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/I10.json) |
 
 **Source FLUX.3/MOSS pair:** Visual verdict: FLUX. FLUX makes a photorealistic white cottage, red tile roof, two windows, centered door and paved path. MOSS changes the walls toward white and preserves geometry but stays a flat illustration.
 
@@ -1036,7 +1044,11 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 **Incremental DreamLite Mobile comparison:** Mobile produces a white cottage and red roof but adds side perspective/windows, shifts the original front geometry and moves the straight path to the right edge. 4B/FLUX.3 better satisfy exact source preservation and photorealism.
 
-**Scope:** Original FLUX.3/MOSS pair and incremental FLUX.2 4B judgments retained; DreamLite Mobile added as fourth actual. Two other models pending; no six-way ranking.
+**Incremental DreamLite Base comparison:** Base produces a white cottage with a red tiled roof, but shows an angled side facade, adds a window and removes the original straight central path. Both FLUX routes retain the facade and path more faithfully; Base and Mobile have similar geometry issues.
+
+**Scope:** Original FLUX.3/MOSS pair and incremental FLUX.2 4B/Mobile judgments retained; DreamLite Base added as fifth actual. FLUX.2 9B pending; no six-way ranking.
+
+**Base verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `7e69c4eb3982c658333e06b78ce796eb2cfb6ba6064aece5b50a8b693c716ace`. Inference 33.986 s, actual GPU0 FP32 CPU offload, 28 steps CFG3.5 image CFG1.5; 2 T4 visible.
 
 **Mobile verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `8f320a845104f9d8532a484120a31c70ca5eae71b06c977cb4a3d3ded39b19e9`. Inference 11.667 s, actual GPU0 FP32 CPU offload, 4 steps; 2 T4 visible.
 
@@ -1058,7 +1070,7 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
-| <img src="flux3-moss-strict-38/cases/I11/moss.png" width="300" alt="C08 MOSS SFT (+HQ for B) original"><br>512×512 · 96.937 s<br>[result record](flux3-moss-strict-38/cases/I11/matched_result.json) | **Pending — no exact original** | <img src="strict-matched-40/actual/dreamlite-mobile/I11.png" width="300" alt="C08 DreamLite Mobile original"><br>512×512 · 10.936 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/I11.json) |
+| <img src="flux3-moss-strict-38/cases/I11/moss.png" width="300" alt="C08 MOSS SFT (+HQ for B) original"><br>512×512 · 96.937 s<br>[result record](flux3-moss-strict-38/cases/I11/matched_result.json) | <img src="strict-matched-40/actual/dreamlite-base/I11.png" width="300" alt="C08 DreamLite Base original"><br>512×512 · 36.846 s<br>[result record](strict-matched-40/actual/dreamlite-base/I11.json) | <img src="strict-matched-40/actual/dreamlite-mobile/I11.png" width="300" alt="C08 DreamLite Mobile original"><br>512×512 · 10.936 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/I11.json) |
 
 **Source FLUX.3/MOSS pair:** Visual verdict: FLUX. FLUX clearly shows a dark star-filled night, glowing warm windows and porch light at the same cottage location. MOSS warms the walls and window colors a little but keeps a light sky with no stars.
 
@@ -1066,7 +1078,11 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 **Incremental DreamLite Mobile comparison:** Mobile shows night, stars and warm glowing windows but adds a left wing/extra windows and changes the original symmetrical facade. The two FLUX outputs preserve the requested cottage identity better; MOSS misses night.
 
-**Scope:** Original FLUX.3/MOSS pair and incremental FLUX.2 4B judgments retained; DreamLite Mobile added as fourth actual. Two other models pending; no six-way ranking.
+**Incremental DreamLite Base comparison:** Base clearly gives a starry night, warm windows and centered path while preserving the simple symmetric facade; it adds horizontal siding and remains strongly illustrative. Both FLUX routes provide more realistic night rendering, while Base more faithfully keeps the original simple layout than Mobile.
+
+**Scope:** Original FLUX.3/MOSS pair and incremental FLUX.2 4B/Mobile judgments retained; DreamLite Base added as fifth actual. FLUX.2 9B pending; no six-way ranking.
+
+**Base verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `a5934a21d6d3af0d9b733828dedd2e662da2f4820fe4f49c344baf4d2e83f846`. Inference 36.846 s, actual GPU0 FP32 CPU offload, 28 steps CFG3.5 image CFG1.5; 2 T4 visible.
 
 **Mobile verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `7efe28b062c6329646f85925a82042a94e45f5572566fc2bd136b3edbe5ba661`. Inference 10.936 s, actual GPU0 FP32 CPU offload, 4 steps; 2 T4 visible.
 
@@ -1088,7 +1104,7 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
-| <img src="flux3-moss-strict-38/cases/I13/moss.png" width="300" alt="C09 MOSS SFT (+HQ for B) original"><br>512×512 · 96.741 s<br>[result record](flux3-moss-strict-38/cases/I13/matched_result.json) | **Pending — no exact original** | <img src="strict-matched-40/actual/dreamlite-mobile/I13.png" width="300" alt="C09 DreamLite Mobile original"><br>512×512 · 10.193 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/I13.json) |
+| <img src="flux3-moss-strict-38/cases/I13/moss.png" width="300" alt="C09 MOSS SFT (+HQ for B) original"><br>512×512 · 96.741 s<br>[result record](flux3-moss-strict-38/cases/I13/matched_result.json) | <img src="strict-matched-40/actual/dreamlite-base/I13.png" width="300" alt="C09 DreamLite Base original"><br>512×512 · 34.540 s<br>[result record](strict-matched-40/actual/dreamlite-base/I13.json) | <img src="strict-matched-40/actual/dreamlite-mobile/I13.png" width="300" alt="C09 DreamLite Mobile original"><br>512×512 · 10.193 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/I13.json) |
 
 **Source FLUX.3/MOSS pair:** Visual verdict: FLUX (slight). Both preserve the left blue sphere and right golden cube. FLUX gives the sphere shading and a visibly wood-grained desk; MOSS retains nearly flat shapes and brown surface, so the object and material rendition is stronger in FLUX.
 
@@ -1096,7 +1112,11 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 **Incremental DreamLite Mobile comparison:** Mobile makes an oversized overlapping blue rounded form and golden rectangular block with harsh outlined edges; relative placements are changed, sphere/cube are no longer cleanly separated. 4B/FLUX.3 preserve and render both objects more convincingly.
 
-**Scope:** Original FLUX.3/MOSS pair and incremental FLUX.2 4B judgments retained; DreamLite Mobile added as fourth actual. Two other models pending; no six-way ranking.
+**Incremental DreamLite Base comparison:** Base preserves left blue sphere and separate gold cube on a warm wood desk but the blue shape is mostly flat/out-lined and the desk front is distorted. It is much closer to source object identity than Mobile; 4B/FLUX.3 have stronger sphere shading and cleaner realistic material rendition.
+
+**Scope:** Original FLUX.3/MOSS pair and incremental FLUX.2 4B/Mobile judgments retained; DreamLite Base added as fifth actual. FLUX.2 9B pending; no six-way ranking.
+
+**Base verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `3292adc781d17d556846e77e4c3d1d84a65d683fca77b8210fbe51d1a0abcb75`. Inference 34.540 s, actual GPU0 FP32 CPU offload, 28 steps CFG3.5 image CFG1.5; 2 T4 visible.
 
 **Mobile verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `3ce81198b56badbf6b8f44ed85656976d63cf9bdbb4cd1db8774e9f03c5c7f41`. Inference 10.193 s, actual GPU0 FP32 CPU offload, 4 steps; 2 T4 visible.
 
@@ -1118,7 +1138,7 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
-| <img src="flux3-moss-strict-38/cases/I14/moss.png" width="300" alt="C10 MOSS SFT (+HQ for B) original"><br>512×512 · 96.177 s<br>[result record](flux3-moss-strict-38/cases/I14/matched_result.json) | **Pending — no exact original** | <img src="strict-matched-40/actual/dreamlite-mobile/I14.png" width="300" alt="C10 DreamLite Mobile original"><br>512×512 · 9.874 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/I14.json) |
+| <img src="flux3-moss-strict-38/cases/I14/moss.png" width="300" alt="C10 MOSS SFT (+HQ for B) original"><br>512×512 · 96.177 s<br>[result record](flux3-moss-strict-38/cases/I14/matched_result.json) | <img src="strict-matched-40/actual/dreamlite-base/I14.png" width="300" alt="C10 DreamLite Base original"><br>512×512 · 35.337 s<br>[result record](strict-matched-40/actual/dreamlite-base/I14.json) | <img src="strict-matched-40/actual/dreamlite-mobile/I14.png" width="300" alt="C10 DreamLite Mobile original"><br>512×512 · 9.874 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/I14.json) |
 
 **Source FLUX.3/MOSS pair:** Visual verdict: FLUX. FLUX gives the sphere clear silver-metal reflections, a red cube, studio lighting and shadows while preserving positions. MOSS recolors the circle grey and cube red, but no convincing metallic material or studio lighting is visible.
 
@@ -1126,7 +1146,11 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 **Incremental DreamLite Mobile comparison:** Mobile shows a red cuboid but substitutes a tilted metallic drum/cylinder with a blue face for the silver sphere and changes object placements. Both FLUX outputs fulfill shape, material and source composition much more convincingly; no Mobile preference.
 
-**Scope:** Original FLUX.3/MOSS pair and incremental FLUX.2 4B judgments retained; DreamLite Mobile added as fourth actual. Two other models pending; no six-way ranking.
+**Incremental DreamLite Base comparison:** Base produces a convincingly reflective silver sphere and a red 3D cube with soft studio shadows. Objects are moved closer and nearly touch rather than retain the original gap, unlike 4B/FLUX.3; substantial fidelity to materials and shapes, stronger than Mobile's drum.
+
+**Scope:** Original FLUX.3/MOSS pair and incremental FLUX.2 4B/Mobile judgments retained; DreamLite Base added as fifth actual. FLUX.2 9B pending; no six-way ranking.
+
+**Base verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `8767ef5e0b1730e7f45d036100820d79d5150a4a9326c3214a5a2f44215f9b0f`. Inference 35.337 s, actual GPU0 FP32 CPU offload, 28 steps CFG3.5 image CFG1.5; 2 T4 visible.
 
 **Mobile verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `4789efa0cd09b057e5ca2964656ccb9cc5e263f101e4fb9ed4cddca88d21b5d7`. Inference 9.874 s, actual GPU0 FP32 CPU offload, 4 steps; 2 T4 visible.
 
@@ -1176,7 +1200,7 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
-| <img src="flux3-moss-strict-38/cases/I06/moss.png" width="300" alt="D02 MOSS SFT (+HQ for B) original"><br>512×512 · 96.290 s<br>[result record](flux3-moss-strict-38/cases/I06/matched_result.json) | **Pending — no exact original** | <img src="strict-matched-40/actual/dreamlite-mobile/I06.png" width="300" alt="D02 DreamLite Mobile original"><br>512×512 · 9.866 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/I06.json) |
+| <img src="flux3-moss-strict-38/cases/I06/moss.png" width="300" alt="D02 MOSS SFT (+HQ for B) original"><br>512×512 · 96.290 s<br>[result record](flux3-moss-strict-38/cases/I06/matched_result.json) | <img src="strict-matched-40/actual/dreamlite-base/I06.png" width="300" alt="D02 DreamLite Base original"><br>512×512 · 35.046 s<br>[result record](strict-matched-40/actual/dreamlite-base/I06.json) | <img src="strict-matched-40/actual/dreamlite-mobile/I06.png" width="300" alt="D02 DreamLite Mobile original"><br>512×512 · 9.866 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/I06.json) |
 
 **Source FLUX.3/MOSS pair:** Visual verdict: No exact winner (FLUX closer). FLUX makes a detailed graphite-pencil sports car with a road and stripe, but renders it monochrome rather than visibly red. MOSS keeps red and the exact simple road arrangement but does not make a pencil sketch. Neither meets both explicit requirements.
 
@@ -1184,7 +1208,11 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 **Incremental DreamLite Mobile comparison:** Mobile shows a red colored-pencil car on a textured grey road, satisfying both red and sketch styling, but outline and perspective are rougher, with less sports-car detail than 4B. 4B remains the strongest available detailed red sketch; FLUX.3 monochrome and MOSS flat.
 
-**Scope:** Original FLUX.3/MOSS pair and incremental FLUX.2 4B judgments retained; DreamLite Mobile added as fourth actual. Two other models pending; no six-way ranking.
+**Incremental DreamLite Base comparison:** Base depicts a recognizable red colored-pencil car with side profile and pencil road strokes, but looks more rough/simple and has less detailed sports-car anatomy than 4B. Mobile also meets the red/sketch requirements. 4B remains strongest among the available detailed sketches; FLUX.3 monochrome.
+
+**Scope:** Original FLUX.3/MOSS pair and incremental FLUX.2 4B/Mobile judgments retained; DreamLite Base added as fifth actual. FLUX.2 9B pending; no six-way ranking.
+
+**Base verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `01ca985e681771d4e3b174c3e286ff7aeb678b064bd874a962d00fde3c57dae3`. Inference 35.046 s, actual GPU0 FP32 CPU offload, 28 steps CFG3.5 image CFG1.5; 2 T4 visible.
 
 **Mobile verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `4871009412cf5f4f568bc5accc9e0aa9869c0b13eb4182ffc0594c3fc356f0bf`. Inference 9.866 s, actual GPU0 FP32 CPU offload, 4 steps; 2 T4 visible.
 
@@ -1206,7 +1234,7 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
-| <img src="flux3-moss-strict-38/cases/I09/moss.png" width="300" alt="D03 MOSS SFT (+HQ for B) original"><br>512×512 · 97.101 s<br>[result record](flux3-moss-strict-38/cases/I09/matched_result.json) | **Pending — no exact original** | <img src="strict-matched-40/actual/dreamlite-mobile/I09.png" width="300" alt="D03 DreamLite Mobile original"><br>512×512 · 10.015 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/I09.json) |
+| <img src="flux3-moss-strict-38/cases/I09/moss.png" width="300" alt="D03 MOSS SFT (+HQ for B) original"><br>512×512 · 97.101 s<br>[result record](flux3-moss-strict-38/cases/I09/matched_result.json) | <img src="strict-matched-40/actual/dreamlite-base/I09.png" width="300" alt="D03 DreamLite Base original"><br>512×512 · 35.091 s<br>[result record](strict-matched-40/actual/dreamlite-base/I09.json) | <img src="strict-matched-40/actual/dreamlite-mobile/I09.png" width="300" alt="D03 DreamLite Mobile original"><br>512×512 · 10.015 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/I09.json) |
 
 **Source FLUX.3/MOSS pair:** Visual verdict: FLUX. FLUX uses watercolor paper, pigment pooling and textured washes while keeping both peaks and foreground forest alignment. MOSS mainly recolors the flat mountain and trees; the watercolor request is not convincingly fulfilled.
 
@@ -1214,7 +1242,11 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 **Incremental DreamLite Mobile comparison:** Mobile adds vivid green watercolor-like pigment with recognizable twin peaks and triangular tree row. Some dark greens bleed into a simpler peak outline and sky is less varied; 4B and FLUX.3 provide richer watercolor detail. Mobile valid stylized result.
 
-**Scope:** Original FLUX.3/MOSS pair and incremental FLUX.2 4B judgments retained; DreamLite Mobile added as fourth actual. Two other models pending; no six-way ranking.
+**Incremental DreamLite Base comparison:** Base renders blue/green watercolor pigments and visible forest washes with the twin peak shapes preserved. It keeps the simple triangular tree row better than some richer renderings, though less vivid and layered than 4B/FLUX.3. Base and Mobile are valid alternatives.
+
+**Scope:** Original FLUX.3/MOSS pair and incremental FLUX.2 4B/Mobile judgments retained; DreamLite Base added as fifth actual. FLUX.2 9B pending; no six-way ranking.
+
+**Base verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `9b56ca61bceb8135ba9492a4aeb7ce58b1aee2b469477a316349b7dd5a9ed2b2`. Inference 35.091 s, actual GPU0 FP32 CPU offload, 28 steps CFG3.5 image CFG1.5; 2 T4 visible.
 
 **Mobile verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `606a916fecd1942d392606c05ac93981b2540236d276ea0c513f9ec8f7ad3557`. Inference 10.015 s, actual GPU0 FP32 CPU offload, 4 steps; 2 T4 visible.
 
@@ -1236,7 +1268,7 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
-| <img src="flux3-moss-strict-38/cases/I12/moss.png" width="300" alt="D04 MOSS SFT (+HQ for B) original"><br>512×512 · 95.824 s<br>[result record](flux3-moss-strict-38/cases/I12/matched_result.json) | **Pending — no exact original** | <img src="strict-matched-40/actual/dreamlite-mobile/I12.png" width="300" alt="D04 DreamLite Mobile original"><br>512×512 · 9.913 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/I12.json) |
+| <img src="flux3-moss-strict-38/cases/I12/moss.png" width="300" alt="D04 MOSS SFT (+HQ for B) original"><br>512×512 · 95.824 s<br>[result record](flux3-moss-strict-38/cases/I12/matched_result.json) | <img src="strict-matched-40/actual/dreamlite-base/I12.png" width="300" alt="D04 DreamLite Base original"><br>512×512 · 35.061 s<br>[result record](strict-matched-40/actual/dreamlite-base/I12.json) | <img src="strict-matched-40/actual/dreamlite-mobile/I12.png" width="300" alt="D04 DreamLite Mobile original"><br>512×512 · 9.913 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/I12.json) |
 
 **Source FLUX.3/MOSS pair:** Visual verdict: FLUX. FLUX visibly renders watercolor washes while preserving the roof, two windows, door and centered path. MOSS preserves the architecture but remains flat and largely unchanged.
 
@@ -1244,7 +1276,11 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 **Incremental DreamLite Mobile comparison:** Mobile gives a watercolor-like cottage with central door/path and red roof, but enlarges framing and introduces a second roof/wall and additional side windows not in source. 4B/FLUX.3 preserve original architectural layout better.
 
-**Scope:** Original FLUX.3/MOSS pair and incremental FLUX.2 4B judgments retained; DreamLite Mobile added as fourth actual. Two other models pending; no six-way ranking.
+**Incremental DreamLite Base comparison:** Base provides expressive watercolor wash, red triangular roof, two windows, central door and path, with slight asymmetry. It preserves the original cottage layout better than Mobile and has authentic pigment effects; 4B/FLUX.3 remain strong, no sole winner from available originals.
+
+**Scope:** Original FLUX.3/MOSS pair and incremental FLUX.2 4B/Mobile judgments retained; DreamLite Base added as fifth actual. FLUX.2 9B pending; no six-way ranking.
+
+**Base verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `52eca349c16eedd9d09ccb23e4ad1fadfe7c24bc274088b06ec0b3aaa10e2188`. Inference 35.061 s, actual GPU0 FP32 CPU offload, 28 steps CFG3.5 image CFG1.5; 2 T4 visible.
 
 **Mobile verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `ef4611307817d0652ba4cf364d1b9faddac8628b61a8e8afb37d1968d51229c0`. Inference 9.913 s, actual GPU0 FP32 CPU offload, 4 steps; 2 T4 visible.
 
@@ -1266,7 +1302,7 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
-| <img src="flux3-moss-strict-38/cases/I15/moss.png" width="300" alt="D05 MOSS SFT (+HQ for B) original"><br>512×512 · 96.831 s<br>[result record](flux3-moss-strict-38/cases/I15/matched_result.json) | **Pending — no exact original** | <img src="strict-matched-40/actual/dreamlite-mobile/I15.png" width="300" alt="D05 DreamLite Mobile original"><br>512×512 · 9.961 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/I15.json) |
+| <img src="flux3-moss-strict-38/cases/I15/moss.png" width="300" alt="D05 MOSS SFT (+HQ for B) original"><br>512×512 · 96.831 s<br>[result record](flux3-moss-strict-38/cases/I15/matched_result.json) | <img src="strict-matched-40/actual/dreamlite-base/I15.png" width="300" alt="D05 DreamLite Base original"><br>512×512 · 34.989 s<br>[result record](strict-matched-40/actual/dreamlite-base/I15.json) | <img src="strict-matched-40/actual/dreamlite-mobile/I15.png" width="300" alt="D05 DreamLite Mobile original"><br>512×512 · 9.961 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/I15.json) |
 
 **Source FLUX.3/MOSS pair:** Visual verdict: FLUX. FLUX visibly gives both objects kneaded clay textures and soft cast shadows, preserving the left sphere and right cube. MOSS remains nearly flat and lacks clay texture or cast shadows.
 
@@ -1274,7 +1310,11 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 **Incremental DreamLite Mobile comparison:** Mobile fuses shapes into a single irregular orange/blue cup-like object, losing the separate sphere and cube. The requested two-object claymation scene is not satisfied; 4B/FLUX.3 remain clearly stronger.
 
-**Scope:** Original FLUX.3/MOSS pair and incremental FLUX.2 4B judgments retained; DreamLite Mobile added as fourth actual. Two other models pending; no six-way ranking.
+**Incremental DreamLite Base comparison:** Base converts the left blue and right orange object to two shaded rounded shapes, losing the distinct required cube and using cartoon-like outlines without convincing clay texture. 4B and FLUX.3 remain strongest; neither DreamLite variant meets full shape fidelity.
+
+**Scope:** Original FLUX.3/MOSS pair and incremental FLUX.2 4B/Mobile judgments retained; DreamLite Base added as fifth actual. FLUX.2 9B pending; no six-way ranking.
+
+**Base verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `e5242d20cda4265a420c782d6f0b6dc3759dcc3ea8854662618c204959dd5bc4`. Inference 34.989 s, actual GPU0 FP32 CPU offload, 28 steps CFG3.5 image CFG1.5; 2 T4 visible.
 
 **Mobile verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `2192e7cc0a649f4b09c06bdb58956e23781a1e113f326e8876eb5f95d78b6542`. Inference 9.961 s, actual GPU0 FP32 CPU offload, 4 steps; 2 T4 visible.
 
@@ -1300,13 +1340,17 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
-| **Pending — no exact original** | **Pending — no exact original** | <img src="strict-matched-40/actual/dreamlite-mobile/F3-31.png" width="300" alt="D06 DreamLite Mobile original"><br>512×512 · 10.020 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/F3-31.json) |
+| **Pending — no exact original** | <img src="strict-matched-40/actual/dreamlite-base/F3-31.png" width="300" alt="D06 DreamLite Base original"><br>512×512 · 35.524 s<br>[result record](strict-matched-40/actual/dreamlite-base/F3-31.json) | <img src="strict-matched-40/actual/dreamlite-mobile/F3-31.png" width="300" alt="D06 DreamLite Mobile original"><br>512×512 · 10.020 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/F3-31.json) |
 
 **Incremental FLUX.2 4B comparison:** 4B produces a markedly watercolor-like painted red mug, pale paper/brush washes, potted plant and window/table arrangement. FLUX.3 preserves the same composition and surfaces but looks considerably more photographic in the mug/plant despite watercolor effects in the background. 4B preferred for explicit watercolor conversion among two available outputs.
 
 **Incremental DreamLite Mobile comparison:** Mobile shows recognizable mug and plant in transparent watercolor pigment, with convincing loose washes and retained placement, though the shape/handle/plant are softened and fewer tabletop details remain. Both Mobile and 4B are stronger watercolor transformations than the more photographic FLUX.3 original; 4B has finer preserved detail.
 
-**Scope:** FLUX.3, FLUX.2 4B and DreamLite Mobile now actual; comparison limited to these three. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).
+**Incremental DreamLite Base comparison:** Base shows vivid loose watercolor pigment over mug, plant, table and window, with composition substantially preserved; brush/pigment blending is stronger than the photographic FLUX.3 output. Both DreamLite variants and 4B valid watercolor; 4B cleaner finer source detail.
+
+**Scope:** FLUX.3, FLUX.2 4B and both DreamLite variants now actual; comparison limited to these four. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).
+
+**Base verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `d7110875f09bac3fa1de0a061a8639f28a711010ed7901f10d125564e59cf85e`. Inference 35.524 s, actual GPU0 FP32 CPU offload, 28 steps CFG3.5 image CFG1.5; 2 T4 visible.
 
 **Mobile verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `effc6950dd3aab40acafae1b9a8a442286ae29d5baca27ba92b9def61a224962`. Inference 10.020 s, actual GPU0 FP32 CPU offload, 4 steps; 2 T4 visible.
 
@@ -1332,13 +1376,17 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
-| **Pending — no exact original** | **Pending — no exact original** | <img src="strict-matched-40/actual/dreamlite-mobile/F3-32.png" width="300" alt="D07 DreamLite Mobile original"><br>512×512 · 10.027 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/F3-32.json) |
+| **Pending — no exact original** | <img src="strict-matched-40/actual/dreamlite-base/F3-32.png" width="300" alt="D07 DreamLite Base original"><br>512×512 · 34.861 s<br>[result record](strict-matched-40/actual/dreamlite-base/F3-32.json) | <img src="strict-matched-40/actual/dreamlite-mobile/F3-32.png" width="300" alt="D07 DreamLite Mobile original"><br>512×512 · 10.027 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/F3-32.json) |
 
 **Incremental FLUX.2 4B comparison:** 4B turns the seated subject into a very light pastel illustration with preserved jacket, pose/window framing, but face/background highlights are almost washed out. FLUX.3 preserves the subject and layout much more clearly yet stays predominantly photorealistic. 4B preferred for requested pastel style; FLUX.3 stronger identity/detail retention. Not an all-model verdict.
 
 **Incremental DreamLite Mobile comparison:** Mobile produces a readable soft pastel-like seated woman, keeps teal jacket, window and central framing with warm peach tones, preserves visible facial detail better than the very washed-out 4B style. The FLUX.3 image stays photographic. Mobile is a strong style-and-subject compromise among available outputs; source facial identity should not be inferred exact.
 
-**Scope:** FLUX.3, FLUX.2 4B and DreamLite Mobile now actual; comparison limited to these three. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).
+**Incremental DreamLite Base comparison:** Base makes a crisp graphic illustration with pastel teal/pink palette and preserves seated subject, chair and window framing, but heavy black outlines and facial simplification feel more like vector/cartoon than soft pastel. Mobile offers the more natural soft style; 4B washes highlights, FLUX.3 remains photoreal.
+
+**Scope:** FLUX.3, FLUX.2 4B and both DreamLite variants now actual; comparison limited to these four. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).
+
+**Base verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `d4eb7999e951f3f697377d6224a39765ff93d85cb22c75e66a9864d770a8aa85`. Inference 34.861 s, actual GPU0 FP32 CPU offload, 28 steps CFG3.5 image CFG1.5; 2 T4 visible.
 
 **Mobile verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `89ba69722e6beb9fab357ea34501a57992c2296b013c197b0a007a1abfd55136`. Inference 10.027 s, actual GPU0 FP32 CPU offload, 4 steps; 2 T4 visible.
 
@@ -1364,13 +1412,17 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
-| **Pending — no exact original** | **Pending — no exact original** | <img src="strict-matched-40/actual/dreamlite-mobile/F3-33.png" width="300" alt="D08 DreamLite Mobile original"><br>512×512 · 10.067 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/F3-33.json) |
+| **Pending — no exact original** | <img src="strict-matched-40/actual/dreamlite-base/F3-33.png" width="300" alt="D08 DreamLite Base original"><br>512×512 · 35.005 s<br>[result record](strict-matched-40/actual/dreamlite-base/F3-33.json) | <img src="strict-matched-40/actual/dreamlite-mobile/F3-33.png" width="300" alt="D08 DreamLite Mobile original"><br>512×512 · 10.067 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/F3-33.json) |
 
 **Incremental FLUX.2 4B comparison:** 4B gives a dramatic high-contrast black-and-white image, retaining seated puppy pose and broad framing, but enlarges contrast and darkens foreground. FLUX.3 gives a smoother monochrome photograph, clear fur and seated pose. Both meet the requested monochrome style; FLUX.3 slightly preferred for more natural rendering, 4B stronger dramatic contrast.
 
 **Incremental DreamLite Mobile comparison:** Mobile makes a muted, dark near-monochrome puppy scene with pose/framing maintained, but slightly residual color and much weaker fur detail/brightness. FLUX.3 and 4B give clearer cinematic monochrome results.
 
-**Scope:** FLUX.3, FLUX.2 4B and DreamLite Mobile now actual; comparison limited to these three. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).
+**Incremental DreamLite Base comparison:** Base transforms puppy scene into black-and-white with pose, framing and sunset preserved, stronger contrast and clearer whites than Mobile but less fine fur texture than FLUX.3/4B. Valid cinematic monochrome; FLUX.3 remains preferred for natural detail.
+
+**Scope:** FLUX.3, FLUX.2 4B and both DreamLite variants now actual; comparison limited to these four. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).
+
+**Base verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `a479fb66015bacc166d106d94c6e25cb08c5472b86eb7069fda27ecc340f82c4`. Inference 35.005 s, actual GPU0 FP32 CPU offload, 28 steps CFG3.5 image CFG1.5; 2 T4 visible.
 
 **Mobile verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `af43f6e9894b07619826485c3c4d5dd1bc1bd49d2a166893ee8968573a60a4c8`. Inference 10.067 s, actual GPU0 FP32 CPU offload, 4 steps; 2 T4 visible.
 
@@ -1396,13 +1448,17 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
-| **Pending — no exact original** | **Pending — no exact original** | <img src="strict-matched-40/actual/dreamlite-mobile/F3-34.png" width="300" alt="D09 DreamLite Mobile original"><br>512×512 · 10.132 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/F3-34.json) |
+| **Pending — no exact original** | <img src="strict-matched-40/actual/dreamlite-base/F3-34.png" width="300" alt="D09 DreamLite Base original"><br>512×512 · 34.986 s<br>[result record](strict-matched-40/actual/dreamlite-base/F3-34.json) | <img src="strict-matched-40/actual/dreamlite-mobile/F3-34.png" width="300" alt="D09 DreamLite Mobile original"><br>512×512 · 10.132 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/F3-34.json) |
 
 **Incremental FLUX.2 4B comparison:** 4B gives warm orange architectural lighting and preserves aisles, tables, skylight and bilateral shelf arrangement. FLUX.3 also preserves the original library with warm illumination and a photographic appearance. Neither is clearly a miniature model; no exact winner among two available outputs.
 
 **Incremental DreamLite Mobile comparison:** Mobile adds warm orange lighting and a softly painted miniature-like library effect, maintaining major aisles/skylight/table placement but blurs shelf details and darkens the space. More stylized than both FLUX routes, but not an unambiguous 3D architectural miniature. No exact winner.
 
-**Scope:** FLUX.3, FLUX.2 4B and DreamLite Mobile now actual; comparison limited to these three. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).
+**Incremental DreamLite Base comparison:** Base makes a warm orange-toned stylized library with dark shelves, colorful table lighting and retained central perspective/skylight. It does not convincingly resemble a miniature and loses some crisp detail; Mobile similarly stylized, FLUX outputs more photo-like. No exact winner.
+
+**Scope:** FLUX.3, FLUX.2 4B and both DreamLite variants now actual; comparison limited to these four. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).
+
+**Base verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `1bbab7a68c3d280f46424acd562c66bb7d42f52b16848125c0854e89f75a2fa8`. Inference 34.986 s, actual GPU0 FP32 CPU offload, 28 steps CFG3.5 image CFG1.5; 2 T4 visible.
 
 **Mobile verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `a6753c78f0d3c21c6f79b40c8b7ae196b210e3d35b4b11d5b43ed53823226d5f`. Inference 10.132 s, actual GPU0 FP32 CPU offload, 4 steps; 2 T4 visible.
 
@@ -1428,13 +1484,17 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
-| **Pending — no exact original** | **Pending — no exact original** | <img src="strict-matched-40/actual/dreamlite-mobile/F3-35.png" width="300" alt="D10 DreamLite Mobile original"><br>512×512 · 10.371 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/F3-35.json) |
+| **Pending — no exact original** | <img src="strict-matched-40/actual/dreamlite-base/F3-35.png" width="300" alt="D10 DreamLite Base original"><br>512×512 · 34.976 s<br>[result record](strict-matched-40/actual/dreamlite-base/F3-35.json) | <img src="strict-matched-40/actual/dreamlite-mobile/F3-35.png" width="300" alt="D10 DreamLite Mobile original"><br>512×512 · 10.371 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/F3-35.json) |
 
 **Incremental FLUX.2 4B comparison:** 4B applies a distressed sepia vintage-print/poster aesthetic without text, retaining the dominant mountain, forest and foreground scenery. FLUX.3 has a thin vintage border but largely remains a detailed color photograph. 4B preferred for explicit vintage poster style, neither adds text.
 
 **Incremental DreamLite Mobile comparison:** Mobile applies a muted retro teal/brown illustrated color grade, retains mountain and forest and adds no text, but still resembles a painting/photo rather than an explicitly printed travel poster. 4B's distressed sepia print treatment remains strongest for the explicit poster aesthetic.
 
-**Scope:** FLUX.3, FLUX.2 4B and DreamLite Mobile now actual; comparison limited to these three. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).
+**Incremental DreamLite Base comparison:** Base maintains recognizable mountain, forest and foreground with warm vintage teal/ochre color grading and no text. It remains mostly a photo-like landscape rather than a printed vintage poster; 4B's distressed sepia print treatment is stronger for explicit style.
+
+**Scope:** FLUX.3, FLUX.2 4B and both DreamLite variants now actual; comparison limited to these four. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).
+
+**Base verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `1f8d6a5e40d8c73c36c5e7b2aa16242e1d1fe51f25e6c97bdf2d86a3392c3255`. Inference 34.976 s, actual GPU0 FP32 CPU offload, 28 steps CFG3.5 image CFG1.5; 2 T4 visible.
 
 **Mobile verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `47e822dfa43abe1cbb686f4d487b374b235ff2ba47e66b3527826089748c1d04`. Inference 10.371 s, actual GPU0 FP32 CPU offload, 4 steps; 2 T4 visible.
 
@@ -1451,4 +1511,4 @@ Canonical original input is displayed for every prompt. All actual image outputs
 - [Unpaired FLUX.3 source evidence](FLUX_UNPAIRED_VISUAL.md)
 - [GenFirst and SeFi 1B historical output evidence](historical-models/README.md)
 
-Next: collect 49 missing A outputs (exact prompts) from compatible/prepared models, including already-started manual runs; do not overwrite/restart existing results. C needs 12 outputs across the two remaining general editing routes; D needs 23 outputs (18 across two general routes and 5 MOSS SFT). B is complete for all six verified general instruction-edit configurations. Establish the exact adapter route for other 90 potential slots before attempting inference. Specialist protocols should retain separate matching fixtures. The original consolidated ledger was offline; all 30 FLUX.2 4B / DreamLite Mobile continuation outputs are genuine newly executed GPU outputs.
+Next: collect 49 missing A outputs (exact prompts) from compatible/prepared models, including already-started manual runs; do not overwrite/restart existing results. C needs 6 outputs from FLUX.2 9B; D needs 14 outputs (9 FLUX.2 9B and 5 MOSS SFT). B is complete for all six verified general instruction-edit configurations. Establish the exact adapter route for other 90 potential slots before attempting inference. Specialist protocols should retain separate matching fixtures. The original consolidated ledger was offline; all 45 FLUX.2 4B / DreamLite Base/Mobile continuation outputs are genuine newly executed GPU outputs.

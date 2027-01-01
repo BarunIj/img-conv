@@ -1,0 +1,44 @@
+{
+  "id": "I06",
+  "prompt": "A detailed pencil sketch of a red sports car on the same road",
+  "seed": 42,
+  "model": "carlofkl/DreamLite-base",
+  "model_revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-base",
+    "revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 28,
+    "guidance_scale": 3.5,
+    "image_guidance_scale": 1.5,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "inference_seconds": 35.045671442000184,
+  "wall_seconds_including_reference_prep_and_save": 35.535404125999776,
+  "peak_cuda_allocated_bytes": 9745052672,
+  "peak_cuda_reserved_bytes": 10066329600,
+  "weights_verified": true,
+  "weight_file_count": 23,
+  "gpu_count_visible": 2,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "9b7f5763af0bfb40c87a6d45ceca48b60ee502b4",
+  "input_sha256": "b66cfe3bcd557892b2e97aab30f45514eef34b7e5866f8b3c8601e16dbf5c0ad",
+  "output_sha256": "01ca985e681771d4e3b174c3e286ff7aeb678b064bd874a962d00fde3c57dae3",
+  "output_git_blob": "21c2c3e619a22fe3e0b3c6f98660249ed6095ecc",
+  "output_bytes": 347813,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "dab24d5e2bf323578c98b3ba462fd3bcea021f074154fc7b9f6b504c6453b478",
+  "verification": "Original PNG SHA/CRC/native dimensions, exact canonical input bytes, prompt and settings independently validated",
+  "rgb": {
+    "rgb_min": 0,
+    "rgb_max": 255,
+    "rgb_std": 72.52434713950024
+  },
+  "visual_observation": "Base depicts a recognizable red colored-pencil car with side profile and pencil road strokes, but looks more rough/simple and has less detailed sports-car anatomy than 4B. Mobile also meets the red/sketch requirements. 4B remains strongest among the available detailed sketches; FLUX.3 monochrome."
+}

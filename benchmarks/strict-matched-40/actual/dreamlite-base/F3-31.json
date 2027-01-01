@@ -1,0 +1,44 @@
+{
+  "id": "F3-31",
+  "prompt": "Turn it into watercolor.",
+  "seed": 42,
+  "model": "carlofkl/DreamLite-base",
+  "model_revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-base",
+    "revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 28,
+    "guidance_scale": 3.5,
+    "image_guidance_scale": 1.5,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "inference_seconds": 35.52418121000028,
+  "wall_seconds_including_reference_prep_and_save": 36.11374848600008,
+  "peak_cuda_allocated_bytes": 9731091968,
+  "peak_cuda_reserved_bytes": 10053746688,
+  "weights_verified": true,
+  "weight_file_count": 23,
+  "gpu_count_visible": 2,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "a16e586211bb2e64656bfd97d189e58299912786",
+  "input_sha256": "6132f4bca8c657e0a475dcd8d4ebd274843550f1cf88f5fc23c874f18b7094ff",
+  "output_sha256": "d7110875f09bac3fa1de0a061a8639f28a711010ed7901f10d125564e59cf85e",
+  "output_git_blob": "d3fd93639da390509517d6fc045f880082430901",
+  "output_bytes": 361979,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "dab24d5e2bf323578c98b3ba462fd3bcea021f074154fc7b9f6b504c6453b478",
+  "verification": "Original PNG SHA/CRC/native dimensions, exact canonical input bytes, prompt and settings independently validated",
+  "rgb": {
+    "rgb_min": 0,
+    "rgb_max": 255,
+    "rgb_std": 68.17691086297738
+  },
+  "visual_observation": "Base shows vivid loose watercolor pigment over mug, plant, table and window, with composition substantially preserved; brush/pigment blending is stronger than the photographic FLUX.3 output. Both DreamLite variants and 4B valid watercolor; 4B cleaner finer source detail."
+}

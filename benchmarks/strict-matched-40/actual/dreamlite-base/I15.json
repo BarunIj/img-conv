@@ -1,0 +1,44 @@
+{
+  "id": "I15",
+  "prompt": "A claymation sphere and cube on the same table with soft shadows",
+  "seed": 42,
+  "model": "carlofkl/DreamLite-base",
+  "model_revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-base",
+    "revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 28,
+    "guidance_scale": 3.5,
+    "image_guidance_scale": 1.5,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "inference_seconds": 34.98905440699991,
+  "wall_seconds_including_reference_prep_and_save": 35.49960070299994,
+  "peak_cuda_allocated_bytes": 9747346432,
+  "peak_cuda_reserved_bytes": 10068426752,
+  "weights_verified": true,
+  "weight_file_count": 23,
+  "gpu_count_visible": 2,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "b49abbe91b984915006ee94f18056b3b683da96f",
+  "input_sha256": "61b69d1937a0aedc89fb72c6ef42a99fd64727ad53c063685b9e2c4f02ba17ab",
+  "output_sha256": "e5242d20cda4265a420c782d6f0b6dc3759dcc3ea8854662618c204959dd5bc4",
+  "output_git_blob": "bc90dc1041d7011944d9a0d9c7c82502cabcd49e",
+  "output_bytes": 195094,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "dab24d5e2bf323578c98b3ba462fd3bcea021f074154fc7b9f6b504c6453b478",
+  "verification": "Original PNG SHA/CRC/native dimensions, exact canonical input bytes, prompt and settings independently validated",
+  "rgb": {
+    "rgb_min": 0,
+    "rgb_max": 255,
+    "rgb_std": 78.31721854859546
+  },
+  "visual_observation": "Base converts the left blue and right orange object to two shaded rounded shapes, losing the distinct required cube and using cartoon-like outlines without convincing clay texture. 4B and FLUX.3 remain strongest; neither DreamLite variant meets full shape fidelity."
+}

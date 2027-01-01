@@ -1,0 +1,44 @@
+{
+  "id": "I08",
+  "prompt": "A misty green mountain landscape in spring, preserve the scene geometry",
+  "seed": 42,
+  "model": "carlofkl/DreamLite-base",
+  "model_revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-base",
+    "revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 28,
+    "guidance_scale": 3.5,
+    "image_guidance_scale": 1.5,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "inference_seconds": 32.54199750700036,
+  "wall_seconds_including_reference_prep_and_save": 33.25028515799977,
+  "peak_cuda_allocated_bytes": 9746428928,
+  "peak_cuda_reserved_bytes": 10045358080,
+  "weights_verified": true,
+  "weight_file_count": 23,
+  "gpu_count_visible": 2,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "4dbe5971a50c54aa5992d89f98529c43b78a6a5d",
+  "input_sha256": "aadb9f068a835032f27f40b2a2d64258d6345a94beef60f7a69da8bbc6bda93e",
+  "output_sha256": "0497ba5c6eb6cca1389441a3de287777e452edf5b72fae94965b0dbf1cbcfebe",
+  "output_git_blob": "f91e85eb93acb82a194108c9bc5684aab111455f",
+  "output_bytes": 257099,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "dab24d5e2bf323578c98b3ba462fd3bcea021f074154fc7b9f6b504c6453b478",
+  "verification": "Original PNG SHA/CRC/native dimensions, exact canonical input bytes, prompt and settings independently validated",
+  "rgb": {
+    "rgb_min": 0,
+    "rgb_max": 255,
+    "rgb_std": 64.21988600337572
+  },
+  "visual_observation": "Base gives bright green spring foliage, pale mist and a flowering plant, but replaces both distinctive triangular mountain peaks with a diffuse forest hillside. Source geometry is not preserved, unlike FLUX.3/4B and the simpler Mobile rendering."
+}

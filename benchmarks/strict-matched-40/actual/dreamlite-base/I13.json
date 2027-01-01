@@ -1,0 +1,44 @@
+{
+  "id": "I13",
+  "prompt": "A blue sphere beside a golden cube on a wooden desk, preserve object placement",
+  "seed": 42,
+  "model": "carlofkl/DreamLite-base",
+  "model_revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+  "config_fingerprint": {
+    "repo": "carlofkl/DreamLite-base",
+    "revision": "751cb8dbb9072a8c8ffd8684e0f254b50f20531b",
+    "precision_path": "unquantized torch.float32 model CPU offload; GPU0",
+    "steps": 28,
+    "guidance_scale": 3.5,
+    "image_guidance_scale": 1.5,
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.3",
+    "gpu": "Tesla T4"
+  },
+  "inference_seconds": 34.540223050999884,
+  "wall_seconds_including_reference_prep_and_save": 35.061768206000124,
+  "peak_cuda_allocated_bytes": 9750959104,
+  "peak_cuda_reserved_bytes": 10110369792,
+  "weights_verified": true,
+  "weight_file_count": 23,
+  "gpu_count_visible": 2,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "b49abbe91b984915006ee94f18056b3b683da96f",
+  "input_sha256": "61b69d1937a0aedc89fb72c6ef42a99fd64727ad53c063685b9e2c4f02ba17ab",
+  "output_sha256": "3292adc781d17d556846e77e4c3d1d84a65d683fca77b8210fbe51d1a0abcb75",
+  "output_git_blob": "a811e5aeb69461966590b84d8277f447632bbe1c",
+  "output_bytes": 162814,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "dab24d5e2bf323578c98b3ba462fd3bcea021f074154fc7b9f6b504c6453b478",
+  "verification": "Original PNG SHA/CRC/native dimensions, exact canonical input bytes, prompt and settings independently validated",
+  "rgb": {
+    "rgb_min": 0,
+    "rgb_max": 255,
+    "rgb_std": 91.5963818138641
+  },
+  "visual_observation": "Base preserves left blue sphere and separate gold cube on a warm wood desk but the blue shape is mostly flat/out-lined and the desk front is distorted. It is much closer to source object identity than Mobile; 4B/FLUX.3 have stronger sphere shading and cleaner realistic material rendition."
+}
