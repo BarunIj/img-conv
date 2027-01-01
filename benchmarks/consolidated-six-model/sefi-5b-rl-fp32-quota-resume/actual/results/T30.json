@@ -1,0 +1,86 @@
+{
+  "id": "T30",
+  "task": "text_to_image",
+  "prompt": "A watercolor illustration of a peaceful Japanese garden with a red bridge, koi pond and cherry blossoms",
+  "seed": 42,
+  "width": 1024,
+  "height": 1024,
+  "status": "generated",
+  "output_sha256": "08ef4772901ffb5ed771f36894196334a3c9f90c6105decfafae9370e450104a",
+  "output_dimensions": [
+    1024,
+    1024
+  ],
+  "rgb_std": 68.61504485711681,
+  "requires_visual_review": true,
+  "config_fingerprint": {
+    "repo": "SeFi-Image/SeFi-Image-5B-RL",
+    "revision": "4e1fbe9162c68f434aa505fcd1395902c798be72",
+    "source_revision": "f5d85ef656b974a25f2e45fce4a17a3eeeea7eef",
+    "torch": "2.11.0+cu130",
+    "diffusers": "0.43.0",
+    "transformers": "5.27.1",
+    "gpu": "Tesla T4",
+    "precision": "Original FP32 weights; exact Qwen dual-T4 phase1 and source-derived FP32 CFG lanes; FP32 solver, CPU FP32 VAE",
+    "split_cut": 4,
+    "steps": 50,
+    "guidance": 4,
+    "seed": 42,
+    "scheduler_alpha": 0.3,
+    "delta_t": 0.1,
+    "algorithm": "option3-cooperative-independent-lanes-v3-original-cpu-default-decode",
+    "runner_sha256": "2613fa8715193619ff9cf06607cc961068a22cebc8e0cdf175692f4e554db76c",
+    "transformer_sha256": "3765080626de3a27598e919d7ac873c8be037769be7021cfb7a290796f880745",
+    "case_manifest_sha256": "5398b7f37346682134f3f251e5e4e9b837239885614ca35d98300a5dc67fa1be"
+  },
+  "pipeline_group": {
+    "group": [
+      "T29",
+      "T30"
+    ],
+    "pipeline_pair_wall_seconds": 2312.0377823679955,
+    "calibration_extra_reference_seconds": 125.43082834300003,
+    "actual_pipeline_forward_calls": 200,
+    "extra_reference_forward_calls": 8,
+    "actual_stage_calls_by_gpu": [
+      200,
+      200
+    ],
+    "actual_cuda_event_seconds_by_gpu": [
+      1170.768419921875,
+      2022.0939130859374
+    ],
+    "strict_positive_event_interval_overlap_lower_bound_seconds": 880.8245506398171,
+    "dual_nonzero_util_samples": 1174,
+    "peak_allocated": [
+      11656433664,
+      11435447296
+    ],
+    "peak_reserved": [
+      12899581952,
+      12144607232
+    ],
+    "parity_passed_steps": [
+      1,
+      50
+    ],
+    "wall_seconds_including_reference": 2632.063705798999,
+    "wall_seconds_excluding_extra_reference": 2506.632877455999,
+    "effective_seconds_per_image_excluding_extra_reference": 1253.3164387279994,
+    "baseline_T02_reference_seconds_per_image": 1536.009851936,
+    "ratio_vs_T02_reference_not_same_prompt": 1.2255562956589863
+  },
+  "parity_passed_steps": [
+    1,
+    50
+  ],
+  "generation_route": "Independent FP32 lane, no batched image model call",
+  "output_bytes": 1893334,
+  "output_git_blob": "0e3e09d48f3273e5537b0c8f68b15eeed04d9d37",
+  "archive_sha256": "ba01e7cde54ac7b8e3bb66e0743df8843f9e13dc7b3d8acbb05cc3caa69b76c7",
+  "private_original_record_sha256": "5de5504c84918f13a34de3ec76719fdf22b984c94cb297f22d311627c91a68bf",
+  "verification": "Official weight/source fingerprint checked against prior immutable archive, all 50 trace steps and 8 exact sampled parity branches, exact native PNG; no raw tensors published",
+  "public_record": "sanitized: private noise/state hashes removed; no raw tensors included",
+  "visual_observation": "SeFi fidelity full; preference tie SeFi, Qwen Turbo, FLUX.2 4B/9B and DWD. SeFi shows an intricately painted peaceful Japanese garden, red arched bridge, distinct orange-and-white koi in foreground water and pink cherry blossoms, with additional Japanese pavilion. Qwen has soft watercolor washes and clear fish; FLUX.2 4B/9B and DWD show rich watercolor-paper texture, clearly identifiable koi, red bridges and blossoms. DreamLite Mobile conveys the garden and bridge but fish are simplified into oddly colored floating forms; DreamLite Base depicts a red bridge and cherry blossoms with reflective pond, yet no clearly recognizable koi. No prescribed fish count or precise composition; five strongest meet the complete prompt in different visual treatments.",
+  "literal_fidelity": "full"
+}
