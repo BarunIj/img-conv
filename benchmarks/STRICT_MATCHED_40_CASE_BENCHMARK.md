@@ -1,17 +1,17 @@
 # Strict matched 40-case image benchmark
 
-**40 unique literal prompts in four tasks, 10 per task. 281 actual retained outputs** across 17 model/variant/compute slots. This is a verified evidence consolidation, not 40 new executions per model. **69 known-compatible executions remain pending; 90 more slots require capability/adapter validation; 240 are N/A under the tested route.** No simulated or substitute outputs are included.
+**40 unique literal prompts in four tasks, 10 per task. 286 actual retained outputs** across 17 model/variant/compute slots. This is a verified evidence consolidation, not 40 new executions per model. **64 known-compatible executions remain pending; 90 more slots require capability/adapter validation; 240 are N/A under the tested route.** No simulated or substitute outputs are included.
 
 Machine-readable: [strict-matched-40-cases.json](strict-matched-40-cases.json) contains exact prompt, seed, canonical input SHA256 and Git blob, output PNG SHA256 and Git blob, dimensions, original result record, score/timing and missing reason. Images below are native originals inline; display width is presentation only.
 
-## Missing-only continuation (45 actual, 20 pending C/D)
+## Missing-only continuation (50 actual, 15 pending C/D)
 
 At initial notebook preparation, Kaggle live quota dialog on 1 January displayed **0 hours remaining** under the 45h T4×2 weekly entitlement, global Active Events 0; accelerator left None, no GPU started. Local environment had no CUDA GPU and ~7GiB available RAM; no new inference. These two source-pinned notebooks prepare **all 65 known missing C/D edits/generated-reference outputs** without repeating the verified cases:
 
 - [FLUX.2 4B/9B and DreamLite Base/Mobile missing-only notebook](strict-matched-40/Strict_Matched40_Flux2_DreamLite_Missing15_Kaggle_OFF.ipynb) · [instructions](strict-matched-40/Four_Model_Missing15_Kaggle_Continuation.md) · [exact canonical input ZIP](strict-matched-40/Strict_Matched40_Missing15_Exact_Original_Inputs.zip): initially 15 missing per model, 60 total, default OFF, exact original per-model workers/settings and 15/15 prompt/input SHA mapping to this ledger tested offline. Fresh quota allowed the FLUX.2 4B smoke and full 15/15 missing-only continuation. All native originals were independently verified, including the immutable I07 smoke. FLUX.2 4B now 40/40 in this strict panel; DreamLite Mobile subsequently completed all 15/15 missing exact originals using the original FP32 GPU0 CPU-offload route, 23 verified official weight files, total inference 163.541 s, mean 10.903 s. Mobile now 40/40. DreamLite Base completed all 15/15 missing exact originals with its original FP32 GPU0 CPU-offload route, 23 verified official weight files, 28 steps CFG3.5/image CFG1.5, total inference 521.607 s, mean 34.774 s. Base now 40/40; 15 of four-model continuation outputs remain pending (FLUX.2 9B). For the 15 FLUX.2 4B C/D outputs, total inference 355.800 s, mean 23.720 s, original GPU0 FP16 CPU-offload and 17 official weight files. This is not model-parallel timing.
-- [MOSS SFT missing D06–D10 (F31–F35) notebook](strict-matched-40/MOSS_SFT_Strict_Creative_F31_F35_Kaggle.ipynb) · [source manifest and notes](strict-matched-40/MOSS_SFT_Strict_Creative_F31_F35_NOTES.md): five pending, default OFF, exact original PNGs, 512² seed42 Euler50 CFG3 strength .55, offline command plan 5/5, no inference.
+- [MOSS SFT missing D06–D10 (F31–F35) notebook](strict-matched-40/MOSS_SFT_Strict_Creative_F31_F35_Kaggle.ipynb) · [source manifest and notes](strict-matched-40/MOSS_SFT_Strict_Creative_F31_F35_NOTES.md): initially five missing, default OFF, exact original PNGs, 512² seed42 requested Euler50 CFG3 strength .55. All 5/5 now genuinely executed on GPU0 and independently verified; 28/28 effective denoise progress each. No HQ LoRA. CLI wall including model load mean 92.808 s; this latent init-image mechanism differs from FLUX3 reference conditioning. MOSS now 40/40; style compliance weak or absent across these five, not a quality pass.
 
-Other 49 pending A slots include previously assigned manual runs, optional Qwen Base and gated Krea; collect originals first, never duplicate user-started jobs or bypass access/license gates. The 45 genuine FLUX.2 4B and DreamLite Base/Mobile continuation results are included in the model counts below.
+Other 49 pending A slots include previously assigned manual runs, optional Qwen Base and gated Krea; collect originals first, never duplicate user-started jobs or bypass access/license gates. The 50 genuine FLUX.2 4B, DreamLite Base/Mobile and MOSS SFT continuation results are included in the model counts below.
 
 ## Rules
 
@@ -28,8 +28,8 @@ Other 49 pending A slots include previously assigned manual runs, optional Qwen 
 | A — Text-to-image generation | 10 | 121 | 49 | 0 | 0 |
 | B — Tiny text editing (replace/remove) | 10 | 60 | 0 | 30 | 80 |
 | C — Source-preserving image-to-image editing | 10 | 54 | 6 | 30 | 80 |
-| D — Creative reference-guided image-to-image generation | 10 | 46 | 14 | 30 | 80 |
-| **Total** | **40** | **281** | **69** | **90** | **240** |
+| D — Creative reference-guided image-to-image generation | 10 | 51 | 9 | 30 | 80 |
+| **Total** | **40** | **286** | **64** | **90** | **240** |
 
 ### Model support and exact missing counts
 
@@ -40,7 +40,7 @@ Each task cell contains actual and pending counts from its 10 distinct cases. Va
 | FLUX.2 Klein 4B | 1024² | 10✓  | 10✓  | 10✓  | 10✓  | 40/40 | 4 steps CFG1 FP16 CPU offload T4; B/C/D 512 |
 | FLUX.2 Klein 9B | 1024² | 10✓  | 10✓  | 4✓ /6 pending | 1✓ /9 pending | 25/40 | 4 steps CFG1 NF4 + FP16 T4; B/C/D 512 |
 | FLUX.3 Image Klein | 512² | 10✓  | 10✓  | 10✓  | 10✓  | 40/40 | 16 Euler CFG1, INT8 DiT/encoder, W4A8 required PUP; native512 |
-| MOSS SFT (+HQ for B) | 512² | 10✓  | 10✓  | 10✓  | 5✓ /5 pending | 35/40 | 50 Euler CFG3 UD-Q4_K_XL; B HQ LoRA1, C/D img2img strength .55 T4 |
+| MOSS SFT (+HQ for B) | 512² | 10✓  | 10✓  | 10✓  | 10✓  | 40/40 | 50 Euler CFG3 UD-Q4_K_XL; B HQ LoRA1, C/D img2img strength .55 T4 |
 | DreamLite Base | 1024² | 10✓  | 10✓  | 10✓  | 10✓  | 40/40 | A/C/D T4 FP32 CPU offload 28 steps; B historical CPU BF16 |
 | DreamLite Mobile | 1024² | 10✓  | 10✓  | 10✓  | 10✓  | 40/40 | A/C/D T4 FP32 CPU offload 4 steps; B historical CPU BF16 |
 | Pruna DWD Klein 4B | 1024² | 10✓  | N/A | N/A | N/A | 10/10 | 4 steps FP16 Comfy T4, BF16 store, no VAE; tested T2I only |
@@ -1340,7 +1340,7 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
-| **Pending — no exact original** | <img src="strict-matched-40/actual/dreamlite-base/F3-31.png" width="300" alt="D06 DreamLite Base original"><br>512×512 · 35.524 s<br>[result record](strict-matched-40/actual/dreamlite-base/F3-31.json) | <img src="strict-matched-40/actual/dreamlite-mobile/F3-31.png" width="300" alt="D06 DreamLite Mobile original"><br>512×512 · 10.020 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/F3-31.json) |
+| <img src="strict-matched-40/actual/moss-sft/F31.png" width="300" alt="D06 MOSS SFT original"><br>512×512 · 90.121 s CLI wall<br>[result record](strict-matched-40/actual/moss-sft/F31.json) | <img src="strict-matched-40/actual/dreamlite-base/F3-31.png" width="300" alt="D06 DreamLite Base original"><br>512×512 · 35.524 s<br>[result record](strict-matched-40/actual/dreamlite-base/F3-31.json) | <img src="strict-matched-40/actual/dreamlite-mobile/F3-31.png" width="300" alt="D06 DreamLite Mobile original"><br>512×512 · 10.020 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/F3-31.json) |
 
 **Incremental FLUX.2 4B comparison:** 4B produces a markedly watercolor-like painted red mug, pale paper/brush washes, potted plant and window/table arrangement. FLUX.3 preserves the same composition and surfaces but looks considerably more photographic in the mug/plant despite watercolor effects in the background. 4B preferred for explicit watercolor conversion among two available outputs.
 
@@ -1348,7 +1348,11 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 **Incremental DreamLite Base comparison:** Base shows vivid loose watercolor pigment over mug, plant, table and window, with composition substantially preserved; brush/pigment blending is stronger than the photographic FLUX.3 output. Both DreamLite variants and 4B valid watercolor; 4B cleaner finer source detail.
 
-**Scope:** FLUX.3, FLUX.2 4B and both DreamLite variants now actual; comparison limited to these four. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).
+**Incremental MOSS SFT comparison:** MOSS preserves the red mug, potted plant, table and window composition closely, but output remains a realistic photograph with only modest surface and shadow alterations, not watercolor. FLUX.2 4B and both DreamLite variants visibly deliver watercolor; MOSS fails the explicit style transformation.
+
+**Scope:** Five models now actual: FLUX.3, FLUX.2 4B, both DreamLite variants and MOSS SFT. FLUX.2 9B pending; no six-way ranking. MOSS is latent init-image, not the same mechanism as reference instruction conditioning. All new models received exact canonical original PNG bytes; FLUX.3 historical reencoding is decoded RGB identical.
+
+**MOSS verification:** canonical input bytes, seed42, exact pinned four checkpoint/config files and sd.cpp revision, native PNG SHA256 `0072b05933d5f32ddf94ec3c25ec1451945f4e08f9ff1307ba0b1d0df00b773c`. CLI wall including model load 90.121 s; GPU0 SFT Q4_K_XL init-image strength .55, requested Euler50 CFG3, actual 28/28 denoise progress, no HQ LoRA. Two Tesla T4 visible; one used.
 
 **Base verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `d7110875f09bac3fa1de0a061a8639f28a711010ed7901f10d125564e59cf85e`. Inference 35.524 s, actual GPU0 FP32 CPU offload, 28 steps CFG3.5 image CFG1.5; 2 T4 visible.
 
@@ -1376,7 +1380,7 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
-| **Pending — no exact original** | <img src="strict-matched-40/actual/dreamlite-base/F3-32.png" width="300" alt="D07 DreamLite Base original"><br>512×512 · 34.861 s<br>[result record](strict-matched-40/actual/dreamlite-base/F3-32.json) | <img src="strict-matched-40/actual/dreamlite-mobile/F3-32.png" width="300" alt="D07 DreamLite Mobile original"><br>512×512 · 10.027 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/F3-32.json) |
+| <img src="strict-matched-40/actual/moss-sft/F32.png" width="300" alt="D07 MOSS SFT original"><br>512×512 · 91.482 s CLI wall<br>[result record](strict-matched-40/actual/moss-sft/F32.json) | <img src="strict-matched-40/actual/dreamlite-base/F3-32.png" width="300" alt="D07 DreamLite Base original"><br>512×512 · 34.861 s<br>[result record](strict-matched-40/actual/dreamlite-base/F3-32.json) | <img src="strict-matched-40/actual/dreamlite-mobile/F3-32.png" width="300" alt="D07 DreamLite Mobile original"><br>512×512 · 10.027 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/F3-32.json) |
 
 **Incremental FLUX.2 4B comparison:** 4B turns the seated subject into a very light pastel illustration with preserved jacket, pose/window framing, but face/background highlights are almost washed out. FLUX.3 preserves the subject and layout much more clearly yet stays predominantly photorealistic. 4B preferred for requested pastel style; FLUX.3 stronger identity/detail retention. Not an all-model verdict.
 
@@ -1384,7 +1388,11 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 **Incremental DreamLite Base comparison:** Base makes a crisp graphic illustration with pastel teal/pink palette and preserves seated subject, chair and window framing, but heavy black outlines and facial simplification feel more like vector/cartoon than soft pastel. Mobile offers the more natural soft style; 4B washes highlights, FLUX.3 remains photoreal.
 
-**Scope:** FLUX.3, FLUX.2 4B and both DreamLite variants now actual; comparison limited to these four. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).
+**Incremental MOSS SFT comparison:** MOSS retains a seated woman in teal jacket by the same window but produces a photo-like face (identity details changed), not a soft pastel illustration. Mobile gives the strongest soft illustration compromise among current outputs; 4B pastel is washed, Base more graphic, FLUX.3 remains photo-like. MOSS does not meet style.
+
+**Scope:** Five models now actual: FLUX.3, FLUX.2 4B, both DreamLite variants and MOSS SFT. FLUX.2 9B pending; no six-way ranking. MOSS is latent init-image, not the same mechanism as reference instruction conditioning. All new models received exact canonical original PNG bytes; FLUX.3 historical reencoding is decoded RGB identical.
+
+**MOSS verification:** canonical input bytes, seed42, exact pinned four checkpoint/config files and sd.cpp revision, native PNG SHA256 `d1fdef9b7dce86845ab321786c899fdacbb1114ab14e7d0ddc4cc7b0fb9915ba`. CLI wall including model load 91.482 s; GPU0 SFT Q4_K_XL init-image strength .55, requested Euler50 CFG3, actual 28/28 denoise progress, no HQ LoRA. Two Tesla T4 visible; one used.
 
 **Base verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `d4eb7999e951f3f697377d6224a39765ff93d85cb22c75e66a9864d770a8aa85`. Inference 34.861 s, actual GPU0 FP32 CPU offload, 28 steps CFG3.5 image CFG1.5; 2 T4 visible.
 
@@ -1412,7 +1420,7 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
-| **Pending — no exact original** | <img src="strict-matched-40/actual/dreamlite-base/F3-33.png" width="300" alt="D08 DreamLite Base original"><br>512×512 · 35.005 s<br>[result record](strict-matched-40/actual/dreamlite-base/F3-33.json) | <img src="strict-matched-40/actual/dreamlite-mobile/F3-33.png" width="300" alt="D08 DreamLite Mobile original"><br>512×512 · 10.067 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/F3-33.json) |
+| <img src="strict-matched-40/actual/moss-sft/F33.png" width="300" alt="D08 MOSS SFT original"><br>512×512 · 93.951 s CLI wall<br>[result record](strict-matched-40/actual/moss-sft/F33.json) | <img src="strict-matched-40/actual/dreamlite-base/F3-33.png" width="300" alt="D08 DreamLite Base original"><br>512×512 · 35.005 s<br>[result record](strict-matched-40/actual/dreamlite-base/F3-33.json) | <img src="strict-matched-40/actual/dreamlite-mobile/F3-33.png" width="300" alt="D08 DreamLite Mobile original"><br>512×512 · 10.067 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/F3-33.json) |
 
 **Incremental FLUX.2 4B comparison:** 4B gives a dramatic high-contrast black-and-white image, retaining seated puppy pose and broad framing, but enlarges contrast and darkens foreground. FLUX.3 gives a smoother monochrome photograph, clear fur and seated pose. Both meet the requested monochrome style; FLUX.3 slightly preferred for more natural rendering, 4B stronger dramatic contrast.
 
@@ -1420,7 +1428,11 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 **Incremental DreamLite Base comparison:** Base transforms puppy scene into black-and-white with pose, framing and sunset preserved, stronger contrast and clearer whites than Mobile but less fine fur texture than FLUX.3/4B. Valid cinematic monochrome; FLUX.3 remains preferred for natural detail.
 
-**Scope:** FLUX.3, FLUX.2 4B and both DreamLite variants now actual; comparison limited to these four. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).
+**Incremental MOSS SFT comparison:** MOSS retains seated puppy, grass and sunset framing but output remains visibly in color. The black-and-white request is unmet; both FLUX outputs and DreamLite variants deliver substantially more monochrome. MOSS fails explicit transformation.
+
+**Scope:** Five models now actual: FLUX.3, FLUX.2 4B, both DreamLite variants and MOSS SFT. FLUX.2 9B pending; no six-way ranking. MOSS is latent init-image, not the same mechanism as reference instruction conditioning. All new models received exact canonical original PNG bytes; FLUX.3 historical reencoding is decoded RGB identical.
+
+**MOSS verification:** canonical input bytes, seed42, exact pinned four checkpoint/config files and sd.cpp revision, native PNG SHA256 `627721508531f1ef42e8d5882fe0c2bc398330cc4484827235d0274e9ef7a086`. CLI wall including model load 93.951 s; GPU0 SFT Q4_K_XL init-image strength .55, requested Euler50 CFG3, actual 28/28 denoise progress, no HQ LoRA. Two Tesla T4 visible; one used.
 
 **Base verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `a479fb66015bacc166d106d94c6e25cb08c5472b86eb7069fda27ecc340f82c4`. Inference 35.005 s, actual GPU0 FP32 CPU offload, 28 steps CFG3.5 image CFG1.5; 2 T4 visible.
 
@@ -1448,7 +1460,7 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
-| **Pending — no exact original** | <img src="strict-matched-40/actual/dreamlite-base/F3-34.png" width="300" alt="D09 DreamLite Base original"><br>512×512 · 34.986 s<br>[result record](strict-matched-40/actual/dreamlite-base/F3-34.json) | <img src="strict-matched-40/actual/dreamlite-mobile/F3-34.png" width="300" alt="D09 DreamLite Mobile original"><br>512×512 · 10.132 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/F3-34.json) |
+| <img src="strict-matched-40/actual/moss-sft/F34.png" width="300" alt="D09 MOSS SFT original"><br>512×512 · 94.344 s CLI wall<br>[result record](strict-matched-40/actual/moss-sft/F34.json) | <img src="strict-matched-40/actual/dreamlite-base/F3-34.png" width="300" alt="D09 DreamLite Base original"><br>512×512 · 34.986 s<br>[result record](strict-matched-40/actual/dreamlite-base/F3-34.json) | <img src="strict-matched-40/actual/dreamlite-mobile/F3-34.png" width="300" alt="D09 DreamLite Mobile original"><br>512×512 · 10.132 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/F3-34.json) |
 
 **Incremental FLUX.2 4B comparison:** 4B gives warm orange architectural lighting and preserves aisles, tables, skylight and bilateral shelf arrangement. FLUX.3 also preserves the original library with warm illumination and a photographic appearance. Neither is clearly a miniature model; no exact winner among two available outputs.
 
@@ -1456,7 +1468,11 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 **Incremental DreamLite Base comparison:** Base makes a warm orange-toned stylized library with dark shelves, colorful table lighting and retained central perspective/skylight. It does not convincingly resemble a miniature and loses some crisp detail; Mobile similarly stylized, FLUX outputs more photo-like. No exact winner.
 
-**Scope:** FLUX.3, FLUX.2 4B and both DreamLite variants now actual; comparison limited to these four. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).
+**Incremental MOSS SFT comparison:** MOSS retains the bilateral library shelf geometry and skylight but changes table arrangement/near framing and remains a photo-real architectural interior. No convincing miniature conversion. All current routes vary warmth/style, but none clearly meet the miniature requirement.
+
+**Scope:** Five models now actual: FLUX.3, FLUX.2 4B, both DreamLite variants and MOSS SFT. FLUX.2 9B pending; no six-way ranking. MOSS is latent init-image, not the same mechanism as reference instruction conditioning. All new models received exact canonical original PNG bytes; FLUX.3 historical reencoding is decoded RGB identical.
+
+**MOSS verification:** canonical input bytes, seed42, exact pinned four checkpoint/config files and sd.cpp revision, native PNG SHA256 `ee5752972288284dff33b473b759da538b1ec9c27eb711fe04816eb614b82d0a`. CLI wall including model load 94.344 s; GPU0 SFT Q4_K_XL init-image strength .55, requested Euler50 CFG3, actual 28/28 denoise progress, no HQ LoRA. Two Tesla T4 visible; one used.
 
 **Base verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `1bbab7a68c3d280f46424acd562c66bb7d42f52b16848125c0854e89f75a2fa8`. Inference 34.986 s, actual GPU0 FP32 CPU offload, 28 steps CFG3.5 image CFG1.5; 2 T4 visible.
 
@@ -1484,7 +1500,7 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 | MOSS SFT (+HQ for B) | DreamLite Base | DreamLite Mobile |
 |---|---|---|
-| **Pending — no exact original** | <img src="strict-matched-40/actual/dreamlite-base/F3-35.png" width="300" alt="D10 DreamLite Base original"><br>512×512 · 34.976 s<br>[result record](strict-matched-40/actual/dreamlite-base/F3-35.json) | <img src="strict-matched-40/actual/dreamlite-mobile/F3-35.png" width="300" alt="D10 DreamLite Mobile original"><br>512×512 · 10.371 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/F3-35.json) |
+| <img src="strict-matched-40/actual/moss-sft/F35.png" width="300" alt="D10 MOSS SFT original"><br>512×512 · 94.140 s CLI wall<br>[result record](strict-matched-40/actual/moss-sft/F35.json) | <img src="strict-matched-40/actual/dreamlite-base/F3-35.png" width="300" alt="D10 DreamLite Base original"><br>512×512 · 34.976 s<br>[result record](strict-matched-40/actual/dreamlite-base/F3-35.json) | <img src="strict-matched-40/actual/dreamlite-mobile/F3-35.png" width="300" alt="D10 DreamLite Mobile original"><br>512×512 · 10.371 s<br>[result record](strict-matched-40/actual/dreamlite-mobile/F3-35.json) |
 
 **Incremental FLUX.2 4B comparison:** 4B applies a distressed sepia vintage-print/poster aesthetic without text, retaining the dominant mountain, forest and foreground scenery. FLUX.3 has a thin vintage border but largely remains a detailed color photograph. 4B preferred for explicit vintage poster style, neither adds text.
 
@@ -1492,7 +1508,11 @@ Canonical original input is displayed for every prompt. All actual image outputs
 
 **Incremental DreamLite Base comparison:** Base maintains recognizable mountain, forest and foreground with warm vintage teal/ochre color grading and no text. It remains mostly a photo-like landscape rather than a printed vintage poster; 4B's distressed sepia print treatment is stronger for explicit style.
 
-**Scope:** FLUX.3, FLUX.2 4B and both DreamLite variants now actual; comparison limited to these four. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).
+**Incremental MOSS SFT comparison:** MOSS re-renders a realistic color photograph of snow mountain and forest, adding no text but not vintage travel poster styling. Dominant peak shape changes slightly. 4B's distressed sepia print treatment remains strongest among available outputs; MOSS fails explicit style transformation.
+
+**Scope:** Five models now actual: FLUX.3, FLUX.2 4B, both DreamLite variants and MOSS SFT. FLUX.2 9B pending; no six-way ranking. MOSS is latent init-image, not the same mechanism as reference instruction conditioning. All new models received exact canonical original PNG bytes; FLUX.3 historical reencoding is decoded RGB identical.
+
+**MOSS verification:** canonical input bytes, seed42, exact pinned four checkpoint/config files and sd.cpp revision, native PNG SHA256 `1886a490225cba9f392dbaae16a8510f87133b4e6294ed22707c2eec39ea7b6c`. CLI wall including model load 94.140 s; GPU0 SFT Q4_K_XL init-image strength .55, requested Euler50 CFG3, actual 28/28 denoise progress, no HQ LoRA. Two Tesla T4 visible; one used.
 
 **Base verification:** canonical input bytes, seed42, exact pinned model fingerprint and 23 official weight files; native PNG SHA256 `1f8d6a5e40d8c73c36c5e7b2aa16242e1d1fe51f25e6c97bdf2d86a3392c3255`. Inference 34.976 s, actual GPU0 FP32 CPU offload, 28 steps CFG3.5 image CFG1.5; 2 T4 visible.
 
@@ -1511,4 +1531,4 @@ Canonical original input is displayed for every prompt. All actual image outputs
 - [Unpaired FLUX.3 source evidence](FLUX_UNPAIRED_VISUAL.md)
 - [GenFirst and SeFi 1B historical output evidence](historical-models/README.md)
 
-Next: collect 49 missing A outputs (exact prompts) from compatible/prepared models, including already-started manual runs; do not overwrite/restart existing results. C needs 6 outputs from FLUX.2 9B; D needs 14 outputs (9 FLUX.2 9B and 5 MOSS SFT). B is complete for all six verified general instruction-edit configurations. Establish the exact adapter route for other 90 potential slots before attempting inference. Specialist protocols should retain separate matching fixtures. The original consolidated ledger was offline; all 45 FLUX.2 4B / DreamLite Base/Mobile continuation outputs are genuine newly executed GPU outputs.
+Next: collect 49 missing A outputs (exact prompts) from compatible/prepared models, including already-started manual runs; do not overwrite/restart existing results. C needs 6 outputs from FLUX.2 9B; D needs 9 outputs from FLUX.2 9B. B is complete for all six verified general instruction-edit configurations. Establish the exact adapter route for other 90 potential slots before attempting inference. Specialist protocols should retain separate matching fixtures. The original consolidated ledger was offline; all 50 FLUX.2 4B / DreamLite Base/Mobile / MOSS SFT continuation outputs are genuine newly executed GPU outputs.

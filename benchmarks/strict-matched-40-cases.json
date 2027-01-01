@@ -276,8 +276,8 @@
         "not_applicable": 80
       },
       "D": {
-        "actual": 46,
-        "pending": 14,
+        "actual": 51,
+        "pending": 9,
         "requires_validation": 30,
         "not_applicable": 80
       }
@@ -399,14 +399,14 @@
           "not_applicable": 0
         },
         "D": {
-          "actual": 5,
-          "pending": 5,
+          "actual": 10,
+          "pending": 0,
           "requires_validation": 0,
           "not_applicable": 0
         },
         "total": {
-          "actual": 35,
-          "pending": 5,
+          "actual": 40,
+          "pending": 0,
           "requires_validation": 0,
           "not_applicable": 0
         }
@@ -829,8 +829,8 @@
       }
     },
     "totals": {
-      "actual": 281,
-      "pending": 69,
+      "actual": 286,
+      "pending": 64,
       "requires_validation": 90,
       "not_applicable": 240
     },
@@ -8316,8 +8316,35 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "moss": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/moss-sft/F31.png",
+          "git_blob": "7c92611b8259f6b67ead23fa2996dfd369d52967",
+          "bytes": 507735,
+          "sha256": "0072b05933d5f32ddf94ec3c25ec1451945f4e08f9ff1307ba0b1d0df00b773c",
+          "width": 512,
+          "height": 512,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/moss-sft/F31.json",
+            "git_blob": "a9b4df2a836e56b9b25ec314949e5419323399cd",
+            "bytes": 1958
+          },
+          "source_case": "F31",
+          "timing_seconds": 90.12112141399996,
+          "timing_scope": "CLI wall incl model load",
+          "verified_model_input": {
+            "path": "benchmarks/flux3-image-klein/31/ref_00_original.png",
+            "git_blob": "a16e586211bb2e64656bfd97d189e58299912786",
+            "bytes": 367746,
+            "sha256": "6132f4bca8c657e0a475dcd8d4ebd274843550f1cf88f5fc23c874f18b7094ff",
+            "role": "canonical_exact_original_input_for_all_future_models"
+          },
+          "model_revision": "40d3b35cea314e6069cd09bd5ac9a4005760b3b1",
+          "run_precision": "SFT UD-Q4_K_XL legacy sd.cpp GPU0",
+          "run_archive_sha256": "f45282ab721c83debf703e81a8e6c6722f53b08a127e7d90c77b071554b5be5a",
+          "visual": "MOSS preserves the red mug, potted plant, table and window composition closely, but output remains a realistic photograph with only modest surface and shadow alterations, not watercolor. FLUX.2 4B and both DreamLite variants visibly deliver watercolor; MOSS fails the explicit style transformation.",
+          "mechanism": "Legacy latent init-image strength 0.55; NOT same mechanism as FLUX3 instruction reference conditioning.",
+          "requested_steps": 50,
+          "effective_denoise_steps": 28
         },
         "dreambase": {
           "status": "actual",
@@ -8421,10 +8448,11 @@
         }
       },
       "comparison": {
-        "scope": "FLUX.3, FLUX.2 4B and both DreamLite variants now actual; comparison limited to these four. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).",
+        "scope": "Five models now actual: FLUX.3, FLUX.2 4B, both DreamLite variants and MOSS SFT. FLUX.2 9B pending; no six-way ranking. MOSS is latent init-image, not the same mechanism as reference instruction conditioning. All new models received exact canonical original PNG bytes; FLUX.3 historical reencoding is decoded RGB identical.",
         "incremental_flux4": "4B produces a markedly watercolor-like painted red mug, pale paper/brush washes, potted plant and window/table arrangement. FLUX.3 preserves the same composition and surfaces but looks considerably more photographic in the mug/plant despite watercolor effects in the background. 4B preferred for explicit watercolor conversion among two available outputs.",
         "incremental_dreammobile": "Mobile shows recognizable mug and plant in transparent watercolor pigment, with convincing loose washes and retained placement, though the shape/handle/plant are softened and fewer tabletop details remain. Both Mobile and 4B are stronger watercolor transformations than the more photographic FLUX.3 original; 4B has finer preserved detail.",
-        "incremental_dreambase": "Base shows vivid loose watercolor pigment over mug, plant, table and window, with composition substantially preserved; brush/pigment blending is stronger than the photographic FLUX.3 output. Both DreamLite variants and 4B valid watercolor; 4B cleaner finer source detail."
+        "incremental_dreambase": "Base shows vivid loose watercolor pigment over mug, plant, table and window, with composition substantially preserved; brush/pigment blending is stronger than the photographic FLUX.3 output. Both DreamLite variants and 4B valid watercolor; 4B cleaner finer source detail.",
+        "incremental_moss": "MOSS preserves the red mug, potted plant, table and window composition closely, but output remains a realistic photograph with only modest surface and shadow alterations, not watercolor. FLUX.2 4B and both DreamLite variants visibly deliver watercolor; MOSS fails the explicit style transformation."
       }
     },
     {
@@ -8500,8 +8528,35 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "moss": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/moss-sft/F32.png",
+          "git_blob": "2a6128f898d41c465aa7ffe3d9a610ecaee7585b",
+          "bytes": 503508,
+          "sha256": "d1fdef9b7dce86845ab321786c899fdacbb1114ab14e7d0ddc4cc7b0fb9915ba",
+          "width": 512,
+          "height": 512,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/moss-sft/F32.json",
+            "git_blob": "e8213547e5b6b4656c9a7829aa6f011be49af1ae",
+            "bytes": 2045
+          },
+          "source_case": "F32",
+          "timing_seconds": 91.48162866699988,
+          "timing_scope": "CLI wall incl model load",
+          "verified_model_input": {
+            "path": "benchmarks/flux3-image-klein/32/ref_00_original.png",
+            "git_blob": "1d497d16b1e9c581821753701ae03945f428b834",
+            "bytes": 393768,
+            "sha256": "709d0d887ef894dc4471b9e2e384c13efbe9f4217addd97ef9afcfb940d6187d",
+            "role": "canonical_exact_original_input_for_all_future_models"
+          },
+          "model_revision": "40d3b35cea314e6069cd09bd5ac9a4005760b3b1",
+          "run_precision": "SFT UD-Q4_K_XL legacy sd.cpp GPU0",
+          "run_archive_sha256": "f45282ab721c83debf703e81a8e6c6722f53b08a127e7d90c77b071554b5be5a",
+          "visual": "MOSS retains a seated woman in teal jacket by the same window but produces a photo-like face (identity details changed), not a soft pastel illustration. Mobile gives the strongest soft illustration compromise among current outputs; 4B pastel is washed, Base more graphic, FLUX.3 remains photo-like. MOSS does not meet style.",
+          "mechanism": "Legacy latent init-image strength 0.55; NOT same mechanism as FLUX3 instruction reference conditioning.",
+          "requested_steps": 50,
+          "effective_denoise_steps": 28
         },
         "dreambase": {
           "status": "actual",
@@ -8605,10 +8660,11 @@
         }
       },
       "comparison": {
-        "scope": "FLUX.3, FLUX.2 4B and both DreamLite variants now actual; comparison limited to these four. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).",
+        "scope": "Five models now actual: FLUX.3, FLUX.2 4B, both DreamLite variants and MOSS SFT. FLUX.2 9B pending; no six-way ranking. MOSS is latent init-image, not the same mechanism as reference instruction conditioning. All new models received exact canonical original PNG bytes; FLUX.3 historical reencoding is decoded RGB identical.",
         "incremental_flux4": "4B turns the seated subject into a very light pastel illustration with preserved jacket, pose/window framing, but face/background highlights are almost washed out. FLUX.3 preserves the subject and layout much more clearly yet stays predominantly photorealistic. 4B preferred for requested pastel style; FLUX.3 stronger identity/detail retention. Not an all-model verdict.",
         "incremental_dreammobile": "Mobile produces a readable soft pastel-like seated woman, keeps teal jacket, window and central framing with warm peach tones, preserves visible facial detail better than the very washed-out 4B style. The FLUX.3 image stays photographic. Mobile is a strong style-and-subject compromise among available outputs; source facial identity should not be inferred exact.",
-        "incremental_dreambase": "Base makes a crisp graphic illustration with pastel teal/pink palette and preserves seated subject, chair and window framing, but heavy black outlines and facial simplification feel more like vector/cartoon than soft pastel. Mobile offers the more natural soft style; 4B washes highlights, FLUX.3 remains photoreal."
+        "incremental_dreambase": "Base makes a crisp graphic illustration with pastel teal/pink palette and preserves seated subject, chair and window framing, but heavy black outlines and facial simplification feel more like vector/cartoon than soft pastel. Mobile offers the more natural soft style; 4B washes highlights, FLUX.3 remains photoreal.",
+        "incremental_moss": "MOSS retains a seated woman in teal jacket by the same window but produces a photo-like face (identity details changed), not a soft pastel illustration. Mobile gives the strongest soft illustration compromise among current outputs; 4B pastel is washed, Base more graphic, FLUX.3 remains photo-like. MOSS does not meet style."
       }
     },
     {
@@ -8684,8 +8740,35 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "moss": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/moss-sft/F33.png",
+          "git_blob": "273e84010cd2c4463c9d47dd904373fc7907d859",
+          "bytes": 698424,
+          "sha256": "627721508531f1ef42e8d5882fe0c2bc398330cc4484827235d0274e9ef7a086",
+          "width": 512,
+          "height": 512,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/moss-sft/F33.json",
+            "git_blob": "273b18b6ba9374dcd1c9acb915d9d643f79ca3a5",
+            "bytes": 1970
+          },
+          "source_case": "F33",
+          "timing_seconds": 93.95145908800009,
+          "timing_scope": "CLI wall incl model load",
+          "verified_model_input": {
+            "path": "benchmarks/flux3-image-klein/33/ref_00_original.png",
+            "git_blob": "7cac43b74b4400cbdac2d9e1a4a7909a1e63775c",
+            "bytes": 543498,
+            "sha256": "b87e2134d6ca8bce8cbe6f5299a74b7e8a2c488d097501b11c5d06904ed36091",
+            "role": "canonical_exact_original_input_for_all_future_models"
+          },
+          "model_revision": "40d3b35cea314e6069cd09bd5ac9a4005760b3b1",
+          "run_precision": "SFT UD-Q4_K_XL legacy sd.cpp GPU0",
+          "run_archive_sha256": "f45282ab721c83debf703e81a8e6c6722f53b08a127e7d90c77b071554b5be5a",
+          "visual": "MOSS retains seated puppy, grass and sunset framing but output remains visibly in color. The black-and-white request is unmet; both FLUX outputs and DreamLite variants deliver substantially more monochrome. MOSS fails explicit transformation.",
+          "mechanism": "Legacy latent init-image strength 0.55; NOT same mechanism as FLUX3 instruction reference conditioning.",
+          "requested_steps": 50,
+          "effective_denoise_steps": 28
         },
         "dreambase": {
           "status": "actual",
@@ -8789,10 +8872,11 @@
         }
       },
       "comparison": {
-        "scope": "FLUX.3, FLUX.2 4B and both DreamLite variants now actual; comparison limited to these four. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).",
+        "scope": "Five models now actual: FLUX.3, FLUX.2 4B, both DreamLite variants and MOSS SFT. FLUX.2 9B pending; no six-way ranking. MOSS is latent init-image, not the same mechanism as reference instruction conditioning. All new models received exact canonical original PNG bytes; FLUX.3 historical reencoding is decoded RGB identical.",
         "incremental_flux4": "4B gives a dramatic high-contrast black-and-white image, retaining seated puppy pose and broad framing, but enlarges contrast and darkens foreground. FLUX.3 gives a smoother monochrome photograph, clear fur and seated pose. Both meet the requested monochrome style; FLUX.3 slightly preferred for more natural rendering, 4B stronger dramatic contrast.",
         "incremental_dreammobile": "Mobile makes a muted, dark near-monochrome puppy scene with pose/framing maintained, but slightly residual color and much weaker fur detail/brightness. FLUX.3 and 4B give clearer cinematic monochrome results.",
-        "incremental_dreambase": "Base transforms puppy scene into black-and-white with pose, framing and sunset preserved, stronger contrast and clearer whites than Mobile but less fine fur texture than FLUX.3/4B. Valid cinematic monochrome; FLUX.3 remains preferred for natural detail."
+        "incremental_dreambase": "Base transforms puppy scene into black-and-white with pose, framing and sunset preserved, stronger contrast and clearer whites than Mobile but less fine fur texture than FLUX.3/4B. Valid cinematic monochrome; FLUX.3 remains preferred for natural detail.",
+        "incremental_moss": "MOSS retains seated puppy, grass and sunset framing but output remains visibly in color. The black-and-white request is unmet; both FLUX outputs and DreamLite variants deliver substantially more monochrome. MOSS fails explicit transformation."
       }
     },
     {
@@ -8868,8 +8952,35 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "moss": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/moss-sft/F34.png",
+          "git_blob": "05d908675b802d0885507202c8e55eac45852df5",
+          "bytes": 662325,
+          "sha256": "ee5752972288284dff33b473b759da538b1ec9c27eb711fe04816eb614b82d0a",
+          "width": 512,
+          "height": 512,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/moss-sft/F34.json",
+            "git_blob": "fbbcbaeaf6435b188dd26ab16e1355111af18be2",
+            "bytes": 1999
+          },
+          "source_case": "F34",
+          "timing_seconds": 94.34369498700016,
+          "timing_scope": "CLI wall incl model load",
+          "verified_model_input": {
+            "path": "benchmarks/flux3-image-klein/34/ref_00_original.png",
+            "git_blob": "6f7c2a7bc5c7751152d26c5c0c324650839b4b3e",
+            "bytes": 511973,
+            "sha256": "275bc58e46acf13f63638cb1a985cc3083231c7ab0b7db83fa097ba459d55ccf",
+            "role": "canonical_exact_original_input_for_all_future_models"
+          },
+          "model_revision": "40d3b35cea314e6069cd09bd5ac9a4005760b3b1",
+          "run_precision": "SFT UD-Q4_K_XL legacy sd.cpp GPU0",
+          "run_archive_sha256": "f45282ab721c83debf703e81a8e6c6722f53b08a127e7d90c77b071554b5be5a",
+          "visual": "MOSS retains the bilateral library shelf geometry and skylight but changes table arrangement/near framing and remains a photo-real architectural interior. No convincing miniature conversion. All current routes vary warmth/style, but none clearly meet the miniature requirement.",
+          "mechanism": "Legacy latent init-image strength 0.55; NOT same mechanism as FLUX3 instruction reference conditioning.",
+          "requested_steps": 50,
+          "effective_denoise_steps": 28
         },
         "dreambase": {
           "status": "actual",
@@ -8973,10 +9084,11 @@
         }
       },
       "comparison": {
-        "scope": "FLUX.3, FLUX.2 4B and both DreamLite variants now actual; comparison limited to these four. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).",
+        "scope": "Five models now actual: FLUX.3, FLUX.2 4B, both DreamLite variants and MOSS SFT. FLUX.2 9B pending; no six-way ranking. MOSS is latent init-image, not the same mechanism as reference instruction conditioning. All new models received exact canonical original PNG bytes; FLUX.3 historical reencoding is decoded RGB identical.",
         "incremental_flux4": "4B gives warm orange architectural lighting and preserves aisles, tables, skylight and bilateral shelf arrangement. FLUX.3 also preserves the original library with warm illumination and a photographic appearance. Neither is clearly a miniature model; no exact winner among two available outputs.",
         "incremental_dreammobile": "Mobile adds warm orange lighting and a softly painted miniature-like library effect, maintaining major aisles/skylight/table placement but blurs shelf details and darkens the space. More stylized than both FLUX routes, but not an unambiguous 3D architectural miniature. No exact winner.",
-        "incremental_dreambase": "Base makes a warm orange-toned stylized library with dark shelves, colorful table lighting and retained central perspective/skylight. It does not convincingly resemble a miniature and loses some crisp detail; Mobile similarly stylized, FLUX outputs more photo-like. No exact winner."
+        "incremental_dreambase": "Base makes a warm orange-toned stylized library with dark shelves, colorful table lighting and retained central perspective/skylight. It does not convincingly resemble a miniature and loses some crisp detail; Mobile similarly stylized, FLUX outputs more photo-like. No exact winner.",
+        "incremental_moss": "MOSS retains the bilateral library shelf geometry and skylight but changes table arrangement/near framing and remains a photo-real architectural interior. No convincing miniature conversion. All current routes vary warmth/style, but none clearly meet the miniature requirement."
       }
     },
     {
@@ -9052,8 +9164,35 @@
           "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
         },
         "moss": {
-          "status": "pending",
-          "reason": "No exact matched original retained; compatible route needs genuine run or collected output."
+          "status": "actual",
+          "path": "benchmarks/strict-matched-40/actual/moss-sft/F35.png",
+          "git_blob": "5d4d2027f524a86c0aab2eb57f140bee0f357506",
+          "bytes": 672286,
+          "sha256": "1886a490225cba9f392dbaae16a8510f87133b4e6294ed22707c2eec39ea7b6c",
+          "width": 512,
+          "height": 512,
+          "source_record": {
+            "path": "benchmarks/strict-matched-40/actual/moss-sft/F35.json",
+            "git_blob": "496f4262bb0a70da4f309858b041721e89a9d950",
+            "bytes": 1999
+          },
+          "source_case": "F35",
+          "timing_seconds": 94.13965690600003,
+          "timing_scope": "CLI wall incl model load",
+          "verified_model_input": {
+            "path": "benchmarks/flux3-image-klein/35/ref_00_original.png",
+            "git_blob": "a2f8252239640469db28cbd0d36aab787ab8b117",
+            "bytes": 550900,
+            "sha256": "8b18ae08ef8d2b60677f34e5817c0f76de7596e41c32a33e7f1eede68d508a3e",
+            "role": "canonical_exact_original_input_for_all_future_models"
+          },
+          "model_revision": "40d3b35cea314e6069cd09bd5ac9a4005760b3b1",
+          "run_precision": "SFT UD-Q4_K_XL legacy sd.cpp GPU0",
+          "run_archive_sha256": "f45282ab721c83debf703e81a8e6c6722f53b08a127e7d90c77b071554b5be5a",
+          "visual": "MOSS re-renders a realistic color photograph of snow mountain and forest, adding no text but not vintage travel poster styling. Dominant peak shape changes slightly. 4B's distressed sepia print treatment remains strongest among available outputs; MOSS fails explicit style transformation.",
+          "mechanism": "Legacy latent init-image strength 0.55; NOT same mechanism as FLUX3 instruction reference conditioning.",
+          "requested_steps": 50,
+          "effective_denoise_steps": 28
         },
         "dreambase": {
           "status": "actual",
@@ -9157,10 +9296,11 @@
         }
       },
       "comparison": {
-        "scope": "FLUX.3, FLUX.2 4B and both DreamLite variants now actual; comparison limited to these four. Future models must receive canonical original source PNG, not the different reencoded internal FLUX.3 copy (decoded RGB equality verified).",
+        "scope": "Five models now actual: FLUX.3, FLUX.2 4B, both DreamLite variants and MOSS SFT. FLUX.2 9B pending; no six-way ranking. MOSS is latent init-image, not the same mechanism as reference instruction conditioning. All new models received exact canonical original PNG bytes; FLUX.3 historical reencoding is decoded RGB identical.",
         "incremental_flux4": "4B applies a distressed sepia vintage-print/poster aesthetic without text, retaining the dominant mountain, forest and foreground scenery. FLUX.3 has a thin vintage border but largely remains a detailed color photograph. 4B preferred for explicit vintage poster style, neither adds text.",
         "incremental_dreammobile": "Mobile applies a muted retro teal/brown illustrated color grade, retains mountain and forest and adds no text, but still resembles a painting/photo rather than an explicitly printed travel poster. 4B's distressed sepia print treatment remains strongest for the explicit poster aesthetic.",
-        "incremental_dreambase": "Base maintains recognizable mountain, forest and foreground with warm vintage teal/ochre color grading and no text. It remains mostly a photo-like landscape rather than a printed vintage poster; 4B's distressed sepia print treatment is stronger for explicit style."
+        "incremental_dreambase": "Base maintains recognizable mountain, forest and foreground with warm vintage teal/ochre color grading and no text. It remains mostly a photo-like landscape rather than a printed vintage poster; 4B's distressed sepia print treatment is stronger for explicit style.",
+        "incremental_moss": "MOSS re-renders a realistic color photograph of snow mountain and forest, adding no text but not vintage travel poster styling. Dominant peak shape changes slightly. 4B's distressed sepia print treatment remains strongest among available outputs; MOSS fails explicit style transformation."
       }
     }
   ]

@@ -1,0 +1,38 @@
+{
+  "id": "F34",
+  "prompt": "Re-render this library as a warm 3D architectural miniature; keep the spatial layout.",
+  "seed": 42,
+  "steps": 50,
+  "cfg": 3,
+  "strength": 0.55,
+  "sampler": "euler",
+  "gpu": "Tesla T4, 15360 MiB, 7.5\nTesla T4, 15360 MiB, 7.5",
+  "checkpoint_sha": "efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f",
+  "cli_rev": "400a53052b71177602590abfb33f8a39829d7d0a",
+  "wall_seconds_including_model_load": 94.34369498700016,
+  "model": "unsloth/MOSS-Image-SFT-GGUF",
+  "model_revision": "40d3b35cea314e6069cd09bd5ac9a4005760b3b1",
+  "weights_verified": true,
+  "weight_file_count": 4,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "6f7c2a7bc5c7751152d26c5c0c324650839b4b3e",
+  "input_sha256": "275bc58e46acf13f63638cb1a985cc3083231c7ab0b7db83fa097ba459d55ccf",
+  "output_sha256": "ee5752972288284dff33b473b759da538b1ec9c27eb711fe04816eb614b82d0a",
+  "output_git_blob": "05d908675b802d0885507202c8e55eac45852df5",
+  "output_bytes": 662325,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "f45282ab721c83debf703e81a8e6c6722f53b08a127e7d90c77b071554b5be5a",
+  "verification": "Original PNG SHA/CRC/native dimensions, exact canonical input bytes, prompt and settings independently validated",
+  "rgb": {
+    "rgb_min": 0,
+    "rgb_max": 255,
+    "rgb_std": 63.180464248586965
+  },
+  "visual_observation": "MOSS retains the bilateral library shelf geometry and skylight but changes table arrangement/near framing and remains a photo-real architectural interior. No convincing miniature conversion. All current routes vary warmth/style, but none clearly meet the miniature requirement.",
+  "conditioning_mechanism": "Legacy latent init-image strength 0.55; NOT same mechanism as FLUX3 instruction reference conditioning.",
+  "actual_denoise_progress": "28/28 effective sampler steps observed in CLI log; requested 50",
+  "cli_artifact_sha256": "371de58a09cde25469771796e8d7fdd49d81d902bd8c722ec7bf110aa2abb4ef"
+}

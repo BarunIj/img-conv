@@ -1,0 +1,38 @@
+{
+  "id": "F32",
+  "prompt": "Render the same scene as a soft pastel illustration, keeping subject and composition.",
+  "seed": 42,
+  "steps": 50,
+  "cfg": 3,
+  "strength": 0.55,
+  "sampler": "euler",
+  "gpu": "Tesla T4, 15360 MiB, 7.5\nTesla T4, 15360 MiB, 7.5",
+  "checkpoint_sha": "efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f",
+  "cli_rev": "400a53052b71177602590abfb33f8a39829d7d0a",
+  "wall_seconds_including_model_load": 91.48162866699988,
+  "model": "unsloth/MOSS-Image-SFT-GGUF",
+  "model_revision": "40d3b35cea314e6069cd09bd5ac9a4005760b3b1",
+  "weights_verified": true,
+  "weight_file_count": 4,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "1d497d16b1e9c581821753701ae03945f428b834",
+  "input_sha256": "709d0d887ef894dc4471b9e2e384c13efbe9f4217addd97ef9afcfb940d6187d",
+  "output_sha256": "d1fdef9b7dce86845ab321786c899fdacbb1114ab14e7d0ddc4cc7b0fb9915ba",
+  "output_git_blob": "2a6128f898d41c465aa7ffe3d9a610ecaee7585b",
+  "output_bytes": 503508,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "f45282ab721c83debf703e81a8e6c6722f53b08a127e7d90c77b071554b5be5a",
+  "verification": "Original PNG SHA/CRC/native dimensions, exact canonical input bytes, prompt and settings independently validated",
+  "rgb": {
+    "rgb_min": 0,
+    "rgb_max": 250,
+    "rgb_std": 54.64887744371127
+  },
+  "visual_observation": "MOSS retains a seated woman in teal jacket by the same window but produces a photo-like face (identity details changed), not a soft pastel illustration. Mobile gives the strongest soft illustration compromise among current outputs; 4B pastel is washed, Base more graphic, FLUX.3 remains photo-like. MOSS does not meet style.",
+  "conditioning_mechanism": "Legacy latent init-image strength 0.55; NOT same mechanism as FLUX3 instruction reference conditioning.",
+  "actual_denoise_progress": "28/28 effective sampler steps observed in CLI log; requested 50",
+  "cli_artifact_sha256": "371de58a09cde25469771796e8d7fdd49d81d902bd8c722ec7bf110aa2abb4ef"
+}

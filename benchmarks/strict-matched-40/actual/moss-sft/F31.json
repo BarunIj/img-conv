@@ -1,0 +1,38 @@
+{
+  "id": "F31",
+  "prompt": "Turn it into watercolor.",
+  "seed": 42,
+  "steps": 50,
+  "cfg": 3,
+  "strength": 0.55,
+  "sampler": "euler",
+  "gpu": "Tesla T4, 15360 MiB, 7.5\nTesla T4, 15360 MiB, 7.5",
+  "checkpoint_sha": "efe318d6ba48e9012fc650f642f9956e6ea382ee4098a6d7e903455ba2d58f0f",
+  "cli_rev": "400a53052b71177602590abfb33f8a39829d7d0a",
+  "wall_seconds_including_model_load": 90.12112141399996,
+  "model": "unsloth/MOSS-Image-SFT-GGUF",
+  "model_revision": "40d3b35cea314e6069cd09bd5ac9a4005760b3b1",
+  "weights_verified": true,
+  "weight_file_count": 4,
+  "gpu_execution": "GPU0 only; no claim model parallel",
+  "input_git_blob": "a16e586211bb2e64656bfd97d189e58299912786",
+  "input_sha256": "6132f4bca8c657e0a475dcd8d4ebd274843550f1cf88f5fc23c874f18b7094ff",
+  "output_sha256": "0072b05933d5f32ddf94ec3c25ec1451945f4e08f9ff1307ba0b1d0df00b773c",
+  "output_git_blob": "7c92611b8259f6b67ead23fa2996dfd369d52967",
+  "output_bytes": 507735,
+  "native_dimensions": [
+    512,
+    512
+  ],
+  "archive_sha256": "f45282ab721c83debf703e81a8e6c6722f53b08a127e7d90c77b071554b5be5a",
+  "verification": "Original PNG SHA/CRC/native dimensions, exact canonical input bytes, prompt and settings independently validated",
+  "rgb": {
+    "rgb_min": 0,
+    "rgb_max": 254,
+    "rgb_std": 69.44169962451237
+  },
+  "visual_observation": "MOSS preserves the red mug, potted plant, table and window composition closely, but output remains a realistic photograph with only modest surface and shadow alterations, not watercolor. FLUX.2 4B and both DreamLite variants visibly deliver watercolor; MOSS fails the explicit style transformation.",
+  "conditioning_mechanism": "Legacy latent init-image strength 0.55; NOT same mechanism as FLUX3 instruction reference conditioning.",
+  "actual_denoise_progress": "28/28 effective sampler steps observed in CLI log; requested 50",
+  "cli_artifact_sha256": "371de58a09cde25469771796e8d7fdd49d81d902bd8c722ec7bf110aa2abb4ef"
+}
