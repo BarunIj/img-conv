@@ -1,0 +1,3911 @@
+{
+  "group": [
+    "T33",
+    "T34"
+  ],
+  "gates": [
+    {
+      "step": 1,
+      "seconds": 57.64053947399998,
+      "lanes": {
+        "T33": {
+          "conditional": {
+            "exact": true,
+            "max_abs": 0,
+            "shape": [
+              1,
+              144,
+              64,
+              64
+            ]
+          },
+          "unconditional": {
+            "exact": true,
+            "max_abs": 0,
+            "shape": [
+              1,
+              144,
+              64,
+              64
+            ]
+          }
+        },
+        "T34": {
+          "conditional": {
+            "exact": true,
+            "max_abs": 0,
+            "shape": [
+              1,
+              144,
+              64,
+              64
+            ]
+          },
+          "unconditional": {
+            "exact": true,
+            "max_abs": 0,
+            "shape": [
+              1,
+              144,
+              64,
+              64
+            ]
+          }
+        }
+      }
+    },
+    {
+      "step": 50,
+      "seconds": 60.38183815100001,
+      "lanes": {
+        "T33": {
+          "conditional": {
+            "exact": true,
+            "max_abs": 0,
+            "shape": [
+              1,
+              144,
+              64,
+              64
+            ]
+          },
+          "unconditional": {
+            "exact": true,
+            "max_abs": 0,
+            "shape": [
+              1,
+              144,
+              64,
+              64
+            ]
+          }
+        },
+        "T34": {
+          "conditional": {
+            "exact": true,
+            "max_abs": 0,
+            "shape": [
+              1,
+              144,
+              64,
+              64
+            ]
+          },
+          "unconditional": {
+            "exact": true,
+            "max_abs": 0,
+            "shape": [
+              1,
+              144,
+              64,
+              64
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "steps": [
+    {
+      "wall_seconds": 39.262900385999956,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.37667133399998,
+          "cuda_seconds": 5.3766650390625
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.186691268000004,
+          "cuda_seconds": 5.18672314453125
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 8.274533008000049,
+          "cuda_seconds": 8.274556640625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.198910205999937,
+          "cuda_seconds": 5.1989521484375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 8.345177243999956,
+          "cuda_seconds": 8.345220703125
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.355221523999944,
+          "cuda_seconds": 5.3552578125
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 8.581271437000055,
+          "cuda_seconds": 8.5813251953125
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 8.624681160000023,
+          "cuda_seconds": 8.6247412109375
+        }
+      ],
+      "transfer_seconds": [
+        0.007862509000005957,
+        0.0072331009999970775,
+        0.007215223999992304,
+        0.007188851000023533,
+        0.0006218300000000454,
+        0.0005002709999644139,
+        0.00047730500000398024,
+        0.00042326099992351374
+      ],
+      "event_interval_sum_seconds": 54.94344189453125,
+      "host_bracket_overlap_seconds": 15.740822997999885,
+      "positive_event_interval_sum_minus_wall_seconds": 15.680541508531292,
+      "dual_nonzero_util_samples": 21,
+      "step": 1
+    },
+    {
+      "wall_seconds": 42.16182695400005,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.464634649000004,
+          "cuda_seconds": 5.46468603515625
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.551329625999983,
+          "cuda_seconds": 5.55138671875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.03645754999991,
+          "cuda_seconds": 9.0365283203125
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.617131157000017,
+          "cuda_seconds": 5.617193359375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.125377355000069,
+          "cuda_seconds": 9.125455078125
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.5740342279999595,
+          "cuda_seconds": 5.5740927734375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.176806358999897,
+          "cuda_seconds": 9.1768876953125
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.323893269999871,
+          "cuda_seconds": 9.32398046875
+        }
+      ],
+      "transfer_seconds": [
+        0.007151794000037626,
+        0.007208206000086648,
+        0.0072502649999250934,
+        0.007184735000009823,
+        0.0006111049999617535,
+        0.0004372170001261111,
+        0.0004150279999066697,
+        0.00041278399999100657
+      ],
+      "event_interval_sum_seconds": 58.87021044921875,
+      "host_bracket_overlap_seconds": 16.74249501099996,
+      "positive_event_interval_sum_minus_wall_seconds": 16.708383495218705,
+      "dual_nonzero_util_samples": 23,
+      "step": 2
+    },
+    {
+      "wall_seconds": 43.81028943199999,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.346921615999918,
+          "cuda_seconds": 5.3469765625
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.384362065999994,
+          "cuda_seconds": 5.384412109375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.432356565999953,
+          "cuda_seconds": 9.4324453125
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.475036709000051,
+          "cuda_seconds": 5.47505419921875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.611284579000085,
+          "cuda_seconds": 9.6113818359375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.53880637400016,
+          "cuda_seconds": 5.53886279296875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.707681472000104,
+          "cuda_seconds": 9.70778515625
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.677534579999929,
+          "cuda_seconds": 9.67763671875
+        }
+      ],
+      "transfer_seconds": [
+        0.007197194999889689,
+        0.00719696400005887,
+        0.00724188399999548,
+        0.007178762999956234,
+        0.0005812409999634838,
+        0.0004374330001155613,
+        0.0004225440000027447,
+        0.0004214479999973264
+      ],
+      "event_interval_sum_seconds": 60.1745546875,
+      "host_bracket_overlap_seconds": 16.398205149000205,
+      "positive_event_interval_sum_minus_wall_seconds": 16.36426525550001,
+      "dual_nonzero_util_samples": 21,
+      "step": 3
+    },
+    {
+      "wall_seconds": 43.18387991899999,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.413842446999979,
+          "cuda_seconds": 5.41389892578125
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.441873443000077,
+          "cuda_seconds": 5.441916015625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.392664602999957,
+          "cuda_seconds": 9.392744140625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.513025591000087,
+          "cuda_seconds": 5.51307275390625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.486123627000097,
+          "cuda_seconds": 9.4861962890625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.554152550000026,
+          "cuda_seconds": 5.5542080078125
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.379483932000085,
+          "cuda_seconds": 9.3795771484375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.477149198999996,
+          "cuda_seconds": 9.47724609375
+        }
+      ],
+      "transfer_seconds": [
+        0.007202603999985513,
+        0.007168538999849261,
+        0.0071178970001710695,
+        0.00712755799986553,
+        0.0005754460000844119,
+        0.00043680799990397645,
+        0.0004428659999575757,
+        0.00042171499990217853
+      ],
+      "event_interval_sum_seconds": 59.658859375,
+      "host_bracket_overlap_seconds": 16.50905158400019,
+      "positive_event_interval_sum_minus_wall_seconds": 16.474979456000007,
+      "dual_nonzero_util_samples": 23,
+      "step": 4
+    },
+    {
+      "wall_seconds": 43.546152741000014,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.4373354149997795,
+          "cuda_seconds": 5.43738916015625
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.466104830999939,
+          "cuda_seconds": 5.46613623046875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.468148278999934,
+          "cuda_seconds": 9.468236328125
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.579160426000044,
+          "cuda_seconds": 5.5792119140625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.514158555999984,
+          "cuda_seconds": 9.514251953125
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.487418569000056,
+          "cuda_seconds": 5.48747216796875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.528931693000004,
+          "cuda_seconds": 9.5290302734375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.562900397000021,
+          "cuda_seconds": 9.562998046875
+        }
+      ],
+      "transfer_seconds": [
+        0.0071856070001103944,
+        0.00720516299998053,
+        0.007183713999893371,
+        0.007215175000055751,
+        0.000562818999924275,
+        0.00043297000001985,
+        0.0004123620001337258,
+        0.0004345249999460066
+      ],
+      "event_interval_sum_seconds": 60.04472607421875,
+      "host_bracket_overlap_seconds": 16.53268382600004,
+      "positive_event_interval_sum_minus_wall_seconds": 16.498573333218737,
+      "dual_nonzero_util_samples": 23,
+      "step": 5
+    },
+    {
+      "wall_seconds": 44.09024163700019,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.340952305999963,
+          "cuda_seconds": 5.34099658203125
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.36246567399985,
+          "cuda_seconds": 5.36251220703125
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.18968345899998,
+          "cuda_seconds": 9.1897578125
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.517096683000091,
+          "cuda_seconds": 5.5171474609375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.630125937999992,
+          "cuda_seconds": 9.6302177734375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.591872485000067,
+          "cuda_seconds": 5.59190673828125
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.923201431000052,
+          "cuda_seconds": 9.92330859375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.97162131999994,
+          "cuda_seconds": 9.971734375
+        }
+      ],
+      "transfer_seconds": [
+        0.0071596570001020154,
+        0.007214918000045145,
+        0.007263490000013917,
+        0.007158080999943195,
+        0.0005777129999842145,
+        0.0004527720000169211,
+        0.0004356189999725757,
+        0.0004220610001084424
+      ],
+      "event_interval_sum_seconds": 60.527581542968754,
+      "host_bracket_overlap_seconds": 16.471434842000008,
+      "positive_event_interval_sum_minus_wall_seconds": 16.437339905968564,
+      "dual_nonzero_util_samples": 21,
+      "step": 6
+    },
+    {
+      "wall_seconds": 43.02263222099987,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.5114194540001336,
+          "cuda_seconds": 5.51147998046875
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.457548785999961,
+          "cuda_seconds": 5.45755419921875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.37306049599988,
+          "cuda_seconds": 9.37315234375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.576299472000073,
+          "cuda_seconds": 5.57635693359375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.363141438999946,
+          "cuda_seconds": 9.3632197265625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.492752370000062,
+          "cuda_seconds": 5.49280615234375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.36086219899994,
+          "cuda_seconds": 9.36094921875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.379859576999934,
+          "cuda_seconds": 9.379947265625
+        }
+      ],
+      "transfer_seconds": [
+        0.007153864999963844,
+        0.007238702999984525,
+        0.007219264000013936,
+        0.007184365000057369,
+        0.0005613779999293911,
+        0.00043099100003018975,
+        0.0004212429998915468,
+        0.00042342500000813743
+      ],
+      "event_interval_sum_seconds": 59.5154658203125,
+      "host_bracket_overlap_seconds": 16.526600628000097,
+      "positive_event_interval_sum_minus_wall_seconds": 16.492833599312632,
+      "dual_nonzero_util_samples": 22,
+      "step": 7
+    },
+    {
+      "wall_seconds": 43.97846351199996,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.377683101999992,
+          "cuda_seconds": 5.377736328125
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.393656797999938,
+          "cuda_seconds": 5.39370068359375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.339582912999958,
+          "cuda_seconds": 9.33966015625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.516270011000188,
+          "cuda_seconds": 5.516322265625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.526659667000104,
+          "cuda_seconds": 9.5267451171875
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.578009635999933,
+          "cuda_seconds": 5.57806494140625
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.877892834000022,
+          "cuda_seconds": 9.87799609375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.82224721800003,
+          "cuda_seconds": 9.8223564453125
+        }
+      ],
+      "transfer_seconds": [
+        0.0073034109998388885,
+        0.007212436999907368,
+        0.0072052799998800765,
+        0.007206756000186942,
+        0.0005619809999188874,
+        0.00044962400011172576,
+        0.00041274199998042604,
+        0.00041189800003849086
+      ],
+      "event_interval_sum_seconds": 60.43258203125,
+      "host_bracket_overlap_seconds": 16.48793644500006,
+      "positive_event_interval_sum_minus_wall_seconds": 16.454118519250038,
+      "dual_nonzero_util_samples": 22,
+      "step": 8
+    },
+    {
+      "wall_seconds": 43.22356322900009,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.497583357000167,
+          "cuda_seconds": 5.49764306640625
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.476529831000107,
+          "cuda_seconds": 5.47658349609375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.338145295999993,
+          "cuda_seconds": 9.33823046875
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.557393241999989,
+          "cuda_seconds": 5.55744970703125
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.405156841999997,
+          "cuda_seconds": 9.405234375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.562648318000129,
+          "cuda_seconds": 5.56270068359375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.437784700000066,
+          "cuda_seconds": 9.437875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.510357301000113,
+          "cuda_seconds": 9.510451171875
+        }
+      ],
+      "transfer_seconds": [
+        0.007125280999844108,
+        0.007171295000034661,
+        0.007251091000171073,
+        0.0071963340001275355,
+        0.0006148930001472763,
+        0.00044530600007419707,
+        0.0004301370001940086,
+        0.0004213350000554783
+      ],
+      "event_interval_sum_seconds": 59.78616796875,
+      "host_bracket_overlap_seconds": 16.596571391000225,
+      "positive_event_interval_sum_minus_wall_seconds": 16.562604739749908,
+      "dual_nonzero_util_samples": 21,
+      "step": 9
+    },
+    {
+      "wall_seconds": 43.80231368099999,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.325212882999949,
+          "cuda_seconds": 5.32526611328125
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.379846166000107,
+          "cuda_seconds": 5.379892578125
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.412878683999907,
+          "cuda_seconds": 9.412962890625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.545890327000052,
+          "cuda_seconds": 5.5459423828125
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.615375068000048,
+          "cuda_seconds": 9.6154677734375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.5729131330001564,
+          "cuda_seconds": 5.5729677734375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.776568148000024,
+          "cuda_seconds": 9.776669921875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.637818571000025,
+          "cuda_seconds": 9.6379130859375
+        }
+      ],
+      "transfer_seconds": [
+        0.007185632999835434,
+        0.007224744000041028,
+        0.007183129000168265,
+        0.007141138999941177,
+        0.000709128999915265,
+        0.00043901599997298035,
+        0.0004170390000126645,
+        0.0004075520000696997
+      ],
+      "event_interval_sum_seconds": 60.26708251953125,
+      "host_bracket_overlap_seconds": 16.498649626000315,
+      "positive_event_interval_sum_minus_wall_seconds": 16.464768838531263,
+      "dual_nonzero_util_samples": 23,
+      "step": 10
+    },
+    {
+      "wall_seconds": 43.92091501799996,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.4096594569998615,
+          "cuda_seconds": 5.40969287109375
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.464455411000017,
+          "cuda_seconds": 5.46450537109375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.19041203100005,
+          "cuda_seconds": 9.1904833984375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.601435610999943,
+          "cuda_seconds": 5.6014931640625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.54548045499996,
+          "cuda_seconds": 9.545568359375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.600111080000033,
+          "cuda_seconds": 5.60016748046875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.74718685699986,
+          "cuda_seconds": 9.747283203125
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.993597696000052,
+          "cuda_seconds": 9.993708984375
+        }
+      ],
+      "transfer_seconds": [
+        0.007172860000082437,
+        0.007202498999959062,
+        0.007216258999960701,
+        0.007230449999951816,
+        0.0005757520000315708,
+        0.0004316750000725733,
+        0.00041873199984365783,
+        0.00042210799983877223
+      ],
+      "event_interval_sum_seconds": 60.55290283203125,
+      "host_bracket_overlap_seconds": 16.666002101999993,
+      "positive_event_interval_sum_minus_wall_seconds": 16.63198781403129,
+      "dual_nonzero_util_samples": 23,
+      "step": 11
+    },
+    {
+      "wall_seconds": 43.28428879399985,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.396736160000046,
+          "cuda_seconds": 5.396783203125
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.388749834000009,
+          "cuda_seconds": 5.38879443359375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.424654024999882,
+          "cuda_seconds": 9.424744140625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.494345074999956,
+          "cuda_seconds": 5.49439697265625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.40306416400017,
+          "cuda_seconds": 9.403154296875
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.445490824999979,
+          "cuda_seconds": 5.44554052734375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.570711169000106,
+          "cuda_seconds": 9.5708037109375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.454901667000058,
+          "cuda_seconds": 9.4549931640625
+        }
+      ],
+      "transfer_seconds": [
+        0.00709606299983534,
+        0.0072020879999854515,
+        0.007141102000105093,
+        0.007203350000054343,
+        0.000576335999994626,
+        0.00043287699986649386,
+        0.0004183480000392592,
+        0.0004122829998323141
+      ],
+      "event_interval_sum_seconds": 59.57921044921875,
+      "host_bracket_overlap_seconds": 16.328585733999944,
+      "positive_event_interval_sum_minus_wall_seconds": 16.2949216552189,
+      "dual_nonzero_util_samples": 22,
+      "step": 12
+    },
+    {
+      "wall_seconds": 43.87213269400013,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.359343007000007,
+          "cuda_seconds": 5.35939599609375
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.373999929000092,
+          "cuda_seconds": 5.374046875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.363155617000075,
+          "cuda_seconds": 9.36323046875
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.5533155549999265,
+          "cuda_seconds": 5.55336865234375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.641077257999996,
+          "cuda_seconds": 9.641169921875
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.630706532000204,
+          "cuda_seconds": 5.63076171875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.803180960999953,
+          "cuda_seconds": 9.803267578125
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.670664348000173,
+          "cuda_seconds": 9.6707578125
+        }
+      ],
+      "transfer_seconds": [
+        0.0071621419999701175,
+        0.0072353040000052715,
+        0.007182309999961944,
+        0.007265467000024728,
+        0.0005784530001164967,
+        0.00047287699999287724,
+        0.00043498500008354313,
+        0.0004151919999912934
+      ],
+      "event_interval_sum_seconds": 60.395999023437504,
+      "host_bracket_overlap_seconds": 16.558022016000223,
+      "positive_event_interval_sum_minus_wall_seconds": 16.523866329437375,
+      "dual_nonzero_util_samples": 21,
+      "step": 13
+    },
+    {
+      "wall_seconds": 43.467711906999966,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.420267053999851,
+          "cuda_seconds": 5.420322265625
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.499738672000149,
+          "cuda_seconds": 5.4997685546875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.44682066900009,
+          "cuda_seconds": 9.4469091796875
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.54988779700011,
+          "cuda_seconds": 5.54994384765625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.445068086999981,
+          "cuda_seconds": 9.4451552734375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.578061298999955,
+          "cuda_seconds": 5.57811767578125
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.517835574999935,
+          "cuda_seconds": 9.517931640625
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.603379054000015,
+          "cuda_seconds": 9.6034716796875
+        }
+      ],
+      "transfer_seconds": [
+        0.0072017439999854105,
+        0.0071927579999737645,
+        0.0072299500000099215,
+        0.007105417000047964,
+        0.0005709009999463888,
+        0.00042944699998770375,
+        0.000416686999869853,
+        0.0004118150000067544
+      ],
+      "event_interval_sum_seconds": 60.0616201171875,
+      "host_bracket_overlap_seconds": 16.627687768000214,
+      "positive_event_interval_sum_minus_wall_seconds": 16.593908210187536,
+      "dual_nonzero_util_samples": 23,
+      "step": 14
+    },
+    {
+      "wall_seconds": 43.875841319000074,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.407874948999961,
+          "cuda_seconds": 5.40793115234375
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.378854262999994,
+          "cuda_seconds": 5.37890380859375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.489087464000022,
+          "cuda_seconds": 9.4891728515625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.504746436999994,
+          "cuda_seconds": 5.50479931640625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.522711241000025,
+          "cuda_seconds": 9.5227958984375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.584692851,
+          "cuda_seconds": 5.584748046875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.769478401000015,
+          "cuda_seconds": 9.7695810546875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.651757558999861,
+          "cuda_seconds": 9.651857421875
+        }
+      ],
+      "transfer_seconds": [
+        0.007098627999994278,
+        0.007121730999870124,
+        0.007185513999957038,
+        0.00711471999989044,
+        0.0006420580000394693,
+        0.0005191100001411542,
+        0.0004236680001667992,
+        0.0004838779998408427
+      ],
+      "event_interval_sum_seconds": 60.309789550781254,
+      "host_bracket_overlap_seconds": 16.468293550999988,
+      "positive_event_interval_sum_minus_wall_seconds": 16.43394823178118,
+      "dual_nonzero_util_samples": 22,
+      "step": 15
+    },
+    {
+      "wall_seconds": 44.09412840300001,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.38694987000008,
+          "cuda_seconds": 5.38699560546875
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.420686432999901,
+          "cuda_seconds": 5.42070947265625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.206314819,
+          "cuda_seconds": 9.2063896484375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.5848455310001555,
+          "cuda_seconds": 5.5848984375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.45739969500005,
+          "cuda_seconds": 9.457484375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.592351822000182,
+          "cuda_seconds": 5.5924052734375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.878811017999851,
+          "cuda_seconds": 9.878912109375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 10.130217647000109,
+          "cuda_seconds": 10.1303271484375
+        }
+      ],
+      "transfer_seconds": [
+        0.007197573999974338,
+        0.007207751000123608,
+        0.00716192800018689,
+        0.007161890999896059,
+        0.0006386239999756071,
+        0.000441268000031414,
+        0.00041966300000240153,
+        0.00040553300004830817
+      ],
+      "event_interval_sum_seconds": 60.6581220703125,
+      "host_bracket_overlap_seconds": 16.59788378600024,
+      "positive_event_interval_sum_minus_wall_seconds": 16.563993667312488,
+      "dual_nonzero_util_samples": 23,
+      "step": 16
+    },
+    {
+      "wall_seconds": 43.15215892299989,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.427952159000142,
+          "cuda_seconds": 5.42801171875
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.479738736999934,
+          "cuda_seconds": 5.4797685546875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.457557794999957,
+          "cuda_seconds": 9.457650390625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.564776949999896,
+          "cuda_seconds": 5.56483251953125
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.433608688999811,
+          "cuda_seconds": 9.43369921875
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.531605003000095,
+          "cuda_seconds": 5.53166015625
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.34106877499994,
+          "cuda_seconds": 9.341158203125
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.457500181999876,
+          "cuda_seconds": 9.4575908203125
+        }
+      ],
+      "transfer_seconds": [
+        0.007211959999949613,
+        0.007185743000036382,
+        0.007131951000019399,
+        0.007193207999989681,
+        0.0005683100000624108,
+        0.0004357860000254732,
+        0.00042744999996102706,
+        0.00042446899988135556
+      ],
+      "event_interval_sum_seconds": 59.69437158203125,
+      "host_bracket_overlap_seconds": 16.576120689999925,
+      "positive_event_interval_sum_minus_wall_seconds": 16.542212659031364,
+      "dual_nonzero_util_samples": 23,
+      "step": 17
+    },
+    {
+      "wall_seconds": 44.06506563799985,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.40780057500001,
+          "cuda_seconds": 5.4078564453125
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.3711276280000675,
+          "cuda_seconds": 5.37117578125
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.461230620000151,
+          "cuda_seconds": 9.4613154296875
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.582747323999911,
+          "cuda_seconds": 5.5828017578125
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.653372969999964,
+          "cuda_seconds": 9.6534658203125
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.614766930000087,
+          "cuda_seconds": 5.614796875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.826439402000005,
+          "cuda_seconds": 9.826541015625
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.681820946000016,
+          "cuda_seconds": 9.6819228515625
+        }
+      ],
+      "transfer_seconds": [
+        0.007160851999969964,
+        0.007216674999881434,
+        0.007178449999855729,
+        0.007172813000124734,
+        0.0006334059999062447,
+        0.0004387579999729496,
+        0.0004287050001039461,
+        0.00041512400002829963
+      ],
+      "event_interval_sum_seconds": 60.5998759765625,
+      "host_bracket_overlap_seconds": 16.568641882000065,
+      "positive_event_interval_sum_minus_wall_seconds": 16.53481033856265,
+      "dual_nonzero_util_samples": 22,
+      "step": 18
+    },
+    {
+      "wall_seconds": 43.486138195999956,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.437912022999853,
+          "cuda_seconds": 5.437970703125
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.401345442999855,
+          "cuda_seconds": 5.4013955078125
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.435146990000021,
+          "cuda_seconds": 9.4352333984375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.549397109999973,
+          "cuda_seconds": 5.54945166015625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.525930890000154,
+          "cuda_seconds": 9.5260205078125
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.522809536000068,
+          "cuda_seconds": 5.522859375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.53207779200011,
+          "cuda_seconds": 9.5321689453125
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.52066122799988,
+          "cuda_seconds": 9.520755859375
+        }
+      ],
+      "transfer_seconds": [
+        0.007102271999883669,
+        0.007150780000074519,
+        0.007212871000092491,
+        0.007250934000012421,
+        0.0005767779998677725,
+        0.00044677100004264503,
+        0.00041561200009709864,
+        0.00043839600016326585
+      ],
+      "event_interval_sum_seconds": 59.92585595703125,
+      "host_bracket_overlap_seconds": 16.473552088999895,
+      "positive_event_interval_sum_minus_wall_seconds": 16.439717761031297,
+      "dual_nonzero_util_samples": 21,
+      "step": 19
+    },
+    {
+      "wall_seconds": 43.90264784100009,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.386468527000034,
+          "cuda_seconds": 5.386525390625
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.402206239999941,
+          "cuda_seconds": 5.40225634765625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.448959453000043,
+          "cuda_seconds": 9.449029296875
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.578078513000037,
+          "cuda_seconds": 5.5781328125
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.719882678999966,
+          "cuda_seconds": 9.719978515625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.663806974999943,
+          "cuda_seconds": 5.6638583984375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.645046568999987,
+          "cuda_seconds": 9.64514453125
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.668210591000161,
+          "cuda_seconds": 9.6683095703125
+        }
+      ],
+      "transfer_seconds": [
+        0.007125389000066207,
+        0.007196761999921364,
+        0.007243707999805338,
+        0.007160698999996384,
+        0.0006247409999105002,
+        0.00044016100014232507,
+        0.0004117280000173196,
+        0.00041246000000683125
+      ],
+      "event_interval_sum_seconds": 60.51323486328125,
+      "host_bracket_overlap_seconds": 16.64409172799992,
+      "positive_event_interval_sum_minus_wall_seconds": 16.61058702228116,
+      "dual_nonzero_util_samples": 21,
+      "step": 20
+    },
+    {
+      "wall_seconds": 44.30806722800003,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.344154691000085,
+          "cuda_seconds": 5.3442001953125
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.424743175000003,
+          "cuda_seconds": 5.42479150390625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.204491211999994,
+          "cuda_seconds": 9.204556640625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.520973959999992,
+          "cuda_seconds": 5.52102783203125
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.573937674000035,
+          "cuda_seconds": 9.57402734375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.606320230999927,
+          "cuda_seconds": 5.6063759765625
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.94764388800013,
+          "cuda_seconds": 9.947748046875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 10.203115762999914,
+          "cuda_seconds": 10.20323046875
+        }
+      ],
+      "transfer_seconds": [
+        0.00713519200007795,
+        0.0071547459999692364,
+        0.007193358999984412,
+        0.0071581419999802165,
+        0.0005998629999339755,
+        0.00043115300013596425,
+        0.0004109419999167585,
+        0.00041434700005993363
+      ],
+      "event_interval_sum_seconds": 60.8259580078125,
+      "host_bracket_overlap_seconds": 16.552037365999922,
+      "positive_event_interval_sum_minus_wall_seconds": 16.517890779812475,
+      "dual_nonzero_util_samples": 22,
+      "step": 21
+    },
+    {
+      "wall_seconds": 43.297825729000124,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.415011093999965,
+          "cuda_seconds": 5.4150703125
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.474560509999947,
+          "cuda_seconds": 5.47461279296875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.492964752000034,
+          "cuda_seconds": 9.4930556640625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.586953877999804,
+          "cuda_seconds": 5.587015625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.410022919000085,
+          "cuda_seconds": 9.410115234375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.546239490000062,
+          "cuda_seconds": 5.54629541015625
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.437636173999863,
+          "cuda_seconds": 9.4377265625
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.507769442999916,
+          "cuda_seconds": 9.507857421875
+        }
+      ],
+      "transfer_seconds": [
+        0.007164230999933352,
+        0.007242492999921524,
+        0.007206123000059961,
+        0.007174647000056211,
+        0.0005656989999351936,
+        0.00043829000014738995,
+        0.000427202000082616,
+        0.00043480899989845057
+      ],
+      "event_interval_sum_seconds": 59.8717490234375,
+      "host_bracket_overlap_seconds": 16.607753877999812,
+      "positive_event_interval_sum_minus_wall_seconds": 16.573923294437378,
+      "dual_nonzero_util_samples": 23,
+      "step": 22
+    },
+    {
+      "wall_seconds": 44.16739756100014,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.354546422999874,
+          "cuda_seconds": 5.3546005859375
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.355255619000218,
+          "cuda_seconds": 5.3552822265625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.407262013000036,
+          "cuda_seconds": 9.407349609375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.5817239150001114,
+          "cuda_seconds": 5.58177587890625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.655126453000094,
+          "cuda_seconds": 9.65522265625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.617689548000044,
+          "cuda_seconds": 5.61774609375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.910303380999949,
+          "cuda_seconds": 9.910408203125
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.80499038500011,
+          "cuda_seconds": 9.805091796875
+        }
+      ],
+      "transfer_seconds": [
+        0.007128669000167065,
+        0.0071528020000641845,
+        0.007178569999950923,
+        0.007235850999904869,
+        0.0006800589999329532,
+        0.0005080130001715588,
+        0.0004395500000100583,
+        0.00046728799998163595
+      ],
+      "event_interval_sum_seconds": 60.687477050781254,
+      "host_bracket_overlap_seconds": 16.554669082000373,
+      "positive_event_interval_sum_minus_wall_seconds": 16.52007948978111,
+      "dual_nonzero_util_samples": 21,
+      "step": 23
+    },
+    {
+      "wall_seconds": 43.41911248400015,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.426650408000114,
+          "cuda_seconds": 5.42670751953125
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.5038636720000795,
+          "cuda_seconds": 5.50389453125
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.424207001000013,
+          "cuda_seconds": 9.424294921875
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.562517873000161,
+          "cuda_seconds": 5.5625751953125
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.401276946000053,
+          "cuda_seconds": 9.4013642578125
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.574102522999965,
+          "cuda_seconds": 5.57415234375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.53766730999996,
+          "cuda_seconds": 9.5377607421875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.595102547999886,
+          "cuda_seconds": 9.595197265625
+        }
+      ],
+      "transfer_seconds": [
+        0.00714715599997362,
+        0.007218127999749413,
+        0.007169147000240628,
+        0.0071450579998781905,
+        0.0005877090002286423,
+        0.00043608199985101237,
+        0.00041123600021819584,
+        0.0004185489997325931
+      ],
+      "event_interval_sum_seconds": 60.02594677734375,
+      "host_bracket_overlap_seconds": 16.640484068000205,
+      "positive_event_interval_sum_minus_wall_seconds": 16.606834293343596,
+      "dual_nonzero_util_samples": 22,
+      "step": 24
+    },
+    {
+      "wall_seconds": 44.002388595999946,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.370658105000075,
+          "cuda_seconds": 5.37071240234375
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.392604284999834,
+          "cuda_seconds": 5.3926533203125
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.443484642000385,
+          "cuda_seconds": 9.4435693359375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.489145000000008,
+          "cuda_seconds": 5.48917919921875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.666552897999736,
+          "cuda_seconds": 9.6666474609375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.573371210999994,
+          "cuda_seconds": 5.57339794921875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.891203571999995,
+          "cuda_seconds": 9.8913046875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.59614892899981,
+          "cuda_seconds": 9.59625
+        }
+      ],
+      "transfer_seconds": [
+        0.007226930999877368,
+        0.007184189000327024,
+        0.007184045000030892,
+        0.007160290999763674,
+        0.0005712970000786299,
+        0.00042774199982886785,
+        0.00043275300004097517,
+        0.00041694399988045916
+      ],
+      "event_interval_sum_seconds": 60.423714355468746,
+      "host_bracket_overlap_seconds": 16.455120495999836,
+      "positive_event_interval_sum_minus_wall_seconds": 16.4213257594688,
+      "dual_nonzero_util_samples": 21,
+      "step": 25
+    },
+    {
+      "wall_seconds": 44.02089137699977,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.360562822999782,
+          "cuda_seconds": 5.3605986328125
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.477108188999864,
+          "cuda_seconds": 5.4771435546875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.335032829999818,
+          "cuda_seconds": 9.3351103515625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.564330208000229,
+          "cuda_seconds": 5.56438525390625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.507616620000135,
+          "cuda_seconds": 9.507701171875
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.6029227200001515,
+          "cuda_seconds": 5.6029814453125
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.766530671000055,
+          "cuda_seconds": 9.766630859375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 10.017009956000038,
+          "cuda_seconds": 10.0171201171875
+        }
+      ],
+      "transfer_seconds": [
+        0.00712928400025703,
+        0.007127352999759751,
+        0.007221069000024727,
+        0.007171534000008251,
+        0.000555208000150742,
+        0.0004469669997888559,
+        0.00041511600011290284,
+        0.0004100169999219361
+      ],
+      "event_interval_sum_seconds": 60.63167138671875,
+      "host_bracket_overlap_seconds": 16.644361117000244,
+      "positive_event_interval_sum_minus_wall_seconds": 16.61078000971898,
+      "dual_nonzero_util_samples": 21,
+      "step": 26
+    },
+    {
+      "wall_seconds": 43.2127574189999,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.368322013000125,
+          "cuda_seconds": 5.3683798828125
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.428228005999699,
+          "cuda_seconds": 5.42826318359375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.464981513000112,
+          "cuda_seconds": 9.4650693359375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.564154844999848,
+          "cuda_seconds": 5.564201171875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.479473434999818,
+          "cuda_seconds": 9.4795654296875
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.472625334999975,
+          "cuda_seconds": 5.4726787109375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.423106680999808,
+          "cuda_seconds": 9.4231982421875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.442861667000216,
+          "cuda_seconds": 9.442953125
+        }
+      ],
+      "transfer_seconds": [
+        0.007161592000102246,
+        0.007201174999863724,
+        0.007183328999872174,
+        0.007181250000030559,
+        0.0005559760002142866,
+        0.00044102399988332763,
+        0.00041998000006060465,
+        0.0004098849999536469
+      ],
+      "event_interval_sum_seconds": 59.64430908203125,
+      "host_bracket_overlap_seconds": 16.465008185999523,
+      "positive_event_interval_sum_minus_wall_seconds": 16.43155166303135,
+      "dual_nonzero_util_samples": 22,
+      "step": 27
+    },
+    {
+      "wall_seconds": 43.747170206999726,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.4106041689997255,
+          "cuda_seconds": 5.41065869140625
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.407721949999996,
+          "cuda_seconds": 5.40777197265625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.394999347000066,
+          "cuda_seconds": 9.395078125
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.533893414999966,
+          "cuda_seconds": 5.5339443359375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.486834491000081,
+          "cuda_seconds": 9.4869150390625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.578994159999638,
+          "cuda_seconds": 5.57904931640625
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.729421447000277,
+          "cuda_seconds": 9.72951953125
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.69066095800008,
+          "cuda_seconds": 9.6907626953125
+        }
+      ],
+      "transfer_seconds": [
+        0.007138652000321599,
+        0.007180643000083364,
+        0.00719020599990472,
+        0.007295772999896144,
+        0.0005566949998865311,
+        0.00042659199971240014,
+        0.0004380959999252809,
+        0.0004160729999966861
+      ],
+      "event_interval_sum_seconds": 60.23369970703125,
+      "host_bracket_overlap_seconds": 16.5206095249996,
+      "positive_event_interval_sum_minus_wall_seconds": 16.486529500031523,
+      "dual_nonzero_util_samples": 22,
+      "step": 28
+    },
+    {
+      "wall_seconds": 43.46309205699981,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.415301792999799,
+          "cuda_seconds": 5.41536083984375
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.448765005000041,
+          "cuda_seconds": 5.44881640625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.38535992199968,
+          "cuda_seconds": 9.3854453125
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.5805668349999,
+          "cuda_seconds": 5.580623046875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.58723154099971,
+          "cuda_seconds": 9.5873212890625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.599790042999757,
+          "cuda_seconds": 5.59984765625
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.559518054999899,
+          "cuda_seconds": 9.5596123046875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.48138894199974,
+          "cuda_seconds": 9.4814775390625
+        }
+      ],
+      "transfer_seconds": [
+        0.007180624999818974,
+        0.00721198099972753,
+        0.007173219999913272,
+        0.007143213999825093,
+        0.0005834660000800795,
+        0.00044101100002080784,
+        0.0004277039997759857,
+        0.0004079020000062883
+      ],
+      "event_interval_sum_seconds": 60.05850439453125,
+      "host_bracket_overlap_seconds": 16.629121882999698,
+      "positive_event_interval_sum_minus_wall_seconds": 16.595412337531435,
+      "dual_nonzero_util_samples": 23,
+      "step": 29
+    },
+    {
+      "wall_seconds": 43.792912432999856,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.3684049429998595,
+          "cuda_seconds": 5.36845947265625
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.399430302999917,
+          "cuda_seconds": 5.3994794921875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.465419703999942,
+          "cuda_seconds": 9.46550390625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.591276009000012,
+          "cuda_seconds": 5.5913037109375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.576048807999996,
+          "cuda_seconds": 9.5761435546875
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.585351900000205,
+          "cuda_seconds": 5.58540185546875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.73096814199971,
+          "cuda_seconds": 9.7310693359375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.61781007899981,
+          "cuda_seconds": 9.617908203125
+        }
+      ],
+      "transfer_seconds": [
+        0.007181870999829698,
+        0.007172424999680516,
+        0.007133826999961457,
+        0.007147757999973692,
+        0.0005659369999193586,
+        0.0004860920003011415,
+        0.0004271740003787272,
+        0.0004098529998373124
+      ],
+      "event_interval_sum_seconds": 60.33526953125,
+      "host_bracket_overlap_seconds": 16.576058212000135,
+      "positive_event_interval_sum_minus_wall_seconds": 16.542357098250143,
+      "dual_nonzero_util_samples": 23,
+      "step": 30
+    },
+    {
+      "wall_seconds": 44.185828162000234,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.353847700000188,
+          "cuda_seconds": 5.353892578125
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.451050509999732,
+          "cuda_seconds": 5.45110009765625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.283858154999962,
+          "cuda_seconds": 9.28393359375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.561307992000366,
+          "cuda_seconds": 5.56136328125
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.55995410999958,
+          "cuda_seconds": 9.5600458984375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.627536305999911,
+          "cuda_seconds": 5.62759423828125
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.865262245000395,
+          "cuda_seconds": 9.8653623046875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 10.088509478000105,
+          "cuda_seconds": 10.088623046875
+        }
+      ],
+      "transfer_seconds": [
+        0.007217579999633017,
+        0.007153467000080127,
+        0.007162092000271514,
+        0.007244189000175538,
+        0.0005804739998893638,
+        0.0004267039998921973,
+        0.0004346780001469597,
+        0.00041156700035571703
+      ],
+      "event_interval_sum_seconds": 60.7919150390625,
+      "host_bracket_overlap_seconds": 16.639894808000008,
+      "positive_event_interval_sum_minus_wall_seconds": 16.606086877062268,
+      "dual_nonzero_util_samples": 23,
+      "step": 31
+    },
+    {
+      "wall_seconds": 43.139607637000154,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.43015018099959,
+          "cuda_seconds": 5.4302099609375
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.452272422999613,
+          "cuda_seconds": 5.45232421875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.416427073999785,
+          "cuda_seconds": 9.4165166015625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.539525673999833,
+          "cuda_seconds": 5.53958154296875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.424938223000026,
+          "cuda_seconds": 9.4250302734375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.499006331999681,
+          "cuda_seconds": 5.4990595703125
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.473468221000076,
+          "cuda_seconds": 9.4735615234375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.36039602999972,
+          "cuda_seconds": 9.360486328125
+        }
+      ],
+      "transfer_seconds": [
+        0.007150599999931728,
+        0.007152831999974296,
+        0.0071812969999882625,
+        0.007184853999660845,
+        0.0005746900001213362,
+        0.00046032099999138154,
+        0.00042246200018780655,
+        0.0004146280002714775
+      ],
+      "event_interval_sum_seconds": 59.59677001953125,
+      "host_bracket_overlap_seconds": 16.490804428999127,
+      "positive_event_interval_sum_minus_wall_seconds": 16.457162382531095,
+      "dual_nonzero_util_samples": 22,
+      "step": 32
+    },
+    {
+      "wall_seconds": 43.93921482099995,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.412858498999867,
+          "cuda_seconds": 5.4129140625
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.431061747000058,
+          "cuda_seconds": 5.43111083984375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.326095572000213,
+          "cuda_seconds": 9.3261767578125
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.587001624000095,
+          "cuda_seconds": 5.5870546875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.514812782999797,
+          "cuda_seconds": 9.5149052734375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.643641836999905,
+          "cuda_seconds": 5.64369921875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.851636503000009,
+          "cuda_seconds": 9.8517373046875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.799456506999832,
+          "cuda_seconds": 9.7995478515625
+        }
+      ],
+      "transfer_seconds": [
+        0.007144387000153074,
+        0.007120664000012766,
+        0.007329836999815598,
+        0.007154070000069623,
+        0.0005763979997936985,
+        0.00043639100022119237,
+        0.0004190899999230169,
+        0.00043734100017900346
+      ],
+      "event_interval_sum_seconds": 60.56714599609375,
+      "host_bracket_overlap_seconds": 16.661705208000058,
+      "positive_event_interval_sum_minus_wall_seconds": 16.6279311750938,
+      "dual_nonzero_util_samples": 21,
+      "step": 33
+    },
+    {
+      "wall_seconds": 43.469346118999965,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.400721260999944,
+          "cuda_seconds": 5.4007783203125
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.472008806000304,
+          "cuda_seconds": 5.4720595703125
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.40459709300012,
+          "cuda_seconds": 9.40468359375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.607319398000072,
+          "cuda_seconds": 5.6073720703125
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.491947788000289,
+          "cuda_seconds": 9.4920390625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.551195306999944,
+          "cuda_seconds": 5.55125146484375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.56664468200006,
+          "cuda_seconds": 9.5667392578125
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.571274783000263,
+          "cuda_seconds": 9.5713662109375
+        }
+      ],
+      "transfer_seconds": [
+        0.007251369000186969,
+        0.007127588000003016,
+        0.007177944999966712,
+        0.007176944000093499,
+        0.0005755529996349651,
+        0.00043525099999897066,
+        0.0004156579998380039,
+        0.0004064159998051764
+      ],
+      "event_interval_sum_seconds": 60.06628955078125,
+      "host_bracket_overlap_seconds": 16.63052351100032,
+      "positive_event_interval_sum_minus_wall_seconds": 16.596943431781284,
+      "dual_nonzero_util_samples": 23,
+      "step": 34
+    },
+    {
+      "wall_seconds": 43.97225202300024,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.378798645000188,
+          "cuda_seconds": 5.3788544921875
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.482279825000205,
+          "cuda_seconds": 5.48233154296875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.506193069999881,
+          "cuda_seconds": 9.50628125
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.546836643999995,
+          "cuda_seconds": 5.54689013671875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.624373172000105,
+          "cuda_seconds": 9.62446875
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.620999306000158,
+          "cuda_seconds": 5.621056640625
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.837178545999905,
+          "cuda_seconds": 9.8372822265625
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.5915754990001,
+          "cuda_seconds": 9.59167578125
+        }
+      ],
+      "transfer_seconds": [
+        0.0071648309999545745,
+        0.0071390759999303555,
+        0.007184137000422197,
+        0.007137674000205152,
+        0.0006082250001782086,
+        0.0004594729998643743,
+        0.00041114799978458905,
+        0.0004173380002612248
+      ],
+      "event_interval_sum_seconds": 60.588840820312505,
+      "host_bracket_overlap_seconds": 16.65011577500036,
+      "positive_event_interval_sum_minus_wall_seconds": 16.616588797312268,
+      "dual_nonzero_util_samples": 22,
+      "step": 35
+    },
+    {
+      "wall_seconds": 43.81376850600009,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.354851793999842,
+          "cuda_seconds": 5.3548955078125
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.374903782999809,
+          "cuda_seconds": 5.37494482421875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.161557360999723,
+          "cuda_seconds": 9.16162890625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.54979044799984,
+          "cuda_seconds": 5.54984375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.447524703999989,
+          "cuda_seconds": 9.4476123046875
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.614036962999762,
+          "cuda_seconds": 5.61409423828125
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.789005296999676,
+          "cuda_seconds": 9.7891044921875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 10.026433222999913,
+          "cuda_seconds": 10.026544921875
+        }
+      ],
+      "transfer_seconds": [
+        0.007196046999979444,
+        0.007200497999747313,
+        0.007239850000132719,
+        0.007123080999917875,
+        0.0005545019998862699,
+        0.0004419709998728649,
+        0.00041173499994329177,
+        0.00041034000014406047
+      ],
+      "event_interval_sum_seconds": 60.3186689453125,
+      "host_bracket_overlap_seconds": 16.53873119399941,
+      "positive_event_interval_sum_minus_wall_seconds": 16.504900439312415,
+      "dual_nonzero_util_samples": 22,
+      "step": 36
+    },
+    {
+      "wall_seconds": 43.211908424000285,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.415488585000276,
+          "cuda_seconds": 5.415546875
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.4878380779996405,
+          "cuda_seconds": 5.487888671875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.451837794000312,
+          "cuda_seconds": 9.4519306640625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.524900054000227,
+          "cuda_seconds": 5.52494287109375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.504083879000063,
+          "cuda_seconds": 9.5041767578125
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.515793906999988,
+          "cuda_seconds": 5.51584423828125
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.380812285000047,
+          "cuda_seconds": 9.38090234375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.42544920599994,
+          "cuda_seconds": 9.4255390625
+        }
+      ],
+      "transfer_seconds": [
+        0.007185394999851269,
+        0.007178112999554287,
+        0.0071210260002771975,
+        0.007122326000171597,
+        0.0006148559996290714,
+        0.0004600889997163904,
+        0.0004094470000381989,
+        0.00041439999995418475
+      ],
+      "event_interval_sum_seconds": 59.706771484375004,
+      "host_bracket_overlap_seconds": 16.528532038999856,
+      "positive_event_interval_sum_minus_wall_seconds": 16.49486306037472,
+      "dual_nonzero_util_samples": 21,
+      "step": 37
+    },
+    {
+      "wall_seconds": 43.916704893000315,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.363833628000066,
+          "cuda_seconds": 5.36388720703125
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.375280836000002,
+          "cuda_seconds": 5.37532763671875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.400806309000018,
+          "cuda_seconds": 9.4008916015625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.575415149000037,
+          "cuda_seconds": 5.57546826171875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.633304624000175,
+          "cuda_seconds": 9.6333994140625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.679746398000134,
+          "cuda_seconds": 5.6797919921875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.769861548000335,
+          "cuda_seconds": 9.7699619140625
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.71473170399986,
+          "cuda_seconds": 9.7148349609375
+        }
+      ],
+      "transfer_seconds": [
+        0.007158789000186516,
+        0.007084084999860352,
+        0.007132339000236243,
+        0.007177178999882017,
+        0.0005980060000183585,
+        0.0004334219997872424,
+        0.0004208989998915058,
+        0.00042613100004018634
+      ],
+      "event_interval_sum_seconds": 60.51356298828125,
+      "host_bracket_overlap_seconds": 16.630442383000172,
+      "positive_event_interval_sum_minus_wall_seconds": 16.596858095280936,
+      "dual_nonzero_util_samples": 23,
+      "step": 38
+    },
+    {
+      "wall_seconds": 43.32739503199991,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.476665957000023,
+          "cuda_seconds": 5.4767265625
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.48258493900039,
+          "cuda_seconds": 5.482638671875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.41113519999999,
+          "cuda_seconds": 9.411220703125
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.582730441999956,
+          "cuda_seconds": 5.58278759765625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.45664295000006,
+          "cuda_seconds": 9.456732421875
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.563443001999985,
+          "cuda_seconds": 5.56349853515625
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.483169357999941,
+          "cuda_seconds": 9.48326171875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.465455894000115,
+          "cuda_seconds": 9.46553515625
+        }
+      ],
+      "transfer_seconds": [
+        0.007188001000031363,
+        0.00710991699997976,
+        0.007137347000025329,
+        0.007264503999977023,
+        0.0005599810001513106,
+        0.0004320709999774408,
+        0.0004312150003897841,
+        0.0004134880000492558
+      ],
+      "event_interval_sum_seconds": 59.922401367187504,
+      "host_bracket_overlap_seconds": 16.62875838300033,
+      "positive_event_interval_sum_minus_wall_seconds": 16.59500633518759,
+      "dual_nonzero_util_samples": 22,
+      "step": 39
+    },
+    {
+      "wall_seconds": 44.02729865299989,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.343491902000096,
+          "cuda_seconds": 5.343544921875
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.422995325000102,
+          "cuda_seconds": 5.42304150390625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.48243327099999,
+          "cuda_seconds": 9.48251953125
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.554257851999864,
+          "cuda_seconds": 5.55430859375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.696172973000103,
+          "cuda_seconds": 9.696267578125
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.614546162000352,
+          "cuda_seconds": 5.61460107421875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.780986530000064,
+          "cuda_seconds": 9.78108984375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.689970044000347,
+          "cuda_seconds": 9.6900732421875
+        }
+      ],
+      "transfer_seconds": [
+        0.007159761000366416,
+        0.0072363459998996404,
+        0.0071277590000136115,
+        0.007151292999878933,
+        0.0005570449998231197,
+        0.00045378300001175376,
+        0.0004258140002093569,
+        0.00047442000004593865
+      ],
+      "event_interval_sum_seconds": 60.585446289062496,
+      "host_bracket_overlap_seconds": 16.591799339000318,
+      "positive_event_interval_sum_minus_wall_seconds": 16.558147636062607,
+      "dual_nonzero_util_samples": 21,
+      "step": 40
+    },
+    {
+      "wall_seconds": 43.99062580999998,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.425280109000141,
+          "cuda_seconds": 5.4253154296875
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.44472275499993,
+          "cuda_seconds": 5.44477197265625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.140259621000041,
+          "cuda_seconds": 9.140326171875
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.570578391999788,
+          "cuda_seconds": 5.57063427734375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.498025089000294,
+          "cuda_seconds": 9.498111328125
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.570045033000042,
+          "cuda_seconds": 5.57007763671875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.840143720000015,
+          "cuda_seconds": 9.8402421875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 10.051466063000134,
+          "cuda_seconds": 10.051578125
+        }
+      ],
+      "transfer_seconds": [
+        0.00718779299995731,
+        0.0071492559995931515,
+        0.007147598999836191,
+        0.007158908999826963,
+        0.000671833000069455,
+        0.0005253910003375495,
+        0.00048471699983565486,
+        0.00041235299977415707
+      ],
+      "event_interval_sum_seconds": 60.54105712890625,
+      "host_bracket_overlap_seconds": 16.58534617999976,
+      "positive_event_interval_sum_minus_wall_seconds": 16.55043131890627,
+      "dual_nonzero_util_samples": 22,
+      "step": 41
+    },
+    {
+      "wall_seconds": 43.028955805999885,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.396523141000216,
+          "cuda_seconds": 5.39657666015625
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.411572187000274,
+          "cuda_seconds": 5.4116240234375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.466505979999965,
+          "cuda_seconds": 9.466599609375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.505880579999939,
+          "cuda_seconds": 5.50593017578125
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.369866456000182,
+          "cuda_seconds": 9.369900390625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.47672050600022,
+          "cuda_seconds": 5.47677001953125
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.41143008600011,
+          "cuda_seconds": 9.4115205078125
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.350465975999668,
+          "cuda_seconds": 9.350556640625
+        }
+      ],
+      "transfer_seconds": [
+        0.007098753000263969,
+        0.007121425999685016,
+        0.0071406249999199645,
+        0.0071269820000452455,
+        0.0005774740002379986,
+        0.0004283869998289447,
+        0.0004087010001967428,
+        0.00042612700008248794
+      ],
+      "event_interval_sum_seconds": 59.38947802734375,
+      "host_bracket_overlap_seconds": 16.394173273000433,
+      "positive_event_interval_sum_minus_wall_seconds": 16.360522221343864,
+      "dual_nonzero_util_samples": 21,
+      "step": 42
+    },
+    {
+      "wall_seconds": 43.86713191400031,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.370345221000207,
+          "cuda_seconds": 5.370400390625
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.403923975999987,
+          "cuda_seconds": 5.40397509765625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.396259306000047,
+          "cuda_seconds": 9.39634375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.541517215999647,
+          "cuda_seconds": 5.541568359375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.593823934000284,
+          "cuda_seconds": 9.5939169921875
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.579424246999679,
+          "cuda_seconds": 5.57947998046875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.794438118000016,
+          "cuda_seconds": 9.7945400390625
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.67813334900029,
+          "cuda_seconds": 9.678236328125
+        }
+      ],
+      "transfer_seconds": [
+        0.007146726999962993,
+        0.00717951600017841,
+        0.007145793000290723,
+        0.007168045000071288,
+        0.0005727299999307434,
+        0.00044108199972470175,
+        0.0004132520002713136,
+        0.00041551499998604413
+      ],
+      "event_interval_sum_seconds": 60.3584609375,
+      "host_bracket_overlap_seconds": 16.524865438999313,
+      "positive_event_interval_sum_minus_wall_seconds": 16.491329023499688,
+      "dual_nonzero_util_samples": 22,
+      "step": 43
+    },
+    {
+      "wall_seconds": 43.382217584000045,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.496729521999896,
+          "cuda_seconds": 5.4967890625
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.567378449999978,
+          "cuda_seconds": 5.56740283203125
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.37130519099992,
+          "cuda_seconds": 9.371392578125
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.620361566000156,
+          "cuda_seconds": 5.62041650390625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.381759938999949,
+          "cuda_seconds": 9.3818486328125
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.537728989000243,
+          "cuda_seconds": 5.53774658203125
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.509911851000197,
+          "cuda_seconds": 9.5100048828125
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.588285121999888,
+          "cuda_seconds": 9.5883779296875
+        }
+      ],
+      "transfer_seconds": [
+        0.007131065000066883,
+        0.007130064999728347,
+        0.007143014999655861,
+        0.00712537599974894,
+        0.0005644540001412679,
+        0.00043280700037939823,
+        0.0004108869998162845,
+        0.00040745099977357313
+      ],
+      "event_interval_sum_seconds": 60.07397900390625,
+      "host_bracket_overlap_seconds": 16.725469005000377,
+      "positive_event_interval_sum_minus_wall_seconds": 16.691761419906207,
+      "dual_nonzero_util_samples": 22,
+      "step": 44
+    },
+    {
+      "wall_seconds": 43.871174638999946,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.3433752200003255,
+          "cuda_seconds": 5.3434287109375
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.417626690999896,
+          "cuda_seconds": 5.417673828125
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.463773339,
+          "cuda_seconds": 9.4638603515625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.520064712000021,
+          "cuda_seconds": 5.5201181640625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.589437786000417,
+          "cuda_seconds": 9.589533203125
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.599260888000117,
+          "cuda_seconds": 5.59931640625
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.862119456000073,
+          "cuda_seconds": 9.8622236328125
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.57832869899994,
+          "cuda_seconds": 9.5784296875
+        }
+      ],
+      "transfer_seconds": [
+        0.007121838999864849,
+        0.007085943999754818,
+        0.0071484650002275885,
+        0.007121641000139789,
+        0.0005573290000029374,
+        0.0004312679998292879,
+        0.0004153700001552352,
+        0.0004093229999853065
+      ],
+      "event_interval_sum_seconds": 60.374583984375,
+      "host_bracket_overlap_seconds": 16.536952291000034,
+      "positive_event_interval_sum_minus_wall_seconds": 16.503409345375054,
+      "dual_nonzero_util_samples": 22,
+      "step": 45
+    },
+    {
+      "wall_seconds": 43.867934710999634,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.388574242999766,
+          "cuda_seconds": 5.38862158203125
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.499863628999719,
+          "cuda_seconds": 5.49990966796875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.256826490000094,
+          "cuda_seconds": 9.256900390625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.636587567999868,
+          "cuda_seconds": 5.6366435546875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.508343068000158,
+          "cuda_seconds": 9.5084296875
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.6394639659997665,
+          "cuda_seconds": 5.639525390625
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.777965505000338,
+          "cuda_seconds": 9.7780654296875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.902009547000034,
+          "cuda_seconds": 9.9021171875
+        }
+      ],
+      "transfer_seconds": [
+        0.007123056999716937,
+        0.007152388000122301,
+        0.007162383999911981,
+        0.007182950000242272,
+        0.0005629560000670608,
+        0.00043215100004090345,
+        0.00041633399996499065,
+        0.0004083310000169149
+      ],
+      "event_interval_sum_seconds": 60.610212890625,
+      "host_bracket_overlap_seconds": 16.775915162999354,
+      "positive_event_interval_sum_minus_wall_seconds": 16.742278179625366,
+      "dual_nonzero_util_samples": 22,
+      "step": 46
+    },
+    {
+      "wall_seconds": 43.25940418500022,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.438771637999707,
+          "cuda_seconds": 5.43883056640625
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.472010952999881,
+          "cuda_seconds": 5.47206396484375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.535806265000247,
+          "cuda_seconds": 9.5358984375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.516037672999573,
+          "cuda_seconds": 5.51609130859375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.458152501999848,
+          "cuda_seconds": 9.458244140625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.4807763740000155,
+          "cuda_seconds": 5.4807958984375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.426827651999702,
+          "cuda_seconds": 9.4269189453125
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.365549629999805,
+          "cuda_seconds": 9.3656396484375
+        }
+      ],
+      "transfer_seconds": [
+        0.00718202799998835,
+        0.007166518999838445,
+        0.007227471000078367,
+        0.007251998000356252,
+        0.0005677880003531754,
+        0.00042540000004009926,
+        0.0004170769998381729,
+        0.000430509000125312
+      ],
+      "event_interval_sum_seconds": 59.69448291015625,
+      "host_bracket_overlap_seconds": 16.46882499999947,
+      "positive_event_interval_sum_minus_wall_seconds": 16.435078725156032,
+      "dual_nonzero_util_samples": 21,
+      "step": 47
+    },
+    {
+      "wall_seconds": 43.69608082900004,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.402827471999899,
+          "cuda_seconds": 5.40288037109375
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.409904116999769,
+          "cuda_seconds": 5.40995068359375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.353316920999987,
+          "cuda_seconds": 9.353396484375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.587378201999854,
+          "cuda_seconds": 5.58743310546875
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.530261447000157,
+          "cuda_seconds": 9.5303515625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.610377323000193,
+          "cuda_seconds": 5.61043359375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.717579119999755,
+          "cuda_seconds": 9.7176787109375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.657989390000239,
+          "cuda_seconds": 9.658091796875
+        }
+      ],
+      "transfer_seconds": [
+        0.007162627000070643,
+        0.007156730999668071,
+        0.007146234000174445,
+        0.0071895900000527035,
+        0.0005676450000464683,
+        0.0004265429997758474,
+        0.0004353939998509304,
+        0.00041208199991160654
+      ],
+      "event_interval_sum_seconds": 60.27021630859375,
+      "host_bracket_overlap_seconds": 16.607659641999817,
+      "positive_event_interval_sum_minus_wall_seconds": 16.574135479593714,
+      "dual_nonzero_util_samples": 22,
+      "step": 48
+    },
+    {
+      "wall_seconds": 43.359655298000234,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.401614428999892,
+          "cuda_seconds": 5.40167041015625
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.4448015060002035,
+          "cuda_seconds": 5.4448515625
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.400662193000244,
+          "cuda_seconds": 9.400744140625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.533803939999871,
+          "cuda_seconds": 5.53385693359375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.442007841999839,
+          "cuda_seconds": 9.44209765625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.549138787999709,
+          "cuda_seconds": 5.5491943359375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.57849981199979,
+          "cuda_seconds": 9.5785966796875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.502901518000272,
+          "cuda_seconds": 9.50299609375
+        }
+      ],
+      "transfer_seconds": [
+        0.007204311999885249,
+        0.0072055839996210125,
+        0.007147192000047653,
+        0.007139634999930422,
+        0.0005800090002594516,
+        0.00043060600000899285,
+        0.0004130400002395618,
+        0.00041079999982684967
+      ],
+      "event_interval_sum_seconds": 59.8540078125,
+      "host_bracket_overlap_seconds": 16.527744233999783,
+      "positive_event_interval_sum_minus_wall_seconds": 16.494352514499766,
+      "dual_nonzero_util_samples": 22,
+      "step": 49
+    },
+    {
+      "wall_seconds": 43.61320407799985,
+      "stage_rows": [
+        {
+          "stage": "A",
+          "branch": "T33_c",
+          "gpu": 0,
+          "host_seconds": 5.3805987750001805,
+          "cuda_seconds": 5.38065380859375
+        },
+        {
+          "stage": "A",
+          "branch": "T33_u",
+          "gpu": 0,
+          "host_seconds": 5.389269933000378,
+          "cuda_seconds": 5.38932080078125
+        },
+        {
+          "stage": "B",
+          "branch": "T33_c",
+          "gpu": 1,
+          "host_seconds": 9.439070391999849,
+          "cuda_seconds": 9.43915625
+        },
+        {
+          "stage": "A",
+          "branch": "T34_c",
+          "gpu": 0,
+          "host_seconds": 5.559334769000088,
+          "cuda_seconds": 5.5593896484375
+        },
+        {
+          "stage": "B",
+          "branch": "T33_u",
+          "gpu": 1,
+          "host_seconds": 9.538742863999687,
+          "cuda_seconds": 9.5388349609375
+        },
+        {
+          "stage": "A",
+          "branch": "T34_u",
+          "gpu": 0,
+          "host_seconds": 5.590396960999897,
+          "cuda_seconds": 5.5904521484375
+        },
+        {
+          "stage": "B",
+          "branch": "T34_c",
+          "gpu": 1,
+          "host_seconds": 9.624527690999912,
+          "cuda_seconds": 9.624623046875
+        },
+        {
+          "stage": "B",
+          "branch": "T34_u",
+          "gpu": 1,
+          "host_seconds": 9.595814534000056,
+          "cuda_seconds": 9.595912109375
+        }
+      ],
+      "transfer_seconds": [
+        0.007135477000247192,
+        0.0071690400000079535,
+        0.007292489000064961,
+        0.007172899000124744,
+        0.0005577970000558707,
+        0.000439375000041764,
+        0.000412932000017463,
+        0.00040526800012230524
+      ],
+      "event_interval_sum_seconds": 60.1183427734375,
+      "host_bracket_overlap_seconds": 16.539001663000363,
+      "positive_event_interval_sum_minus_wall_seconds": 16.505138695437644,
+      "dual_nonzero_util_samples": 23,
+      "step": 50
+    }
+  ],
+  "public_record": "Sanitized exact measured timings and parity summary; no tensor bytes or raw branch hashes, absolute host clocks removed."
+}
